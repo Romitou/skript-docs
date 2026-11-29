@@ -1,3 +1,61 @@
 {
-  "plugins": []
+  "plugins": [
+    {
+      "name": "CoreProtect",
+      "url": "https://cdn.modrinth.com/data/Lu3KuzdV/versions/3sehX6Sg/CoreProtect-CE-24.1.jar",
+      "sha256": "a2acef7c06ef201355cef07d591a6055dfed358ad768faaaaaf4e276865ecc97",
+      "note": "CoreProtect CE 24.1, Modrinth"
+    },
+    {
+      "name": "FancyHolograms",
+      "url": "https://cdn.modrinth.com/data/5QNgOj66/versions/dBBdi95S/FancyHolograms-2.12.0.jar",
+      "sha256": "5b94f76132b16898177cdac47f26b0a0d2070e8b3770891ff6624fc404811f56",
+      "note": "FancyHolograms 2.12.0, Modrinth"
+    },
+    {
+      "name": "FancyNpcs",
+      "url": "https://cdn.modrinth.com/data/EeyAn23L/versions/LigxTtVw/FancyNpcs-2.12.1.jar",
+      "sha256": "a3464906d6c797781a29831706ebd5cdfa6d076fa094da2f0e7574b436fb9532",
+      "note": "FancyNpcs 2.12.1, Modrinth"
+    },
+    {
+      "name": "FastAsyncWorldEdit",
+      "provides": [
+        "WorldEdit"
+      ],
+      "url": "https://cdn.modrinth.com/data/z4HZZnLr/versions/lmHhJ4ZF/FastAsyncWorldEdit-Paper-2.16.3.jar",
+      "sha256": "ee8c30a18bfc0909cb708f45a6d33c64c3e47b48b5b10d98673987b2cbdc3bce",
+      "note": "FAWE 2.16.3 (Paper), Modrinth; provides WorldEdit"
+    },
+    {
+      "name": "floodgate",
+      "url": "https://download.geysermc.org/v2/projects/floodgate/versions/2.2.5/builds/141/downloads/spigot",
+      "sha256": "21570aff9ce17d6983928e8552777760e1ede5050026b04c686b0ae112e6fd7e",
+      "note": "Floodgate 2.2.5 build 141 (Spigot), GeyserMC"
+    },
+    {
+      "name": "FunnyGuilds",
+      "url": "https://hangarcdn.papermc.io/plugins/FunnyTeam/FunnyGuilds/versions/5.0.0/PAPER/FunnyGuilds.5.0.0.MC.1.21.5.-.26.x.jar",
+      "sha256": "7fffa02ae8795d30734fe0b65b940437664701f4b9cf1a13b8df75d072d8a479",
+      "note": "FunnyGuilds 5.0.0 (MC 1.21.5 - 26.x), Hangar"
+    },
+    {
+      "name": "LuckPerms",
+      "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar",
+      "sha256": "49cecb66fa1fd22a133039a490e9c1e5095a238e7cd66eb9d2a16fe6c897550d",
+      "note": "LuckPerms 5.5.71 (Bukkit), Modrinth"
+    },
+    {
+      "name": "MysticLib",
+      "url": "https://cdn.modrinth.com/data/gX9FDN04/versions/7lO46OKl/MysticLib-1.0.0.jar",
+      "sha256": "bfb01fadb57ecf92ddd7f9465ede951384f501640cbeecc5705c29f2b4f493c2",
+      "note": "MysticLib 1.0.0, Modrinth"
+    },
+    {
+      "name": "ProtocolLib",
+      "url": "https://github.com/dmulloy2/ProtocolLib/releases/download/5.4.0/ProtocolLib.jar",
+      "sha256": "ee2e7ab9b5386f2d103081c4d108e61b1035df2ca692b53d6e2409fb1f5caccf",
+      "note": "ProtocolLib 5.4.0, GitHub release (listed on Hangar)"
+    }
+  ]
 }
