@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "slug": "skcheese",
+  "name": "SkCheese",
+  "repo": "erenkarakal/SkCheese",
+  "latest": "20261129-191440-1.8",
+  "generations": [
+    {
+      "id": "20261129-191440-1.8",
+      "release": {
+        "tag": "1.8",
+        "name": "1.8",
+        "url": "https://github.com/erenkarakal/SkCheese/releases/tag/1.8",
+        "publishedAt": "2026-08-01T15:02:05Z"
+      },
+      "assetId": 497993227,
+      "assetName": "SkCheese-1.8.jar",
+      "jarUrl": "https://github.com/erenkarakal/SkCheese/releases/download/1.8/SkCheese-1.8.jar",
+      "jarSha256": "0e8ff4048c43c5a3f3921cfe32d772c31aa58ba4742b3ad50e53f659f0a52926",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-191440-1.8.json",
+      "syntaxCount": 32,
+      "plugin": {
+        "name": "SkCheese",
+        "version": "1.8",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "SkCheese did not load on Minecraft 1.21.11 (TARGET_NOT_FOUND)",
+        "The id \"pair\" is used in categories type and function: the function one is renamed \"pair_function\"."
+      ],
+      "generatedAt": "2026-11-29T19:14:40Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

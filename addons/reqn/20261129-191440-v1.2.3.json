@@ -1,0 +1,190 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Reqn",
+    "version": "1.2.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffRequest",
+      "name": "Request",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send [a[n]] [http] [%text%] [web] request to [the] [url] %text% [with ([the] header[s] %texts% [and [the] body %texts%]|[the] body %texts% [and [the] header[s] %texts%])]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastHttpResponse",
+      "name": "Last Http Response",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [last[ly]] [received] [http] [web] response"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.httpresponse"
+    },
+    {
+      "id": "ExprURLEncode",
+      "name": "URL Encode",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(http|ur(i|l)) (safe|encoded|escaped) %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprJSONEncode",
+      "name": "JSON Encode",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "json (safe|encoded|escaped) %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprResponseCode",
+      "name": "Response Code",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [response] [status] code[s] of %httpresponses%",
+        "%httpresponses%'[s] [response] [status] code[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprResponseKeys",
+      "name": "Response Keys",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [response] header key[s] of %httpresponses%",
+        "%httpresponses%'[s] [response] header key[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprResponseStatus",
+      "name": "Response Status",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [response] status[(es| line[s])] of %httpresponses%",
+        "%httpresponses%'[s] [response] status[(es| line[s])]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprResponseValues",
+      "name": "Response Values",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [response] header value[s] of %httpresponses%",
+        "%httpresponses%'[s] [response] header value[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprResponseMessage",
+      "name": "Response Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [response] [status] (message|reason)[s] of %httpresponses%",
+        "%httpresponses%'[s] [response] [status] (message|reason)[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprResponseHeaders",
+      "name": "Response Headers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [response] header[s] of %httpresponses%",
+        "%httpresponses%'[s] [response] header[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprResponseBody",
+      "name": "Response Body",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [response] bod(y|ies) of %httpresponses%",
+        "%httpresponses%'[s] [response] bod(y|ies)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprResponseSpecificValues",
+      "name": "Response Specific Values",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] %text% [response] header[ value][s] of %httpresponses%",
+        "%httpresponses%'[s] %text% [response] header[ value][s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 12,
+    "ambiguous": 0,
+    "undocumented": 12
+  }
+}

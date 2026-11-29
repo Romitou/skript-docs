@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "reqn",
+  "name": "Reqn",
+  "repo": "btk5h/reqn",
+  "latest": "20261129-191440-v1.2.3",
+  "generations": [
+    {
+      "id": "20261129-191440-v1.2.3",
+      "release": {
+        "tag": "v1.2.3",
+        "name": "v1.2.3",
+        "url": "https://github.com/btk5h/reqn/releases/tag/v1.2.3",
+        "publishedAt": "2018-05-26T03:42:02Z"
+      },
+      "assetId": 7309169,
+      "assetName": "reqn-1.2.3.jar",
+      "jarUrl": "https://github.com/btk5h/reqn/releases/download/v1.2.3/reqn-1.2.3.jar",
+      "jarSha256": "17031d2d35950424574f4ba4f2c00763a0492432a2234192be5ba0818a462cc8",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-191440-v1.2.3.json",
+      "syntaxCount": 12,
+      "plugin": {
+        "name": "Reqn",
+        "version": "1.2.3",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:14:40Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

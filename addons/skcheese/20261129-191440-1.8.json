@@ -1,0 +1,604 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkCheese",
+    "version": "1.8",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondAllTrue",
+      "name": "All True?",
+      "documented": true,
+      "description": [
+        "Checks if a list of booleans are all true."
+      ],
+      "patterns": [
+        "%booleans (yes/no)%\\?"
+      ],
+      "examples": [
+        "if {_booleans::*}?:\n  broadcast \"all booleans in the list are true"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIfNot",
+      "name": "If Not",
+      "documented": true,
+      "description": [
+        "Checks if a condition doesn't pass."
+      ],
+      "patterns": [
+        "\\!\\(\u003c.+\u003e\\)"
+      ],
+      "examples": [
+        "if !(1 = 2):\n  broadcast \"1 is indeed not 2\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffGoto",
+      "name": "Labels - Goto",
+      "documented": true,
+      "description": [
+        "Jumps to a label."
+      ],
+      "patterns": [
+        "(go|jump)[ ]to %text%"
+      ],
+      "examples": [
+        "on load:\n  goto \"code\"\n  broadcast \"hi\" # gets skipped\n\n  label code\n  broadcast \"hello\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRuntimeError",
+      "name": "Runtime Error / Warning",
+      "documented": true,
+      "description": [
+        "Throws a runtime error or warning."
+      ],
+      "patterns": [
+        "throw runtime (warning|error) %text%"
+      ],
+      "examples": [
+        "throw runtime warning \"This is bad...\"\nthrow runtime error \"This is really really bad...\""
+      ],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnwrapWrappedList",
+      "name": "WrappedList - Unwrap List",
+      "documented": true,
+      "description": [
+        "Unwraps a wrapped list inside a list variable."
+      ],
+      "patterns": [
+        "unwrap %types.wrappedlist% into %~objects%"
+      ],
+      "examples": [
+        "unwrap {_wl} into {_var::*}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWaitForFuture",
+      "name": "Futures - Wait for Future",
+      "documented": true,
+      "description": [
+        "Waits for a future until it is completed or it timeouts."
+      ],
+      "patterns": [
+        "wait for [future] %types.future% and store the result in %~object%"
+      ],
+      "examples": [
+        "wait for {_future} and store the result in {_result}"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCompleteFuture",
+      "name": "Futures - Complete Future",
+      "documented": true,
+      "description": [
+        "Completes a future with the given value."
+      ],
+      "patterns": [
+        "complete [future] %types.future% with %objects%"
+      ],
+      "examples": [
+        "complete future {_future} with {_value}"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEval",
+      "name": "Evaluate",
+      "documented": true,
+      "description": [
+        "Runs Skript code from a string as if you used effect commands. This shouldn't be used in production."
+      ],
+      "patterns": [
+        "eval[uate] %texts% [as %command sender%]"
+      ],
+      "examples": [
+        "eval \"broadcast 2+2\""
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLabel",
+      "name": "Labels - New Label",
+      "documented": true,
+      "description": [
+        "Creates a label that you can jump to later on."
+      ],
+      "patterns": [
+        "label \u003c.+\u003e"
+      ],
+      "examples": [
+        "on load:\n  goto \"code\"\n\n  label code\n  broadcast \"hi\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAssert",
+      "name": "Assert",
+      "documented": true,
+      "description": [
+        "Checks if a condition is true, otherwise throws an error or a warning with a custom message and stops the code."
+      ],
+      "patterns": [
+        "assert \u003c.+\u003e with (error|warning) [message] %text%"
+      ],
+      "examples": [
+        "assert {_x} is 1 with error \"{_x} should've been 1\"",
+        "assert {_var} \u003e 5000 with warning \"{_var} should've been more than 5000\""
+      ],
+      "since": [
+        "1.7"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastString",
+      "name": "String Builder - Last String",
+      "documented": true,
+      "description": [
+        "Represents the last string created by the string builder, if it wasn't stored anywhere."
+      ],
+      "patterns": [
+        "last string"
+      ],
+      "examples": [
+        "new string:\n  \"line 1\"\n  \"line 2\"\nsend last string"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprNewFuture",
+      "name": "Futures - New Future",
+      "documented": true,
+      "description": [
+        "Creates a new future that can be waited for."
+      ],
+      "patterns": [
+        "[a] [new] future with %time span% timeout"
+      ],
+      "examples": [
+        "set {_future} to new future with 5 second timeout"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Future"
+    },
+    {
+      "id": "ExprTree",
+      "name": "Tree of List Variable",
+      "documented": true,
+      "description": [
+        "Returns all indices of a list variable. In vanilla Skript, if you set \"{_var::a::b}\" and loop {_var::*} nothing would be looped but this expression recursively gets all indices."
+      ],
+      "patterns": [
+        "tree of %~objects%"
+      ],
+      "examples": [
+        "set {_var::1} to \"a\"\nset {_var::1::3} to \"c\"\nset {_var::2} to \"b\"\n\nloop tree of {_var::*}:\n  send loop-branch       # 1, 2, 1::3\n  send {_var::%loop-branch%}  # \"a\", \"b\", \"c\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "InvertedBoolean",
+      "name": "Inverted Boolean",
+      "documented": true,
+      "description": [
+        "Returns the opposite of a boolean."
+      ],
+      "patterns": [
+        "!%boolean (yes/no)%"
+      ],
+      "examples": [
+        "set {ability::%player%} to !{ability::%player%}\nsend \"Toggled your ability!\" to player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprPairValue",
+      "name": "Pairs - Value of Pair",
+      "documented": true,
+      "description": [
+        "Gets the first/second value of a pair."
+      ],
+      "patterns": [
+        "(first|second) value of %types.pair%"
+      ],
+      "examples": [
+        "set {_pair} to pair(1, \"hello\")"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprWrappedList",
+      "name": "WrappedList - New Wrapped List",
+      "documented": true,
+      "description": [
+        "Converts a list variable to a wrapped list."
+      ],
+      "patterns": [
+        "wrapped %~objects%"
+      ],
+      "examples": [
+        "set {_wl} to wrapped {_var::*}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Wrapped List"
+    },
+    {
+      "id": "ExprSecNewString",
+      "name": "Sec New String",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "new string [joined with %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprParsedAs",
+      "name": "Parsed As Type",
+      "documented": true,
+      "description": [
+        "Parse a string as a type. The type can be a non-literal unlike vanilla Skript."
+      ],
+      "patterns": [
+        "%text% parsed as type %~type%"
+      ],
+      "examples": [
+        "set {_c} to class info of {variable}\nset {_new.value} to {_input} parsed as type {_c}\nif {_new.value} isn't set:\n  send \"Please make sure the input is the same type as the old value.\" to player\n  stop\nset {variable} to {_new.value}"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprShift",
+      "name": "Bits - Shift",
+      "documented": true,
+      "description": [
+        "Performs a bitwise shift operation and returns the value."
+      ],
+      "patterns": [
+        "%number% \\\u003c\\\u003c %number%",
+        "%number% \\\u003e\\\u003e %number%",
+        "%number% \\\u003e\\\u003e\\\u003e %number%"
+      ],
+      "examples": [
+        "broadcast 10 \u003e\u003e 3"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBit",
+      "name": "Bits - Bit of Number",
+      "documented": true,
+      "description": [
+        "Gets the bit at index in a number."
+      ],
+      "patterns": [
+        "[the] %integer%(st|nd|rd|th) bit (in|of) %numbers%",
+        "bit %integer% (in|of) %numbers%"
+      ],
+      "examples": [
+        "set {_first} to bit 1 of 150"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBitwise",
+      "name": "Bits - Bitwise Operation",
+      "documented": true,
+      "description": [
+        "Performs bitwise operations on numbers and returns their value."
+      ],
+      "patterns": [
+        "%number% \\\u0026 %number%",
+        "%number% \\| %number%",
+        "%number% \\^\\^ %number%",
+        "\\~%number%"
+      ],
+      "examples": [
+        "broadcast 5 \u0026 3"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSecFunction",
+      "name": "Run Function (Expression Section)",
+      "documented": true,
+      "description": [
+        "Runs a function with the specified arguments."
+      ],
+      "patterns": [
+        "[the] function \u003c.+\u003e with [the] arg[ument][s]"
+      ],
+      "examples": [
+        "local function multiply(x: number, y: number) returns number:\n\treturn {_x} * {_y}\n\nset {_x} to function multiply with arguments:\n\tx set to 2\n\ty set to 3\n\nbroadcast \"%{_x}%\" # returns 6"
+      ],
+      "since": [
+        "1.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNumber",
+      "name": "Binary and Hexadecimal Numbers",
+      "documented": true,
+      "description": [
+        "Allows the use of hexadecimal and binary formats to represent literal numbers."
+      ],
+      "patterns": [
+        "0(x|X)\u003c[A-Fa-f0-9]+\u003e",
+        "0(b|B)\u003c[0-1]+\u003e"
+      ],
+      "examples": [
+        "set {_hex} to 0xFF # 255",
+        "set {_bin} to 0b1010 # 10"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecSwitchCase",
+      "name": "Switch Case",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "case %objects%",
+        "case (none|not set)",
+        "default"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSwitch",
+      "name": "Switch Case",
+      "documented": true,
+      "description": [
+        "The switch case executes one statement from multiple ones. Thus, it is like an if-else-if ladder statement. The switch statement is used to test the equality of a variable against several values specified in the tests cases."
+      ],
+      "patterns": [
+        "switch %~object%"
+      ],
+      "examples": [
+        "switch {_var}:\n  case 1:\n    broadcast \"1\"\n  case 2:\n    broadcast \"2\"\n  default:\n    broadcast \"neither\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecNewString",
+      "name": "String Builder - New String Builder",
+      "documented": true,
+      "description": [
+        "Creates a new string that is joined by a new line by default."
+      ],
+      "patterns": [
+        "new string [joined with %text%] [stored in %~object%]"
+      ],
+      "examples": [
+        "new string stored in {_string}:\n  \"line 1\"\n  \"line 2\"\nsend {_string}"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecProfilerMarker",
+      "name": "Profiler Marker",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "profiler marker \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecRunFunction",
+      "name": "Run Function (Section)",
+      "documented": true,
+      "description": [
+        "Executes a function using a section. Pass parameters by doing 'parameter name as value'"
+      ],
+      "patterns": [
+        "(execute|run) function \u003c.+\u003e [with arg[ument]s]"
+      ],
+      "examples": [
+        "function add(1: int, 2: int):\n  broadcast {_1} + {_2}\n\nexecute function add:\n  1 set to 5   # (the order of the parameters don't matter)\n  2 set to 10\nbroadcast {_result} # 15"
+      ],
+      "since": [
+        "1.0 (1.7 Breaking Syntax Change)"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "pair",
+      "name": "Pair",
+      "documented": true,
+      "description": [
+        "A pair is a single value that can hold 2 objects at once."
+      ],
+      "patterns": [
+        "pair"
+      ],
+      "examples": [],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "future",
+      "name": "Future",
+      "documented": true,
+      "description": [
+        "Represents a completable future."
+      ],
+      "patterns": [
+        "future"
+      ],
+      "examples": [],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "wrappedlist",
+      "name": "Wrapped List",
+      "documented": true,
+      "description": [
+        "Represents a wrapped list."
+      ],
+      "patterns": [
+        "wrappedlist"
+      ],
+      "examples": [],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [
+    {
+      "id": "pair_function",
+      "name": "pair",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pair(first: object, second: object)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Pair"
+    }
+  ],
+  "warnings": [
+    "The id \"pair\" is used in categories type and function: the function one is renamed \"pair_function\"."
+  ],
+  "stats": {
+    "total": 32,
+    "ambiguous": 0,
+    "undocumented": 4
+  }
+}

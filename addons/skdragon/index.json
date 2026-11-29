@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "skdragon",
+  "name": "skDragon",
+  "repo": "811Alex/skDragon",
+  "generations": [
+    {
+      "id": "20261129-191440-v0.17-alex-MC1.18-hack-4",
+      "release": {
+        "tag": "v0.17-alex-MC1.18-hack-4",
+        "name": "v0.17-alex-MC1.18-hack-4",
+        "url": "https://github.com/811Alex/skDragon/releases/tag/v0.17-alex-MC1.18-hack-4",
+        "publishedAt": "2022-07-10T01:47:19Z"
+      },
+      "assetId": 71101433,
+      "assetName": "skDragon-0.17-alex-MC1.18-hack-4.jar",
+      "jarUrl": "https://github.com/811Alex/skDragon/releases/download/v0.17-alex-MC1.18-hack-4/skDragon-0.17-alex-MC1.18-hack-4.jar",
+      "jarSha256": "a98d4793427f03f66c3eade9592a47c0ae3d6b9a343be4fe6280f95e4a9fe7b3",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin skDragon did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-191440-v0.17-alex-MC1.18-hack-4.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "skDragon",
+        "version": "0.17-alex-MC1.18-hack-4",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: DragonTravel. The syntaxes skDragon only registers when they are installed are missing.",
+        "skDragon did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "skDragon did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T19:14:40Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

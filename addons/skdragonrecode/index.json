@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skdragonrecode",
+  "name": "SkDragonRecode",
+  "repo": "Sashie/skDragonRecode",
+  "latest": "20261129-191440-v1.1",
+  "generations": [
+    {
+      "id": "20261129-191440-v1.1",
+      "release": {
+        "tag": "v1.1",
+        "name": "Speed Update",
+        "url": "https://github.com/Sashie/skDragonRecode/releases/tag/v1.1",
+        "publishedAt": "2024-11-18T18:48:01Z"
+      },
+      "assetId": 207399649,
+      "assetName": "skDragonRecode-1.1.jar",
+      "jarUrl": "https://github.com/Sashie/skDragonRecode/releases/download/v1.1/skDragonRecode-1.1.jar",
+      "jarSha256": "f3b12937b162747a245f3f242365bb8ba2473564cba290bb0b239f8f4ab980e3",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-191440-v1.1.json",
+      "syntaxCount": 50,
+      "plugin": {
+        "name": "SkDragonRecode",
+        "version": "1.1",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:14:40Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

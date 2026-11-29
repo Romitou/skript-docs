@@ -417,6 +417,308 @@
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
       }
+    },
+    {
+      "slug": "placeholdersk",
+      "name": "PlaceholderSK",
+      "repo": "szumielxd/PlaceholderSK",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-v1.5.0",
+        "release": "v1.5.0",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "plosk",
+      "name": "Plosk",
+      "repo": "ReportCardsMC/Plosk",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-1.1.1",
+        "release": "1.1.1",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "priskm",
+      "name": "PriSKm",
+      "repo": "Pryzmm/PriSKm",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-1.2.0",
+        "release": "1.2.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "proxyhandler",
+      "name": "ProxyHandler",
+      "repo": "0backs/ProxyHandler",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-Update",
+        "release": "Update",
+        "status": "failed",
+        "errorCode": "NO_PLUGIN_YML"
+      }
+    },
+    {
+      "slug": "quickshop-skript",
+      "name": "QuickShop-Skript",
+      "repo": "lRENyaaa/quickshop-skript",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-dev",
+        "release": "dev",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "reqn",
+      "name": "Reqn",
+      "repo": "btk5h/reqn",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-191440-v1.2.3",
+        "release": "v1.2.3",
+        "file": "addons/reqn/20261129-191440-v1.2.3.json",
+        "syntaxCount": 12,
+        "jarSha256": "17031d2d35950424574f4ba4f2c00763a0492432a2234192be5ba0818a462cc8",
+        "generatedAt": "2026-11-29T19:14:40Z"
+      },
+      "last": {
+        "generation": "20261129-191440-v1.2.3",
+        "release": "v1.2.3",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "sastore",
+      "name": "SAStore",
+      "repo": "supermcdk/store_plugin",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-V1.2.1",
+        "release": "V1.2.1",
+        "status": "failed",
+        "errorCode": "NO_SYNTAX"
+      }
+    },
+    {
+      "slug": "settickrateaddon",
+      "name": "SetTickRateAddon",
+      "repo": "GodModed/SetTickRateAddon",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-191440-v2",
+        "release": "v2",
+        "file": "addons/settickrateaddon/20261129-191440-v2.json",
+        "syntaxCount": 1,
+        "jarSha256": "8512cf0cb823406adc46eb4196c5dbd376764f884ac50a398c7a2b0f04839634",
+        "generatedAt": "2026-11-29T19:14:40Z"
+      },
+      "last": {
+        "generation": "20261129-191440-v2",
+        "release": "v2",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "sk-cheeseevts",
+      "name": "SK-CheeseEvts",
+      "repo": "squareq/SK-CheeseEvts",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-191440-1.2.1-PROD",
+        "release": "1.2.1-PROD",
+        "file": "addons/sk-cheeseevts/20261129-191440-1.2.1-PROD.json",
+        "syntaxCount": 5,
+        "jarSha256": "84a365eeab356d4e920231a640a46b6dec93c337974ed734a3d9ac27605e742b",
+        "generatedAt": "2026-11-29T19:14:40Z"
+      },
+      "last": {
+        "generation": "20261129-191440-1.2.1-PROD",
+        "release": "1.2.1-PROD",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skacket",
+      "name": "Skacket",
+      "repo": "TheLimeGlass/Skacket",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-1.1.1",
+        "release": "1.1.1",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skanada",
+      "name": "Skanada",
+      "repo": "DRAGNIL68/Skanada",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-1.1",
+        "release": "1.1",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skarclight",
+      "name": "SkArclight",
+      "repo": "ShaneBeee/SkArclight",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-1.2.0",
+        "release": "1.2.0",
+        "status": "failed",
+        "errorCode": "EXPORT_CRASHED"
+      }
+    },
+    {
+      "slug": "skbettermodel",
+      "name": "skBetterModel",
+      "repo": "Adawasda/skBetterModel",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-1.1.0",
+        "release": "1.1.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skbridge",
+      "name": "SkBridge",
+      "repo": "Ashalinux/SkBridge",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-v1.0_revision",
+        "release": "v1.0_revision",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skcheese",
+      "name": "SkCheese",
+      "repo": "erenkarakal/SkCheese",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-191440-1.8",
+        "release": "1.8",
+        "file": "addons/skcheese/20261129-191440-1.8.json",
+        "syntaxCount": 32,
+        "jarSha256": "0e8ff4048c43c5a3f3921cfe32d772c31aa58ba4742b3ad50e53f659f0a52926",
+        "generatedAt": "2026-11-29T19:14:40Z"
+      },
+      "last": {
+        "generation": "20261129-191440-1.8",
+        "release": "1.8",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skchzzk",
+      "name": "skChzzk",
+      "repo": "as7ar/skChzzk",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-1.3",
+        "release": "1.3",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skcord",
+      "name": "SkCord",
+      "repo": "feeeedox/skCord-v3",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-191440-3.5",
+        "release": "3.5",
+        "file": "addons/skcord/20261129-191440-3.5.json",
+        "syntaxCount": 9,
+        "jarSha256": "83d916594b409131a03d47c54f486a4878dcc3c9ff459fe34540f6535845ac30",
+        "generatedAt": "2026-11-29T19:14:40Z"
+      },
+      "last": {
+        "generation": "20261129-191440-3.5",
+        "release": "3.5",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skdialogs",
+      "name": "SkDialogs",
+      "repo": "ch99q/skdialogs",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-191440-v1.2.0",
+        "release": "v1.2.0",
+        "file": "addons/skdialogs/20261129-191440-v1.2.0.json",
+        "syntaxCount": 14,
+        "jarSha256": "40623c9061bf5ef12678f878b97aff093580c4c7231a50febf5be1a7a2cdf8f1",
+        "generatedAt": "2026-11-29T19:14:40Z"
+      },
+      "last": {
+        "generation": "20261129-191440-v1.2.0",
+        "release": "v1.2.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skdragon",
+      "name": "skDragon",
+      "repo": "811Alex/skDragon",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-191440-v0.17-alex-MC1.18-hack-4",
+        "release": "v0.17-alex-MC1.18-hack-4",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skdragonrecode",
+      "name": "SkDragonRecode",
+      "repo": "Sashie/skDragonRecode",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-191440-v1.1",
+        "release": "v1.1",
+        "file": "addons/skdragonrecode/20261129-191440-v1.1.json",
+        "syntaxCount": 50,
+        "jarSha256": "f3b12937b162747a245f3f242365bb8ba2473564cba290bb0b239f8f4ab980e3",
+        "generatedAt": "2026-11-29T19:14:40Z"
+      },
+      "last": {
+        "generation": "20261129-191440-v1.1",
+        "release": "v1.1",
+        "status": "succeeded"
+      }
     }
   ]
 }

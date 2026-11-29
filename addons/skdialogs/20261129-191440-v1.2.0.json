@@ -1,0 +1,346 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkDialogs",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "dialog_click",
+      "name": "On Dialog Click",
+      "documented": true,
+      "description": [
+        "Fires when a player presses a button on a dialog this addon created. An optional id restricts the event to one dialog.",
+        "Inside it, 'event-player' is the player, 'the clicked button' is the pressed button's id, and 'dialog input \"key\"' reads a submitted input value."
+      ],
+      "patterns": [
+        "dialog (click|submit|button click)",
+        "dialog (click|submit) [(of|for)] %text%"
+      ],
+      "examples": [
+        "on dialog click \"welcome\":\n\tif the clicked button is \"warrior\":\n\t\tsend \"You chose the warrior kit!\" to event-player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffOption",
+      "name": "Dialog Property",
+      "documented": true,
+      "description": [
+        "Sets a property of the dialog being created: the title, the external title (the label shown where a client lists the dialog outside itself), the number of button columns, whether escape closes it, or what the dialog does after a button is clicked.",
+        "'keep open' leaves the dialog on screen so a player can press a button several times; 'wait for response' greys it out until the server replies."
+      ],
+      "patterns": [
+        "set [the] title [of [the] dialog] to %text%",
+        "set [the] columns [of [the] dialog] to %number%",
+        "set (closing|close) on escape [of [the] dialog] to %boolean (yes/no)%",
+        "set [the] after[ ]click [behaviour|behavior] [of [the] dialog] to (close|keep open|wait[ for response])",
+        "set [the] external title [of [the] dialog] to %text%"
+      ],
+      "examples": [
+        "set title to \"Settings\"",
+        "set external title to \"Menu\"",
+        "set columns to 2",
+        "set close on escape to true",
+        "set after click to keep open"
+      ],
+      "since": [
+        "1.0.0, 1.1.0 (external title)"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffClose",
+      "name": "Close Dialog",
+      "documented": true,
+      "description": [
+        "Closes whatever dialog the given players currently have open."
+      ],
+      "patterns": [
+        "close [the] [current] dialog (for|of|to) %players%"
+      ],
+      "examples": [
+        "close dialog for player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffListEntry",
+      "name": "Dialog List Entry",
+      "documented": true,
+      "description": [
+        "Adds another dialog, by id, as an entry in this dialog's menu.",
+        "A dialog with any list entries is shown as a list: each entry is a button that opens that dialog. 'server links' instead presents the link list the server advertises."
+      ],
+      "patterns": [
+        "add dialog %text% to [the] list",
+        "add [the] server links to [the] list"
+      ],
+      "examples": [
+        "create dialog \"menu\":",
+        "\tset title to \"Main menu\"",
+        "\tadd dialog \"welcome\" to the list",
+        "\tadd dialog \"settings\" to the list",
+        "\tadd exit button \"close\" labeled \"Close\"",
+        "create dialog \"links\":",
+        "\tadd server links to the list",
+        "\tadd exit button \"back\" labeled \"Back\""
+      ],
+      "since": [
+        "1.0.0, 1.1.0 (server links)"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShow",
+      "name": "Show Dialog",
+      "documented": true,
+      "description": [
+        "Shows a previously created dialog to one or more players."
+      ],
+      "patterns": [
+        "(show|open) dialog %text% (to|for) %players%"
+      ],
+      "examples": [
+        "show dialog \"welcome\" to player",
+        "show dialog \"announcement\" to all players"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffServerLink",
+      "name": "Server Link",
+      "documented": true,
+      "description": [
+        "Adds an entry to the server's link list, shown under \"Server Links\" in the pause menu and in a 'server links' dialog. Links are server-wide, so 'on load' is the natural place.",
+        "A typed link (website, news, ...) is labelled by the client in its own language. A labeled link shows your text; use Skript's '\u003ctranslate:...\u003e' tag for a per-language label.",
+        "'clear the server links' empties the list, so a reloading script can rebuild it without adding duplicates."
+      ],
+      "patterns": [
+        "add [a] server link labeled %text% to [url] %text%",
+        "add [a|the] (bug report|community guidelines|support|status|feedback|community|website|forum[s]|news|announcement[s]) server link to [url] %text%",
+        "(clear|delete) [all] [the] server links"
+      ],
+      "examples": [
+        "on load:",
+        "\tclear the server links",
+        "\tadd server link labeled \"\u003ctranslate:item.minecraft.filled_map\u003e\" to \"https://map.example.com\"",
+        "\tadd website server link to \"https://example.com\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOptionEntry",
+      "name": "Dropdown Option",
+      "documented": true,
+      "description": [
+        "One choice inside a dropdown input section: its id, an optional shown label, and whether it starts selected."
+      ],
+      "patterns": [
+        "option %text% [labeled %text%] [([as] [the] default)]"
+      ],
+      "examples": [
+        "option \"warrior\" labeled \"The Warrior\" as default"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBody",
+      "name": "Dialog Body",
+      "documented": true,
+      "description": [
+        "Adds a line of content to the dialog being created: a plain message, or a displayed item.",
+        "An item body can carry a description next to the item, hide its hover tooltip or its decorations (the count and durability bar), and set the box the item renders in."
+      ],
+      "patterns": [
+        "add [a] [plain] body %text% [with width %number%]",
+        "add [an] item body %item stack% [with description %text%] [(without [the] tooltip)] [(without [the] decorations)] [sized %number% by %number%]"
+      ],
+      "examples": [
+        "add body \"Pick a starter kit:\"",
+        "add body \"Some long lore text.\" with width 300",
+        "add item body player's tool",
+        "add item body 12 bamboo with description \"A bunch of bamboo\" without decorations sized 24 by 24"
+      ],
+      "since": [
+        "1.0.0, 1.1.0 (widths, item options)"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffButton",
+      "name": "Dialog Button",
+      "documented": true,
+      "description": [
+        "Adds a button to the dialog being created.",
+        "Without an action clause the button fires 'on dialog click' and needs an id to match there. With one (that runs/opens/copies/suggests/shows) it acts on its own and the id is optional. 'that runs' fills $(key) placeholders from the dialog's inputs at click time.",
+        "The exit variant adds the single back button shown on multi-action and list dialogs."
+      ],
+      "patterns": [
+        "add [a] button [%text%] [labeled %text%] [with tooltip %text%] [with width %number%] [that (runs [command]|opens [[the] url]|copies|suggests [command]|shows [dialog]) %text%]",
+        "add [a[n]] exit button [%text%] [labeled %text%] [with tooltip %text%] [with width %number%] [that (runs [command]|opens [[the] url]|copies|suggests [command]|shows [dialog]) %text%]"
+      ],
+      "examples": [
+        "add button \"confirm\" labeled \"Confirm\" with tooltip \"Save and close\"",
+        "add button labeled \"Spawn\" that runs \"/spawn\"",
+        "add button labeled \"Rename\" that runs \"/nick $(name)\"",
+        "add button labeled \"Wiki\" that opens \"https://docs.papermc.io\"",
+        "add button labeled \"Back\" that shows \"hub\"",
+        "add button \"wide\" labeled \"Wide\" with width 250",
+        "add exit button \"back\" labeled \"Back\""
+      ],
+      "since": [
+        "1.0.0, 1.1.0 (width)"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffInput",
+      "name": "Dialog Input",
+      "documented": true,
+      "description": [
+        "Adds one input control to the dialog being created: a text field, a toggle, a slider, or a dropdown. The string is the input's key; read its submitted value in the click event with 'dialog input \"key\"'."
+      ],
+      "patterns": [
+        "add text input %text% [labeled %text%] [with default %text%] [with max[imum] length %number%] [with width %number%] [(multiline [up to %number% lines])]",
+        "add (boolean|toggle) input %text% [labeled %text%] [with default %boolean (yes/no)%] [with values %text% and %text%]",
+        "add (slider|number) input %text% [labeled %text%] (from|between) %number% (to|and) %number% [(by|with step) %number%] [with default %number%] [with format %text%] [with width %number%]",
+        "add (dropdown|choice) input %text% [labeled %text%] with options %texts% [with default %text%] [with width %number%]"
+      ],
+      "examples": [
+        "add text input \"name\" labeled \"Name\" with default \"Steve\" with max length 16",
+        "add text input \"note\" labeled \"Note\" multiline up to 5 lines",
+        "add toggle input \"pvp\" labeled \"Enable PvP?\" with default false",
+        "add toggle input \"stack\" labeled \"Whole stack?\" with values \"64\" and \"1\"",
+        "add slider input \"volume\" labeled \"Volume\" from 0 to 100 with step 5 with default 50",
+        "add slider input \"count\" labeled \"Count\" from 1 to 64 with format \"{value} items\"",
+        "add dropdown input \"kit\" labeled \"Kit\" with options \"warrior\", \"mage\" and \"archer\" with default \"warrior\""
+      ],
+      "since": [
+        "1.0.0, 1.1.0 (widths, toggle values, slider formats, multiline lines)"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprClicked",
+      "name": "Clicked Button / Dialog Id",
+      "documented": true,
+      "description": [
+        "Inside a dialog click event: the id of the button that was pressed, or the id of the dialog itself."
+      ],
+      "patterns": [
+        "[the] clicked [dialog] button",
+        "[the] [clicked] dialog id"
+      ],
+      "examples": [
+        "if the clicked button is \"confirm\":",
+        "if the clicked dialog id is \"settings\":"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprInputValue",
+      "name": "Dialog Input Value",
+      "documented": true,
+      "description": [
+        "Inside a dialog click event: the value a player submitted for one input, by key. The result is a text, a boolean, or a number depending on the input's type."
+      ],
+      "patterns": [
+        "[the] [dialog] input [value] [(of|for)] %text%",
+        "[the] [dialog] value of [input] %text%"
+      ],
+      "examples": [
+        "set {_volume} to dialog input \"volume\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecDialog",
+      "name": "Create Dialog",
+      "documented": true,
+      "description": [
+        "Defines a dialog and registers it under an id.",
+        "The section runs its body once, on the spot: the effects inside it (title, bodies, inputs, buttons) configure the new dialog. The finished dialog stays registered under its id, so 'show dialog' can display it any number of times."
+      ],
+      "patterns": [
+        "(create|make) dialog [(named|with id)] %text%"
+      ],
+      "examples": [
+        "create dialog \"welcome\":",
+        "\tset title to \"Welcome!\"",
+        "\tadd body \"Pick a kit:\"",
+        "\tadd button \"warrior\" labeled \"Warrior\"",
+        "\tadd button \"mage\" labeled \"Mage\"",
+        "show dialog \"welcome\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDropdown",
+      "name": "Dropdown Input Section",
+      "documented": true,
+      "description": [
+        "Adds a dropdown input whose choices are listed as 'option' lines in the section body, so each choice can show a label distinct from the id you read back in the click event.",
+        "For the simple case where the id is also the label, use the flat 'with options' form of 'add dropdown input' instead."
+      ],
+      "patterns": [
+        "add (dropdown|choice) input %text% [labeled %text%]"
+      ],
+      "examples": [
+        "add dropdown input \"kit\" labeled \"Kit\":",
+        "\toption \"warrior\" labeled \"The Warrior\" as default",
+        "\toption \"mage\" labeled \"Battle Mage\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 14,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

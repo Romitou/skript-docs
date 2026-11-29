@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "skdialogs",
+  "name": "SkDialogs",
+  "repo": "ch99q/skdialogs",
+  "latest": "20261129-191440-v1.2.0",
+  "generations": [
+    {
+      "id": "20261129-191440-v1.2.0",
+      "release": {
+        "tag": "v1.2.0",
+        "name": "v1.2.0",
+        "url": "https://github.com/ch99q/skdialogs/releases/tag/v1.2.0",
+        "publishedAt": "2026-08-31T13:50:26Z"
+      },
+      "assetId": 538051418,
+      "assetName": "skdialogs-1.2.0.jar",
+      "jarUrl": "https://github.com/ch99q/skdialogs/releases/download/v1.2.0/skdialogs-1.2.0.jar",
+      "jarSha256": "40623c9061bf5ef12678f878b97aff093580c4c7231a50febf5be1a7a2cdf8f1",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-191440-v1.2.0.json",
+      "syntaxCount": 14,
+      "plugin": {
+        "name": "SkDialogs",
+        "version": "1.2.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "SkDialogs did not load on Minecraft 1.21.11 (TARGET_NOT_FOUND)"
+      ],
+      "generatedAt": "2026-11-29T19:14:40Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

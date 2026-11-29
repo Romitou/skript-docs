@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "slug": "skacket",
+  "name": "Skacket",
+  "repo": "TheLimeGlass/Skacket",
+  "generations": [
+    {
+      "id": "20261129-191440-1.1.1",
+      "release": {
+        "tag": "1.1.1",
+        "name": "Update to 1.21.5",
+        "url": "https://github.com/TheLimeGlass/Skacket/releases/tag/1.1.1",
+        "publishedAt": "2025-06-26T20:05:41Z"
+      },
+      "assetId": 267623348,
+      "assetName": "Skacket-1.1.1.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Skacket/releases/download/1.1.1/Skacket-1.1.1.jar",
+      "jarSha256": "841eca333477f597933735ce87efc49e31a0cc8e81ed0a2cb6a6fa57a78c135a",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Skacket did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-191440-1.1.1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Skacket",
+        "version": "1.1.1",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [
+        "Skacket did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Skacket did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T19:14:40Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

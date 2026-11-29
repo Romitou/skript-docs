@@ -1,0 +1,112 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SK-CheeseEvts",
+    "version": "1.2.1-PROD",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "custom_event",
+      "name": "On Custom Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[BCD] custom event [(with|of) id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "CallCustomEvent",
+      "name": "Call Custom Event",
+      "documented": true,
+      "description": [
+        "Call a custom event to be listened for."
+      ],
+      "patterns": [
+        "[BCD] call [the] custom event %types.customevent%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "NewCustomEvent",
+      "name": "New Custom Event",
+      "documented": true,
+      "description": [
+        "Create a new custom event with an ID and optional values."
+      ],
+      "patterns": [
+        "[BCD] [a] new custom event [with id] %text%",
+        "[BCD] [a] new custom event [with id] %text% [and (argument[s]|value[s]) %objects%]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Custom Event"
+    },
+    {
+      "id": "GetPassedValues",
+      "name": "Values of a custom event",
+      "documented": true,
+      "description": [
+        "Get the passed value(s) of a custom event."
+      ],
+      "patterns": [
+        "[BCD] [the] passed (argument[s]|value[s])",
+        "[BCD] [the] %integer%[(st|nd|rd|th)] passed argument",
+        "[BCD] [the] passed (argument[s]|value[s]) of %types.customevent%",
+        "[BCD] [the] %integer%[(st|nd|rd|th)] passed argument of %types.customevent%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "customevent",
+      "name": "Custom Event",
+      "documented": true,
+      "description": [
+        "A custom event."
+      ],
+      "patterns": [
+        "customevent"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 5,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

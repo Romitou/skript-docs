@@ -1,0 +1,281 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkCord",
+    "version": "3.5-RELEASE",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffDeleteWebhookMessage",
+      "name": "Webhook - Delete message",
+      "documented": true,
+      "description": [
+        "Delete a message that was sent by a webhook."
+      ],
+      "patterns": [
+        "delete webhook message with id %text% from %text% [in [the] thread [with id] %text%]"
+      ],
+      "examples": [
+        "delete webhook message with id \"1234567890\" from \"https://discord.com/api/webhooks/1234567890/ABCDEFGHIJKLMN\"",
+        "delete webhook message with id \"1234567890\" from \"https://discord.com/api/webhooks/1234567890/ABCDEFGHIJKLMN\" in thread \"9876543210\""
+      ],
+      "since": [
+        "3.3-RELEASE"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEditWebhookMessage",
+      "name": "Webhook - Edit message content",
+      "documented": true,
+      "description": [
+        "Edit the content of a webhook message quickly."
+      ],
+      "patterns": [
+        "edit webhook message with id %text% from %text% to %text% [in [the] thread [with id] %text%]"
+      ],
+      "examples": [
+        "edit webhook message with id \"1234567890\" from \"https://discord.com/api/webhooks/1234567890/ABCDEFGHIJKLMN\" to \"New content\"",
+        "edit webhook message with id \"1234567890\" from \"https://discord.com/api/webhooks/1234567890/ABCDEFGHIJKLMN\" to \"New content\" in thread \"9876543210\""
+      ],
+      "since": [
+        "3.3-RELEASE"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendWebhook",
+      "name": "Webhook - Send message as webhook",
+      "documented": true,
+      "description": [
+        "Send a message as a webhook to a Discord channel."
+      ],
+      "patterns": [
+        "send %text% as webhook to %text% [in [the] thread [with id] %text%] [with [the] name %text%] [as %text%] [with [the] picture %text%]"
+      ],
+      "examples": [
+        "send \"Hello World\" as webhook to \"https://discord.com/api/webhooks/1234567890/ABCDEFGHIJKLMN\" as \"My cool Webhook\""
+      ],
+      "since": [
+        "1.0-RELEASE"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprEmbedFooter",
+      "name": "Embed - Footer",
+      "documented": true,
+      "description": [
+        "Makes a new footer for an embed."
+      ],
+      "patterns": [
+        "[new] footer [with] name[d] %text% [and] [icon [url] %text%]"
+      ],
+      "examples": [
+        "set {_footer} to new footer with name \"Footer Text\" and icon url \"https://docs.skriptlang.org/assets/icon.png\""
+      ],
+      "since": [
+        "3.0-RELEASE"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEmbedField",
+      "name": "Embed - Field",
+      "documented": true,
+      "description": [
+        "Makes a new field for an embed."
+      ],
+      "patterns": [
+        "[new] [inline[d]] field [with] name[d] %text% [and] [value[d]] %text%"
+      ],
+      "examples": [
+        "set {_field} to new inlined field with name \"Field Name\" and value \"Field Value\""
+      ],
+      "since": [
+        "3.0-RELEASE"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEmbedAuthor",
+      "name": "Embed - Author",
+      "documented": true,
+      "description": [
+        "Create a new author for an embed."
+      ],
+      "patterns": [
+        "[new] author [with] name[d] %text% [and] [url %text%] [with] [icon [url] %text%]"
+      ],
+      "examples": [
+        "set {_author} to new author with name \"Fedox\" and url \"https://github.com\" with icon url \"https://docs.skriptlang.org/assets/icon.png\""
+      ],
+      "since": [
+        "3.0-RELEASE"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecSendWebhook",
+      "name": "Webhook - Build Message",
+      "documented": true,
+      "description": [
+        "Build a message to send as a webhook.",
+        "\n`webhook` = The URL of the Discord webhook (required).",
+        "\n`message` = The text content of the message.",
+        "\n`avatar` = The URL of the avatar to use for the webhook.",
+        "\n`embed` = A single embed object to include in the message.",
+        "\n`embeds` = Multiple embed objects to include in the message (up to 10 embeds).",
+        "\n`username` = The username to use for the webhook.",
+        "\n`thread_id` = The ID of the thread to send the message to.",
+        "\n`thread_name` = The name of a new thread to create and send the message to.",
+        "\n`saveMessageIdInto` = Variable to save the message ID into for later editing/deletion (optional).",
+        "\nNote: You must provide either a message or embed(s). You cannot specify both thread_id and thread_name. You cannot use both embed and embeds at the same time."
+      ],
+      "patterns": [
+        "create [a[n]] [new] webhook message"
+      ],
+      "examples": [
+        "on load:",
+        "\tcreate a new webhook message:",
+        "\t\twebhook: \"https://discord.com/api/webhooks/your_webhook_url_here\"",
+        "\t\tmessage: \"Hello, Discord!\"",
+        "\t\tusername: \"My Skript Bot\"",
+        "\t\tavatar: \"https://example.com/avatar.png\"",
+        "\t\tsaveMessageIdInto: {_messageId}",
+        "on player join:",
+        "\tcreate a new webhook message:",
+        "\t\twebhook: \"https://discord.com/api/webhooks/your_webhook_url_here\"",
+        "\t\tembed: {_embed}",
+        "\t\tthread_name: \"New Player Joined\"",
+        "\t\tsaveMessageIdInto: {_joinMessageId}",
+        "command /announce \u003ctext\u003e:",
+        "\ttrigger:",
+        "\t\tcreate a new webhook message:",
+        "\t\t\twebhook: \"https://discord.com/api/webhooks/your_webhook_url_here\"",
+        "\t\t\tmessage: \"Announcement: %arg-1%\"",
+        "\t\t\tthread_id: \"123456789\"",
+        "\t\t\tsaveMessageIdInto: {_announcementId}",
+        "on script load:",
+        "\tcreate a new webhook message:",
+        "\t\twebhook: \"https://discord.com/api/webhooks/your_webhook_url_here\"",
+        "\t\tembeds: {_embed1}, {_embed2} and {_embed3}",
+        "\t\tmessage: \"Multiple embeds example\""
+      ],
+      "since": [
+        "3.0-RELEASE"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecEditWebhookMessage",
+      "name": "Webhook - Edit Message",
+      "documented": true,
+      "description": [
+        "Edit a previously sent webhook message.",
+        "\n`webhook` = The URL of the Discord webhook (required).",
+        "\n`message_id` = The ID of the message to edit (required).",
+        "\n`message` = The new text content of the message.",
+        "\n`avatar` = The new URL of the avatar to use for the webhook.",
+        "\n`embed` = A new embed object to include in the message.",
+        "\n`thread_id` = The ID of the thread the message is in.",
+        "\nNote: All parameters except webhook and message_id are optional. Null values will clear the field."
+      ],
+      "patterns": [
+        "edit webhook message"
+      ],
+      "examples": [
+        "on load:",
+        "    set {announcement::webhook} to \"your_webhook_url\"",
+        "command /announce \u003ctext\u003e:",
+        "    executable by: player, console",
+        "    trigger:",
+        "        # Send announcement and capture message ID",
+        "        create a new webhook message:",
+        "            webhook: {announcement::webhook}",
+        "            message: \"📢 Announcement: %arg-1%\"",
+        "            username: \"Server Bot\"",
+        "            saveMessageIdInto: {_announcementId}",
+        "        # Store the message ID for later editing",
+        "        set {announcements::%player%} to {_announcementId}",
+        "        send \"Announcement sent! Message ID: %{_announcementId}%\"",
+        "command /editannouncement \u003ctext\u003e:",
+        "    executable by: player, console",
+        "    trigger:",
+        "        if {announcements::%player%} is set:",
+        "            edit webhook message:",
+        "                webhook: {announcement::webhook}",
+        "                message_id: {announcements::%player%}",
+        "                message: \"📝 Updated: %arg-1%\"",
+        "            send \"Announcement updated!\"",
+        "        else:",
+        "            send \"You don't have any announcements to edit!\""
+      ],
+      "since": [
+        "3.3-RELEASE"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecEmbedBuilder",
+      "name": "Webhook - Create a new Embed",
+      "documented": true,
+      "description": [
+        "This section allows you to create new embeds for your discord webhook.",
+        "\n`title` = The title of the embed.",
+        "\n`description` = The description of the embed.",
+        "\n`color` = The color of the embed. (Hex code like #FFFFFF) (In some skript versions, you need to use a double hashtag like ##FFFFFF)",
+        "\n`timestamp` = If the embed should have a timestamp or not. (true/false)",
+        "\n`footer` = The footer of the embed.",
+        "\n`thumbnail` = The url of the thumbnail.",
+        "\n`image` = The url of the image.",
+        "\n`author` = The author of the embed.",
+        "\n`fields` = The fields of the embed.",
+        "\n`saveInto` = The variable to save the embed into."
+      ],
+      "patterns": [
+        "create [a[n]] [new] embed"
+      ],
+      "examples": [
+        "on load:",
+        "\tcreate a new embed:",
+        "\t\ttitle: \"Title\"",
+        "\t\tdescription: \"Description\"",
+        "\t\tcolor: \"#3437eb\"",
+        "\t\ttimestamp: true",
+        "\t\tfooter: new footer named \"Hello im a footer\" and icon url \"https://skripthub.net/static/img/ogLogo.png\"",
+        "\t\tthumbnail: \"https://skripthub.net/static/img/ogLogo.png\"",
+        "\t\timage: \"https://skripthub.net/static/img/ogLogo.png\"",
+        "\t\tauthor: new author with name \"Fedox\" and url \"https://github.com\" with icon url \"https://avatars.githubusercontent.com/u/67076970?v=4\u0026size=64\"",
+        "\t\tfields: new inlined field with name \"Field 1\" and value \"Value 1\"",
+        "\t\tsaveInto: {_embed}"
+      ],
+      "since": [
+        "2.0-RELEASE"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 9,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}
