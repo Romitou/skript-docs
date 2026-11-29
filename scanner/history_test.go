@@ -3,6 +3,7 @@ package main
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"net/http"
 	"net/http/httptest"
 	"os"
@@ -239,5 +240,37 @@ func TestPublishKeepsHistory(t *testing.T) {
 	// A planned job without result is reported.
 	if summary := run(t3, []Job{next}, nil, nil, nil); !strings.Contains(strings.Join(summary, "\n"), "no result") {
 		t.Errorf("summary %v", summary)
+	}
+}
+
+func TestGitHubRetriesServerErrors(t *testing.T) {
+	calls := 0
+	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		calls++
+		switch {
+		case r.URL.Path == "/repos/o/flaky" && calls == 1:
+			http.Error(w, `{"message":"Server Error"}`, http.StatusBadGateway)
+		case r.URL.Path == "/repos/o/flaky":
+			w.Write([]byte(`{"private":false}`))
+		case r.URL.Path == "/repos/o/down":
+			http.Error(w, "down", http.StatusServiceUnavailable)
+		default:
+			http.NotFound(w, r)
+		}
+	}))
+	defer server.Close()
+	previous, previousDelay := GitHubAPI, retryDelay
+	GitHubAPI, retryDelay = server.URL, time.Millisecond
+	defer func() { GitHubAPI, retryDelay = previous, previousDelay }()
+	g := &GitHub{HTTP: http.DefaultClient}
+	if err := g.RepoExists(context.Background(), "o/flaky"); err != nil || calls != 2 {
+		t.Fatalf("a 502 must be retried: %v after %d calls", err, calls)
+	}
+	if err := g.RepoExists(context.Background(), "o/missing"); !errors.Is(err, ErrRepoNotFound) {
+		t.Errorf("a 404 is a missing repository, got %v", err)
+	}
+	calls = 0
+	if err := g.RepoExists(context.Background(), "o/down"); !errors.Is(err, ErrGitHubUnavailable) || calls != 4 {
+		t.Errorf("a persistent 503 must give up after 4 calls with ErrGitHubUnavailable, got %v after %d", err, calls)
 	}
 }

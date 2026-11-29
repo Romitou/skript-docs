@@ -46,10 +46,36 @@ func NewGitHub() *GitHub {
 	return &GitHub{Token: strings.TrimSpace(os.Getenv("GITHUB_TOKEN")), HTTP: &http.Client{Timeout: time.Minute}}
 }
 
+// get calls the API, retrying a few times on GitHub's own server errors (5xx), which happen.
 func (g *GitHub) get(ctx context.Context, path string, into any) error {
+	var err error
+	for attempt := 0; attempt < 4; attempt++ {
+		if attempt > 0 {
+			select {
+			case <-ctx.Done():
+				return ctx.Err()
+			case <-time.After(time.Duration(attempt*attempt) * retryDelay):
+			}
+		}
+		var retry bool
+		retry, err = g.getOnce(ctx, path, into)
+		if !retry {
+			return err
+		}
+	}
+	return err
+}
+
+// retryDelay is the base wait between retries (2 s, 8 s, 18 s); shortened in tests.
+var retryDelay = 2 * time.Second
+
+// ErrGitHubUnavailable is a server error GitHub kept answering.
+var ErrGitHubUnavailable = errors.New("GitHub server error")
+
+func (g *GitHub) getOnce(ctx context.Context, path string, into any) (retry bool, err error) {
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, GitHubAPI+path, nil)
 	if err != nil {
-		return err
+		return false, err
 	}
 	req.Header.Set("Accept", "application/vnd.github+json")
 	req.Header.Set("User-Agent", "skript-docs-scanner")
@@ -58,17 +84,21 @@ func (g *GitHub) get(ctx context.Context, path string, into any) error {
 	}
 	resp, err := g.HTTP.Do(req)
 	if err != nil {
-		return err
+		return true, fmt.Errorf("%w: %v", ErrGitHubUnavailable, err)
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode == http.StatusNotFound {
-		return ErrRepoNotFound
+		return false, ErrRepoNotFound
+	}
+	if resp.StatusCode >= 500 {
+		body, _ := io.ReadAll(io.LimitReader(resp.Body, 300))
+		return true, fmt.Errorf("%w: GET %s: HTTP %d: %s", ErrGitHubUnavailable, path, resp.StatusCode, body)
 	}
 	if resp.StatusCode != http.StatusOK {
 		body, _ := io.ReadAll(io.LimitReader(resp.Body, 300))
-		return fmt.Errorf("GET %s: HTTP %d: %s", path, resp.StatusCode, body)
+		return false, fmt.Errorf("GET %s: HTTP %d: %s", path, resp.StatusCode, body)
 	}
-	return json.NewDecoder(io.LimitReader(resp.Body, 32<<20)).Decode(into)
+	return false, json.NewDecoder(io.LimitReader(resp.Body, 32<<20)).Decode(into)
 }
 
 // Releases lists a repository's most recent releases, newest first (GitHub's order).

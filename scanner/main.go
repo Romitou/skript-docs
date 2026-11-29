@@ -15,6 +15,7 @@ package main
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"flag"
 	"fmt"
 	"os"
@@ -88,8 +89,14 @@ func runValidate(ctx context.Context, args []string) error {
 		github := NewGitHub()
 		var failed []string
 		for _, a := range tracked {
-			if err := github.RepoExists(ctx, a.Repo); err != nil {
+			err := github.RepoExists(ctx, a.Repo)
+			switch {
+			case err == nil:
+			case errors.Is(err, ErrRepoNotFound):
 				failed = append(failed, fmt.Sprintf("%s: %s: %v", a.Slug, a.Repo, err))
+			default:
+				// GitHub's own trouble (5xx even after retries): not the entry's fault.
+				fmt.Fprintf(os.Stderr, "warning: %s: %s could not be checked: %v\n", a.Slug, a.Repo, err)
 			}
 		}
 		if len(failed) > 0 {
