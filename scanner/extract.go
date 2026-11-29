@@ -117,6 +117,21 @@ func extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 	}
 	result.Dependencies = append(result.Dependencies, deps.Installed...)
 
+	// plugin.yml libraries, of the add-on and of its dependencies: Paper would download them at
+	// startup, which the container cannot.
+	libraries := append([]string(nil), plugin.Libraries...)
+	for _, depJar := range deps.Jars {
+		if info, err := InspectJar(depJar); err == nil {
+			libraries = append(libraries, info.Libraries...)
+		}
+	}
+	if len(libraries) > 0 {
+		if err := FetchLibraries(ctx, cfg, libraries, filepath.Join(inputDir, "libraries")); err != nil {
+			return "", nil, err
+		}
+		result.Warnings = append(result.Warnings, fmt.Sprintf("Downloaded beforehand: %s from plugin.yml (%s).", describeLibraries(libraries), strings.Join(libraries, ", ")))
+	}
+
 	candidates := Candidates(images, plugin.APIVersion)
 	if len(candidates) == 0 {
 		return "", nil, fail("NO_COMPATIBLE_IMAGE", "%s needs Minecraft %s or newer, no extractor image is that recent", plugin.Name, plugin.APIVersion)

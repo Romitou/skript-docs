@@ -171,3 +171,31 @@ func TestDependencyHosts(t *testing.T) {
 		t.Errorf("any other link allows its own host only, got %v", got)
 	}
 }
+
+func TestLibraries(t *testing.T) {
+	info, err := ParseDescriptor([]byte("name: A\ndepend: [Skript]\nlibraries:\n  - com.mysql:mysql-connector-j:9.2.0\n  - org.xerial:sqlite-jdbc:3.46.0.0\n"))
+	if err != nil || !slices.Equal(info.Libraries, []string{"com.mysql:mysql-connector-j:9.2.0", "org.xerial:sqlite-jdbc:3.46.0.0"}) {
+		t.Fatalf("libraries: %+v %v", info.Libraries, err)
+	}
+	for lib, ok := range map[string]bool{
+		"com.mysql:mysql-connector-j:9.2.0":    true,
+		"io.netty:netty-transport:jar:linux:4": true,
+		"com.mysql:mysql-connector-j:[9,10)":   false,
+		"com.mysql:mysql-connector-j":          false,
+		"-Dexec=1:a:b":                         false,
+		"a:b:c; rm -rf /":                      false,
+	} {
+		if accepted := libraryPattern.MatchString(lib) && !strings.ContainsAny(lib, "[]()"); accepted != ok {
+			t.Errorf("%q: expected accepted=%v", lib, ok)
+		}
+	}
+	args := strings.Join(MavenArgs(Config{MavenImage: "maven:x"}, "/tmp/repo", "com.mysql:mysql-connector-j:9.2.0"), " ")
+	for _, want := range []string{"-v /tmp/repo:/repo", "--cap-drop ALL", "maven:x mvn", "-Dmaven.repo.local=/repo", "-Dartifact=com.mysql:mysql-connector-j:9.2.0"} {
+		if !strings.Contains(args, want) {
+			t.Errorf("maven args lack %q: %s", want, args)
+		}
+	}
+	if err := FetchLibraries(context.Background(), Config{}, []string{"a:b:[1,2)"}, t.TempDir()); !isFailure(err, "LIBRARY_DOWNLOAD_FAILED") {
+		t.Errorf("a version range must be refused, got %v", err)
+	}
+}

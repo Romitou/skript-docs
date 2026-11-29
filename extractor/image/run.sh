@@ -21,6 +21,14 @@ for entry in /opt/server/* /opt/server/.[!.]*; do
         *) cp -R "$entry" "$work/$name" ;;
     esac
 done
+# Libraries of plugin.yml, downloaded beforehand by the scanner (scanner/libraries.go) into a Maven
+# local repository: merged into a writable copy of the server's own, which Paper resolves from.
+if [ -d /input/libraries ]; then
+    rm -f "$work/libraries"
+    cp -R /opt/server/libraries "$work/libraries"
+    cp -R /input/libraries/. "$work/libraries/"
+fi
+
 found=0
 for jar in /input/*.jar; do
     [ -e "$jar" ] || continue

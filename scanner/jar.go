@@ -106,6 +106,9 @@ type PluginInfo struct {
 	Depend     []string
 	SoftDepend []string
 	Provides   []string
+	// Libraries are Maven coordinates Paper downloads from Maven Central at startup
+	// (plugin.yml libraries); see libraries.go.
+	Libraries []string
 }
 
 // DependsOnSkript tells a Skript add-on from any other plugin.
@@ -125,6 +128,7 @@ type bukkitYML struct {
 	Depend     []string `yaml:"depend"`
 	SoftDepend []string `yaml:"softdepend"`
 	Provides   []string `yaml:"provides"`
+	Libraries  []string `yaml:"libraries"`
 	// paper-plugin.yml: dependencies.server.<name>.required (true by default)
 	Dependencies struct {
 		Server map[string]struct {
@@ -182,6 +186,7 @@ func ParseDescriptor(raw []byte) (PluginInfo, error) {
 		Depend:     y.Depend,
 		SoftDepend: y.SoftDepend,
 		Provides:   y.Provides,
+		Libraries:  y.Libraries,
 	}
 	for name, dep := range y.Dependencies.Server {
 		if dep.Required == nil || *dep.Required {

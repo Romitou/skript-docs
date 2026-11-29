@@ -200,7 +200,18 @@ curl -fsSL "$URL" | sha256sum
 
 Une dépendance obligatoire absente fait échouer la génération (`MISSING_DEPENDENCY`) ; une
 dépendance facultative absente donne un avertissement (les syntaxes qui en dépendent manquent).
-Modifier `deps.json` relance les add-ons dont la dernière génération a échoué.
+Modifier `deps.json` relance les add-ons dont la dernière génération a échoué. Un lien sur
+`github.com` peut passer par les hôtes où GitHub sert ses fichiers de release ; tout autre lien reste
+limité à son propre hôte.
+
+### Bibliothèques (`libraries:` du `plugin.yml`)
+
+Paper télécharge au démarrage les bibliothèques Maven qu'un plugin déclare dans `libraries:`
+(`com.mysql:mysql-connector-j:9.2.0`…), ce que le conteneur sans réseau ne peut pas. La tâche
+`extract` les télécharge donc **avant**, avec leurs dépendances, par Maven dans un conteneur à part
+(image `maven`, sans capability) : le code de l'add-on ne tourne pas. Le serveur les trouve ensuite
+dans son dossier `libraries`, enregistrées comme venant de `central`, et ne télécharge rien. 20
+bibliothèques au plus, sans intervalle de versions ; un échec donne `LIBRARY_DOWNLOAD_FAILED`.
 
 ## Mise en place
 
@@ -247,7 +258,9 @@ SCANNER_IMAGE_REPOSITORY=skript-docs-extractor ./scanner-bin extract --job "$(jq
 `plan` et `validate --check-repos` lisent `GITHUB_TOKEN` s'il est défini (limite de l'API GitHub).
 Variables d'`extract` : `SCANNER_IMAGE_REPOSITORY` (images locales), `SCANNER_ALLOWED_HOSTS` (hôtes
 de téléchargement, ceux de GitHub par défaut), `SCANNER_MAX_JAR_MB` (64), `SCANNER_TIMEOUT` (4m),
-`SCANNER_MEMORY` (1536m), `SCANNER_CPUS` (2), `SCANNER_DOCKER_RUNTIME` (par exemple `runsc`).
+`SCANNER_MEMORY` (1536m), `SCANNER_CPUS` (2), `SCANNER_DOCKER_RUNTIME` (par exemple `runsc`),
+`SCANNER_MAVEN_IMAGE` (`maven:3.9-eclipse-temurin-21`) et `SCANNER_MAVEN_DOCKER_ARGS` (arguments de
+`docker run` en plus pour Maven, derrière un proxy par exemple).
 
 ## Codes d'erreur
 
@@ -257,6 +270,7 @@ de téléchargement, ceux de GitHub par défaut), `SCANNER_MAX_JAR_MB` (64), `SC
 | `INVALID_JAR`, `NO_PLUGIN_YML` | Ce n'est pas un plugin Bukkit/Paper. |
 | `NOT_A_SKRIPT_ADDON`, `SKRIPT_ITSELF` | Le plugin ne dépend pas de Skript, ou c'est Skript lui-même. |
 | `MISSING_DEPENDENCY`, `DEPENDENCY_CHECKSUM` | Une dépendance obligatoire manque à `deps.json`, ou son jar ne correspond plus au sha256. |
+| `LIBRARY_DOWNLOAD_FAILED` | Une bibliothèque du `plugin.yml` n'a pas pu être téléchargée (ou ses coordonnées ne sont pas acceptées). |
 | `NO_COMPATIBLE_IMAGE` | L'`api-version` demande une version de Minecraft plus récente que toutes les images. |
 | `TARGET_NOT_FOUND`, `TARGET_NOT_ENABLED` | Paper a refusé le plugin, ou il ne s'est pas activé : voir le `.log`. |
 | `TIMEOUT`, `CONTAINER_FAILED`, `NO_OUTPUT`, `INVALID_OUTPUT`, `EXPORT_CRASHED` | Le serveur ou l'export a échoué : voir le `.log`. |

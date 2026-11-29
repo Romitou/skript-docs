@@ -18,6 +18,10 @@ type Config struct {
 	Memory       string
 	CPUs         string
 	Docker       string
+	// MavenImage and MavenDockerArgs download the plugin.yml libraries (libraries.go);
+	// SCANNER_MAVEN_DOCKER_ARGS only matters behind a proxy, for local runs.
+	MavenImage      string
+	MavenDockerArgs []string
 }
 
 func env(key, fallback string) string {
@@ -47,7 +51,9 @@ func LoadConfig() (Config, error) {
 		Memory:       env("SCANNER_MEMORY", "1536m"),
 		CPUs:         env("SCANNER_CPUS", "2"),
 		Docker:       env("SCANNER_DOCKER", "docker"),
+		MavenImage:   env("SCANNER_MAVEN_IMAGE", defaultMavenImage),
 	}
+	cfg.MavenDockerArgs = strings.Fields(env("SCANNER_MAVEN_DOCKER_ARGS", ""))
 	var errs []error
 	maxMB, err := strconv.Atoi(env("SCANNER_MAX_JAR_MB", "64"))
 	if err != nil || maxMB <= 0 {
