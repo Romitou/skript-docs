@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "morkazsk",
+  "name": "MorkazSk",
+  "repo": "MorkaZ/MorkazSk",
+  "generations": [
+    {
+      "id": "20261129-165022-1.4",
+      "release": {
+        "tag": "1.4",
+        "name": "First stable release of 1.4",
+        "url": "https://github.com/MorkaZ/MorkazSk/releases/tag/1.4",
+        "publishedAt": "2024-01-12T08:14:01Z"
+      },
+      "assetId": 145204225,
+      "assetName": "MorkazSk.jar",
+      "jarUrl": "https://github.com/MorkaZ/MorkazSk/releases/download/1.4/MorkazSk.jar",
+      "jarSha256": "40f7a2afa1b52dab05749a38595d4dd6ae541f61e41ff2249face7ab19d4c576",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin MorkazSk did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-165022-1.4.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "MorkazSk",
+        "version": "1.4",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: GlowAPI, LibsDisguises, MoxCore, MoxPerms, MoxPremiumShop, MoxTokensDatabase, ProtocolLib, SQLibrary. The syntaxes MorkazSk only registers when they are installed are missing.",
+        "MorkazSk did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "MorkazSk did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T16:50:22Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "5775237a361a9183"
+    }
+  ]
+}

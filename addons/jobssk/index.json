@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "jobssk",
+  "name": "jobssk",
+  "repo": "Antasia-Network-FR/JobsSK",
+  "generations": [
+    {
+      "id": "20261129-165022-1.0.2",
+      "release": {
+        "tag": "1.0.2",
+        "name": "1.0.2",
+        "url": "https://github.com/Antasia-Network-FR/JobsSK/releases/tag/1.0.2",
+        "publishedAt": "2025-02-05T12:42:58Z"
+      },
+      "assetId": 226497123,
+      "assetName": "JobsSK-1.0.2.jar",
+      "jarUrl": "https://github.com/Antasia-Network-FR/JobsSK/releases/download/1.0.2/JobsSK-1.0.2.jar",
+      "jarSha256": "cf3ec66eb81cf9339692da84b501ed1e4414bec25470fcb1483c4107a792607f",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin jobssk did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-165022-1.0.2.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "jobssk",
+        "version": "1.0.2",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: Jobs. The syntaxes jobssk only registers when they are installed are missing.",
+        "jobssk did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "jobssk did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T16:50:22Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "5775237a361a9183"
+    }
+  ]
+}

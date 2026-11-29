@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "ellipsisk",
+  "name": "ellipsiSk",
+  "repo": "PTOM76/ellipsiSk",
+  "latest": "20261129-165022-1.0.0",
+  "generations": [
+    {
+      "id": "20261129-165022-1.0.0",
+      "release": {
+        "tag": "1.0.0",
+        "name": "First release",
+        "url": "https://github.com/PTOM76/ellipsiSk/releases/tag/1.0.0",
+        "publishedAt": "2021-05-14T10:20:45Z"
+      },
+      "assetId": 36951166,
+      "assetName": "ellipsiSk-1.0.0.jar",
+      "jarUrl": "https://github.com/PTOM76/ellipsiSk/releases/download/1.0.0/ellipsiSk-1.0.0.jar",
+      "jarSha256": "2ae5a73beb75a5594be89caec76d5e1c60e5bb3c4bb1797561d17dd4dee65448",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-165022-1.0.0.json",
+      "syntaxCount": 3,
+      "plugin": {
+        "name": "ellipsiSk",
+        "version": "1.0.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T16:50:22Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "5775237a361a9183"
+    }
+  ]
+}

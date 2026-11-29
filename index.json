@@ -2,6 +2,276 @@
   "formatVersion": 1,
   "addons": [
     {
+      "slug": "animated-skript",
+      "name": "Animated-Skript",
+      "repo": "DRAGNIL68/animated-skript",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-1.4.3",
+        "release": "1.4.3",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_FOUND"
+      }
+    },
+    {
+      "slug": "beamer",
+      "name": "Beamer",
+      "repo": "TheLimeGlass/Beamer",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-1.1.0",
+        "release": "1.1.0",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "classysk",
+      "name": "ClassySK",
+      "repo": "novystar/ClassySK",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-165022-1.4.1",
+        "release": "1.4.1",
+        "file": "addons/classysk/20261129-165022-1.4.1.json",
+        "syntaxCount": 12,
+        "jarSha256": "158384ac555d5398fe1eddeba84785520ee40ff438183145780bf0055ae3ffae",
+        "generatedAt": "2026-11-29T16:50:22Z"
+      },
+      "last": {
+        "generation": "20261129-165022-1.4.1",
+        "release": "1.4.1",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "coreprotectskaddon",
+      "name": "CoreProtectSkAddon",
+      "repo": "Rothes/CoreProtectSkAddon",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-1.2.0",
+        "release": "1.2.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "cosmeticscorebridge",
+      "name": "CosmeticsCoreBridge",
+      "repo": "CosinePlugin/CosmeticsCoreBridge",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-1.0.1",
+        "release": "1.0.1",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "diskuise",
+      "name": "Diskuise",
+      "repo": "UnderscoreTud/diskuise",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-v0.3.4",
+        "release": "v0.3.4",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "ellipsisk",
+      "name": "ellipsiSk",
+      "repo": "PTOM76/ellipsiSk",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-165022-1.0.0",
+        "release": "1.0.0",
+        "file": "addons/ellipsisk/20261129-165022-1.0.0.json",
+        "syntaxCount": 3,
+        "jarSha256": "2ae5a73beb75a5594be89caec76d5e1c60e5bb3c4bb1797561d17dd4dee65448",
+        "generatedAt": "2026-11-29T16:50:22Z"
+      },
+      "last": {
+        "generation": "20261129-165022-1.0.0",
+        "release": "1.0.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "fancysk",
+      "name": "FancySK",
+      "repo": "lostsucks/FancySK",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-1.1",
+        "release": "1.1",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "fawesk",
+      "name": "Fawesk",
+      "repo": "TheLimeGlass/Fawesk",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-2.5",
+        "release": "2.5",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "floodgate-skript",
+      "name": "Floodgate-Skript",
+      "repo": "kejonaMC/floodgate-skript",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-v1.2",
+        "release": "v1.2",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "funnyskaddon",
+      "name": "FunnySkAddon",
+      "repo": "FunnyGuilds/FunnySkAddon",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-2.5.3",
+        "release": "2.5.3",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "hexvg-datacomponents",
+      "name": "HexVG-DataComponents",
+      "repo": "VenomGrave/HexVG-DataComponents",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-165022-HexVG",
+        "release": "HexVG",
+        "file": "addons/hexvg-datacomponents/20261129-165022-HexVG.json",
+        "syntaxCount": 20,
+        "jarSha256": "152726ae41ceccf996418e95dddaef78bc9018880bfc68712c4f95ac4341c23c",
+        "generatedAt": "2026-11-29T16:50:22Z"
+      },
+      "last": {
+        "generation": "20261129-165022-HexVG",
+        "release": "HexVG",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "hippo",
+      "name": "Hippo",
+      "repo": "Pesekjak/Hippo",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-1.3.1",
+        "release": "1.3.1",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "jobssk",
+      "name": "jobssk",
+      "repo": "Antasia-Network-FR/JobsSK",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-1.0.2",
+        "release": "1.0.2",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "khoryl",
+      "name": "Khoryl",
+      "repo": "TheLimeGlass/Khoryl",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-165022-1.2.0",
+        "release": "1.2.0",
+        "file": "addons/khoryl/20261129-165022-1.2.0.json",
+        "syntaxCount": 206,
+        "jarSha256": "9c590c604ff0dc946bfee1ff9e213dbbb6274ee060ab5d6587878bf0652713fc",
+        "generatedAt": "2026-11-29T16:50:22Z"
+      },
+      "last": {
+        "generation": "20261129-165022-1.2.0",
+        "release": "1.2.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "labysk",
+      "name": "LabySK",
+      "repo": "pqtriick/LabySK",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-mcv_1.21",
+        "release": "mcv_1.21",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "libimporter",
+      "name": "LibImporter",
+      "repo": "Meekiavelique/LibImporter",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-165022-1.0.0",
+        "release": "1.0.0",
+        "file": "addons/libimporter/20261129-165022-1.0.0.json",
+        "syntaxCount": 8,
+        "jarSha256": "05a53740954a9621957011d9dec364aeca19be341bf954a9551291a33cb17c88",
+        "generatedAt": "2026-11-29T16:50:22Z"
+      },
+      "last": {
+        "generation": "20261129-165022-1.0.0",
+        "release": "1.0.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "lucask",
+      "name": "LucaSK",
+      "repo": "TheMiniLuca/LucaSK",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-165022-1.0.0",
+        "release": "1.0.0",
+        "file": "addons/lucask/20261129-165022-1.0.0.json",
+        "syntaxCount": 2,
+        "jarSha256": "a3d77d2d1df6ac854e02c63510b1740ac3753e1e8eb4c0f1a50dd08b44c1d7de",
+        "generatedAt": "2026-11-29T16:50:22Z"
+      },
+      "last": {
+        "generation": "20261129-165022-1.0.0",
+        "release": "1.0.0",
+        "status": "succeeded"
+      }
+    },
+    {
       "slug": "mongosk",
       "name": "MongoSK",
       "repo": "Romitou/MongoSK",
@@ -18,6 +288,32 @@
         "generation": "20261119-172740-2.5.0",
         "release": "2.5.0",
         "status": "succeeded"
+      }
+    },
+    {
+      "slug": "morkazsk",
+      "name": "MorkazSk",
+      "repo": "MorkaZ/MorkazSk",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-1.4",
+        "release": "1.4",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "mysticplaceholders",
+      "name": "MysticPlaceholders",
+      "repo": "pranav158/MysticPlaceholders",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-165022-1.0.0",
+        "release": "1.0.0",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
       }
     }
   ]

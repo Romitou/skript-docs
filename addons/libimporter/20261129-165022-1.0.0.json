@@ -1,0 +1,141 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "LibImporter",
+    "version": "1.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffectLoadJavaLibs",
+      "name": "Load Java Libs",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "load java libraries from %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffectLoadNativeLib",
+      "name": "Load Native Lib",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "load native library from %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffectDebugClass",
+      "name": "Debug Class",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "debug class %text%",
+        "list constructors of class %text%",
+        "list methods of class %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffectListMethods",
+      "name": "List Methods",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "list methods of class %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffectDynamicCall",
+      "name": "Dynamic Call",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "invoke method %text% of instance %text%",
+        "invoke method %text% of instance %text% with %objects%",
+        "invoke static method %text% of class %text%",
+        "invoke static method %text% of class %text% with %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffectCreateInstance",
+      "name": "Create Instance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create instance of [class] %text% as %text%",
+        "create instance of [class] %text% with %objects% as %text%",
+        "new %text% as %text%",
+        "new %text%\\(%objects%\\) as %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExpressionGetInstance",
+      "name": "Get Instance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "instance %text%",
+        "get instance %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExpressionDynamicCall",
+      "name": "Dynamic Call",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%text%\\.%text%\\(\\)",
+        "%text%\\.%text%\\(%objects%\\)",
+        "call method %text% of instance %text%",
+        "call method %text% of instance %text% with %objects%",
+        "call static method %text% of class %text%",
+        "call static method %text% of class %text% with %objects%",
+        "%text%::%text%\\(\\)",
+        "%text%::%text%\\(%objects%\\)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 8,
+    "ambiguous": 0,
+    "undocumented": 8
+  }
+}

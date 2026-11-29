@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "khoryl",
+  "name": "Khoryl",
+  "repo": "TheLimeGlass/Khoryl",
+  "latest": "20261129-165022-1.2.0",
+  "generations": [
+    {
+      "id": "20261129-165022-1.2.0",
+      "release": {
+        "tag": "1.2.0",
+        "name": "1.2.0",
+        "url": "https://github.com/TheLimeGlass/Khoryl/releases/tag/1.2.0",
+        "publishedAt": "2026-06-12T00:31:49Z"
+      },
+      "assetId": 445191612,
+      "assetName": "Khoryl-1.2.0.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Khoryl/releases/download/1.2.0/Khoryl-1.2.0.jar",
+      "jarSha256": "9c590c604ff0dc946bfee1ff9e213dbbb6274ee060ab5d6587878bf0652713fc",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-165022-1.2.0.json",
+      "syntaxCount": 206,
+      "plugin": {
+        "name": "Khoryl",
+        "version": "1.2.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: Skellett. The syntaxes Khoryl only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-29T16:50:22Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "5775237a361a9183"
+    }
+  ]
+}

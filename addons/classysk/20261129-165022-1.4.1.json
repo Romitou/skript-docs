@@ -1,0 +1,262 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "ClassySK",
+    "version": "1.4.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondInstanceOf",
+      "name": "Instance Of",
+      "documented": true,
+      "description": [
+        "Used to check if a class instance belongs to a specified class"
+      ],
+      "patterns": [
+        "%class instance% is [a[n]] [exact] instance of \u003c[A-Z]\\w*\u003e",
+        "%class instance% (isn't|is not) [a[n]] [exact] instance of \u003c[A-Z]\\w*\u003e"
+      ],
+      "examples": [
+        "if {_instance} is an instance of MyClass:"
+      ],
+      "since": [
+        "1.0.0, 1.4.0 (exact)"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffMethodCall",
+      "name": "Method Call",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(%class instance%|super)\\:\\:\u003c[\\w_]+\u003e\\([\u003c.+\u003e]\\)",
+        "\u003c[A-Z]\\w*\u003e\\:\\:\u003c[\\w_]+\u003e\\([\u003c.+\u003e]\\)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprSelf",
+      "name": "Self",
+      "documented": true,
+      "description": [
+        "Only available in non-static methods. Refers to the current class instance from whatever method is running it, Allowing your code to behave differently depending on what instance is running it."
+      ],
+      "patterns": [
+        "self",
+        "(this|[the] current) instance"
+      ],
+      "examples": [
+        "class MyClass:\n\tprivate counter: integer\n\n\tpublic getCount() :: integer:\n\t\treturn self::counter\n\n\tpublic increaseCounter():\n\t\tadd 1 to self::counter"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "keywords": [
+        "current instance",
+        "this instance"
+      ],
+      "returnType": "Object"
+    },
+    {
+      "id": "SecExprNewInstance",
+      "name": "New Instance",
+      "documented": true,
+      "description": [
+        "Create a new instance of a class, you can optionally supply fields as a section"
+      ],
+      "patterns": [
+        "[a] new [instance of] \u003c[A-Z]\\w*\u003e"
+      ],
+      "examples": [
+        "set {_myClass} to new instance of MyClass",
+        "set {_myClass} to new instance of PlayerStats:\n\tkills: 30\n\tbalance: 5000"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "keywords": [
+        "constructor",
+        "create class",
+        "creation"
+      ],
+      "returnType": "Object"
+    },
+    {
+      "id": "PropExprClass",
+      "name": "Class of instance",
+      "documented": true,
+      "description": [
+        "Gets the class reference for the given instance, useful for comparisons"
+      ],
+      "patterns": [
+        "[the] ([skript] class|class reference) [of %class instance%]",
+        "%class instance%'[s] ([skript] class|class reference)"
+      ],
+      "examples": [
+        "if class of {_instance} is class of {_otherInstance}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "keywords": [
+        "get class",
+        "from instance"
+      ],
+      "returnType": "Class Reference"
+    },
+    {
+      "id": "ExprClass",
+      "name": "Class Reference",
+      "documented": true,
+      "description": [
+        "Gets the class reference for a given name, useful for comparisons"
+      ],
+      "patterns": [
+        "class reference [of] \u003c[A-Z]\\w*\u003e",
+        "[skript|reference of] class [named] \u003c[A-Z]\\w*\u003e"
+      ],
+      "examples": [
+        "if class of {_instance} is class named MyClass:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "keywords": [
+        "from name",
+        "class"
+      ],
+      "returnType": "Class Reference"
+    },
+    {
+      "id": "ExprMethodCall",
+      "name": "Method Call",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(%class instance%|super)\\:\\:\u003c[\\w_]+\u003e\\([\u003c.+\u003e]\\)",
+        "\u003c[A-Z]\\w*\u003e\\:\\:\u003c[\\w_]+\u003e\\([\u003c.+\u003e]\\)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprCast",
+      "name": "Cast",
+      "documented": true,
+      "description": [
+        "Cast instance(s) to a desired type. This may be useful in certain scenarios when working with super classes in methods/functions. Also useful for targeting specific overloads. When working with type hints, you'll need to do this to access certain methods if the variables type is implied as the super."
+      ],
+      "patterns": [
+        "%class instances% as \u003c[A-Z]\\w*\u003e"
+      ],
+      "examples": [
+        "on load:\n\tset {_y} to new Y\n\texample({_y}) # Y is implicitly casted to X\n\nclass X\n\nfunction example(x: X instance):\n\t# do stuff with {_x}\n\n\tif {_x} is an instance of Y: # good idea to check before casting so you dont pass an empty value\n\t\totherExample({_x} as Y)\n\nclass X extends Y\n\nfunction otherExample(thing: Y instance):\n\t# do stuff with {_y}"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "keywords": [
+        "instance as type"
+      ],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFieldAccess",
+      "name": "Field Access",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%class instance%\\:\\:\u003c[\\w_]+\u003e",
+        "\u003c[A-Z]\\w*\u003e\\:\\:\u003c[\\w_]+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [
+    {
+      "id": "StructClass",
+      "name": "Class",
+      "documented": true,
+      "description": [
+        "Creates a class with the specified fields and methods, see the [**Official Wiki**](https://github.com/novystar/ClassySK/wiki/Tutorials%3A-Classes-%26-Fields) for more detail"
+      ],
+      "patterns": [
+        "[final|abstract] class \u003c[A-Z]\\w*\u003e [(extends|\\:) \u003c[A-Z]\\w*\u003e]"
+      ],
+      "examples": [
+        "class PlayerStats:\n\tpublic kills: integer\n\tpublic deaths: integer\n\tpublic xp: number\n\n\tprivate static levelXP: number = 100\n\n\tpublic getRatio() :: number:\n\t\treturn self::kills/self::deaths\n\n\tpublic getRequiredXP() :: number:\n\t\tset {_levelXP} to PlayerStats::levelXP\n\t\treturn {_levelXP} - mod(self::xp, {_levelXP})\n\n\tpublic getLevel() :: number:\n\t\treturn 1 + floor(self::xp / PlayerStats::levelXP)"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [
+    {
+      "id": "classreference",
+      "name": "Class Reference",
+      "documented": true,
+      "description": [
+        "Non-instance reference of a class, represents the class as a whole"
+      ],
+      "patterns": [
+        "classreference"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "classinstance",
+      "name": "Class Instance",
+      "documented": true,
+      "description": [
+        "Instance version of a class, holds non-static methods and fields, representing a created instance of a class."
+      ],
+      "patterns": [
+        "[%class%] instance[s]"
+      ],
+      "examples": [
+        "function getPlayerManager() :: PlayerManager instance:",
+        "function getAnyClassInstance() :: instance:"
+      ],
+      "since": [
+        "1.0.0, 1.2.0 (Concrete Types)"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 12,
+    "ambiguous": 0,
+    "undocumented": 3
+  }
+}

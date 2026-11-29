@@ -1,0 +1,50 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "LucaSK",
+    "version": "1.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "ChestOpenEffect",
+      "name": "Chest Open Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[LucaSK] open static chest [with %number% rows] to %player% from [id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "TeamEffect",
+      "name": "Team Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[LucaSK] packet %player% to be show for %player% with prefix %text% [and suffix %text%] [named %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 2,
+    "ambiguous": 0,
+    "undocumented": 2
+  }
+}

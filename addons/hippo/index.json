@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "slug": "hippo",
+  "name": "Hippo",
+  "repo": "Pesekjak/Hippo",
+  "generations": [
+    {
+      "id": "20261129-165022-1.3.1",
+      "release": {
+        "tag": "1.3.1",
+        "name": "1.3.1",
+        "url": "https://github.com/Pesekjak/Hippo/releases/tag/1.3.1",
+        "publishedAt": "2026-02-03T19:32:52Z"
+      },
+      "assetId": 350178171,
+      "assetName": "Hippo.jar",
+      "jarUrl": "https://github.com/Pesekjak/Hippo/releases/download/1.3.1/Hippo.jar",
+      "jarSha256": "f22c6f8eb6e474d66d47e66878f8443331d11d1af4288fc7d7edc23aef1ca32c",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "MISSING_DEPENDENCY",
+      "errorMessage": "Hippo requires skript-reflect, absent from deps.json",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Hippo",
+        "version": "1.3.1",
+        "apiVersion": "1.13"
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T16:50:22Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "5775237a361a9183"
+    }
+  ]
+}

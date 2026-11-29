@@ -1,0 +1,299 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "HexVG-DataComponents",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "data_component_remove",
+      "name": "On Data Component Remove",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "data component remove"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "data_component_change",
+      "name": "On Data Component Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "data component change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsValidComponent",
+      "name": "Is Valid Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%text% is a valid data component",
+        "%text% is a known data component",
+        "%text% is(n't| not) a valid data component",
+        "%text% is(n't| not) a known data component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasDataComponent",
+      "name": "Has Data Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stack% has data component %text%",
+        "%item stack% (doesn't have|does not have) data component %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondEntityHasComponent",
+      "name": "Entity Has Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entity% has entity component %text%",
+        "%entity% doesn't have entity component %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondComponentEquals",
+      "name": "Component Equals",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "data component %text% of %item stack% (is|equals) %object%",
+        "data component %text% of %item stack% (isn't|is not|does not equal) %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCancelComponentChange",
+      "name": "Cancel Component Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "cancel [the] [data] component (change|modification)",
+        "cancel [the] [data] component removal"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveEntityComponent",
+      "name": "Remove Entity Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove entity component %text% from %entity%",
+        "reset entity component %text% of %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveDataComponent",
+      "name": "Remove Data Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove data component %text% from %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetDataComponent",
+      "name": "Set Data Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set data component %text% of %item stack% to %texts%",
+        "set data component %text% of %item stack% to %number%",
+        "set data component %text% of %item stack% to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetEntityComponent",
+      "name": "Set Entity Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set entity component %text% of %entity% to %texts%",
+        "set entity component %text% of %entity% to %number%",
+        "set entity component %text% of %entity% to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprKnownComponents",
+      "name": "Known Components",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all known data components",
+        "all registered data components"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEventComponentNewValue",
+      "name": "Event Component New Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [event-]new component value",
+        "[the] [event-]component value"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEventComponentName",
+      "name": "Event Component Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [event-]component name",
+        "[the] [event-]data component name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEventComponentOldValue",
+      "name": "Event Component Old Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [event-]old component value",
+        "[the] [event-]previous component value"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprAllDataComponents",
+      "name": "All Data Components",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all data components of %item stack%",
+        "data components of %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprComponentCount",
+      "name": "Component Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] data component count of %item stack%",
+        "[the] number of data components of %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprDataComponent",
+      "name": "Data Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "data component %text% of %item stack%",
+        "[all] data component values %text% of %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityComponent",
+      "name": "Entity Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity component %text% of %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprItemWithComponent",
+      "name": "Item With Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stack% with data component %text% set to %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 20,
+    "ambiguous": 0,
+    "undocumented": 20
+  }
+}

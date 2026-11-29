@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "coreprotectskaddon",
+  "name": "CoreProtectSkAddon",
+  "repo": "Rothes/CoreProtectSkAddon",
+  "generations": [
+    {
+      "id": "20261129-165022-1.2.0",
+      "release": {
+        "tag": "1.2.0",
+        "name": "CoreProtectSkAddon v1.2.0",
+        "url": "https://github.com/Rothes/CoreProtectSkAddon/releases/tag/1.2.0",
+        "publishedAt": "2022-07-11T09:56:03Z"
+      },
+      "assetId": 71213635,
+      "assetName": "CoreProtectSkAddon.v1.2.0.jar",
+      "jarUrl": "https://github.com/Rothes/CoreProtectSkAddon/releases/download/1.2.0/CoreProtectSkAddon.v1.2.0.jar",
+      "jarSha256": "e5db0702ce0f9a990f5182da41ac8784114961d77a9bac281268f5526caf3cb7",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin CoreProtectSkAddon did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-165022-1.2.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "CoreProtectSkAddon",
+        "version": "1.2.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: CoreProtect. The syntaxes CoreProtectSkAddon only registers when they are installed are missing.",
+        "CoreProtectSkAddon did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "CoreProtectSkAddon did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T16:50:22Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "5775237a361a9183"
+    }
+  ]
+}

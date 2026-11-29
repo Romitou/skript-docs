@@ -1,0 +1,62 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "ellipsiSk",
+    "version": "1.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EllipsisAdd",
+      "name": "Ellipsis Add",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(e|ellipsisk)] ++(%~numbers%)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EllipsisRemove",
+      "name": "Ellipsis Remove",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(e|ellipsisk)] --(%~numbers%)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EllipsisSet",
+      "name": "Ellipsis Set",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(e|ellipsisk) %~objects% = %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 3,
+    "ambiguous": 0,
+    "undocumented": 3
+  }
+}

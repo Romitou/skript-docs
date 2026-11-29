@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "lucask",
+  "name": "LucaSK",
+  "repo": "TheMiniLuca/LucaSK",
+  "latest": "20261129-165022-1.0.0",
+  "generations": [
+    {
+      "id": "20261129-165022-1.0.0",
+      "release": {
+        "tag": "1.0.0",
+        "name": "1.0.0",
+        "url": "https://github.com/TheMiniLuca/LucaSK/releases/tag/1.0.0",
+        "publishedAt": "2024-02-20T04:11:44Z"
+      },
+      "assetId": 152511050,
+      "assetName": "LucaSK.jar",
+      "jarUrl": "https://github.com/TheMiniLuca/LucaSK/releases/download/1.0.0/LucaSK.jar",
+      "jarSha256": "a3d77d2d1df6ac854e02c63510b1740ac3753e1e8eb4c0f1a50dd08b44c1d7de",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-165022-1.0.0.json",
+      "syntaxCount": 2,
+      "plugin": {
+        "name": "LucaSK",
+        "version": "1.0.0",
+        "apiVersion": "1.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T16:50:22Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "5775237a361a9183"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "funnyskaddon",
+  "name": "FunnySkAddon",
+  "repo": "FunnyGuilds/FunnySkAddon",
+  "generations": [
+    {
+      "id": "20261129-165022-2.5.3",
+      "release": {
+        "tag": "2.5.3",
+        "name": "FunnySkAddon 2.5.3",
+        "url": "https://github.com/FunnyGuilds/FunnySkAddon/releases/tag/2.5.3",
+        "publishedAt": "2025-12-31T16:08:38Z"
+      },
+      "assetId": 334892680,
+      "assetName": "FunnySkAddon.2.5.3.jar",
+      "jarUrl": "https://github.com/FunnyGuilds/FunnySkAddon/releases/download/2.5.3/FunnySkAddon.2.5.3.jar",
+      "jarSha256": "0f6e79c2797c464935c5eb47be79d979449a1609d4074b39bc40d329b63082bc",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin FunnySkAddon did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-165022-2.5.3.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "FunnySkAddon",
+        "version": "2.5.3",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: FunnyGuilds. The syntaxes FunnySkAddon only registers when they are installed are missing.",
+        "FunnySkAddon did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "FunnySkAddon did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T16:50:22Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "5775237a361a9183"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "hexvg-datacomponents",
+  "name": "HexVG-DataComponents",
+  "repo": "VenomGrave/HexVG-DataComponents",
+  "latest": "20261129-165022-HexVG",
+  "generations": [
+    {
+      "id": "20261129-165022-HexVG",
+      "release": {
+        "tag": "HexVG",
+        "name": "HexVG-DataComponents v1.2.0",
+        "url": "https://github.com/VenomGrave/HexVG-DataComponents/releases/tag/HexVG",
+        "publishedAt": "2026-09-27T19:23:07Z"
+      },
+      "assetId": 593599173,
+      "assetName": "HexVG-DataComponents-1.2.0.jar",
+      "jarUrl": "https://github.com/VenomGrave/HexVG-DataComponents/releases/download/HexVG/HexVG-DataComponents-1.2.0.jar",
+      "jarSha256": "152726ae41ceccf996418e95dddaef78bc9018880bfc68712c4f95ac4341c23c",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-165022-HexVG.json",
+      "syntaxCount": 20,
+      "plugin": {
+        "name": "HexVG-DataComponents",
+        "version": "1.2.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T16:50:22Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "5775237a361a9183"
+    }
+  ]
+}

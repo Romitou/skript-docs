@@ -1,0 +1,3638 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Khoryl",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "villager_career_change-2",
+      "name": "On villager career change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "villager career change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "villager_acquire_trade",
+      "name": "On villager acquire trade",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "villager acquire [new] trade"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "combust_by_entity",
+      "name": "On combust by entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entit(y|ies) combust[ing] (from|by) (%entity types%|[another] entity)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "combust_by_block",
+      "name": "On combust by block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entit(y|ies) combust[ing] (from|by) (%item types/block datas%|block)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondAware",
+      "name": "Mob Awareness",
+      "documented": true,
+      "description": [
+        "whether this mob is aware of it's surroundings."
+      ],
+      "patterns": [
+        "%living entities% (is|are) aware",
+        "%living entities% (isn't|is not|aren't|are not) aware",
+        "%living entities% (has|have) awareness",
+        "%living entities% (doesn't|does not|do not|don't) have aware"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasStung",
+      "name": "Bee Has Stung",
+      "documented": true,
+      "description": [
+        "Check if the bee(s) have stung before."
+      ],
+      "patterns": [
+        "%living entities% (has|have) stung",
+        "%living entities% (doesn't|does not|do not|don't) have stung"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCaveVinesBerries",
+      "name": "Cave Vines Berry",
+      "documented": true,
+      "description": [
+        "Check if the berry state of a CaveVines exists."
+      ],
+      "patterns": [
+        "%blocks% (is|are) berr(y|ies) state",
+        "%blocks% (isn't|is not|aren't|are not) berr(y|ies) state"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondClimbing",
+      "name": "Entity Climbing",
+      "documented": true,
+      "description": [
+        "Check if entities are climbing."
+      ],
+      "patterns": [
+        "%living entities% (is|are) climbing",
+        "%living entities% (isn't|is not|aren't|are not) climbing"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondArms",
+      "name": "Armour Stand Has Arms",
+      "documented": true,
+      "description": [
+        "Check if armour stands have arms."
+      ],
+      "patterns": [
+        "%entities% (has|have) [armo[u]r stand] arms",
+        "%entities% (doesn't|does not|do not|don't) have [armo[u]r stand] arms"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondVisualFire",
+      "name": "Visual Fire",
+      "documented": true,
+      "description": [
+        "Check if entities are displaying that they're on fire."
+      ],
+      "patterns": [
+        "%entities% (is|are) (vi(ual|sibly [on])|on) fire",
+        "%entities% (isn't|is not|aren't|are not) (vi(ual|sibly [on])|on) fire"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondMarker",
+      "name": "Armour Stand Has Marker",
+      "documented": true,
+      "description": [
+        "Check if armour stands have a marker. A marker means it has a small hitbox."
+      ],
+      "patterns": [
+        "%entities% (is|are) [armo[u]r stand] marker",
+        "%entities% (isn't|is not|aren't|are not) [armo[u]r stand] marker"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasFlower",
+      "name": "Bee Has Flower",
+      "documented": true,
+      "description": [
+        "Check if the bee(s) have a flower location set."
+      ],
+      "patterns": [
+        "%living entities% (has|have) [a] flower [location]",
+        "%living entities% (doesn't|does not|do not|don't) have [a] flower [location]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondTrading",
+      "name": "Merchant Trading",
+      "documented": true,
+      "description": [
+        "Check if the villager is currently trading with someone."
+      ],
+      "patterns": [
+        "%entities% (is|are) trading",
+        "%entities% (isn't|is not|aren't|are not) trading"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondZombieBaby",
+      "name": "Zombie Baby",
+      "documented": true,
+      "description": [
+        "Checks whether the zombie is a baby."
+      ],
+      "patterns": [
+        "%entities% (is|are) zombie baby",
+        "%entities% (isn't|is not|aren't|are not) zombie baby"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondValid",
+      "name": "Entity Is Valid",
+      "documented": true,
+      "description": [
+        "Returns false if the entity has died or been despawned for some other reason."
+      ],
+      "patterns": [
+        "%entities% (is|are) valid",
+        "%entities% (isn't|is not|aren't|are not) valid"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFrozen",
+      "name": "Entity Is Frozen",
+      "documented": true,
+      "description": [
+        "Check if entities are frozen."
+      ],
+      "patterns": [
+        "%entities% (is|are) frozen",
+        "%entities% (isn't|is not|aren't|are not) frozen"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondSmall",
+      "name": "Armour Stand Are Small",
+      "documented": true,
+      "description": [
+        "Check if armour stands are small."
+      ],
+      "patterns": [
+        "%entities% (is|are) [armo[u]r stand] small",
+        "%entities% (isn't|is not|aren't|are not) [armo[u]r stand] small"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCamelIsDashing",
+      "name": "Camel Is Dashing",
+      "documented": true,
+      "description": [
+        "Check if the camel(s) are dashing."
+      ],
+      "patterns": [
+        "%living entities% (is|are) dashing",
+        "%living entities% (isn't|is not|aren't|are not) dashing"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondPlayingDead",
+      "name": "Axolotl Playing Dead",
+      "documented": true,
+      "description": [
+        "Check if a axolotl is playing dead."
+      ],
+      "patterns": [
+        "%living entities% (is|are) playing dead",
+        "%living entities% (isn't|is not|aren't|are not) playing dead"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCollidable",
+      "name": "Collidable",
+      "documented": true,
+      "description": [
+        "Check if living entities have their collidable state enabled."
+      ],
+      "patterns": [
+        "%living entities% (is|are) collidable",
+        "%living entities% (isn't|is not|aren't|are not) collidable"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondStriderShivering",
+      "name": "Strider Shivering",
+      "documented": true,
+      "description": [
+        "Check if a strider is shivering."
+      ],
+      "patterns": [
+        "%entities% (is|are) [strider] shivering",
+        "%entities% (isn't|is not|aren't|are not) [strider] shivering"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondPlaying",
+      "name": "Jukeboxes - Is Playing",
+      "documented": true,
+      "description": [
+        "Checks if a jukebox is playing a record."
+      ],
+      "patterns": [
+        "%blocks% (is|are) playing [a (song|record)]",
+        "%blocks% (isn't|is not|aren't|are not) playing [a (song|record)]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ConIsExactTeleport",
+      "name": "End Gateway Is Exact Teleport",
+      "documented": true,
+      "description": [
+        "Check if the gateways will teleport entities directly to the exit location instead of finding a nearby location."
+      ],
+      "patterns": [
+        "%blocks% (is|are) [an] exact teleport [location]",
+        "%blocks% (isn't|is not|aren't|are not) [an] exact teleport [location]"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasNectar",
+      "name": "Bee Has Nectar",
+      "documented": true,
+      "description": [
+        "Check if the bee(s) have nectar."
+      ],
+      "patterns": [
+        "%living entities% (has|have) nectar",
+        "%living entities% (doesn't|does not|do not|don't) have nectar"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasHive",
+      "name": "Bee Has Hive",
+      "documented": true,
+      "description": [
+        "Check if the bee(s) have a hive location set."
+      ],
+      "patterns": [
+        "%living entities% (has|have) [a] hive [location]",
+        "%living entities% (doesn't|does not|do not|don't) have [a] hive [location]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCanSummon",
+      "name": "Sculk Shrieker Can Summon",
+      "documented": true,
+      "description": [
+        "Check if a schulk shrieker can summon."
+      ],
+      "patterns": [
+        "%blocks% can summon [warden]",
+        "%blocks% (can't|cannot|can not) summon [warden]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondSignEditable",
+      "name": "Signs - Editable",
+      "documented": true,
+      "description": [
+        "Marks whether signs can be edited by players."
+      ],
+      "patterns": [
+        "%blocks% (is|are) editable",
+        "%blocks% (isn't|is not|aren't|are not) editable"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsSlowWhenEmpty",
+      "name": "Minecart Is Slow When Empty",
+      "documented": true,
+      "description": [
+        "Check if a minecart will be slow when it's empty."
+      ],
+      "patterns": [
+        "%entities% (is|are) slow when empty",
+        "%entities% (isn't|is not|aren't|are not) slow when empty"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondSignalFire",
+      "name": "Campfire Is Signal Fire",
+      "documented": true,
+      "description": [
+        "Checks if the campfire is in signal fire state."
+      ],
+      "patterns": [
+        "%blocks% (is|are) berr(y|ies) state",
+        "%blocks% (isn't|is not|aren't|are not) berr(y|ies) state"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondInsideVehicle",
+      "name": "Entity Is Inside Vehicle",
+      "documented": true,
+      "description": [
+        "Check if entities are inside a vehicle."
+      ],
+      "patterns": [
+        "%entities% (is|are) inside [a] vehicle",
+        "%entities% (isn't|is not|aren't|are not) inside [a] vehicle"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCanPickupItems",
+      "name": "Living Entity Can Pickup Items",
+      "documented": true,
+      "description": [
+        "Check if the livingentities can pickup items."
+      ],
+      "patterns": [
+        "%living entities% can pickup items",
+        "%living entities% (can't|cannot|can not) pickup items"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondRepeaterLocked",
+      "name": "Repeater Lock",
+      "documented": true,
+      "description": [
+        "Get the lock state of a repeater. Redstone."
+      ],
+      "patterns": [
+        "%blocks% (is|are) [repeater] locked",
+        "%blocks% (isn't|is not|aren't|are not) [repeater] locked"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondShrieking",
+      "name": "Sculk Shrieker Shrieking",
+      "documented": true,
+      "description": [
+        "Check if a schulk shrieker is shrieking."
+      ],
+      "patterns": [
+        "%blocks% can [sculk [shrieker]] shrieking",
+        "%blocks% (can't|cannot|can not) [sculk [shrieker]] shrieking"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFrameVisible",
+      "name": "Item Frame Visible",
+      "documented": true,
+      "description": [
+        "Check if an itemframe outline is visible."
+      ],
+      "patterns": [
+        "%entities% (is|are) [item] frame visible",
+        "%entities% (isn't|is not|aren't|are not) [item] frame visible"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBloom",
+      "name": "Sculk Catalyst Bloom",
+      "documented": true,
+      "description": [
+        "Check if a schulk catalyst is in bloom."
+      ],
+      "patterns": [
+        "%blocks% (is|are) [in] [sculk [catalyst]] bloom",
+        "%blocks% (isn't|is not|aren't|are not) [in] [sculk [catalyst]] bloom"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondVisible",
+      "name": "Armour Stand Are Visible",
+      "documented": true,
+      "description": [
+        "Check if armour stands are visible."
+      ],
+      "patterns": [
+        "%entities% (is|are) armo[u]r stand visible",
+        "%entities% (isn't|is not|aren't|are not) armo[u]r stand visible"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondGlowingText",
+      "name": "Signs - Glowing Text",
+      "documented": true,
+      "description": [
+        "Gets whether the signs have glowing text."
+      ],
+      "patterns": [
+        "%blocks% (has|have) glowing text",
+        "%blocks% (doesn't|does not|do not|don't) have glowing text"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCarryingChest",
+      "name": "Chested Horse Carrying",
+      "documented": true,
+      "description": [
+        "Check if a horse is carrying a chest."
+      ],
+      "patterns": [
+        "%entities% (is|are) carrying chest",
+        "%entities% (isn't|is not|aren't|are not) carrying chest"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondDrownedConverting",
+      "name": "Zombie Drowned Converting",
+      "documented": true,
+      "description": [
+        "Checks if this entity is in the process of converting to a Drowned as a result of being underwater."
+      ],
+      "patterns": [
+        "%entities% (is|are) converting to [a] drown[ed]",
+        "%entities% (isn't|is not|aren't|are not) converting to [a] drown[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondAngry",
+      "name": "Wolf is Angry",
+      "documented": true,
+      "description": [
+        "Checks if a wolfie is angry."
+      ],
+      "patterns": [
+        "%entities% (is|are) [a[n]] angry [(wolf|dog)]",
+        "%entities% (isn't|is not|aren't|are not) [a[n]] angry [(wolf|dog)]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsFull",
+      "name": "Entity Block Storage Is Full",
+      "documented": true,
+      "description": [
+        "Check if an entity block storage is full, such as beehives."
+      ],
+      "patterns": [
+        "%blocks% (is|are) full",
+        "%blocks% (isn't|is not|aren't|are not) full"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondLeftHorn",
+      "name": "Goat Has Left Horn",
+      "documented": true,
+      "description": [
+        "Check if the goat(s) have a left horn."
+      ],
+      "patterns": [
+        "%entities% (is|are) left horn",
+        "%entities% (isn't|is not|aren't|are not) left horn"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasEye",
+      "name": "End Portal Frame Has Eye",
+      "documented": true,
+      "description": [
+        "Returns if the ender portal frame has an eye of ender in it."
+      ],
+      "patterns": [
+        "%blocks% (is|are) has eye [of ender]",
+        "%blocks% (isn't|is not|aren't|are not) has eye [of ender]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ConIsShowingBottom",
+      "name": "Ender Crystal Is Showing Bottom",
+      "documented": true,
+      "description": [
+        "Check if ender crystals are showing the bottom frame."
+      ],
+      "patterns": [
+        "%entities% (is|are) showing bottom [base]",
+        "%entities% (isn't|is not|aren't|are not) showing bottom [base]"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCharging",
+      "name": "Vex Charging",
+      "documented": true,
+      "description": [
+        "Check if a vex is charging."
+      ],
+      "patterns": [
+        "%entities% (is|are) vex charg(ing|e)",
+        "%entities% (isn't|is not|aren't|are not) vex charg(ing|e)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondRecipeReward",
+      "name": "Merchant Recipe Has Experience Reward",
+      "documented": true,
+      "description": [
+        "Whether to reward experience to the player within a trade of this merchant recipe."
+      ],
+      "patterns": [
+        "%types.merchantrecipe% (has|have) [player] experience reward",
+        "%types.merchantrecipe% (doesn't|does not|do not|don't) have [player] experience reward"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHiveSedated",
+      "name": "Beehive Is Sedated",
+      "documented": true,
+      "description": [
+        "Check if the beehives(s) are sedated from a nearby campfire."
+      ],
+      "patterns": [
+        "%blocks% (is|are) sedated",
+        "%blocks% (isn't|is not|aren't|are not) sedated"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondRecord",
+      "name": "Jukeboxes - Has Record",
+      "documented": true,
+      "description": [
+        "Checks if a jukebox has a record inside currently."
+      ],
+      "patterns": [
+        "%blocks% (has|have) record [inside]",
+        "%blocks% (doesn't|does not|do not|don't) have record [inside]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondAI",
+      "name": "AI",
+      "documented": true,
+      "description": [
+        "Checks whether an entity has AI."
+      ],
+      "patterns": [
+        "%living entities% (has|have) (ai|artificial intelligence)",
+        "%living entities% (doesn't|does not|do not|don't) have (ai|artificial intelligence)"
+      ],
+      "examples": [
+        "target entity has ai"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondSwimming",
+      "name": "Entity Swimming",
+      "documented": true,
+      "description": [
+        "Check if entities are swimming."
+      ],
+      "patterns": [
+        "%living entities% (is|are) swimming",
+        "%living entities% (isn't|is not|aren't|are not) swimming"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsScreaming",
+      "name": "Goat Is Screaming",
+      "documented": true,
+      "description": [
+        "Check if the goat(s) are screaming."
+      ],
+      "patterns": [
+        "%entities% (is|are) screaming",
+        "%entities% (isn't|is not|aren't|are not) screaming"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondRiptiding",
+      "name": "Riptiding",
+      "documented": true,
+      "description": [
+        "Checks to see if an entity is currently using the Riptide enchantment."
+      ],
+      "patterns": [
+        "%living entities% (is|are) riptiding",
+        "%living entities% (isn't|is not|aren't|are not) riptiding"
+      ],
+      "examples": [
+        "target entity is riptiding"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondRightHorn",
+      "name": "Goat Has Left Horn",
+      "documented": true,
+      "description": [
+        "Check if the goat(s) have a right horn."
+      ],
+      "patterns": [
+        "%entities% (is|are) right horn",
+        "%entities% (isn't|is not|aren't|are not) right horn"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondVillagerConverting",
+      "name": "Zombie Villager Converting",
+      "documented": true,
+      "description": [
+        "Checks if this entity is in the process of converting to a Villager as a result of being cured."
+      ],
+      "patterns": [
+        "%entities% (is|are) converting [to a villager]",
+        "%entities% (isn't|is not|aren't|are not) converting [to a villager]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondShivering",
+      "name": "Steerable Saddle",
+      "documented": true,
+      "description": [
+        "Check if a steerable entity like a pig of strider have a saddle."
+      ],
+      "patterns": [
+        "%entities% (has|have) [a] [steerable] saddle",
+        "%entities% (doesn't|does not|do not|don't) have [a] [steerable] saddle"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondLeashed",
+      "name": "Leashed",
+      "documented": true,
+      "description": [
+        "Checks whether an entity is leashed."
+      ],
+      "patterns": [
+        "%living entities% (is|are) leashed",
+        "%living entities% (isn't|is not|aren't|are not) leashed"
+      ],
+      "examples": [
+        "target entity is leashed"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsInVehicle",
+      "name": "Entity Is In Vehicle",
+      "documented": true,
+      "description": [
+        "Check if the entities are in a vehicle."
+      ],
+      "patterns": [
+        "%entities% (is|are) in[side] [a] vehicle",
+        "%entities% (isn't|is not|aren't|are not) in[side] [a] vehicle"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBasePlate",
+      "name": "Armour Stand Has Base Plate",
+      "documented": true,
+      "description": [
+        "Check if armour stands have base plates."
+      ],
+      "patterns": [
+        "%entities% (has|have) [armo[u]r stand] base plate",
+        "%entities% (doesn't|does not|do not|don't) have [armo[u]r stand] base plate"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffDispense",
+      "name": "Dispenser Dispense",
+      "documented": true,
+      "description": [
+        "Attempts to dispense the contents of the dispensers."
+      ],
+      "patterns": [
+        "dispense %blocks%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOpenCloseLidded",
+      "name": "Open/Close Lidded",
+      "documented": true,
+      "description": [
+        "Set to open or close a lidded block. (Chest, Barrel, Shulker, Etc)"
+      ],
+      "patterns": [
+        "(open|close) [lidded] blocks %blocks%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDropperDrop",
+      "name": "Dropper Drop",
+      "documented": true,
+      "description": [
+        "Tries to drop a randomly selected item from the dropper's inventory, following the normal behavior of a dropper.."
+      ],
+      "patterns": [
+        "trigger drop (for|on) [dropper[s]] %blocks%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStopPlaying",
+      "name": "Jukeboxes - Stop Playing",
+      "documented": true,
+      "description": [
+        "Stop a jukebox from playing a record."
+      ],
+      "patterns": [
+        "stop playing record in [jukebox[es]] %blocks%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffVillagerWakeup",
+      "name": "Villager Wakeup",
+      "documented": true,
+      "description": [
+        "Causes villagers to wake up if they're currently sleeping."
+      ],
+      "patterns": [
+        "wake[ ]up villager[s] %living entities%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStorageReleaseEntities",
+      "name": "Release Entities",
+      "documented": true,
+      "description": [
+        "Release all entities from an Entity Block Storage."
+      ],
+      "patterns": [
+        "release [(all [[of] the]|the)] entities (from|in) [block[s]] %blocks%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetCamelDashing",
+      "name": "Set Camel Dashing",
+      "documented": true,
+      "description": [
+        "Set if the camel(s) are dashing."
+      ],
+      "patterns": [
+        "set dashing of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] dashing to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetSignalFire",
+      "name": "Set Campfire Signal Fire",
+      "documented": true,
+      "description": [
+        "Sets the value of the 'signal_fire' property."
+      ],
+      "patterns": [
+        "set signal fire [state] of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] signal fire [state] to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetSlowWhenEmpty",
+      "name": "Set Minecart Slow When Empty",
+      "documented": true,
+      "description": [
+        "Set if minecarts are to be slow when they're empty."
+      ],
+      "patterns": [
+        "set slow when empty state of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] slow when empty state to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetVisualFire",
+      "name": "Set Visual Fire",
+      "documented": true,
+      "description": [
+        "Set the visual fire state of entities."
+      ],
+      "patterns": [
+        "set [is] (vi(ual|sibly [on])|on) fire of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] [is] (vi(ual|sibly [on])|on) fire to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetExactTeleport",
+      "name": "Set End Gateway Exact Teleport",
+      "documented": true,
+      "description": [
+        "Set if end gateways will teleport entities to the exact location or a nearby location."
+      ],
+      "patterns": [
+        "set exact location [teleport] of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] exact location [teleport] to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetBerries",
+      "name": "Set Cave Vines Berry",
+      "documented": true,
+      "description": [
+        "Get the berry state of a CaveVines."
+      ],
+      "patterns": [
+        "set berr(y|ies) [state] of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] berr(y|ies) [state] to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetVisible",
+      "name": "Armour Stand Visible",
+      "documented": true,
+      "description": [
+        "Set if the armour stands are visible."
+      ],
+      "patterns": [
+        "set armo[u]r stand visible of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] armo[u]r stand visible to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetRecipeReward",
+      "name": "Merchant Recipe Experience Reward",
+      "documented": true,
+      "description": [
+        "Whether to reward experience to the player within a trade of this merchant recipe."
+      ],
+      "patterns": [
+        "set [give [a]] [player] experience reward of %types.merchantrecipe% to %boolean (yes/no)%",
+        "set %types.merchantrecipe%'[s] [give [a]] [player] experience reward to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetPickupItems",
+      "name": "Pickup Items",
+      "documented": true,
+      "description": [
+        "Returns whether an entity can pickup items."
+      ],
+      "patterns": [
+        "set pickup items [status] of %living entities% to %boolean (yes/no)%",
+        "set %living entities%'[s] pickup items [status] to %boolean (yes/no)%"
+      ],
+      "examples": [
+        "set pickup items status of all entities to false"
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetSignEditable",
+      "name": "Signs - Editable",
+      "documented": true,
+      "description": [
+        "Sets whether the signs can be edited by players."
+      ],
+      "patterns": [
+        "set [sign] editable [state] of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] [sign] editable [state] to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetStriderCharging",
+      "name": "Set Strider Shivering",
+      "documented": true,
+      "description": [
+        "Set if striders are to be shivering."
+      ],
+      "patterns": [
+        "set [strider] shivering of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] [strider] shivering to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetAI",
+      "name": "AI",
+      "documented": true,
+      "description": [
+        "Returns whether an entity has AI."
+      ],
+      "patterns": [
+        "set [have] (ai|artificial intelligence) of %living entities% to %boolean (yes/no)%",
+        "set %living entities%'[s] [have] (ai|artificial intelligence) to %boolean (yes/no)%"
+      ],
+      "examples": [
+        "set artificial intelligence of target entity to false"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetBloom",
+      "name": "Sculk Catalyst Bloom",
+      "documented": true,
+      "description": [
+        "Get the bloom property of a sculk catalyst."
+      ],
+      "patterns": [
+        "set [sculk [catalyst]] bloom of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] [sculk [catalyst]] bloom to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetSmall",
+      "name": "Armour Stand Small",
+      "documented": true,
+      "description": [
+        "Set if the armour stands are small."
+      ],
+      "patterns": [
+        "set small of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] small to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetCharging",
+      "name": "Set Steerable Saddle",
+      "documented": true,
+      "description": [
+        "Set if a steerable entity like a pig or strider have a saddle."
+      ],
+      "patterns": [
+        "set [has [a]] [steerable] saddle of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] [has [a]] [steerable] saddle to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetCollidable",
+      "name": "Collidable",
+      "documented": true,
+      "description": [
+        "Set the collidable state of entities."
+      ],
+      "patterns": [
+        "set collidable [state] of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] collidable [state] to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetShowingBottom",
+      "name": "Set Ender Crystal Showing Bottom",
+      "documented": true,
+      "description": [
+        "Set if ender crystals have a base showing."
+      ],
+      "patterns": [
+        "set showing bottom [base] of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] showing bottom [base] to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetCarryingChest",
+      "name": "Set Horse Chest",
+      "documented": true,
+      "description": [
+        "Set if a horse is carrying a chest."
+      ],
+      "patterns": [
+        "set carrying chest of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] carrying chest to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetBasePlate",
+      "name": "Armour Stand Base Plate",
+      "documented": true,
+      "description": [
+        "Set if the armour stands should have base plates."
+      ],
+      "patterns": [
+        "set [have [a]] [armo[u]r stand] base plate of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] [have [a]] [armo[u]r stand] base plate to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffVillagerSleep",
+      "name": "Villager Sleep",
+      "documented": true,
+      "description": [
+        "Attempts to make villagers sleep at a given location."
+      ],
+      "patterns": [
+        "(force|make) villager %living entity% sleep at %location%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetFrameVisible",
+      "name": "Item Frame Visible",
+      "documented": true,
+      "description": [
+        "Get the item frame visible state."
+      ],
+      "patterns": [
+        "set [item] frame visible of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] [item] frame visible to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetGlowingText",
+      "name": "Signs - Glowing Text",
+      "documented": true,
+      "description": [
+        "Sets whether the signs have glowing text."
+      ],
+      "patterns": [
+        "set [sign] glowing text of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] [sign] glowing text to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetMarker",
+      "name": "Armour Stand Marker",
+      "documented": true,
+      "description": [
+        "Set it the armour stands should have a marker. A marker means the armour stands have a small hitbox."
+      ],
+      "patterns": [
+        "set [a[n]] [armo[u]r stand] marker of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] [a[n]] [armo[u]r stand] marker to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffApplyBlockStateItem",
+      "name": "Apply BlockState To Item",
+      "documented": true,
+      "description": [
+        "Applies the block state of a block to an item.",
+        "This is how you apply a banner pattern to a shield. See examples"
+      ],
+      "patterns": [
+        "apply [the] block state [meta] [(from|of) %block%] to %item type/item stack%"
+      ],
+      "examples": [
+        "on right click on any standing banner:",
+        "\tplayer's tool is a shield",
+        "\tapply block state from clicked block to player's tool"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetArms",
+      "name": "Armour Stand Arms",
+      "documented": true,
+      "description": [
+        "Set if the armour stands should have arms."
+      ],
+      "patterns": [
+        "set [have] [armo[u]r stand] arms of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] [have] [armo[u]r stand] arms to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetShrieking",
+      "name": "Sculk Shrieker Shrieking",
+      "documented": true,
+      "description": [
+        "Get the shrieking property of a sculk shrieker."
+      ],
+      "patterns": [
+        "set [sculk [shrieker]] shriek[ing] of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] [sculk [shrieker]] shriek[ing] to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetHasEye",
+      "name": "End Portal Frame Set Eye",
+      "documented": true,
+      "description": [
+        "Set if an ender portal frame has an eye of ender in it."
+      ],
+      "patterns": [
+        "set [ha(s|ve)] [an] eye [of ender] of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] [ha(s|ve)] [an] eye [of ender] to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetSwimming",
+      "name": "Entity Swimming",
+      "documented": true,
+      "description": [
+        "Set the swimming state of entities."
+      ],
+      "patterns": [
+        "set swim(ming) of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] swim(ming) to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetCanSummon",
+      "name": "Sculk Shrieker Can Summon",
+      "documented": true,
+      "description": [
+        "Get the can summon property of a sculk shrieker."
+      ],
+      "patterns": [
+        "set [sculk [shrieker]] can summon of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] [sculk [shrieker]] can summon to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetGoatLeftHorn",
+      "name": "Goat Left Horn",
+      "documented": true,
+      "description": [
+        "Set the left horn property of a goat."
+      ],
+      "patterns": [
+        "set [goat] left horn of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] [goat] left horn to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetPlayingDead",
+      "name": "Axolotl Playing Dead",
+      "documented": true,
+      "description": [
+        "Set the playing dead state of a axolotl. The entity must be underwater and damaged."
+      ],
+      "patterns": [
+        "set play[ing] dead of %living entities% to %boolean (yes/no)%",
+        "set %living entities%'[s] play[ing] dead to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetAwareness",
+      "name": "Mob Awareness",
+      "documented": true,
+      "description": [
+        "Set whether this mob is aware of its surroundings."
+      ],
+      "patterns": [
+        "set aware[ness] of %living entities% to %boolean (yes/no)%",
+        "set %living entities%'[s] aware[ness] to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetVexCharging",
+      "name": "Vex Charging",
+      "documented": true,
+      "description": [
+        "Set if vexes are to be charging."
+      ],
+      "patterns": [
+        "set vex charg(e|ing) of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] vex charg(e|ing) to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetGoatRightHorn",
+      "name": "Goat Right Horn",
+      "documented": true,
+      "description": [
+        "Set the right horn property of a goat."
+      ],
+      "patterns": [
+        "set [goat] right horn of %entities% to %boolean (yes/no)%",
+        "set %entities%'[s] [goat] right horn to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetAngry",
+      "name": "Wolf Angry",
+      "documented": true,
+      "description": [
+        "Get if a wolfie is angry."
+      ],
+      "patterns": [
+        "set angry of %living entities% to %boolean (yes/no)%",
+        "set %living entities%'[s] angry to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMerchantMerchantRecipe",
+      "name": "Merchant Recipes",
+      "documented": true,
+      "description": [
+        "Set/removes the spot the recipe should be at."
+      ],
+      "patterns": [
+        "(set|remove) [merchant] recipe at [index] %number% [to %types.merchantrecipe%] (for|of) [villager] %living entity%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetOccupiedSlots",
+      "name": "Bookshelf Occupied Slots",
+      "documented": true,
+      "description": [
+        "Set if bookshelfs slots are occupied by books or not."
+      ],
+      "patterns": [
+        "set [displaying|occupied] bookshelf slot[s] %numbers% of %blocks% to %boolean (yes/no)%",
+        "set %blocks%'[s] [displaying|occupied] bookshelf slot[s] %numbers% to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprRecipe",
+      "name": "Recipe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] merchant recipe"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Merchant Recipe"
+    },
+    {
+      "id": "ExprCombuster",
+      "name": "Combuster",
+      "documented": true,
+      "description": [
+        "Returns the combuster of the event, either a block or an entity."
+      ],
+      "patterns": [
+        "[the] combuster"
+      ],
+      "examples": [
+        "if type of combuster was lava:"
+      ],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprCombustTime",
+      "name": "Combuster",
+      "documented": true,
+      "description": [
+        "Returns the combuster of the event, either a block or an entity."
+      ],
+      "patterns": [
+        "[the] combust (duration|time)"
+      ],
+      "examples": [
+        "if type of combuster was lava:"
+      ],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprCampfireAmountItems",
+      "name": "Campfire Items Amount",
+      "documented": true,
+      "description": [
+        "Returns the amount of items on the campfire."
+      ],
+      "patterns": [
+        "amount of items on [the] [camp[ ]fire[s]] %blocks%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprApplyBlockStateItem",
+      "name": "Apply BlockState To Item",
+      "documented": true,
+      "description": [
+        "Applies the block state of a block to an item.",
+        "This is how you apply a banner pattern to a shield. See examples"
+      ],
+      "patterns": [
+        "%item type/item stack% with [the] block state [meta] [(from|of) %block%]",
+        "%item type/item stack% with %block%'[s] block state [meta]"
+      ],
+      "examples": [
+        "on right click on any standing banner:",
+        "\tplayer's tool is a shield",
+        "\tapply block state from clicked block to player's tool"
+      ],
+      "since": [
+        "1.1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprAnger",
+      "name": "Warden Anger",
+      "documented": true,
+      "description": [
+        "Get the anger level of warden towards the entities."
+      ],
+      "patterns": [
+        "%living entities%['[s]] (rage|anger) [level] (at|torwards|of) %entities%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprMerchantRecipe",
+      "name": "Merchant Recipe",
+      "documented": true,
+      "description": [
+        "Create a new merchant recipe for villagers."
+      ],
+      "patterns": [
+        "[new] merchant recipe with result %item type% and %number% max uses",
+        "[new] merchant recipe with result %item type%[,] [and] with %number% max uses (and|from) ingredients %item types%"
+      ],
+      "examples": [
+        "set {_recipe} to a new merchant recipe with result paper with lore \"\u00266Elder Scroll\" and 5 max uses from ingredients diamond and 5 sugar cane"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Merchant Recipe"
+    },
+    {
+      "id": "ExprCurrentBoost",
+      "name": "Current Steerable Boost",
+      "documented": true,
+      "description": [
+        "Get the current boost time of a steerable entity such as a pig or strider. This can be added, set or removed."
+      ],
+      "patterns": [
+        "[the] current [steerable] boost [time] of %entities%",
+        "%entities%'[s] current [steerable] boost [time]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprDripstoneDirections",
+      "name": "Dripstone Directions",
+      "documented": true,
+      "description": [
+        "Get the directions of a dripstone."
+      ],
+      "patterns": [
+        "[the] dripstone [vertical] direction[s] of %blocks%",
+        "%blocks%'[s] dripstone [vertical] direction[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Direction"
+    },
+    {
+      "id": "ExprGatewayExitLocation",
+      "name": "End Gateway Exit Location",
+      "documented": true,
+      "description": [
+        "The exit location of the end gateways."
+      ],
+      "patterns": [
+        "[the] [end] [gateway] exit location of %blocks%",
+        "%blocks%'[s] [end] [gateway] exit location"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprBeehiveFlower",
+      "name": "Beehive Flower",
+      "documented": true,
+      "description": [
+        "Get the hive's flower location."
+      ],
+      "patterns": [
+        "[the] [bee[ ]hive] flower [location] of %blocks%",
+        "%blocks%'[s] [bee[ ]hive] flower [location]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprMerchantFromEntity",
+      "name": "Merchant From Entity",
+      "documented": true,
+      "description": [
+        "Gets the merchant version of an entity, assuming it's a merchant. Useful for getting their inventory."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] merchant[s] (from|of) %living entities%",
+        "[(all [[of] the]|the)] %living entities%'[s] merchant[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprRecipeMultiplier",
+      "name": "Merchant Recipe Multiplier",
+      "documented": true,
+      "description": [
+        "Gets the additive price multiplier for the cost of the recipe."
+      ],
+      "patterns": [
+        "[the] price multiplier of %types.merchantrecipe%",
+        "%types.merchantrecipe%'[s] price multiplier"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprRecipeUses",
+      "name": "Merchant Recipe Uses",
+      "documented": true,
+      "description": [
+        "Get the number of times a merchant recipe trade has been used."
+      ],
+      "patterns": [
+        "[the] [player] uses of %types.merchantrecipe%",
+        "%types.merchantrecipe%'[s] [player] uses"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprOccupiedSlots",
+      "name": "Chiseled Bookshelf Occupied Slots",
+      "documented": true,
+      "description": [
+        "The slots that are occupied by books in a chiseled bookshelf.",
+        "If the maxiumum of the syntax is used, it'll be the max amount of slots that can be occupied, can't be set."
+      ],
+      "patterns": [
+        "[the] [max[imum] number of] occupied slots of %blocks%",
+        "%blocks%'[s] [max[imum] number of] occupied slots"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [
+        "Minecraft 1.19.3+"
+      ],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprBeeNectar",
+      "name": "Bee Nectar",
+      "documented": true,
+      "description": [
+        "Gets if the bee(s) have nectar. Can be set."
+      ],
+      "patterns": [
+        "[the] [(has|have)] nectar of %living entities%",
+        "%living entities%'[s] [(has|have)] nectar"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprDirectional",
+      "name": "Block Directional",
+      "documented": true,
+      "description": [
+        "Get block direction of a Directional block."
+      ],
+      "patterns": [
+        "[the] block direction of %blocks%",
+        "%blocks%'[s] block direction"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Direction"
+    },
+    {
+      "id": "ExprVillagerLevel",
+      "name": "Villager Level",
+      "documented": true,
+      "description": [
+        "Gets the level of villagers."
+      ],
+      "patterns": [
+        "[the] villager level of %living entities%",
+        "%living entities%'[s] villager level"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMaximumAir",
+      "name": "Maximum Air",
+      "documented": true,
+      "description": [
+        "Returns the maximum amount of air the living entity can have in ticks."
+      ],
+      "patterns": [
+        "[the] max[imum] air of %living entities%",
+        "%living entities%'[s] max[imum] air"
+      ],
+      "examples": [
+        "set {_max} to the maximum air of target entity"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprSteerMaterial",
+      "name": "Steerable Item",
+      "documented": true,
+      "description": [
+        "Get the item used to steer a steerable entity such as a pig or strider."
+      ],
+      "patterns": [
+        "[the] [used] steer[able] (item|material) of %entities%",
+        "%entities%'[s] [used] steer[able] (item|material)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprLlamaColor",
+      "name": "Llama Color",
+      "documented": true,
+      "description": [
+        "Gets the color of a llama."
+      ],
+      "patterns": [
+        "[the] llama colo[u]r of %living entities%",
+        "%living entities%'[s] llama colo[u]r"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "llamacolour, llama colour, llamar color"
+    },
+    {
+      "id": "ExprStorageMaxEntities",
+      "name": "Beacon Secondary Effect",
+      "documented": true,
+      "description": [
+        "Get the secondary potion effect of a beacon."
+      ],
+      "patterns": [
+        "[the] max[imum] entit(ies|y count) of %blocks%",
+        "%blocks%'[s] max[imum] entit(ies|y count)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMerchantRecipes",
+      "name": "Merchant Recipes",
+      "documented": true,
+      "description": [
+        "Gets the villagers recipes."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] [merchant] recipes (from|of) %living entities%",
+        "[(all [[of] the]|the)] %living entities%'[s] [merchant] recipes"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Merchant Recipe"
+    },
+    {
+      "id": "ExprVillagerConversionTime",
+      "name": "Zombie Villager Conversion Time",
+      "documented": true,
+      "description": [
+        "Gets the amount of ticks until this entity will be converted to a Villager as a result of being cured."
+      ],
+      "patterns": [
+        "[the] [[zombie] villager] (conversion|converting) time of %living entities%",
+        "%living entities%'[s] [[zombie] villager] (conversion|converting) time"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprCollidableExemptions",
+      "name": "Collidable Exemptions",
+      "documented": true,
+      "description": [
+        "Gets a mutable set of UUIDs of the entities which are exempt from the entity's collidable rule and which's collision with this entity will behave the opposite of it.",
+        "For example if collidable is true and an entity is in the exemptions set then it will not collide with it.",
+        "Similarly if collidable is false and an entity is in this set then it will still collide with it."
+      ],
+      "patterns": [
+        "[the] collidable exemptions [of %living entities%]",
+        "%living entities%'[s] collidable exemptions"
+      ],
+      "examples": [
+        "add player to collidable exemptions of event-entity"
+      ],
+      "since": [
+        "1.0.6"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Living Entity"
+    },
+    {
+      "id": "ExprTilt",
+      "name": "Big Dripleaf Tilt",
+      "documented": true,
+      "description": [
+        "Get the tilt of a Big Dripleaf."
+      ],
+      "patterns": [
+        "[the] [big dripleaf] tilt of %blocks%",
+        "%blocks%'[s] [big dripleaf] tilt"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "types.bigleaftilt"
+    },
+    {
+      "id": "ExprSpawnerSpawnCount",
+      "name": "Spawner Spawn Count",
+      "documented": true,
+      "description": [
+        "Get the spawner spawn count of a spawner."
+      ],
+      "patterns": [
+        "[the] [creature] spawner spawn count of %blocks%",
+        "%blocks%'[s] [creature] spawner spawn count"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprFlowerAmount",
+      "name": "Pink Petals Flower Amount",
+      "documented": true,
+      "description": [
+        "The amount of flowers a pink petals patch has"
+      ],
+      "patterns": [
+        "[the] [maxiumum] (flower amount|amount of flowers) of %blocks%",
+        "%blocks%'[s] [maxiumum] (flower amount|amount of flowers)"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [
+        "Minecraft 1.19.4+"
+      ],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprMinimumDelay",
+      "name": "Minimum Repeater Delay",
+      "documented": true,
+      "description": [
+        "Get minimum delay of a repeater. Redstone."
+      ],
+      "patterns": [
+        "[the] minimum [repeater] delay of %blocks%",
+        "%blocks%'[s] minimum [repeater] delay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprSpawnerRequiredPlayers",
+      "name": "Spawner Required Nearby Players",
+      "documented": true,
+      "description": [
+        "Get the required nearby players for a spawner to spawn."
+      ],
+      "patterns": [
+        "[the] [creature] spawner required [nearby] player[s] [count] of %blocks%",
+        "%blocks%'[s] [creature] spawner required [nearby] player[s] [count]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprRepeaterDelay",
+      "name": "Repeater Delay",
+      "documented": true,
+      "description": [
+        "Get delay of a repeater. Redstone."
+      ],
+      "patterns": [
+        "[the] repeater [tick] delay of %blocks%",
+        "%blocks%'[s] repeater [tick] delay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprSlimeSize",
+      "name": "Slime size",
+      "documented": true,
+      "description": [
+        "Gets the size of a slime."
+      ],
+      "patterns": [
+        "[the] slime size of %living entities%",
+        "%living entities%'[s] slime size"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprFreezeTicks",
+      "name": "Freeze Ticks",
+      "documented": true,
+      "description": [
+        "Returns the amount of time an entity has been frozen in powdered snow."
+      ],
+      "patterns": [
+        "[the] (frozen|freez(e|ing)) (time|tick[s]) of %entities%",
+        "%entities%'[s] (frozen|freez(e|ing)) (time|tick[s])"
+      ],
+      "examples": [
+        "set {_ticks} to frozen time of target entity"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprMerchantTrader",
+      "name": "Merchant Trader",
+      "documented": true,
+      "description": [
+        "Gets the player a villager is trading with. Returns nothing if they're not trading."
+      ],
+      "patterns": [
+        "[the] [merchant] trader of %living entities%",
+        "%living entities%'[s] [merchant] trader"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprCollarColor",
+      "name": "Wolf Collar Color",
+      "documented": true,
+      "description": [
+        "Get the collar color of wolfs."
+      ],
+      "patterns": [
+        "[the] collar colo[u]r of %living entities%",
+        "%living entities%'[s] collar colo[u]r"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprBeeStung",
+      "name": "Bee Stung",
+      "documented": true,
+      "description": [
+        "Gets if the bee(s) has stung. Can be set."
+      ],
+      "patterns": [
+        "[the] [(has|have)] stung of %living entities%",
+        "%living entities%'[s] [(has|have)] stung"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprGoatScreaming",
+      "name": "Goat Screaming",
+      "documented": true,
+      "description": [
+        "Gets the goat screaming state."
+      ],
+      "patterns": [
+        "[the] screaming [state] of %living entities%",
+        "%living entities%'[s] screaming [state]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprVariant",
+      "name": "Axolotl Variant",
+      "documented": true,
+      "description": [
+        "Get the variant of a axolotl."
+      ],
+      "patterns": [
+        "[the] axolotl variant of %living entities%",
+        "%living entities%'[s] axolotl variant"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprConversionPlayer",
+      "name": "Zombie Villager Conversion Player",
+      "documented": true,
+      "description": [
+        "Gets the player who initiated the conversion."
+      ],
+      "patterns": [
+        "[the] (conversion|converting) player of %living entities%",
+        "%living entities%'[s] (conversion|converting) player"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprItemFlags",
+      "name": "Item Flags",
+      "documented": true,
+      "description": [
+        "Get or change the item flags of an item. The item must be an ItemType"
+      ],
+      "patterns": [
+        "[the] item flags of %item types%",
+        "%item types%'[s] item flags"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Flag"
+    },
+    {
+      "id": "ExprSnifferExploredLocations",
+      "name": "Sniffer Explored Locations",
+      "documented": true,
+      "description": [
+        "Get all the explored locations of the sniffer(s)."
+      ],
+      "patterns": [
+        "[the] explored locations of %living entities%",
+        "%living entities%'[s] explored locations"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprRecipeExperience",
+      "name": "Merchant Recipe Experience",
+      "documented": true,
+      "description": [
+        "Gets the amount of experience the villager earns from the merchant recipe in trades."
+      ],
+      "patterns": [
+        "[the] villager experience of %types.merchantrecipe%",
+        "%types.merchantrecipe%'[s] villager experience"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPlaying",
+      "name": "Jukeboxes - Playing",
+      "documented": true,
+      "description": [
+        "Get the record that is currently playing in a jukebox."
+      ],
+      "patterns": [
+        "[the] record [item] playing [inside] of %blocks%",
+        "%blocks%'[s] record [item] playing [inside]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprRecord",
+      "name": "Jukeboxes - Record",
+      "documented": true,
+      "description": [
+        "Gets the current actual item inside the jukebox."
+      ],
+      "patterns": [
+        "[the] record [item] of %blocks%",
+        "%blocks%'[s] record [item]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprPattern",
+      "name": "Tropical Fish Pattern",
+      "documented": true,
+      "description": [
+        "Grab the pattern of tropical fishes."
+      ],
+      "patterns": [
+        "[the] [tropical] fish pattern of %living entities%",
+        "%living entities%'[s] [tropical] fish pattern"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "tropical fish pattern"
+    },
+    {
+      "id": "ExprBundleItems",
+      "name": "Bundle Items",
+      "documented": true,
+      "description": [
+        "Get or change the items inside a bundle."
+      ],
+      "patterns": [
+        "[the] bundle item[s] of %item stacks%",
+        "%item stacks%'[s] bundle item[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprMinecartFlyingVector",
+      "name": "Minecart Flying Velocity",
+      "documented": true,
+      "description": [
+        "The velocity at which the minecart's flying velocity will be."
+      ],
+      "patterns": [
+        "[the] [minecart] flying ve(ctor|locity) [mod] of %entities%",
+        "%entities%'[s] [minecart] flying ve(ctor|locity) [mod]"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    },
+    {
+      "id": "ExprSpawnerDelay",
+      "name": "Spawner Delay",
+      "documented": true,
+      "description": [
+        "Get delay of a spawner."
+      ],
+      "patterns": [
+        "[the] [creature] spawner [tick] delay of %blocks%",
+        "%blocks%'[s] [creature] spawner [tick] delay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprMinecartDisplayOffset",
+      "name": "Minecart Display Offset",
+      "documented": true,
+      "description": [
+        "How much to offset the minecart block display by.",
+        "A value of 16 moves the block up by exactly one multiple of its height.",
+        "Positive values move the block upwards, while negative values move it downwards."
+      ],
+      "patterns": [
+        "[the] minecart display [block [data]] offset of %entities%",
+        "%entities%'[s] minecart display [block [data]] offset"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprSpawnerMaxDelay",
+      "name": "Spawner Max Spawn Delay",
+      "documented": true,
+      "description": [
+        "Get the max spawn delay of a spawner."
+      ],
+      "patterns": [
+        "[the] [creature] spawner max[imum] spawn delay of %blocks%",
+        "%blocks%'[s] [creature] spawner max[imum] spawn delay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprWarningLevel",
+      "name": "Sculk Shrieker warning level",
+      "documented": true,
+      "description": [
+        "Get warning level of a Sculk Shrieker block."
+      ],
+      "patterns": [
+        "[the] [sculk [shrieker]] warning level[s] of %blocks%",
+        "%blocks%'[s] [sculk [shrieker]] warning level[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprBoost",
+      "name": "Steerable Boost",
+      "documented": true,
+      "description": [
+        "Get the boost time of a steerable entity such as a pig or strider. This can be added, set or removed."
+      ],
+      "patterns": [
+        "[the] steerable boost [time] of %entities%",
+        "%entities%'[s] steerable boost [time]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprLlamaDecor",
+      "name": "Llama Inventory Decor",
+      "documented": true,
+      "description": [
+        "Gets the color of a llama."
+      ],
+      "patterns": [
+        "[the] [llama] [inventory] decor [item] of %types.llamainventory%",
+        "%types.llamainventory%'[s] [llama] [inventory] decor [item]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprMaxPower",
+      "name": "Analogue Powerable Maximum Power",
+      "documented": true,
+      "description": [
+        "Get the maximum power state for analogue powerable blocks."
+      ],
+      "patterns": [
+        "[the] max[imium] [analogue] [redstone] [signal] power of %blocks%",
+        "%blocks%'[s] max[imium] [analogue] [redstone] [signal] power"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprBeeCannotEnterHive",
+      "name": "Bee Cannot Enter Hive",
+      "documented": true,
+      "description": [
+        "Gets the ticks of how long bee(s) cannot enter hives."
+      ],
+      "patterns": [
+        "[the] cannot enter hive ticks of %living entities%",
+        "%living entities%'[s] cannot enter hive ticks"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprDrownedConversionTime",
+      "name": "Zombie Drowned Conversion Time",
+      "documented": true,
+      "description": [
+        "Gets the amount of ticks until this entity will be converted to a Drowned as a result of being underwater."
+      ],
+      "patterns": [
+        "[the] drown[ed] (conversion|converting) time of %living entities%",
+        "%living entities%'[s] drown[ed] (conversion|converting) time"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprDripstoneThickness",
+      "name": "Dripstone Thickness",
+      "documented": true,
+      "description": [
+        "Get the thickness of a dripstone."
+      ],
+      "patterns": [
+        "[the] [dripstone] thickness of %blocks%",
+        "%blocks%'[s] [dripstone] thickness"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "types.dripstonethickness"
+    },
+    {
+      "id": "ExprBeaconAffectedEntities",
+      "name": "Beacon Affected Enitites",
+      "documented": true,
+      "description": [
+        "Get all the enities in range of a beacon."
+      ],
+      "patterns": [
+        "[the] (affected entities around|entities in range of) beacon[s]  of %blocks%",
+        "%blocks%'[s] (affected entities around|entities in range of) beacon[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Living Entity"
+    },
+    {
+      "id": "ExprEnderCrystalBeamLocation",
+      "name": "Ender Crystal Beam Target",
+      "documented": true,
+      "description": [
+        "The location ender crystal beams are pointing at.",
+        "Resetting this expression will make it not beam."
+      ],
+      "patterns": [
+        "[the] [crystal] beam (target|location) of %entities%",
+        "%entities%'[s] [crystal] beam (target|location)"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprFrameItem",
+      "name": "Item Frame Item",
+      "documented": true,
+      "description": [
+        "Get the item of an item frame."
+      ],
+      "patterns": [
+        "[the] [item] frame item of %entities%",
+        "%entities%'[s] [item] frame item"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprLastVibrationFrequency",
+      "name": "Sculk Sensor Last Vibration Frequency",
+      "documented": true,
+      "description": [
+        "Get the last sculk sensor vibration frequency."
+      ],
+      "patterns": [
+        "[the] last [sculk [shrieker]]vibration frequency of %blocks%",
+        "%blocks%'[s] last [sculk [shrieker]]vibration frequency"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprMinecartDerailVector",
+      "name": "Minecart Derail Velocity",
+      "documented": true,
+      "description": [
+        "The velocity at which the minecart derails at."
+      ],
+      "patterns": [
+        "[the] [minecart] derail ve(ctor|locity) [mod] of %entities%",
+        "%entities%'[s] [minecart] derail ve(ctor|locity) [mod]"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    },
+    {
+      "id": "ExprVillagerExperience",
+      "name": "Villager Experience",
+      "documented": true,
+      "description": [
+        "Gets the trading experience of villagers."
+      ],
+      "patterns": [
+        "[the] villager [trading] experience of %living entities%",
+        "%living entities%'[s] villager [trading] experience"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBeeHive",
+      "name": "Bee Hive",
+      "documented": true,
+      "description": [
+        "Gets the hive location of bee(s)."
+      ],
+      "patterns": [
+        "[the] hive location of %living entities%",
+        "%living entities%'[s] hive location"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprBeaconSecondaryEffect",
+      "name": "Beacon Secondary Effect",
+      "documented": true,
+      "description": [
+        "Get the secondary potion effect of a beacon."
+      ],
+      "patterns": [
+        "[the] second[ary] [beacon] [potion] effect[s]  of %blocks%",
+        "%blocks%'[s] second[ary] [beacon] [potion] effect[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Potion Effect"
+    },
+    {
+      "id": "ExprMinecartSpeed",
+      "name": "Minecart Max Speed",
+      "documented": true,
+      "description": [
+        "How fast the max minecraft speeds will be."
+      ],
+      "patterns": [
+        "[the] minecart max speed of %entities%",
+        "%entities%'[s] minecart max speed"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprPower",
+      "name": "Analogue Powerable Power",
+      "documented": true,
+      "description": [
+        "Get the power state for analogue powerable blocks."
+      ],
+      "patterns": [
+        "[the] [analogue] [redstone] [signal] power of %blocks%",
+        "%blocks%'[s] [analogue] [redstone] [signal] power"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprSpawnerSpawnRadius",
+      "name": "Spawner Radius",
+      "documented": true,
+      "description": [
+        "Get the spawner spawn count of a spawner."
+      ],
+      "patterns": [
+        "[the] [creature] spawner [spawn] (range|radius) of %blocks%",
+        "%blocks%'[s] [creature] spawner [spawn] (range|radius)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPhase",
+      "name": "Sculk Sensor Phase",
+      "documented": true,
+      "description": [
+        "Get the current phase of the sculk sensor."
+      ],
+      "patterns": [
+        "[the] [sculk sensor] phase of %blocks%",
+        "%blocks%'[s] [sculk sensor] phase"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "sculk sensor phase"
+    },
+    {
+      "id": "ExprBeaconPrimaryEffect",
+      "name": "Beacon Primary Effect",
+      "documented": true,
+      "description": [
+        "Get the primary potion effect of a beacon."
+      ],
+      "patterns": [
+        "[the] primary [beacon] [potion] effect[s]  of %blocks%",
+        "%blocks%'[s] primary [beacon] [potion] effect[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Potion Effect"
+    },
+    {
+      "id": "ExprAge",
+      "name": "Tadpole Age",
+      "documented": true,
+      "description": [
+        "Get the age of tadpole."
+      ],
+      "patterns": [
+        "[the] tad[ ]pole age of %entities%",
+        "%entities%'[s] tad[ ]pole age"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprLlamaInventory",
+      "name": "Llama Inventory",
+      "documented": true,
+      "description": [
+        "Gets the inventory of a llama."
+      ],
+      "patterns": [
+        "[the] llama inventory of %living entities%",
+        "%living entities%'[s] llama inventory"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "LLama Inventory"
+    },
+    {
+      "id": "ExprRecipeResult",
+      "name": "Merchant Recipe Result",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[the] result of %types.merchantrecipe%",
+        "%types.merchantrecipe%'[s] result"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprSpawnerMinDelay",
+      "name": "Spawner Min Spawn Delay",
+      "documented": true,
+      "description": [
+        "Get the min spawn delay of a spawner."
+      ],
+      "patterns": [
+        "[the] [creature] spawner min[imum] spawn delay of %blocks%",
+        "%blocks%'[s] [creature] spawner min[imum] spawn delay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprMinecartBlockData",
+      "name": "Minecart Block Data",
+      "documented": true,
+      "description": [
+        "The block data that is displayed inside a minecart."
+      ],
+      "patterns": [
+        "[the] [minecart] block[ ]data[s] of %entities%",
+        "%entities%'[s] [minecart] block[ ]data[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "ExprSkullOwner",
+      "name": "Skull Owner",
+      "documented": true,
+      "description": [
+        "Get skull owner of a Skull block."
+      ],
+      "patterns": [
+        "[the] skull owner of %blocks%",
+        "%blocks%'[s] skull owner"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprZombieProfession",
+      "name": "Zombie Villager Profession",
+      "documented": true,
+      "description": [
+        "Gets the profession of zombie villagers."
+      ],
+      "patterns": [
+        "[the] zombie villager profession of %living entities%",
+        "%living entities%'[s] zombie villager profession"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Villager Profession"
+    },
+    {
+      "id": "ExprCandleCount",
+      "name": "Candle Count",
+      "documented": true,
+      "description": [
+        "Get the candle count of a candle."
+      ],
+      "patterns": [
+        "[the] candle count of %blocks%",
+        "%blocks%'[s] candle count"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprProfession",
+      "name": "Villager Profession",
+      "documented": true,
+      "description": [
+        "Gets the profession of villagers."
+      ],
+      "patterns": [
+        "[the] [villager] profession of %living entities%",
+        "%living entities%'[s] [villager] profession"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Villager Profession"
+    },
+    {
+      "id": "ExprPatternColour",
+      "name": "Tropical Fish Pattern Colour",
+      "documented": true,
+      "description": [
+        "Grab the pattern colour of tropical fishes."
+      ],
+      "patterns": [
+        "[the] [tropical] fish pattern colo[u]r of %living entities%",
+        "%living entities%'[s] [tropical] fish pattern colo[u]r"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprRecipeMaxUses",
+      "name": "Merchant Recipe Max Uses",
+      "documented": true,
+      "description": [
+        "Get the maximum number of uses this trade has."
+      ],
+      "patterns": [
+        "[the] max uses of %types.merchantrecipe%",
+        "%types.merchantrecipe%'[s] max uses"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprFarmlandMoisture",
+      "name": "Farmland Moisture",
+      "documented": true,
+      "description": [
+        "Get the moisture of a farmland block."
+      ],
+      "patterns": [
+        "[the] [max[imum]] moisture of %blocks%",
+        "%blocks%'[s] [max[imum]] moisture"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprBeeFlower",
+      "name": "Bee Flower",
+      "documented": true,
+      "description": [
+        "Gets the flower location of bee(s)."
+      ],
+      "patterns": [
+        "[the] flower location of %living entities%",
+        "%living entities%'[s] flower location"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprMinecartDamage",
+      "name": "Minecart Damage",
+      "documented": true,
+      "description": [
+        "The damage a minecart deals when getting hit by one."
+      ],
+      "patterns": [
+        "[the] minecart damage of %entities%",
+        "%entities%'[s] minecart damage"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprMaxFreezeTicks",
+      "name": "Max Freeze Ticks",
+      "documented": true,
+      "description": [
+        "Returns the max amount of time an entity has been frozen in powdered snow."
+      ],
+      "patterns": [
+        "[the] max[imum] (frozen|freez(e|ing)) (time|tick[s]) of %entities%",
+        "%entities%'[s] max[imum] (frozen|freez(e|ing)) (time|tick[s])"
+      ],
+      "examples": [
+        "set {_ticks} to frozen time of target entity"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprTongueTarget",
+      "name": "Frog Tongue Target",
+      "documented": true,
+      "description": [
+        "Get the tongue target of a frog."
+      ],
+      "patterns": [
+        "[the] [frog] tongue target of %living entities%",
+        "%living entities%'[s] [frog] tongue target"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprVillagerType",
+      "name": "Villager Type",
+      "documented": true,
+      "description": [
+        "Gets the type of villagers. Plains, Snow etc."
+      ],
+      "patterns": [
+        "[the] villager type of %living entities%",
+        "%living entities%'[s] villager type"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Villager Type"
+    },
+    {
+      "id": "ExprFrameDropChance",
+      "name": "Item Frame Drop Chance",
+      "documented": true,
+      "description": [
+        "Get the item frame drop chance, can also be modified."
+      ],
+      "patterns": [
+        "[the] [item] frame [item] drop chance of %entities%",
+        "%entities%'[s] [item] frame [item] drop chance"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprMaximumDelay",
+      "name": "Maximum Repeater Delay",
+      "documented": true,
+      "description": [
+        "Get maximum delay of a repeater. Redstone."
+      ],
+      "patterns": [
+        "[the] maximum [repeater] delay of %blocks%",
+        "%blocks%'[s] maximum [repeater] delay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprMaxCandles",
+      "name": "Max Candle Count",
+      "documented": true,
+      "description": [
+        "Get the max candle count of a candle."
+      ],
+      "patterns": [
+        "[the] max candle count of %blocks%",
+        "%blocks%'[s] max candle count"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBodyColour",
+      "name": "Tropical Fish Body Colour",
+      "documented": true,
+      "description": [
+        "Grab the body colour of tropical fishes."
+      ],
+      "patterns": [
+        "[the] [tropical] fish [body] colo[u]r of %living entities%",
+        "%living entities%'[s] [tropical] fish [body] colo[u]r"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprBeeAnger",
+      "name": "Bee Anger Level",
+      "documented": true,
+      "description": [
+        "Gets the anger level of bee(s)."
+      ],
+      "patterns": [
+        "[the] [bee] anger level of %living entities%",
+        "%living entities%'[s] [bee] anger level"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBeaconTier",
+      "name": "Beacon Tier",
+      "documented": true,
+      "description": [
+        "Get the tier of a beacon."
+      ],
+      "patterns": [
+        "[the] [beacon] tier[s] of %blocks%",
+        "%blocks%'[s] [beacon] tier[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprGatewayAge",
+      "name": "End Gateway Age",
+      "documented": true,
+      "description": [
+        "The age of the end gateway.",
+        "This is used to determine when the beam is rendered."
+      ],
+      "patterns": [
+        "[the] [end] gateway age of %blocks%",
+        "%blocks%'[s] [end] gateway age"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprFrogVariant",
+      "name": "Frog Variant",
+      "documented": true,
+      "description": [
+        "Get the variant of a frog."
+      ],
+      "patterns": [
+        "[the] frog variant of %living entities%",
+        "%living entities%'[s] frog variant"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Frog Variant"
+    },
+    {
+      "id": "ExprLlamaStrength",
+      "name": "Llama Strength",
+      "documented": true,
+      "description": [
+        "Gets the strength of a llama."
+      ],
+      "patterns": [
+        "[the] llama strength of %living entities%",
+        "%living entities%'[s] llama strength"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprRecipeIngredients",
+      "name": "Merchant Recipe Ingredients",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[(all [[of] the]|the)] [merchant] ingredients (from|of) %types.merchantrecipe%",
+        "[(all [[of] the]|the)] %types.merchantrecipe%'[s] [merchant] ingredients"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprBannerBaseColour",
+      "name": "Banner base Color",
+      "documented": true,
+      "description": [
+        "Get the base color of a banner."
+      ],
+      "patterns": [
+        "[the] [banner] base colo[u]r of %blocks%",
+        "%blocks%'[s] [banner] base colo[u]r"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprFrameRotation",
+      "name": "Item Frame Rotation",
+      "documented": true,
+      "description": [
+        "Get the rotation of an item frame."
+      ],
+      "patterns": [
+        "[the] [item] frame rotation of %entities%",
+        "%entities%'[s] [item] frame rotation"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprSpawnerMaxNearbyEntities",
+      "name": "Spawner Max Nearby Entities",
+      "documented": true,
+      "description": [
+        "Get the max nearby entities allowed for a spawner to spawn entities."
+      ],
+      "patterns": [
+        "[the] [creature] spawner max[imum] nearby entities of %blocks%",
+        "%blocks%'[s] [creature] spawner max[imum] nearby entities"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprRemainingAir",
+      "name": "Remaining Air",
+      "documented": true,
+      "description": [
+        "Returns the amount of air that the living entity has remaining in ticks."
+      ],
+      "patterns": [
+        "[the] remaining air of %living entities%",
+        "%living entities%'[s] remaining air"
+      ],
+      "examples": [
+        "set {_remaining} to the remaining air of target entity"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprCampfireCookTime",
+      "name": "Campfire Cook Time",
+      "documented": true,
+      "description": [
+        "Collect the total or current cooking time for a slot on the campfires. Not including the word 'total' is the current cooking time."
+      ],
+      "patterns": [
+        "[the] [camp[ ]fire] [total] cook[ing] time (of|(i|o)n) [slot] %number% of %blocks%",
+        "%blocks%'[s] [camp[ ]fire] [total] cook[ing] time (of|(i|o)n) [slot] %number%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprCampfireItem",
+      "name": "Campfire Item",
+      "documented": true,
+      "description": [
+        "Collect the item on a slot of the campfires."
+      ],
+      "patterns": [
+        "[the] [camp[ ]fire] item (of|(i|o)n) [slot] %number% of %blocks%",
+        "%blocks%'[s] [camp[ ]fire] item (of|(i|o)n) [slot] %number%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "merchantrecipe",
+      "name": "Merchant Recipe",
+      "documented": true,
+      "description": [
+        "A configuration of effects that defines the firework when exploded."
+      ],
+      "patterns": [
+        "merchantrecipe"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "llamainventory",
+      "name": "LLama Inventory",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "llamainventory"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 206,
+    "ambiguous": 2,
+    "undocumented": 5
+  }
+}
