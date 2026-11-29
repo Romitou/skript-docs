@@ -147,6 +147,26 @@ func writeJar(t *testing.T, path, pluginYML string) {
 	zw.Close()
 }
 
+func TestClassVersion(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "a.jar")
+	file, _ := os.Create(path)
+	zw := zip.NewWriter(file)
+	class := func(name string, major byte) {
+		w, _ := zw.Create(name)
+		w.Write([]byte{0xCA, 0xFE, 0xBA, 0xBE, 0, 0, 0, major})
+	}
+	class("a/A.class", 61)
+	class("a/B.class", 65)
+	class("META-INF/versions/25/a/B.class", 69) // multi-release: ignored
+	w, _ := zw.Create("a/notes.class")          // not a class file
+	w.Write([]byte("hello"))
+	zw.Close()
+	file.Close()
+	if v, err := ClassVersion(path); err != nil || v != 65 {
+		t.Errorf("got %d, %v; want 65", v, err)
+	}
+}
+
 func isFailure(err error, code string) bool {
 	var f *Failure
 	return errors.As(err, &f) && f.Code == code

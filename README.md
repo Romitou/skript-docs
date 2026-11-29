@@ -154,7 +154,9 @@ Seul cas sans preuve : un élément bâti sur une classe générique de Skript (
 
 Une image par entrée d'`extractor/images.json`. Le scanner prend la plus ancienne qui satisfait
 l'`api-version` de l'add-on (Paper garde les vieux plugins mais retire des API avec le temps), puis
-la suivante si Paper refuse le plugin ou s'il ne s'active pas.
+la suivante si Paper refuse le plugin ou s'il ne s'active pas. Les images dont la Java est trop
+ancienne pour les classes de l'add-on ou de ses dépendances sont écartées d'office (un jar compilé
+pour Java 25 ne se charge pas sur Java 21) ; les classes de `META-INF/versions` ne comptent pas.
 
 ## Sécurité
 
@@ -271,7 +273,7 @@ de téléchargement, ceux de GitHub par défaut), `SCANNER_MAX_JAR_MB` (64), `SC
 | `NOT_A_SKRIPT_ADDON`, `SKRIPT_ITSELF` | Le plugin ne dépend pas de Skript, ou c'est Skript lui-même. |
 | `MISSING_DEPENDENCY`, `DEPENDENCY_CHECKSUM` | Une dépendance obligatoire manque à `deps.json`, ou son jar ne correspond plus au sha256. |
 | `LIBRARY_DOWNLOAD_FAILED` | Une bibliothèque du `plugin.yml` n'a pas pu être téléchargée (ou ses coordonnées ne sont pas acceptées). |
-| `NO_COMPATIBLE_IMAGE` | L'`api-version` demande une version de Minecraft plus récente que toutes les images. |
+| `NO_COMPATIBLE_IMAGE` | L'`api-version` demande une version de Minecraft, ou les classes une version de Java, plus récente que toutes les images. |
 | `TARGET_NOT_FOUND`, `TARGET_NOT_ENABLED` | Paper a refusé le plugin, ou il ne s'est pas activé : voir le `.log`. |
 | `TIMEOUT`, `CONTAINER_FAILED`, `NO_OUTPUT`, `INVALID_OUTPUT`, `EXPORT_CRASHED` | Le serveur ou l'export a échoué : voir le `.log`. |
 | `BASELINE_MISSING`, `BASELINE_MISMATCH` | Image mal construite. |

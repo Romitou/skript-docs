@@ -34,6 +34,9 @@ import org.skriptlang.skript.registration.SyntaxInfo;
 import org.skriptlang.skript.registration.SyntaxRegistry;
 
 import java.io.IOException;
+import java.lang.annotation.Annotation;
+import java.lang.annotation.AnnotationTypeMismatchException;
+import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -307,9 +310,13 @@ final class SyntaxExporter {
                 continue;
             if (!keep(owner(info.origin(), info.type())))
                 continue;
-            JsonObject element = annotatedElement(info);
-            if (element != null)
-                array.add(element);
+            try {
+                JsonObject element = annotatedElement(info);
+                if (element != null)
+                    array.add(element);
+            } catch (RuntimeException | LinkageError e) {
+                warnings.add("Skipped " + info.type().getName() + ", its documentation could not be read: " + e);
+            }
         }
         return array;
     }
@@ -320,17 +327,18 @@ final class SyntaxExporter {
             return null;
         JsonObject json = new JsonObject();
         json.addProperty("id", safeId(() -> DocumentationIdProvider.getId(info), type.getSimpleName()));
-        Name name = type.getAnnotation(Name.class);
-        if (name == null || name.value().isBlank())
+        String[] nameValue = annotationStrings(type, Name.class);
+        String name = nameValue == null || nameValue.length == 0 ? null : nameValue[0];
+        if (name == null || name.isBlank())
             undocumented++;
-        json.addProperty("name", name != null && !name.value().isBlank() ? name.value() : humanize(type.getSimpleName()));
+        json.addProperty("name", name != null && !name.isBlank() ? name : humanize(type.getSimpleName()));
         json.addProperty("documented", name != null);
-        json.add("description", array(type.getAnnotation(Description.class) == null ? null : type.getAnnotation(Description.class).value()));
+        json.add("description", array(annotationStrings(type, Description.class)));
         json.add("patterns", patterns(info.patterns()));
         json.add("examples", array(examples(type)));
-        json.add("since", array(type.getAnnotation(Since.class) == null ? null : type.getAnnotation(Since.class).value()));
-        json.add("requiredPlugins", array(type.getAnnotation(RequiredPlugins.class) == null ? null : type.getAnnotation(RequiredPlugins.class).value()));
-        json.add("keywords", array(type.getAnnotation(Keywords.class) == null ? null : type.getAnnotation(Keywords.class).value()));
+        json.add("since", array(annotationStrings(type, Since.class)));
+        json.add("requiredPlugins", array(annotationStrings(type, RequiredPlugins.class)));
+        json.add("keywords", array(annotationStrings(type, Keywords.class)));
         json.addProperty("deprecated", type.isAnnotationPresent(Deprecated.class));
         if (info instanceof SyntaxInfo.Expression<?, ?> expression)
             json.addProperty("returnType", typeName(expression.returnType()));
@@ -339,49 +347,84 @@ final class SyntaxExporter {
 
     private static String[] examples(Class<?> type) {
         List<String> examples = new ArrayList<>();
-        Examples legacy = type.getAnnotation(Examples.class);
+        String[] legacy = annotationStrings(type, Examples.class);
         if (legacy != null)
-            examples.addAll(Arrays.asList(legacy.value()));
-        Example.Examples container = type.getAnnotation(Example.Examples.class);
-        if (container != null)
-            for (Example example : container.value())
-                examples.add(example.value());
-        Example single = type.getAnnotation(Example.class);
+            examples.addAll(Arrays.asList(legacy));
+        try {
+            Example.Examples container = type.getAnnotation(Example.Examples.class);
+            if (container != null)
+                for (Example example : container.value())
+                    examples.add(example.value());
+        } catch (RuntimeException ignored) { // compiled against another Skript: see annotationStrings
+        }
+        String[] single = annotationStrings(type, Example.class);
         if (single != null)
-            examples.add(single.value());
+            examples.addAll(Arrays.asList(single));
         return examples.toArray(new String[0]);
+    }
+
+    /**
+     * The value of a documentation annotation, as strings. An add-on compiled against another
+     * Skript version may hold a String where this Skript declares a String[] ({@code @Since}
+     * became an array): reading it then throws AnnotationTypeMismatchException, whose message
+     * still carries the value, "java.lang.String[1.0.0]". Null when absent or unreadable.
+     */
+    static String[] annotationStrings(Class<?> type, Class<? extends Annotation> annotationClass) {
+        try {
+            Annotation annotation = type.getAnnotation(annotationClass);
+            if (annotation == null)
+                return null;
+            Object value = annotationClass.getMethod("value").invoke(annotation);
+            if (value instanceof String[] values)
+                return values;
+            if (value instanceof String single)
+                return new String[]{single};
+            return null;
+        } catch (InvocationTargetException e) {
+            if (e.getCause() instanceof AnnotationTypeMismatchException mismatch) {
+                String found = mismatch.foundType();
+                String prefix = "java.lang.String[";
+                if (found != null && found.startsWith(prefix) && found.endsWith("]"))
+                    return new String[]{found.substring(prefix.length(), found.length() - 1)};
+            }
+            return null;
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            return null;
+        }
     }
 
     private JsonArray events(Collection<BukkitSyntaxInfos.Event<?>> infos, Set<String> baseline) {
         JsonArray array = new JsonArray();
         for (BukkitSyntaxInfos.Event<?> info : infos) {
-            if (baseline.contains(fingerprint(BukkitSyntaxInfos.Event.KEY.name(), info)))
-                continue;
-            List<Class<?>> classes = new ArrayList<>();
-            classes.add(info.type());
-            classes.addAll(info.events());
-            if (!keep(owner(info.origin(), classes.toArray(new Class<?>[0]))))
-                continue;
-            if (info.description().size() == 1 && Objects.equals(info.description().getFirst(), "*No documentation*"))
-                continue; // SkriptEventInfo.NO_DOC
-            JsonObject json = new JsonObject();
-            json.addProperty("id", safeId(() -> DocumentationIdProvider.getId(info), info.id()));
-            json.addProperty("name", info.name());
-            json.addProperty("documented", !info.description().isEmpty());
-            if (info.description().isEmpty())
-                undocumented++;
-            json.add("description", array(info.description().toArray(new String[0])));
-            json.add("patterns", patterns(info.patterns()));
-            json.add("examples", array(info.examples().toArray(new String[0])));
-            json.add("since", array(info.since().toArray(new String[0])));
-            json.add("requiredPlugins", array(info.requiredPlugins().toArray(new String[0])));
-            json.add("keywords", array(info.keywords().toArray(new String[0])));
-            boolean cancellable = false;
-            for (Class<?> event : info.events())
-                if (Cancellable.class.isAssignableFrom(event) || BlockCanBuildEvent.class.isAssignableFrom(event))
-                    cancellable = true;
-            json.addProperty("cancellable", cancellable);
-            array.add(json);
+            guard(info.type().getName() + " (" + info.name() + ")", () -> {
+                if (baseline.contains(fingerprint(BukkitSyntaxInfos.Event.KEY.name(), info)))
+                    return;
+                List<Class<?>> classes = new ArrayList<>();
+                classes.add(info.type());
+                classes.addAll(info.events());
+                if (!keep(owner(info.origin(), classes.toArray(new Class<?>[0]))))
+                    return;
+                if (info.description().size() == 1 && Objects.equals(info.description().getFirst(), "*No documentation*"))
+                    return; // SkriptEventInfo.NO_DOC
+                JsonObject json = new JsonObject();
+                json.addProperty("id", safeId(() -> DocumentationIdProvider.getId(info), info.id()));
+                json.addProperty("name", info.name());
+                json.addProperty("documented", !info.description().isEmpty());
+                if (info.description().isEmpty())
+                    undocumented++;
+                json.add("description", array(info.description().toArray(new String[0])));
+                json.add("patterns", patterns(info.patterns()));
+                json.add("examples", array(info.examples().toArray(new String[0])));
+                json.add("since", array(info.since().toArray(new String[0])));
+                json.add("requiredPlugins", array(info.requiredPlugins().toArray(new String[0])));
+                json.add("keywords", array(info.keywords().toArray(new String[0])));
+                boolean cancellable = false;
+                for (Class<?> event : info.events())
+                    if (Cancellable.class.isAssignableFrom(event) || BlockCanBuildEvent.class.isAssignableFrom(event))
+                        cancellable = true;
+                json.addProperty("cancellable", cancellable);
+                array.add(json);
+            });
         }
         return array;
     }
@@ -389,33 +432,35 @@ final class SyntaxExporter {
     private JsonArray types(Set<String> baseline) {
         JsonArray array = new JsonArray();
         for (ClassInfo<?> info : Classes.getClassInfos()) {
-            if (baseline.contains(fingerprint(info)))
-                continue;
-            Class<?> defaultExpression = info.getDefaultExpression() == null ? null : info.getDefaultExpression().getClass();
-            Owner owner = owner(null, info.getC(),
-                info.getParser() == null ? null : info.getParser().getClass(),
-                info.getSerializer() == null ? null : info.getSerializer().getClass(),
-                info.getChanger() == null ? null : info.getChanger().getClass(),
-                defaultExpression);
-            if (owner != Owner.TARGET) { // a type has no shared Skript class to be built on
-                if (owner == Owner.OTHER)
-                    skippedOther++;
-                continue;
-            }
-            if (!info.hasDocs())
-                continue;
-            JsonObject json = new JsonObject();
-            json.addProperty("id", safeId(() -> DocumentationIdProvider.getId(info), info.getCodeName()));
-            json.addProperty("name", Objects.requireNonNullElse(info.getDocName(), info.getCodeName()));
-            json.addProperty("documented", info.getDescription() != null);
-            json.add("description", array(info.getDescription()));
-            String[] usage = info.getUsage();
-            json.add("patterns", usage == null || usage.length == 0 ? array(new String[]{info.getCodeName()}) : patterns(Arrays.asList(usage)));
-            json.add("examples", array(info.getExamples()));
-            json.add("since", array(info.getSince() == null ? null : new String[]{info.getSince()}));
-            json.add("requiredPlugins", array(info.getRequiredPlugins()));
-            json.addProperty("codeName", info.getCodeName());
-            array.add(json);
+            guard("type " + info.getCodeName(), () -> {
+                if (baseline.contains(fingerprint(info)))
+                    return;
+                Class<?> defaultExpression = info.getDefaultExpression() == null ? null : info.getDefaultExpression().getClass();
+                Owner owner = owner(null, info.getC(),
+                    info.getParser() == null ? null : info.getParser().getClass(),
+                    info.getSerializer() == null ? null : info.getSerializer().getClass(),
+                    info.getChanger() == null ? null : info.getChanger().getClass(),
+                    defaultExpression);
+                if (owner != Owner.TARGET) { // a type has no shared Skript class to be built on
+                    if (owner == Owner.OTHER)
+                        skippedOther++;
+                    return;
+                }
+                if (!info.hasDocs())
+                    return;
+                JsonObject json = new JsonObject();
+                json.addProperty("id", safeId(() -> DocumentationIdProvider.getId(info), info.getCodeName()));
+                json.addProperty("name", Objects.requireNonNullElse(info.getDocName(), info.getCodeName()));
+                json.addProperty("documented", info.getDescription() != null);
+                json.add("description", array(info.getDescription()));
+                String[] usage = info.getUsage();
+                json.add("patterns", usage == null || usage.length == 0 ? array(new String[]{info.getCodeName()}) : patterns(Arrays.asList(usage)));
+                json.add("examples", array(info.getExamples()));
+                json.add("since", array(info.getSince() == null ? null : new String[]{info.getSince()}));
+                json.add("requiredPlugins", array(info.getRequiredPlugins()));
+                json.addProperty("codeName", info.getCodeName());
+                array.add(json);
+            });
         }
         return array;
     }
@@ -423,53 +468,64 @@ final class SyntaxExporter {
     private JsonArray functions(Set<String> baseline) {
         JsonArray array = new JsonArray();
         for (Function<?> function : Functions.getFunctions()) {
-            if (baseline.contains(fingerprint(function)))
-                continue;
-            Owner owner;
-            if (function instanceof DefaultFunction<?> defaultFunction) {
-                SkriptAddon source = defaultFunction.source();
-                owner = owner(Origin.of(source), function.getClass());
-            } else {
-                owner = owner(null, function.getClass());
-            }
-            if (!keep(owner))
-                continue;
-            JsonObject json = new JsonObject();
-            json.addProperty("id", safeId(() -> DocumentationIdProvider.getId(function), "function_" + function.getName()));
-            json.addProperty("name", function.getName());
-            List<String> description = List.of();
-            List<String> examples = List.of();
-            List<String> since = List.of();
-            List<String> keywords = List.of();
-            if (function instanceof Documentable documentable) {
-                description = documentable.description();
-                examples = documentable.examples();
-                since = documentable.since();
-                keywords = documentable.keywords();
-            } else if (function instanceof JavaFunction<?> javaFunction) {
-                description = list(javaFunction.getDescription());
-                examples = list(javaFunction.getExamples());
-                since = javaFunction.getSince() == null ? List.of() : List.of(javaFunction.getSince());
-                keywords = list(javaFunction.getKeywords());
-            }
-            json.addProperty("documented", !description.isEmpty());
-            if (description.isEmpty())
-                undocumented++;
-            json.add("description", array(description.toArray(new String[0])));
-            json.add("patterns", array(new String[]{function.getSignature().toString(false, false)}));
-            json.add("examples", array(examples.toArray(new String[0])));
-            json.add("since", array(since.toArray(new String[0])));
-            json.add("keywords", array(keywords.toArray(new String[0])));
-            ClassInfo<?> returnType = function.getReturnType();
-            if (returnType != null)
-                json.addProperty("returnType", Objects.requireNonNullElse(returnType.getDocName(), returnType.getCodeName()));
-            array.add(json);
+            guard("function " + function.getName(), () -> {
+                if (baseline.contains(fingerprint(function)))
+                    return;
+                Owner owner;
+                if (function instanceof DefaultFunction<?> defaultFunction) {
+                    SkriptAddon source = defaultFunction.source();
+                    owner = owner(Origin.of(source), function.getClass());
+                } else {
+                    owner = owner(null, function.getClass());
+                }
+                if (!keep(owner))
+                    return;
+                JsonObject json = new JsonObject();
+                json.addProperty("id", safeId(() -> DocumentationIdProvider.getId(function), "function_" + function.getName()));
+                json.addProperty("name", function.getName());
+                List<String> description = List.of();
+                List<String> examples = List.of();
+                List<String> since = List.of();
+                List<String> keywords = List.of();
+                if (function instanceof Documentable documentable) {
+                    description = documentable.description();
+                    examples = documentable.examples();
+                    since = documentable.since();
+                    keywords = documentable.keywords();
+                } else if (function instanceof JavaFunction<?> javaFunction) {
+                    description = list(javaFunction.getDescription());
+                    examples = list(javaFunction.getExamples());
+                    since = javaFunction.getSince() == null ? List.of() : List.of(javaFunction.getSince());
+                    keywords = list(javaFunction.getKeywords());
+                }
+                json.addProperty("documented", !description.isEmpty());
+                if (description.isEmpty())
+                    undocumented++;
+                json.add("description", array(description.toArray(new String[0])));
+                json.add("patterns", array(new String[]{function.getSignature().toString(false, false)}));
+                json.add("examples", array(examples.toArray(new String[0])));
+                json.add("since", array(since.toArray(new String[0])));
+                json.add("keywords", array(keywords.toArray(new String[0])));
+                ClassInfo<?> returnType = function.getReturnType();
+                if (returnType != null)
+                    json.addProperty("returnType", Objects.requireNonNullElse(returnType.getDocName(), returnType.getCodeName()));
+                array.add(json);
+            });
         }
         return array;
     }
 
     // ---------------------------------------------------------------------------------------------
     // Helpers
+
+    /** Runs the export of one element: one that cannot be read is skipped, not the whole export. */
+    private void guard(String what, Runnable body) {
+        try {
+            body.run();
+        } catch (RuntimeException | LinkageError e) {
+            warnings.add("Skipped " + what + ", its documentation could not be read: " + e);
+        }
+    }
 
     private String safeId(java.util.function.Supplier<String> provider, String fallback) {
         try {

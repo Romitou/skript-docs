@@ -1,10 +1,22 @@
 {
   "plugins": [
     {
+      "name": "Apollo-Bukkit",
+      "url": "https://cdn.modrinth.com/data/ol8HLQDL/versions/6rLTehUn/apollo-bukkit-1.3.0.jar",
+      "sha256": "861de06c9d43f89427294ca8b9adf2cb23eaae855141b1559ebbb17d5648850e",
+      "note": "Apollo-Bukkit 1.3.0, Modrinth"
+    },
+    {
       "name": "CoreProtect",
       "url": "https://cdn.modrinth.com/data/Lu3KuzdV/versions/3sehX6Sg/CoreProtect-CE-24.1.jar",
       "sha256": "a2acef7c06ef201355cef07d591a6055dfed358ad768faaaaaf4e276865ecc97",
       "note": "CoreProtect CE 24.1, Modrinth"
+    },
+    {
+      "name": "Essentials",
+      "url": "https://cdn.modrinth.com/data/hXiIvTyT/versions/nY6VN1XH/EssentialsX-2.22.0.jar",
+      "sha256": "bda4685105977fca2e209820a9f0ad24275bd103390a03236f38e59bfdac58e6",
+      "note": "Essentials 2.22.0, Modrinth"
     },
     {
       "name": "FancyHolograms",
@@ -52,10 +64,58 @@
       "note": "MysticLib 1.0.0, Modrinth"
     },
     {
+      "name": "MythicMobs",
+      "url": "https://cdn.modrinth.com/data/NLuc7Jjh/versions/ionz4v5c/MythicMobs-5.14.0.jar",
+      "sha256": "664ae11591ed8d78638a711eeb95af18ecd776d032c8da6eb24888704f9efefc",
+      "note": "MythicMobs 5.14.0, Modrinth"
+    },
+    {
+      "name": "packetevents",
+      "url": "https://cdn.modrinth.com/data/HYKaKraK/versions/m78nFxYg/packetevents-spigot-2.14.0.jar",
+      "sha256": "060087c58ec268eae7dd0eb1f17ac3bea1eaadda1693414141ff64e506091bd7",
+      "note": "packetevents 2.14.0+spigot, Modrinth"
+    },
+    {
+      "name": "PlaceholderAPI",
+      "url": "https://cdn.modrinth.com/data/lKEzGugV/versions/pIvQcXW8/PlaceholderAPI-2.12.3.jar",
+      "sha256": "fde03259f5af6938f3c33eeb4d814000a1adabf1d2304ce14970be81f609a437",
+      "note": "PlaceholderAPI 2.12.3, Modrinth"
+    },
+    {
       "name": "ProtocolLib",
       "url": "https://github.com/dmulloy2/ProtocolLib/releases/download/5.4.0/ProtocolLib.jar",
       "sha256": "ee2e7ab9b5386f2d103081c4d108e61b1035df2ca692b53d6e2409fb1f5caccf",
       "note": "ProtocolLib 5.4.0, GitHub release (listed on Hangar)"
+    },
+    {
+      "name": "SkBee",
+      "url": "https://cdn.modrinth.com/data/a0tlbHZO/versions/bTBlzhGZ/SkBee-3.25.4.jar",
+      "sha256": "44374330e85978c56cc52022baf3998b7b6aaa87aef9353df866336ca67e9b8a",
+      "note": "SkBee 3.25.4, Modrinth"
+    },
+    {
+      "name": "SkJson",
+      "url": "https://github.com/cooffeeRequired/skJson/releases/download/6.0.0/skjson.jar",
+      "sha256": "42ccb1d64706322b13076b9e0e27a7e25168b462217cd2673c7bfb04014c5e5d",
+      "note": "SkJson 6.0.0, GitHub release, Java 25"
+    },
+    {
+      "name": "skript-reflect",
+      "url": "https://github.com/SkriptLang/skript-reflect/releases/download/v2.6.3/skript-reflect-2.6.3.jar",
+      "sha256": "0b422b828e17aac9e8417b6876924c1dcc221f6a065fb0a21b00da07fc298877",
+      "note": "skript-reflect 2.6.3, GitHub release"
+    },
+    {
+      "name": "TAB",
+      "url": "https://cdn.modrinth.com/data/gG7VFbG0/versions/Bu3K2CAM/TAB%20v6.2.1.jar",
+      "sha256": "0b6a21af6fd3b113c05821daaed00ff92234a84ca94b29b3aec0ef1bd313b8a9",
+      "note": "TAB 6.2.1, Modrinth, Java 25"
+    },
+    {
+      "name": "Vault",
+      "url": "https://github.com/MilkBowl/Vault/releases/download/1.7.3/Vault.jar",
+      "sha256": "a6b5ed97f43a5cf5bbaf00a7c8cd23c5afc9bd003f849875af8b36e6cf77d01d",
+      "note": "Vault 1.7.3-b131, GitHub release"
     }
   ]
 }

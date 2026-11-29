@@ -41,6 +41,16 @@ func TestLoadImagesAndCandidates(t *testing.T) {
 			t.Errorf("api-version %q: got %v, want %v", api, got, want)
 		}
 	}
+	// Java 25 class files (69) only run on the Java 25 image.
+	if got := ForClassVersion(images, 69); len(got) != 1 || got[0].Minecraft != "26.3" {
+		t.Errorf("class version 69: %+v", got)
+	}
+	if got := ForClassVersion(images, 65); len(got) != 2 {
+		t.Errorf("class version 65: %+v", got)
+	}
+	if got := ForClassVersion(images, 0); len(got) != 2 {
+		t.Errorf("class version 0: %+v", got)
+	}
 }
 
 func TestCatalog(t *testing.T) {

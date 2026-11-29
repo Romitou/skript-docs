@@ -174,6 +174,36 @@ func InspectJar(path string) (PluginInfo, error) {
 	return ParseDescriptor(raw)
 }
 
+// ClassVersion is the newest class file version of a jar (Java 21: 65, Java 25: 69), 0 when it
+// has none. Classes under META-INF/versions (multi-release jars) are left out: the JVM only loads
+// them when it is recent enough.
+func ClassVersion(path string) (int, error) {
+	reader, err := zip.OpenReader(path)
+	if err != nil {
+		return 0, fail("INVALID_JAR", "not a jar: %v", err)
+	}
+	defer reader.Close()
+	max := 0
+	header := make([]byte, 8)
+	for _, f := range reader.File {
+		if !strings.HasSuffix(f.Name, ".class") || strings.HasPrefix(f.Name, "META-INF/versions/") {
+			continue
+		}
+		rc, err := f.Open()
+		if err != nil {
+			continue
+		}
+		n, _ := io.ReadFull(rc, header)
+		rc.Close()
+		if n == 8 && header[0] == 0xCA && header[1] == 0xFE && header[2] == 0xBA && header[3] == 0xBE {
+			if v := int(header[6])<<8 | int(header[7]); v > max {
+				max = v
+			}
+		}
+	}
+	return max, nil
+}
+
 func ParseDescriptor(raw []byte) (PluginInfo, error) {
 	var y bukkitYML
 	if err := yaml.Unmarshal(raw, &y); err != nil {

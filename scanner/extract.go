@@ -136,6 +136,19 @@ func extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 	if len(candidates) == 0 {
 		return "", nil, fail("NO_COMPATIBLE_IMAGE", "%s needs Minecraft %s or newer, no extractor image is that recent", plugin.Name, plugin.APIVersion)
 	}
+	// The add-on and its dependencies must run on the image's Java: a jar compiled for Java 25 does
+	// not even load on a Java 21 server.
+	classVersion, _ := ClassVersion(jarPath)
+	for _, depJar := range deps.Jars {
+		if v, err := ClassVersion(depJar); err == nil && v > classVersion {
+			classVersion = v
+		}
+	}
+	if javaOK := ForClassVersion(candidates, classVersion); len(javaOK) > 0 {
+		candidates = javaOK
+	} else {
+		return "", nil, fail("NO_COMPATIBLE_IMAGE", "%s or a dependency needs Java %d, newer than every extractor image", plugin.Name, classVersion-44)
+	}
 	var lastErr error
 	var log string
 	for i, image := range candidates {

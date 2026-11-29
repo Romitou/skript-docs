@@ -13,7 +13,13 @@ import (
 type Image struct {
 	Minecraft string
 	Skript    string
+	Java      int // the image's Java version: the newest class files it runs
 	Ref       string
+}
+
+// MaxClassVersion is the newest class file version the image's Java runs (Java 21: 65).
+func (i Image) MaxClassVersion() int {
+	return i.Java + 44
 }
 
 // ImagesFile is extractor/images.json, also read by the images workflow, which builds and
@@ -51,9 +57,14 @@ func LoadImages(path, repository string) ([]Image, error) {
 		if parseVersion(spec.Minecraft) == nil || spec.Skript == "" {
 			return nil, fmt.Errorf("%s: invalid image %+v", path, spec)
 		}
+		java, err := strconv.Atoi(spec.Java)
+		if err != nil || java < 8 {
+			return nil, fmt.Errorf("%s: invalid java %q for %s", path, spec.Java, spec.Minecraft)
+		}
 		images = append(images, Image{
 			Minecraft: spec.Minecraft,
 			Skript:    spec.Skript,
+			Java:      java,
 			Ref:       repository + ":" + ImageTag(spec.Minecraft, spec.Skript),
 		})
 	}
@@ -64,6 +75,17 @@ func LoadImages(path, repository string) ([]Image, error) {
 		return compareVersions(images[i].Minecraft, images[j].Minecraft) < 0
 	})
 	return images, nil
+}
+
+// ForClassVersion keeps the images whose Java runs class files of that version (0: any).
+func ForClassVersion(images []Image, classVersion int) []Image {
+	var out []Image
+	for _, image := range images {
+		if classVersion == 0 || image.MaxClassVersion() >= classVersion {
+			out = append(out, image)
+		}
+	}
+	return out
 }
 
 // Candidates lists the images to try for a plugin's api-version, best first: the oldest server
