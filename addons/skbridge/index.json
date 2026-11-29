@@ -5,6 +5,42 @@
   "repo": "Ashalinux/SkBridge",
   "generations": [
     {
+      "id": "20261129-203342-v1.0_revision",
+      "release": {
+        "tag": "v1.0_revision",
+        "name": "SkBridge v1.0",
+        "url": "https://github.com/Ashalinux/SkBridge/releases/tag/v1.0_revision",
+        "publishedAt": "2026-04-14T08:00:45Z"
+      },
+      "assetId": 396011777,
+      "assetName": "SkBridge-1.0.jar",
+      "jarUrl": "https://github.com/Ashalinux/SkBridge/releases/download/v1.0_revision/SkBridge-1.0.jar",
+      "jarSha256": "e2d5ddecd97a8d3b61b374891f68e32ca9d89c1674d097e5a07a55da99298cdd",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin SkBridge did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-203342-v1.0_revision.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkBridge",
+        "version": "1.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "LuckPerms"
+      ],
+      "warnings": [
+        "SkBridge did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T20:33:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
+    {
       "id": "20261129-191440-v1.0_revision",
       "release": {
         "tag": "v1.0_revision",

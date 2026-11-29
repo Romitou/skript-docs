@@ -558,7 +558,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-191440-1.1.1",
+        "generation": "20261129-203342-1.1.1",
         "release": "1.1.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -571,7 +571,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-191440-1.1",
+        "generation": "20261129-203342-1.1",
         "release": "1.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -582,12 +582,18 @@
       "name": "SkArclight",
       "repo": "ShaneBeee/SkArclight",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-191440-1.2.0",
+      "latest": {
+        "generation": "20261129-203342-1.2.0",
         "release": "1.2.0",
-        "status": "failed",
-        "errorCode": "EXPORT_CRASHED"
+        "file": "addons/skarclight/20261129-203342-1.2.0.json",
+        "syntaxCount": 3,
+        "jarSha256": "44d8aa9363b55187317a35a6355f5efdb1eebbc1379cf4bc285ef646658f43b2",
+        "generatedAt": "2026-11-29T20:33:42Z"
+      },
+      "last": {
+        "generation": "20261129-203342-1.2.0",
+        "release": "1.2.0",
+        "status": "succeeded"
       }
     },
     {
@@ -597,7 +603,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-191440-1.1.0",
+        "generation": "20261129-203342-1.1.0",
         "release": "1.1.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -610,7 +616,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-191440-v1.0_revision",
+        "generation": "20261129-203342-v1.0_revision",
         "release": "v1.0_revision",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -642,7 +648,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-191440-1.3",
+        "generation": "20261129-203342-1.3",
         "release": "1.3",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -693,7 +699,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-191440-v0.17-alex-MC1.18-hack-4",
+        "generation": "20261129-203342-v0.17-alex-MC1.18-hack-4",
         "release": "v0.17-alex-MC1.18-hack-4",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -725,7 +731,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-193350-2.0.10",
+        "generation": "20261129-203342-2.0.10",
         "release": "2.0.10",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -757,7 +763,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-193350-2.0",
+        "generation": "20261129-203342-2.0",
         "release": "2.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -768,12 +774,18 @@
       "name": "Skematic",
       "repo": "Efnilite/skematic",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-193350-v3.0.5",
+      "latest": {
+        "generation": "20261129-203342-v3.0.5",
         "release": "v3.0.5",
-        "status": "failed",
-        "errorCode": "EXPORT_CRASHED"
+        "file": "addons/skematic/20261129-203342-v3.0.5.json",
+        "syntaxCount": 7,
+        "jarSha256": "9cb593e0dc57ceddfc3d5296047011e0ed022a58c52d67f0fada7c62c97f0d8b",
+        "generatedAt": "2026-11-29T20:33:42Z"
+      },
+      "last": {
+        "generation": "20261129-203342-v3.0.5",
+        "release": "v3.0.5",
+        "status": "succeeded"
       }
     },
     {
@@ -800,12 +812,18 @@
       "name": "SkEssentials",
       "repo": "EquipableMC/SkEssentials",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-193350-v1.2.0",
+      "latest": {
+        "generation": "20261129-203342-v1.2.0",
         "release": "v1.2.0",
-        "status": "failed",
-        "errorCode": "MISSING_DEPENDENCY"
+        "file": "addons/skessentials/20261129-203342-v1.2.0.json",
+        "syntaxCount": 31,
+        "jarSha256": "f39814611631ed2c836b46ed3d8742c5ded0f8dbf679102b91d049a0e50be433",
+        "generatedAt": "2026-11-29T20:33:42Z"
+      },
+      "last": {
+        "generation": "20261129-203342-v1.2.0",
+        "release": "v1.2.0",
+        "status": "succeeded"
       }
     },
     {
@@ -813,12 +831,18 @@
       "name": "Skester",
       "repo": "Olyno/skester",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-193350-1.2.0",
+      "latest": {
+        "generation": "20261129-203342-1.2.0",
         "release": "1.2.0",
-        "status": "failed",
-        "errorCode": "EXPORT_CRASHED"
+        "file": "addons/skester/20261129-203342-1.2.0.json",
+        "syntaxCount": 6,
+        "jarSha256": "5f3bb84a26d21f148c25fecc569d20ddf612b2bb6ffe3899a613332222cdeae1",
+        "generatedAt": "2026-11-29T20:33:42Z"
+      },
+      "last": {
+        "generation": "20261129-203342-1.2.0",
+        "release": "1.2.0",
+        "status": "succeeded"
       }
     },
     {
@@ -847,7 +871,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-193350-v2.0.1",
+        "generation": "20261129-203342-v2.0.1",
         "release": "v2.0.1",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -879,7 +903,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-193350-v1.6.1",
+        "generation": "20261129-203342-v1.6.1",
         "release": "v1.6.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -911,7 +935,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-193350-1.4.3",
+        "generation": "20261129-203342-1.4.3",
         "release": "1.4.3",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -962,10 +986,10 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-193350-0.4.0",
+        "generation": "20261129-203342-0.4.0",
         "release": "0.4.0",
         "status": "failed",
-        "errorCode": "MISSING_DEPENDENCY"
+        "errorCode": "TARGET_NOT_ENABLED"
       }
     },
     {
@@ -1049,12 +1073,18 @@
       "name": "skPackets",
       "repo": "CrebsTheCoder/skPackets",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-194541-1.0.4",
+      "latest": {
+        "generation": "20261129-203342-1.0.4",
         "release": "1.0.4",
-        "status": "failed",
-        "errorCode": "MISSING_DEPENDENCY"
+        "file": "addons/skpackets/20261129-203342-1.0.4.json",
+        "syntaxCount": 143,
+        "jarSha256": "c97c0016217d4aebef2f8d24ca4d1465d174846638ec03ab29ed2fb4501e1f72",
+        "generatedAt": "2026-11-29T20:33:42Z"
+      },
+      "last": {
+        "generation": "20261129-203342-1.0.4",
+        "release": "1.0.4",
+        "status": "succeeded"
       }
     },
     {
@@ -1064,7 +1094,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-194541-2.5.0",
+        "generation": "20261129-203342-2.5.0",
         "release": "2.5.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1096,7 +1126,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-194541-1.0.2",
+        "generation": "20261129-203342-1.0.2",
         "release": "1.0.2",
         "status": "failed",
         "errorCode": "NO_SYNTAX"
@@ -1128,7 +1158,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-194541-1.4",
+        "generation": "20261129-203342-1.4",
         "release": "1.4",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"

@@ -5,6 +5,38 @@
   "repo": "erenkarakal/SkReloader",
   "generations": [
     {
+      "id": "20261129-203342-1.0.2",
+      "release": {
+        "tag": "1.0.2",
+        "name": "1.0.2",
+        "url": "https://github.com/erenkarakal/SkReloader/releases/tag/1.0.2",
+        "publishedAt": "2025-02-13T17:01:12Z"
+      },
+      "assetId": 228892733,
+      "assetName": "SkReloader-1.0.2.jar",
+      "jarUrl": "https://github.com/erenkarakal/SkReloader/releases/download/1.0.2/SkReloader-1.0.2.jar",
+      "jarSha256": "46a8001889a6ce04d616a4e2b1151085ff8eef4e101887a3927f538807e201a9",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "NO_SYNTAX",
+      "errorMessage": "The add-on registered no syntax on this server.",
+      "log": "20261129-203342-1.0.2.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkReloader",
+        "version": "1.0.2",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T20:33:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
+    {
       "id": "20261129-194541-1.0.2",
       "release": {
         "tag": "1.0.2",

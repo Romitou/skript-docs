@@ -1,0 +1,1963 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skPackets",
+    "version": "1.0.4",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "on_netty_packet",
+      "name": "On On Netty Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "netty packet [with packet[events] priority ((lowest|low|normal|high|highest|monitor))]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "general_-_on_packet",
+      "name": "On General - On Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "([any] packet|%*-packettype%) [((sync|async|netty)) processed] [with packet[events] priority ((lowest|low|normal|high|highest|monitor))]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondPacketTypeIsBound",
+      "name": "Packet Type Is Bound",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%packettypes% (is|are) ((client|server))[ ]bound",
+        "%packettypes% (isn't|is not|aren't|are not) ((client|server))[ ]bound"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCancelPacket",
+      "name": "Cancel Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "cancel [the] packet"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffKillPacketEntity",
+      "name": "Kill Packet Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "kill (fake|packet) [entit(y|ies)] %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRideFakeEntity",
+      "name": "Ride Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(make|let|force) (fake|packet) [entit(y|ies)] %packetentities% [to] (ride|mount) %packetentity/living entity%",
+        "(make|let|force) (fake|packet) [entit(y|ies)] %packetentities% [to] (dismount [as passenger[s]]|leave as passenger[s]) (from|of) %packetentity/living entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnFakeEntity",
+      "name": "Spawn Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn (fake|packet) [entit(y|ies)] %packetentities% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTeamMembers",
+      "name": "Team Members",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add %entities/packetentities/texts% to [the] (fake|packet) team %packet%",
+        "remove %entities/packetentities/texts% from [the] (fake|packet) team %packet%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTeleportPacketEntity",
+      "name": "Teleport Packet Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "teleport (fake|packet) entit(y|ies) %packetentities% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFetchSkin",
+      "name": "Fetch Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fetch skin (from|of) player (named|with name) %text% and store (it|the result) in %~objects%",
+        "set %~objects% to [fetch] skin (from|of) player (named|with name) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPacketEntityViewers",
+      "name": "Packet Entity Viewers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add %players% to [the] viewers of (fake|packet) entit(y|ies) %packetentities%",
+        "remove %offline players% from [the] viewers of (fake|packet) entit(y|ies) %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendOrReceivePacket",
+      "name": "Send Or Receive Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[((silently|default))] ((send|receive)) packet %packets% (to|from) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisplayedSkin",
+      "name": "Displayed Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set displayed skin of %players% to %skin% [for %players%] [with persistent]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGlow",
+      "name": "Glow",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set (fake|packet) glow[ing] [state] of %entities% [to] %boolean (yes/no)% [for %players%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFakeInventorySlot",
+      "name": "Fake Inventory Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make fake inventory slot[s] %numbers% (as|to) %item type% to %players% [with persistent]",
+        "reset fake inventory slot[s] %numbers% for %players%",
+        "(reset|clear) [all] fake inventory [slots] for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFakeBlock",
+      "name": "Fake Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make fake blocks at %locations% as %block data% to %players% [with persistent]",
+        "reset fake blocks at %locations% for %players%",
+        "clear [all] fake blocks for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFakeEquipment",
+      "name": "Fake Equipment",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make fake equipment %equipment slot% of %entities% as %item type% to %players% [with persistent]",
+        "reset fake equipment %equipment slots% of %entities% for %players%",
+        "(reset|clear) [all] fake equipment of %entities% for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprFakeEntitiesAll",
+      "name": "Fake Entities All",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] (fake|packet)[ ]entities"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet entity"
+    },
+    {
+      "id": "SecNewPacketTeam",
+      "name": "New Packet Team",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new (fake|packet) team"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet"
+    },
+    {
+      "id": "ExprPacketEntityElytraFlyingState",
+      "name": "Packet Entity Elytra Flying State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] elytra flying [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayItem",
+      "name": "Entity Meta Display Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display item [stack] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display item [stack]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaItem",
+      "name": "Entity Meta Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] item of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] item"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaGlowingState",
+      "name": "Entity Meta Glowing State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] glowing [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] glowing [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplaySeeThroughState",
+      "name": "Packet Entity Display See Through State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display see through [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayWidth",
+      "name": "Entity Meta Display Width",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display width of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display width"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaSprintingState",
+      "name": "Entity Meta Sprinting State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] sprinting [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] sprinting [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayText",
+      "name": "Entity Meta Display Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display (content|text) of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display (content|text)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityCustomName",
+      "name": "Packet Entity Custom Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] custom name of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaOnFireState",
+      "name": "Entity Meta On Fire State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] on fire [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] on fire [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntitySneakingState",
+      "name": "Packet Entity Sneaking State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] sneaking [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "SecExprNewMeta",
+      "name": "Expr New Meta",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] [(fake|packet)] %*entity type% [entity] meta [data]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "entity meta"
+    },
+    {
+      "id": "ExprPacketEntityDisplayBackgroundColor",
+      "name": "Packet Entity Display Background Color",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display background color of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayTextShadowedState",
+      "name": "Packet Entity Display Text Shadowed State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display (shadowed [state]|text shadowed state) of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayTextShadowedState",
+      "name": "Entity Meta Display Text Shadowed State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display (shadowed [state]|text shadowed state) of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display (shadowed [state]|text shadowed state)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityGlowingState",
+      "name": "Packet Entity Glowing State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] glowing [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityItem",
+      "name": "Packet Entity Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] item of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayLineWidth",
+      "name": "Packet Entity Display Line Width",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display line width of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayUseDefaultBackgroundState",
+      "name": "Packet Entity Display Use Default Background State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display use default background [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityEntityUuid",
+      "name": "Fake Entity Entity Uuid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) entity [field] [entity] uuid of %packetentity%",
+        "%packetentity%'[s] (fake|packet) entity [field] [entity] uuid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityInteractionResponsiveState",
+      "name": "Packet Entity Interaction Responsive State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] interaction responsive [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayRightRotation",
+      "name": "Packet Entity Display Right Rotation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display right rotation of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTeamNameTagVisibility",
+      "name": "Team Name Tag Visibility",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team name tag visibility of %packets%",
+        "%packets%'[s] (fake|packet) team name tag visibility"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayTeleportInterpolationDuration",
+      "name": "Packet Entity Display Teleport Interpolation Duration",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display teleport interpolation duration of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityId",
+      "name": "Entity Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (protocol|packet) [entity][ ]id of %entity/packetentity%",
+        "%entity/packetentity%'[s] (protocol|packet) [entity][ ]id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprEntityMetaSneakingState",
+      "name": "Entity Meta Sneaking State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] sneaking [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] sneaking [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTeamColor",
+      "name": "Team Color",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team color of %packets%",
+        "%packets%'[s] (fake|packet) team color"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprTeamName",
+      "name": "Team Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team name of %packets%",
+        "%packets%'[s] (fake|packet) team name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityFromUuid",
+      "name": "Fake Entity From Uuid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(fake|packet)[ ]entity (from|with) uuid %uuid%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet entity"
+    },
+    {
+      "id": "ExprTeamCollisionRule",
+      "name": "Team Collision Rule",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team collision rule of %packets%",
+        "%packets%'[s] (fake|packet) team collision rule"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTeamDisplayName",
+      "name": "Team Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team display name of %packets%",
+        "%packets%'[s] (fake|packet) team display name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntitySilentState",
+      "name": "Packet Entity Silent State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] silent [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaInteractionWidth",
+      "name": "Entity Meta Interaction Width",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] interaction width of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] interaction width"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayGlowColorOverride",
+      "name": "Packet Entity Display Glow Color Override",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display glow color [override] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTeamSuffix",
+      "name": "Team Suffix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team suffix of %packets%",
+        "%packets%'[s] (fake|packet) team suffix"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayShadowStrength",
+      "name": "Packet Entity Display Shadow Strength",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display shadow strength of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayRightRotation",
+      "name": "Entity Meta Display Right Rotation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display right rotation of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display right rotation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayItem",
+      "name": "Packet Entity Display Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display item [stack] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayGlowColorOverride",
+      "name": "Entity Meta Display Glow Color Override",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display glow color [override] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display glow color [override]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaElytraFlyingState",
+      "name": "Entity Meta Elytra Flying State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] elytra flying [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] elytra flying [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTeamFriendlyFire",
+      "name": "Team Friendly Fire",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team friendly fire of %packets%",
+        "%packets%'[s] (fake|packet) team friendly fire"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayBillboardConstraints",
+      "name": "Entity Meta Display Billboard Constraints",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display billboard [constraints] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display billboard [constraints]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayTranslation",
+      "name": "Entity Meta Display Translation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display translation of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display translation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityInteractionHeight",
+      "name": "Packet Entity Interaction Height",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] interaction height of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityEntityType",
+      "name": "Fake Entity Entity Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) entity [field] [entity] type of %packetentity%",
+        "%packetentity%'[s] (fake|packet) entity [field] [entity] type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayShadowStrength",
+      "name": "Entity Meta Display Shadow Strength",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display shadow strength of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display shadow strength"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayBlockData",
+      "name": "Packet Entity Display Block Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display block (state|data) of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayBlockData",
+      "name": "Entity Meta Display Block Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display block (state|data) of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display block (state|data)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayHeight",
+      "name": "Entity Meta Display Height",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display height of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display height"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayLeftRotation",
+      "name": "Entity Meta Display Left Rotation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display left rotation of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display left rotation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayTextAlignment",
+      "name": "Packet Entity Display Text Alignment",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display [text] alignment of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTeamSeeInvisible",
+      "name": "Team See Invisible",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team see invisible teammates of %packets%",
+        "%packets%'[s] (fake|packet) team see invisible teammates"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayShadowRadius",
+      "name": "Packet Entity Display Shadow Radius",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display shadow radius of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayUseDefaultBackgroundState",
+      "name": "Entity Meta Display Use Default Background State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display use default background [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display use default background [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayBillboardConstraints",
+      "name": "Packet Entity Display Billboard Constraints",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display billboard [constraints] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketPacketType",
+      "name": "Packet Packet Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] packet[ ]type of %packet%",
+        "%packet%'[s] packet[ ]type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet type"
+    },
+    {
+      "id": "ExprPacketEntityDisplayViewRange",
+      "name": "Packet Entity Display View Range",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display view range of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayBrightnessOverride",
+      "name": "Entity Meta Display Brightness Override",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display brightness [override] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display brightness [override]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityFromId",
+      "name": "Fake Entity From Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(fake|packet)[ ]entity (from|with) id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet entity"
+    },
+    {
+      "id": "ExprTeamEntries",
+      "name": "Team Entries",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team entries of %packets%",
+        "%packets%'[s] (fake|packet) team entries"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityId_expression",
+      "name": "Entity Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity id of %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPacketEntityDisplayBrightnessOverride",
+      "name": "Packet Entity Display Brightness Override",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display brightness [override] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntitySprintingState",
+      "name": "Packet Entity Sprinting State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] sprinting [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplaySeeThroughState",
+      "name": "Entity Meta Display See Through State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display see through [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display see through [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityEntityMetaData",
+      "name": "Fake Entity Entity Meta Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) entity [field] (meta [data]|entity meta data) of %packetentities/entities%",
+        "%packetentities/entities%'[s] (fake|packet) entity [field] (meta [data]|entity meta data)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "entity meta"
+    },
+    {
+      "id": "ExprPacketEntityDisplayLeftRotation",
+      "name": "Packet Entity Display Left Rotation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display left rotation of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayScale",
+      "name": "Packet Entity Display Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display scale of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayItemTransform",
+      "name": "Packet Entity Display Item Transform",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display item transform of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaFrozenTime",
+      "name": "Entity Meta Frozen Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] frozen (ticks|time) of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] frozen (ticks|time)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayTeleportInterpolationDuration",
+      "name": "Entity Meta Display Teleport Interpolation Duration",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display teleport interpolation duration of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display teleport interpolation duration"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayInterpolationDelay",
+      "name": "Packet Entity Display Interpolation Delay",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display interpolation delay of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayBackgroundColor",
+      "name": "Entity Meta Display Background Color",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display background color of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display background color"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTeamPrefix",
+      "name": "Team Prefix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team prefix of %packets%",
+        "%packets%'[s] (fake|packet) team prefix"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayText",
+      "name": "Packet Entity Display Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display (content|text) of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaSilentState",
+      "name": "Entity Meta Silent State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] silent [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] silent [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityPose",
+      "name": "Packet Entity Pose",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] pose of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityOnFireState",
+      "name": "Packet Entity On Fire State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] on fire [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayScale",
+      "name": "Entity Meta Display Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display scale of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display scale"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprVisibleFakeEntities",
+      "name": "Visible Fake Entities",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [visible] (fake|packet)[ ]entities of %player%",
+        "%player%'[s] [visible] (fake|packet)[ ]entities"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet entity"
+    },
+    {
+      "id": "ExprPacketEntityDisplayTranslation",
+      "name": "Packet Entity Display Translation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display translation of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityEntityViewers",
+      "name": "Fake Entity Entity Viewers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) entity [field] [entity] viewers of %packetentity%",
+        "%packetentity%'[s] (fake|packet) entity [field] [entity] viewers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityEntityId",
+      "name": "Fake Entity Entity Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake entity [field] [entity] id|packet entity field [entity] id|packet entity entity id) of %packetentity%",
+        "%packetentity%'[s] (fake entity [field] [entity] id|packet entity field [entity] id|packet entity entity id)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaSwimmingState",
+      "name": "Entity Meta Swimming State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] swimming [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] swimming [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayViewRange",
+      "name": "Entity Meta Display View Range",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display view range of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display view range"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "SecExprNewFakeEntity",
+      "name": "Expr New Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] (fake|packet) %*entity type% entity [with persistent]",
+        "[a] new (fake|packet) entity [with persistent]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet entity"
+    },
+    {
+      "id": "ExprPacketEntityDisplayTransformInterpolationDuration",
+      "name": "Packet Entity Display Transform Interpolation Duration",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display transform interpolation duration of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityEntityLocation",
+      "name": "Fake Entity Entity Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) entity [field] [entity] location of %packetentity%",
+        "%packetentity%'[s] (fake|packet) entity [field] [entity] location"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprGlowReceivers",
+      "name": "Glow Receivers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] glow[ing] [entity][ ]viewers of %entities%",
+        "%entities%'[s] glow[ing] [entity][ ]viewers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprPacketEntityEntityId",
+      "name": "Packet Entity Entity Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] [entity] id of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaInteractionHeight",
+      "name": "Entity Meta Interaction Height",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] interaction height of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] interaction height"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayTextAlignment",
+      "name": "Entity Meta Display Text Alignment",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display [text] alignment of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display [text] alignment"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityInteractionWidth",
+      "name": "Packet Entity Interaction Width",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] interaction width of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityPlayerUsername",
+      "name": "Fake Entity Player Username",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) entity [field] [player] [user]name of %packetentity%",
+        "%packetentity%'[s] (fake|packet) entity [field] [player] [user]name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayInterpolationDelay",
+      "name": "Entity Meta Display Interpolation Delay",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display interpolation delay of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display interpolation delay"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityFrozenTime",
+      "name": "Packet Entity Frozen Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] frozen (ticks|time) of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayShadowRadius",
+      "name": "Entity Meta Display Shadow Radius",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display shadow radius of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display shadow radius"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntitySwimmingState",
+      "name": "Packet Entity Swimming State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] swimming [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityGravityState",
+      "name": "Packet Entity Gravity State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] gravity [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaCustomNameVisibleState",
+      "name": "Entity Meta Custom Name Visible State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] custom name visible [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] custom name visible [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityPlayerSkin",
+      "name": "Fake Entity Player Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) entity [field] [player] skin of %packetentity%",
+        "%packetentity%'[s] (fake|packet) entity [field] [player] skin"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaGravityState",
+      "name": "Entity Meta Gravity State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] gravity [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] gravity [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaInvisibleState",
+      "name": "Entity Meta Invisible State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] invisible [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] invisible [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "SecExprNewPacket",
+      "name": "Expr New Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] %*packettype%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet"
+    },
+    {
+      "id": "ExprEntityMetaDisplayItemTransform",
+      "name": "Entity Meta Display Item Transform",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display item transform of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display item transform"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityCustomNameVisibleState",
+      "name": "Packet Entity Custom Name Visible State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] custom name visible [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaInteractionResponsiveState",
+      "name": "Entity Meta Interaction Responsive State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] interaction responsive [state] of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] interaction responsive [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketTeam",
+      "name": "Packet Team",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) team of %numbers/packetentities/entities%",
+        "%numbers/packetentities/entities%'[s] (fake|packet) team"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet"
+    },
+    {
+      "id": "ExprPacketEntityDisplayWidth",
+      "name": "Packet Entity Display Width",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display width of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityHealth",
+      "name": "Packet Entity Health",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] (health|hp) of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaCustomName",
+      "name": "Entity Meta Custom Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] custom name of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] custom name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaHealth",
+      "name": "Entity Meta Health",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] (hp|health) of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] (hp|health)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaEntityId",
+      "name": "Entity Meta Entity Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] [entity] id of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] [entity] id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayTransformInterpolationDuration",
+      "name": "Entity Meta Display Transform Interpolation Duration",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display transform interpolation duration of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display transform interpolation duration"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaPose",
+      "name": "Entity Meta Pose",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] pose of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] pose"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityDisplayHeight",
+      "name": "Packet Entity Display Height",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] display height of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketEntityInvisibleState",
+      "name": "Packet Entity Invisible State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "meta [field] invisible [state] of (fake|packet) entity %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityMetaDisplayLineWidth",
+      "name": "Entity Meta Display Line Width",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] [entity] meta [field] display line width of %entitymeta%",
+        "%entitymeta%'[s] [(fake|packet)] [entity] meta [field] display line width"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprVector2Coordinate",
+      "name": "Vector2 Coordinate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "vector2 x of %vector2%",
+        "vector2 (y|z) of %vector2%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprFakeEquipment",
+      "name": "Fake Equipment",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(fake|packet) equipment %equipment slot% of %packetentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprVector2",
+      "name": "Vector2",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] vector2 %number%,[ ]%number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.vector2"
+    },
+    {
+      "id": "ExprSkinFromValue",
+      "name": "Skin From Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[new] [player] skin from [value] %text% [(with|and) signature %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "skin"
+    },
+    {
+      "id": "ExprFakeLivingEntityAttribute",
+      "name": "Fake Living Entity Attribute",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fake|packet) entity [field] %attribute type% attribute [value] of %packetentity%",
+        "%packetentity%'[s] (fake|packet) entity [field] %attribute type% attribute [value]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPacketField",
+      "name": "Packet Field",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(fake|packet)] packet [field] \u003c[a-zA-Z0-9_ ]+\u003e of %packet%",
+        "%packet%'[s] [(fake|packet)] packet [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [
+    {
+      "id": "vec2",
+      "name": "vec2",
+      "documented": true,
+      "description": [
+        "Creates a persistable two-dimensional vector."
+      ],
+      "patterns": [
+        "vec2(x: number, y: number)"
+      ],
+      "examples": [
+        "set {saved::offset} to vec2(2, 3)"
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "warnings": [
+    "The id \"ExprEntityId\" is used in categories expression and expression: the expression one is renamed \"ExprEntityId_expression\"."
+  ],
+  "stats": {
+    "total": 143,
+    "ambiguous": 0,
+    "undocumented": 142
+  }
+}

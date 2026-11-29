@@ -1,0 +1,152 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skematic",
+    "version": "3.0.5",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "paste_schematic",
+      "name": "On Paste schematic",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "schematic paste [of %text%] [((ignoring|skipping) air)]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffPaste",
+      "name": "Paste schematic",
+      "documented": true,
+      "description": [
+        "Asynchronously pastes specified schematic at specified location, possibly ignoring air. If centered is used, will paste the schematic such that the location is the center of the schematic."
+      ],
+      "patterns": [
+        "paste schematic %text% [centered] (at|to) %location% [(ignoring|skipping) air]"
+      ],
+      "examples": [
+        "paste schematic \"spawn.json\" centered at player's location ignoring air"
+      ],
+      "since": [
+        "3.0.0, 3.0.3 (centered)"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSave",
+      "name": "Save schematic",
+      "documented": true,
+      "description": [
+        "Asynchronously saves the specified area to a schematic with the specified name."
+      ],
+      "patterns": [
+        "save [area] [between] %locations% to schematic %text%"
+      ],
+      "examples": [
+        "save between {_pos1} and {_pos2} to schematic \"lobby\""
+      ],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprSchematic",
+      "name": "Schematic",
+      "documented": true,
+      "description": [
+        "The name of the schematic involved in a schematic paste event."
+      ],
+      "patterns": [
+        "[pasted] [event-]schematic"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMinecraftVersion",
+      "name": "Schematic minecraft version",
+      "documented": true,
+      "description": [
+        "The Minecraft version in which a schematic was saved."
+      ],
+      "patterns": [
+        "[the] schematic minecraft version of %texts%",
+        "%texts%'[s] schematic minecraft version"
+      ],
+      "examples": [
+        "if schematic minecraft version of \"lobby\" isn't \"1.20.6\":",
+        "\tsend \"Outdated schematic file.\" to player"
+      ],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprDimensions",
+      "name": "Schematic dimensions",
+      "documented": true,
+      "description": [
+        "The vector dimensions of a schematic."
+      ],
+      "patterns": [
+        "[the] schematic dimensions of %texts%",
+        "%texts%'[s] schematic dimensions"
+      ],
+      "examples": [
+        "set {_dimensions} to schematic dimensions of \"lobby\""
+      ],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    },
+    {
+      "id": "ExprDataVersion",
+      "name": "Schematic data version",
+      "documented": true,
+      "description": [
+        "The integer iteration of the schematic format."
+      ],
+      "patterns": [
+        "[the] schematic data version of %texts%",
+        "%texts%'[s] schematic data version"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 7,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

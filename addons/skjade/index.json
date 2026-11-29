@@ -5,6 +5,44 @@
   "repo": "Ankoki/SkJade",
   "generations": [
     {
+      "id": "20261129-203342-1.4.3",
+      "release": {
+        "tag": "1.4.3",
+        "name": "SkJade - 1.4.3",
+        "url": "https://github.com/Ankoki/SkJade/releases/tag/1.4.3",
+        "publishedAt": "2023-03-21T20:09:41Z"
+      },
+      "assetId": 100344309,
+      "assetName": "SkJade.jar",
+      "jarUrl": "https://github.com/Ankoki/SkJade/releases/download/1.4.3/SkJade.jar",
+      "jarSha256": "0a403367bb4dde99cb13f2c33b13a820a8b94f6169e3d25354d7dbe468473ffe",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin SkJade did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-203342-1.4.3.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkJade",
+        "version": "1.4.3",
+        "apiVersion": "1.16"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: Citizens, Elementals, HolographicDisplays. The syntaxes SkJade only registers when they are installed are missing.",
+        "SkJade did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "SkJade did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T20:33:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
+    {
       "id": "20261129-193350-1.4.3",
       "release": {
         "tag": "1.4.3",

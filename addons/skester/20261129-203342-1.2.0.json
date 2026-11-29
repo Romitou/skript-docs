@@ -1,0 +1,139 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skester",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "ScopeTest",
+      "name": "Scope Test",
+      "documented": true,
+      "description": [
+        "Create a test. The string is the name of the test."
+      ],
+      "patterns": [
+        "it %text%"
+      ],
+      "examples": [
+        "command checkNull:\n\ttrigger:\n\t\tit \"should be null\":\n\t\t\tbroadcast \"Awesome!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffAssertNull",
+      "name": "Assert Null",
+      "documented": true,
+      "description": [
+        "Checks if a value is null. Throw an error if it is not."
+      ],
+      "patterns": [
+        "assert [is] null %object% [with [[error] message] %text%]",
+        "assert [is] not null %object% [with [message] %text%]"
+      ],
+      "examples": [
+        "command checkNull:\n\ttrigger:\n\t\tit \"should be null\":\n\t\t\tassert null {_test} with message \"This variable is null!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAssertEquals",
+      "name": "Assert Equals",
+      "documented": true,
+      "description": [
+        "Checks if a value is equal to another. Fails if it is not."
+      ],
+      "patterns": [
+        "assert [is] equal[s] %object% to %object% [with [[error] message] %text%]",
+        "assert [is] not equal[s] %object% to %object% [with [[error] message] %text%]"
+      ],
+      "examples": [
+        "command checkConsole:\n\ttrigger:\n\t\tit \"should be equal\":\n\t\t\tassert equals sender to console with message \"This sender is not the console!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFailTest",
+      "name": "Fail Test",
+      "documented": true,
+      "description": [
+        "Makes the test fail if a condition is respected (or just force to fail the test)."
+      ],
+      "patterns": [
+        "fail [the] test [with [[error] message] %text%]",
+        "fail [the] test [if] \u003c.+\u003e [with [[error] message] %text%]"
+      ],
+      "examples": [
+        "command failTest:\n\ttrigger:\n\t\tit \"should be failed\":\n\t\t\tfail test"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAssert",
+      "name": "Assert Condition",
+      "documented": true,
+      "description": [
+        "Checks if condition is respected. Fails if it is not."
+      ],
+      "patterns": [
+        "assert if \u003c.+\u003e [with [[error] message] %text%]"
+      ],
+      "examples": [
+        "command check:\n\ttrigger:\n\t\tit \"should be work\":\n\t\t\tassert if sender is console with message \"This sender is not the console!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAssertTrueFalse",
+      "name": "Assert True/False",
+      "documented": true,
+      "description": [
+        "Checks if a value is true/false. Fails if it is not."
+      ],
+      "patterns": [
+        "assert [is] true [if] \u003c.+\u003e [with [[error] message] %text%]",
+        "assert [is] false [if] \u003c.+\u003e [with [[error] message] %text%]"
+      ],
+      "examples": [
+        "command checkTrue:\n\ttrigger:\n\t\tit \"should be true\":\n\t\t\tassert true if sender is console with message \"The console is the sender!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 6,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

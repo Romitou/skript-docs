@@ -5,6 +5,41 @@
   "repo": "DRAGNIL68/Skanada",
   "generations": [
     {
+      "id": "20261129-203342-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "1.1",
+        "url": "https://github.com/DRAGNIL68/Skanada/releases/tag/1.1",
+        "publishedAt": "2025-08-10T15:29:25Z"
+      },
+      "assetId": 281165079,
+      "assetName": "Skanada-1.1.jar",
+      "jarUrl": "https://github.com/DRAGNIL68/Skanada/releases/download/1.1/Skanada-1.1.jar",
+      "jarSha256": "64c36dd85f34b3b729f57028ec133b059087c7c1f4d1dfdd4a961dc7ca067b98",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Skanada did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-203342-1.1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Skanada",
+        "version": "1.1",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Skanada did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Skanada did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T20:33:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
+    {
       "id": "20261129-191440-1.1",
       "release": {
         "tag": "1.1",

@@ -1,0 +1,92 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkArclight",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffModSpawnEntity",
+      "name": "Spawn Modded Entity",
+      "documented": true,
+      "description": [
+        "Spawn a modded entity.",
+        "Keys with/without spaces/underscores/slashes are supported."
+      ],
+      "patterns": [
+        "mod[ded] spawn [%number% of] %types.modentitytype% [%directions% %locations%]"
+      ],
+      "examples": [
+        "mod spawn tfc:turkey at player",
+        "mod spawn tfc:dog at location(1,100,1)",
+        "mod spawn tfc:chest_boat/chestnut at {_loc}",
+        "mod spawn tfc chest boat chestnut at {_loc}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprModEntityType",
+      "name": "Modded Entity Type",
+      "documented": true,
+      "description": [
+        "Gets the entity type of a modded entity. Uses their namespaced keys. Also supports vanilla entities."
+      ],
+      "patterns": [
+        "[the] mod[ded] entity type of %entities%",
+        "%entities%'[s] mod[ded] entity type"
+      ],
+      "examples": [
+        "set {_e} to mod entity type of last spawned entity",
+        "set {_e} to mod entity type of {_entity}",
+        "if mod entity type of target entity = tfc:turkey:",
+        "if mod entity type of target entity = minecraft:cow:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Mod Entity Type"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "modentitytype",
+      "name": "Mod Entity Type",
+      "documented": true,
+      "description": [
+        "Represents the entity type of a modded entity.",
+        "Keys will match whatever is provided by the mod.",
+        "You can use `send all mod entity types` to see what is available in Skript.",
+        "Keys with/without spaces/underscores/slashes are supported."
+      ],
+      "patterns": [
+        "modentitytype"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 3,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

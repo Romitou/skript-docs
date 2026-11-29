@@ -1,0 +1,623 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkEssentials",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "essentials_private_message_pre_sent",
+      "name": "On Essentials Private Message Pre Sent",
+      "documented": true,
+      "description": [
+        "Called just before a private message is sent to its recipient.\n NOTE: This event CAN be cancelled."
+      ],
+      "patterns": [
+        "[essentials[x]] (private|direct) message pre (send|sent)"
+      ],
+      "examples": [
+        "on private message pre send:"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "essentials_private_message_sent",
+      "name": "On Essentials Private Message Sent",
+      "documented": true,
+      "description": [
+        "Called after a private message has been sent to its recipient.\n NOTE: This event CANNOT be cancelled."
+      ],
+      "patterns": [
+        "[essentials[x]] (private|direct) message (send|sent)"
+      ],
+      "examples": [
+        "on private message send:"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "essentials_tpa_request",
+      "name": "On Essentials TPA Request",
+      "documented": true,
+      "description": [
+        "Fired when a /tpa, /tpaall or /tpahere request is made."
+      ],
+      "patterns": [
+        "[essentials|essentialsx] [player] tpa request"
+      ],
+      "examples": [
+        "on player tpa request:"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "essentials_jail",
+      "name": "On Essentials Jail",
+      "documented": true,
+      "description": [
+        "Fired when a player's jail status changes"
+      ],
+      "patterns": [
+        "[essentials[x]] jail (status change|toggle)"
+      ],
+      "examples": [
+        "on jail status change:"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "essentials_player_balance_change",
+      "name": "On Essentials Player Balance Change",
+      "documented": true,
+      "description": [
+        "Fired when a player's balance changes with Essentials."
+      ],
+      "patterns": [
+        "[essentials|essentialsx] [player] (bal|balance) change"
+      ],
+      "examples": [
+        "on player balance change:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "essentials_player_afk_status_change",
+      "name": "On Essentials Player AFK Status Change",
+      "documented": true,
+      "description": [
+        "Fired when a player's AFK status changes"
+      ],
+      "patterns": [
+        "[essentials[x]] [player] (afk|away from keyboard|idle) (status change|toggle)"
+      ],
+      "examples": [
+        "on AFK status change:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondJailed",
+      "name": "Is Jailed",
+      "documented": true,
+      "description": [
+        "Checks whether or not a player is in jail."
+      ],
+      "patterns": [
+        "%players% (is|are) (in jail|jailed)",
+        "%players% (isn't|is not|aren't|are not) (in jail|jailed)"
+      ],
+      "examples": [
+        "if player is jailed:",
+        "\tbroadcast \"%player% is in jail!\""
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondAfk",
+      "name": "Is AFK",
+      "documented": true,
+      "description": [
+        "Checks whether or not a player is AFK."
+      ],
+      "patterns": [
+        "%players% (is|are) (afk|away from keyboard|idle)",
+        "%players% (isn't|is not|aren't|are not) (afk|away from keyboard|idle)"
+      ],
+      "examples": [
+        "if player is afk:",
+        "\tbroadcast \"%player% is AFK!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondVanished",
+      "name": "Is Vanished",
+      "documented": true,
+      "description": [
+        "Checks whether or not a player is vanished."
+      ],
+      "patterns": [
+        "%players% (is|are) (in vanish mode|vanished)",
+        "%players% (isn't|is not|aren't|are not) (in vanish mode|vanished)"
+      ],
+      "examples": [
+        "if player is vanished:",
+        "\tbroadcast \"%player% is vanished!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondGodMode",
+      "name": "Is God Mode",
+      "documented": true,
+      "description": [
+        "Checks whether or not a player is in god mode."
+      ],
+      "patterns": [
+        "%players% (is|are) in god mode",
+        "%players% (isn't|is not|aren't|are not) in god mode"
+      ],
+      "examples": [
+        "if player is in god mode:",
+        "\tbroadcast \"%player% is in god mode!\""
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffVanish",
+      "name": "Vanish Player",
+      "documented": true,
+      "description": [
+        "Vanish or unvanish a player."
+      ],
+      "patterns": [
+        "[un]vanish %players%",
+        "make %players% [un]vanish"
+      ],
+      "examples": [
+        "vanish player",
+        "make all players unvanish"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGod",
+      "name": "God Mode",
+      "documented": true,
+      "description": [
+        "Enable or disable a player's god mode."
+      ],
+      "patterns": [
+        "enable god mode (for|of) %players%",
+        "disable god mode (for|of) %players%"
+      ],
+      "examples": [
+        "enable god mode of player",
+        "disable god mode for all players"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateJail",
+      "name": "Create Jail",
+      "documented": true,
+      "description": [
+        "Create a jail with a name at a location"
+      ],
+      "patterns": [
+        "create [a] [new] jail (with name|named) %text% at %location%",
+        "make [a] [new] jail (with name|named) %text% at %location%"
+      ],
+      "examples": [
+        "create a jail named \"prison\" at location of player",
+        "make a jail named \"prison\" at location of player"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAfkStatus",
+      "name": "AFK Status",
+      "documented": true,
+      "description": [
+        "Change a player's AFK status."
+      ],
+      "patterns": [
+        "[un]mark %players% as [not] (afk|away from keyboard|idle) [(due to|with reason|because [of]) %text%]",
+        "(afk|away from keyboard|idle) %players% [(due to|with reason|because [of]) %text%]",
+        "un[-](afk|away from keyboard|idle) %players%"
+      ],
+      "examples": [
+        "mark player as idle",
+        "unafk player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffJail",
+      "name": "Jail a Player",
+      "documented": true,
+      "description": [
+        "Jail a player at a certain jail at a location"
+      ],
+      "patterns": [
+        "jail %players% (in|at) %text% [for %time span%]"
+      ],
+      "examples": [
+        "jail player at \"prison\" for 20 minutes"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPrivateMessage",
+      "name": "Private Message",
+      "documented": true,
+      "description": [
+        "Make a player send a private message to another player."
+      ],
+      "patterns": [
+        "make %players% ([private] message|[direct] message) %text% to %players%",
+        "make %players% ([private] message|[direct] message) %players% %text%"
+      ],
+      "examples": [
+        "make player private message \"hello!\" to arg-1"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprMessageRecipient",
+      "name": "Recipient",
+      "documented": true,
+      "description": [
+        "The person receiving the private message."
+      ],
+      "patterns": [
+        "[the] recipient"
+      ],
+      "examples": [
+        "on private message send:",
+        "    set {_recipient} to recipient"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Command Sender"
+    },
+    {
+      "id": "ExprVanishedPlayers",
+      "name": "Vanished Players",
+      "documented": true,
+      "description": [
+        "Gets all the vanished players on the server."
+      ],
+      "patterns": [
+        "[all [[of] the]|the] vanish[ed] players",
+        "[all [[of] the]|the] players (in|with) vanish [mode]"
+      ],
+      "examples": [
+        "send \"Vanished players: %all of the vanished players%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprMessageSender",
+      "name": "Private Message Sender",
+      "documented": true,
+      "description": [
+        "The person sending the private message."
+      ],
+      "patterns": [
+        "[the] [private] message sender"
+      ],
+      "examples": [
+        "on private message send:",
+        "    set {_recipient} to message sender"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Command Sender"
+    },
+    {
+      "id": "ExprTPATarget",
+      "name": "TPA Target",
+      "documented": true,
+      "description": [
+        "The TPA Target"
+      ],
+      "patterns": [
+        "[the] tpa target"
+      ],
+      "examples": [
+        "on player tpa request:",
+        "    set {_target} to tpa target"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprGodModePlayers",
+      "name": "God Mode Players",
+      "documented": true,
+      "description": [
+        "Gets all the players in god mode on the server."
+      ],
+      "patterns": [
+        "[all [[of] the]|the] god mode players,",
+        "[all [[of] the]|the] players (in|with) god mode"
+      ],
+      "examples": [
+        "send \"God mode players: %all of the god mode players%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprGetJailCount",
+      "name": "Jail Count",
+      "documented": true,
+      "description": [
+        "Returns a number of created jails."
+      ],
+      "patterns": [
+        "[the] jail count"
+      ],
+      "examples": [
+        "send \"Jail count: %the jail count%\""
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprAfkPlayers",
+      "name": "AFK Players",
+      "documented": true,
+      "description": [
+        "Gets all the players who are AFK on the server."
+      ],
+      "patterns": [
+        "[all [[of] the]|the] (afk|away from keyboard|idle) players",
+        "[all [[of] the]|the] players (in|with) (afk|away from keyboard|idle) (status|state|mode)"
+      ],
+      "examples": [
+        "send \"AFK players: %all of the afk players%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprGetJailNames",
+      "name": "Created Jails",
+      "documented": true,
+      "description": [
+        "Returns a list of created jails."
+      ],
+      "patterns": [
+        "[all [[of] the]|the] [essentials[x]] created jails"
+      ],
+      "examples": [
+        "send \"Jails: %all of the created jails%\""
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTPARequester",
+      "name": "TPA Request",
+      "documented": true,
+      "description": [
+        "The person sending the TPA request"
+      ],
+      "patterns": [
+        "[the] tpa requester"
+      ],
+      "examples": [
+        "on player tpa request:",
+        "    set {_requester} to tpa requester"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPrivateMessage",
+      "name": "Private Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] private message"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetJailLocation",
+      "name": "Jail Location",
+      "documented": true,
+      "description": [
+        "Returns the location of a created jail."
+      ],
+      "patterns": [
+        "[the] location of jail [named] %text%"
+      ],
+      "examples": [
+        "set {_jailLocation} to location of jail named \"prison\""
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprBalanceTopInteger",
+      "name": "Get the player at a certain balance top",
+      "documented": true,
+      "description": [
+        "Get the player who is at a certain baltop! \nNOTE: This requires /baltop to be ran. This depends on Essentialx's cache. I will not code a way to force the cache to update."
+      ],
+      "patterns": [
+        "[the] essentials[x] bal[ance] top [(of|from)] %integer%"
+      ],
+      "examples": [
+        "the essentials baltop from 2"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprNick",
+      "name": "Nick Players",
+      "documented": true,
+      "description": [
+        "Set the Essentials nickname of a player.",
+        "NOTE: You MUST specify 'essentials' for it to work through SkEssentials and not Skript.",
+        "NOTE: You cannot set the 'full' nickname of a player."
+      ],
+      "patterns": [
+        "[the] essentials[x] [full] nick[name] of %player%",
+        "%player%'[s] essentials[x] [full] nick[name]"
+      ],
+      "examples": [
+        "set the essentials nickname of player to \"Cool Person\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "afkcause",
+      "name": "Essentials AFK causes",
+      "documented": true,
+      "description": [
+        "All of the supported Essentials AFK causes."
+      ],
+      "patterns": [
+        "afk_activity, afk_chat, afk_command, afk_interact, afk_join, afk_move, afk_quit, afk_unknown"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "privatemessageresponse",
+      "name": "Essentials Private Message Response",
+      "documented": true,
+      "description": [
+        "All of the supported Essentials Private Message Responses"
+      ],
+      "patterns": [
+        "message response_event_cancelled, message response_messages_ignored, message response_sender_ignored, message response_success, message response_success_but_afk, message response_unreachable"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 31,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

@@ -3,7 +3,43 @@
   "slug": "skpackets",
   "name": "skPackets",
   "repo": "CrebsTheCoder/skPackets",
+  "latest": "20261129-203342-1.0.4",
   "generations": [
+    {
+      "id": "20261129-203342-1.0.4",
+      "release": {
+        "tag": "1.0.4",
+        "name": "Release 1.0.4",
+        "url": "https://github.com/CrebsTheCoder/skPackets/releases/tag/1.0.4",
+        "publishedAt": "2026-11-17T16:06:46Z"
+      },
+      "assetId": 759710622,
+      "assetName": "skPackets-1.0.4.jar",
+      "jarUrl": "https://github.com/CrebsTheCoder/skPackets/releases/download/1.0.4/skPackets-1.0.4.jar",
+      "jarSha256": "c97c0016217d4aebef2f8d24ca4d1465d174846638ec03ab29ed2fb4501e1f72",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261129-203342-1.0.4.json",
+      "syntaxCount": 143,
+      "plugin": {
+        "name": "skPackets",
+        "version": "1.0.4",
+        "apiVersion": "1.21.11"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "packetevents",
+        "SkBee"
+      ],
+      "warnings": [
+        "The id \"ExprEntityId\" is used in categories expression and expression: the expression one is renamed \"ExprEntityId_expression\"."
+      ],
+      "generatedAt": "2026-11-29T20:33:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
     {
       "id": "20261129-194541-1.0.4",
       "release": {
