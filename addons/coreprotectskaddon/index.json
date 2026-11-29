@@ -3,7 +3,40 @@
   "slug": "coreprotectskaddon",
   "name": "CoreProtectSkAddon",
   "repo": "Rothes/CoreProtectSkAddon",
+  "latest": "20261129-171050-1.2.0",
   "generations": [
+    {
+      "id": "20261129-171050-1.2.0",
+      "release": {
+        "tag": "1.2.0",
+        "name": "CoreProtectSkAddon v1.2.0",
+        "url": "https://github.com/Rothes/CoreProtectSkAddon/releases/tag/1.2.0",
+        "publishedAt": "2022-07-11T09:56:03Z"
+      },
+      "assetId": 71213635,
+      "assetName": "CoreProtectSkAddon.v1.2.0.jar",
+      "jarUrl": "https://github.com/Rothes/CoreProtectSkAddon/releases/download/1.2.0/CoreProtectSkAddon.v1.2.0.jar",
+      "jarSha256": "e5db0702ce0f9a990f5182da41ac8784114961d77a9bac281268f5526caf3cb7",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261129-171050-1.2.0.json",
+      "syntaxCount": 28,
+      "plugin": {
+        "name": "CoreProtectSkAddon",
+        "version": "1.2.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "CoreProtect"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-29T17:10:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    },
     {
       "id": "20261129-165022-1.2.0",
       "release": {

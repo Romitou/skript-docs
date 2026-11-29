@@ -3,7 +3,40 @@
   "slug": "funnyskaddon",
   "name": "FunnySkAddon",
   "repo": "FunnyGuilds/FunnySkAddon",
+  "latest": "20261129-171050-2.5.3",
   "generations": [
+    {
+      "id": "20261129-171050-2.5.3",
+      "release": {
+        "tag": "2.5.3",
+        "name": "FunnySkAddon 2.5.3",
+        "url": "https://github.com/FunnyGuilds/FunnySkAddon/releases/tag/2.5.3",
+        "publishedAt": "2025-12-31T16:08:38Z"
+      },
+      "assetId": 334892680,
+      "assetName": "FunnySkAddon.2.5.3.jar",
+      "jarUrl": "https://github.com/FunnyGuilds/FunnySkAddon/releases/download/2.5.3/FunnySkAddon.2.5.3.jar",
+      "jarSha256": "0f6e79c2797c464935c5eb47be79d979449a1609d4074b39bc40d329b63082bc",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261129-171050-2.5.3.json",
+      "syntaxCount": 139,
+      "plugin": {
+        "name": "FunnySkAddon",
+        "version": "2.5.3",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "FunnyGuilds"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-29T17:10:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    },
     {
       "id": "20261129-165022-2.5.3",
       "release": {

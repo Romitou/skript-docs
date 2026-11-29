@@ -8,7 +8,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-1.4.3",
+        "generation": "20261129-171050-1.4.3",
         "release": "1.4.3",
         "status": "failed",
         "errorCode": "TARGET_NOT_FOUND"
@@ -21,7 +21,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-1.1.0",
+        "generation": "20261129-171050-1.1.0",
         "release": "1.1.0",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -51,12 +51,18 @@
       "name": "CoreProtectSkAddon",
       "repo": "Rothes/CoreProtectSkAddon",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-165022-1.2.0",
+      "latest": {
+        "generation": "20261129-171050-1.2.0",
         "release": "1.2.0",
-        "status": "failed",
-        "errorCode": "TARGET_NOT_ENABLED"
+        "file": "addons/coreprotectskaddon/20261129-171050-1.2.0.json",
+        "syntaxCount": 28,
+        "jarSha256": "e5db0702ce0f9a990f5182da41ac8784114961d77a9bac281268f5526caf3cb7",
+        "generatedAt": "2026-11-29T17:10:50Z"
+      },
+      "last": {
+        "generation": "20261129-171050-1.2.0",
+        "release": "1.2.0",
+        "status": "succeeded"
       }
     },
     {
@@ -66,7 +72,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-1.0.1",
+        "generation": "20261129-171050-1.0.1",
         "release": "1.0.1",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -79,7 +85,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-v0.3.4",
+        "generation": "20261129-171050-v0.3.4",
         "release": "v0.3.4",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -111,10 +117,10 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-1.1",
+        "generation": "20261129-171050-1.1",
         "release": "1.1",
         "status": "failed",
-        "errorCode": "MISSING_DEPENDENCY"
+        "errorCode": "TIMEOUT"
       }
     },
     {
@@ -124,10 +130,10 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-2.5",
+        "generation": "20261129-171050-2.5",
         "release": "2.5",
         "status": "failed",
-        "errorCode": "MISSING_DEPENDENCY"
+        "errorCode": "TARGET_NOT_FOUND"
       }
     },
     {
@@ -135,12 +141,18 @@
       "name": "Floodgate-Skript",
       "repo": "kejonaMC/floodgate-skript",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-165022-v1.2",
+      "latest": {
+        "generation": "20261129-171050-v1.2",
         "release": "v1.2",
-        "status": "failed",
-        "errorCode": "MISSING_DEPENDENCY"
+        "file": "addons/floodgate-skript/20261129-171050-v1.2.json",
+        "syntaxCount": 4,
+        "jarSha256": "d65292118e6ca864a9012803f68ee1a71db75818c5ed8feb7bd985580a9d364d",
+        "generatedAt": "2026-11-29T17:10:50Z"
+      },
+      "last": {
+        "generation": "20261129-171050-v1.2",
+        "release": "v1.2",
+        "status": "succeeded"
       }
     },
     {
@@ -148,12 +160,18 @@
       "name": "FunnySkAddon",
       "repo": "FunnyGuilds/FunnySkAddon",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-165022-2.5.3",
+      "latest": {
+        "generation": "20261129-171050-2.5.3",
         "release": "2.5.3",
-        "status": "failed",
-        "errorCode": "TARGET_NOT_ENABLED"
+        "file": "addons/funnyskaddon/20261129-171050-2.5.3.json",
+        "syntaxCount": 139,
+        "jarSha256": "0f6e79c2797c464935c5eb47be79d979449a1609d4074b39bc40d329b63082bc",
+        "generatedAt": "2026-11-29T17:10:50Z"
+      },
+      "last": {
+        "generation": "20261129-171050-2.5.3",
+        "release": "2.5.3",
+        "status": "succeeded"
       }
     },
     {
@@ -182,7 +200,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-1.3.1",
+        "generation": "20261129-171050-1.3.1",
         "release": "1.3.1",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -195,7 +213,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-1.0.2",
+        "generation": "20261129-171050-1.0.2",
         "release": "1.0.2",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -227,7 +245,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-mcv_1.21",
+        "generation": "20261129-171050-mcv_1.21",
         "release": "mcv_1.21",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -297,7 +315,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-1.4",
+        "generation": "20261129-171050-1.4",
         "release": "1.4",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -310,10 +328,94 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-165022-1.0.0",
+        "generation": "20261129-171050-1.0.0",
         "release": "1.0.0",
         "status": "failed",
+        "errorCode": "NO_SYNTAX"
+      }
+    },
+    {
+      "slug": "mythicskriptaddon",
+      "name": "MythicSkriptAddon",
+      "repo": "BerndiVader/MythicSkriptAddon",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-171050-0.99.7",
+        "release": "0.99.7",
+        "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "naddon",
+      "name": "nAddon",
+      "repo": "movingemoji/nAddon",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-171050-ver1.2.1-2",
+        "release": "ver1.2.1-2",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "nosssssk",
+      "name": "Nosssssk",
+      "repo": "nosssy-croissant/Nosssssk",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-171050-v1.0.0",
+        "release": "v1.0.0",
+        "file": "addons/nosssssk/20261129-171050-v1.0.0.json",
+        "syntaxCount": 1,
+        "jarSha256": "00630b619acaa7688d6624223f71e29088a0dbe6652d4c8c3be4c52344b44461",
+        "generatedAt": "2026-11-29T17:10:50Z"
+      },
+      "last": {
+        "generation": "20261129-171050-v1.0.0",
+        "release": "v1.0.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "npcsk",
+      "name": "NPCSk",
+      "repo": "A248/NPCSk",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-171050-0.10.0",
+        "release": "0.10.0",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "nyskriptsa",
+      "name": "NySkriptSA",
+      "repo": "Jannick05/NySkriptSA",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-171050-1.1",
+        "release": "1.1",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "permsk",
+      "name": "PermSk",
+      "repo": "iPlexy/PermSk",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-171050-2.0.0",
+        "release": "2.0.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
       }
     }
   ]

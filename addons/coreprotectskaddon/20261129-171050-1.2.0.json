@@ -1,0 +1,392 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "CoreProtectSkAddon",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffCOPerformPurge",
+      "name": "CO Perform Purge",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] perform purge before %time span%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprCOResultBlockData",
+      "name": "CO Result Block Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] block[ ]data of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "ExprCOResultPlayer",
+      "name": "CO Result Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] player of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCOResultTimestamp",
+      "name": "CO Result Timestamp",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] time[ ]stamp of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCOResultZ",
+      "name": "CO Result Z",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] z of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCOResultType",
+      "name": "CO Result Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] type of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "material"
+    },
+    {
+      "id": "ExprCOResultActionId",
+      "name": "CO Result Action Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] action[ ]id of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCOResultY",
+      "name": "CO Result Y",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] y of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCOResultWorldName",
+      "name": "CO Result World Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] world[ ]name of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCOQueueLookup",
+      "name": "CO Queue Lookup",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] queue lookup of %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "COResult"
+    },
+    {
+      "id": "ExprCOResultActionString",
+      "name": "CO Result Action String",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] action[ ]string of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCOResultData",
+      "name": "CO Result Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] data of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCOResultX",
+      "name": "CO Result X",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] x of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCOResultRolledBack",
+      "name": "CO Result Rolled Back",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] roll(ed |ed|ed-)back of %types.coresult%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCOLogInteraction",
+      "name": "CO Log Interaction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] log %text%('[s] interaction| interact[ed]) (of|at) %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCOBlockLookup",
+      "name": "CO Block Lookup",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] block lookup [in %time span%] (of|at) %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "COResult"
+    },
+    {
+      "id": "ExprCOLogChat",
+      "name": "CO Log Chat",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] log %player%('[s] chat| chat[ted]) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCOLogCommand",
+      "name": "CO Log Command",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] log %player%('[s] command| command[ed]) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCOLogContainerTransaction",
+      "name": "CO Log Container Transaction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] log %text%('[s] container transaction| transact[ed] container) (of|at) %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCOSessionLookup",
+      "name": "CO Session Lookup",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] session lookup [in %time span%] (of|at) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "COResult"
+    },
+    {
+      "id": "ExprCOLogPlacement",
+      "name": "CO Log Placement",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] log %text%('[s] placement| place[d]) %material% with %block data% (of|at) %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCOHasRemoved",
+      "name": "CO Has Removed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] (have|has) %text% removed block %block% in %time span% [before %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCOHasPlaced",
+      "name": "CO Has Placed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] (have|has) %text% placed block %block% in %time span% [before %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCOLogRemoval",
+      "name": "CO Log Removal",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] log %text%('[s] removal| remove[d]) %material% with %block data% (of|at) %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCOPerformRollback",
+      "name": "CO Perform Rollback",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] perform rollback [in %time span%] [with restrict user[s] %texts%] [with exclude user[s] %texts%] [with restrict block[s] %objects%] [with exclude block[s] %objects%] [with action[s] %integers%] in %integer% (of|at) %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "COResult"
+    },
+    {
+      "id": "ExprCOPerformLookup",
+      "name": "CO Perform Lookup",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] perform lookup [in %time span%] [with restrict user[s] %texts%] [with exclude user[s] %texts%] [with restrict block[s] %objects%] [with exclude block[s] %objects%] [with action[s] %integers%] in %integer% (of|at) %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "COResult"
+    },
+    {
+      "id": "ExprCOPerformRestore",
+      "name": "CO Perform Restore",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[co] perform restore [in %time span%] [with restrict user[s] %texts%] [with exclude user[s] %texts%] [with restrict block[s] %objects%] [with exclude block[s] %objects%] [with action[s] %integers%] in %integer% (of|at) %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "COResult"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "coresult",
+      "name": "COResult",
+      "documented": true,
+      "description": [
+        "Represents a result of CoreProtect action."
+      ],
+      "patterns": [
+        "coresult"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 28,
+    "ambiguous": 0,
+    "undocumented": 27
+  }
+}

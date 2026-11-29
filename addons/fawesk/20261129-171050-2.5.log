@@ -1,0 +1,184 @@
+[…]
+al.impl.collect.df.DfDependencyCollector.process(DfDependencyCollector.java:138) ~[maven-resolver-impl-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.internal.impl.collect.df.DfDependencyCollector.doCollectDependencies(DfDependencyCollector.java:108) ~[maven-resolver-impl-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.internal.impl.collect.DependencyCollectorDelegate.collectDependencies(DependencyCollectorDelegate.java:222) ~[maven-resolver-impl-1.9.18.jar:1.9.18]
+	... 13 more
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.jetbrains.kotlin:kotlin-stdlib:pom:2.3.20 (absent): Could not transfer artifact org.jetbrains.kotlin:kotlin-stdlib:pom:2.3.20 from/to central (https://maven-central.storage-download.googleapis.com/maven2): /work/libraries/org/jetbrains: Read-only file system
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473) ~[maven-resolver-impl-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261) ~[maven-resolver-impl-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243) ~[maven-resolver-impl-1.9.18.jar:1.9.18]
+	at org.apache.maven.repository.internal.DefaultArtifactDescriptorReader.loadPom(DefaultArtifactDescriptorReader.java:234) ~[maven-resolver-provider-3.9.6.jar:3.9.6]
+	... 21 more
+Caused by: org.eclipse.aether.transfer.ArtifactTransferException: Could not transfer artifact org.jetbrains.kotlin:kotlin-stdlib:pom:2.3.20 from/to central (https://maven-central.storage-download.googleapis.com/maven2): /work/libraries/org/jetbrains: Read-only file system
+	at org.eclipse.aether.connector.basic.ArtifactTransportListener.transferFailed(ArtifactTransportListener.java:44) ~[maven-resolver-connector-basic-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector$TaskRunner.run(BasicRepositoryConnector.java:417) ~[maven-resolver-connector-basic-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector.get(BasicRepositoryConnector.java:260) ~[maven-resolver-connector-basic-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:537) ~[maven-resolver-impl-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449) ~[maven-resolver-impl-1.9.18.jar:1.9.18]
+	... 24 more
+Caused by: java.nio.file.FileSystemException: /work/libraries/org/jetbrains: Read-only file system
+	at java.base/sun.nio.fs.UnixException.translateToIOException(Unknown Source) ~[?:?]
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(Unknown Source) ~[?:?]
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(Unknown Source) ~[?:?]
+	at java.base/sun.nio.fs.UnixFileSystemProvider.createDirectory(Unknown Source) ~[?:?]
+	at java.base/java.nio.file.Files.createDirectory(Unknown Source) ~[?:?]
+	at java.base/java.nio.file.Files.createAndCheckIsDirectory(Unknown Source) ~[?:?]
+	at java.base/java.nio.file.Files.createDirectories(Unknown Source) ~[?:?]
+	at org.eclipse.aether.util.FileUtils.newTempFile(FileUtils.java:113) ~[maven-resolver-util-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector$GetTaskRunner.runTask(BasicRepositoryConnector.java:477) ~[maven-resolver-connector-basic-1.9.18.jar:1.9.18]
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector$TaskRunner.run(BasicRepositoryConnector.java:414) ~[maven-resolver-connector-basic-1.9.18.jar:1.9.18]
+	... 27 more
+[17:06:09 INFO]: [Skript] Loading server plugin Skript v2.17.1
+[17:06:09 INFO]: [FastAsyncWorldEdit] Loading server plugin FastAsyncWorldEdit v2.16.3+44adc13
+[17:06:09 INFO]: Default configuration file written: worldedit-config.yml
+[17:06:10 INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@6b373142]
+[17:06:10 INFO]: [SkmcSyntaxExporter] Loading server plugin SkmcSyntaxExporter v1.0.0
+[17:06:10 INFO]: [FastAsyncWorldEdit] Enabling FastAsyncWorldEdit v2.16.3+44adc13
+[17:06:10 INFO]: [com.fastasyncworldedit.core.Fawe] LZ4 Compression Binding loaded successfully
+[17:06:10 INFO]: [com.fastasyncworldedit.core.Fawe] ZSTD Compression Binding loaded successfully
+[17:06:10 INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[17:06:10 INFO]: WEPIF: Updated config file
+[17:06:10 INFO]: WEPIF: Using the Bukkit Permissions API.
+[17:06:10 INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.fawe.v26_3.PaperweightFaweAdapter as the Bukkit adapter
+[17:06:11 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[17:06:11 WARN]: The server will make no attempt to authenticate usernames. Beware.
+[17:06:11 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[17:06:11 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[17:06:11 INFO]: Preparing level "world"
+[17:06:11 ERROR]: [com.fastasyncworldedit.core.util.UpdateNotification] Failed to check for latest release
+java.util.concurrent.CompletionException: java.net.ConnectException
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.encodeRelay(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.uniComposeStage(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.thenCompose(Unknown Source) ~[?:?]
+	at java.net.http/jdk.internal.net.http.MultiExchange.responseAsyncImpl(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.MultiExchange.lambda$responseAsyncImpl$2(Unknown Source) ~[java.net.http:?]
+	at java.base/java.util.concurrent.CompletableFuture.uniHandle(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.uniHandleStage(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.handle(Unknown Source) ~[?:?]
+	at java.net.http/jdk.internal.net.http.MultiExchange.responseAsyncImpl(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.MultiExchange.lambda$responseAsync0$0(Unknown Source) ~[java.net.http:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniCompose.tryFire(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+Caused by: java.net.ConnectException
+	at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.AsyncSSLConnection.connectAsync(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Http2Connection.createAsync(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Http2ClientImpl.getConnectionFor(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.ExchangeImpl.get(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Exchange.establishExchange(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Exchange.responseAsyncImpl(Unknown Source) ~[java.net.http:?]
+	at java.net.http/jdk.internal.net.http.Exchange.responseAsync(Unknown Source) ~[java.net.http:?]
+	... 13 more
+Caused by: java.nio.channels.UnresolvedAddressException
+	at java.base/sun.nio.ch.Net.checkAddress(Unknown Source) ~[?:?]
+	at java.base/sun.nio.ch.Net.checkAddress(Unknown Source) ~[?:?]
+	at java.base/sun.nio.ch.SocketChannelImpl.checkRemote(Unknown Source) ~[?:?]
+	at java.base/sun.nio.ch.SocketChannelImpl.connect(Unknown Source) ~[?:?]
+	... 21 more
+[17:06:11 INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[17:06:12 INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[17:06:13 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[17:06:13 INFO]: Preparing spawn area: 100%
+[17:06:13 INFO]: Prepared spawn area in 1901 ms
+[17:06:13 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[17:06:13 INFO]: Preparing spawn area: 100%
+[17:06:13 INFO]: Prepared spawn area in 876 ms
+[17:06:13 INFO]: Done preparing level "world" (2.110s)
+[17:06:13 INFO]: [Skript] Enabling Skript v2.17.1
+[17:06:13 INFO]: [Skript] You're currently running a custom Skript version. No updates will be automatically installed.
+[17:06:15 INFO]: [Skript] Loaded 5998 aliases in 826ms
+[17:06:15 INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[17:06:15 INFO]: [SkmcSyntaxExporter] Enabling SkmcSyntaxExporter v1.0.0
+[17:06:15 INFO]: [spark] Starting background profiler...
+[17:06:16 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:06:16 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:06:16 INFO]: Running delayed init tasks
+[17:06:16 INFO]: [Skript] Loading variables...
+[17:06:16 INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[17:06:16 INFO]: [Skript] All scripts loaded without errors.
+[17:06:16 INFO]: [Skript]     No scripts were found, maybe you should write some ;)
+[17:06:16 INFO]: [Skript] Finished loading.
+[17:06:16 INFO]: [SkmcSyntaxExporter] Wrote /output/export.json
+[17:06:16 INFO]: Done (15.661s)! For help, type "help"
+[17:06:16 INFO]: Stopping server
+[17:06:16 ERROR]: [PaperVersionFetcher] Error while parsing version list
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchMinecraftVersionList(PaperVersionFetcher.java:150) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:74) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[17:06:16 ERROR]: [PaperVersionFetcher] Error while parsing version
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchDistanceFromSiteApi(PaperVersionFetcher.java:209) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:76) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[17:06:16 ERROR]: *** Error obtaining version information! Cannot fetch version info ***
+[17:06:16 INFO]: [SkmcSyntaxExporter] Disabling SkmcSyntaxExporter v1.0.0
+[17:06:16 INFO]: [FastAsyncWorldEdit] Disabling FastAsyncWorldEdit v2.16.3+44adc13
+[17:06:16 INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
+[17:06:16 INFO]: [Skript] Disabling Skript v2.17.1
+[17:06:16 INFO]: Saving players
+[17:06:16 INFO]: Saving worlds
+[17:06:16 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:06:16 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[17:06:16 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[17:06:16 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[17:06:17 INFO]: [ChunkHolderManager] Saved 968 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.83s
+[17:06:17 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[17:06:17 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[17:06:17 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:06:17 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[17:06:17 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[17:06:17 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[17:06:17 INFO]: [ChunkHolderManager] Saved 528 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.12s
+[17:06:17 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[17:06:17 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[17:06:17 INFO]: Waiting for all RegionFile I/O tasks to complete...
+[17:06:17 INFO]: All RegionFile I/O tasks to complete
+[17:06:17 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[17:06:17 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

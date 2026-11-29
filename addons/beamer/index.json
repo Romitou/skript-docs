@@ -5,6 +5,34 @@
   "repo": "TheLimeGlass/Beamer",
   "generations": [
     {
+      "id": "20261129-171050-1.1.0",
+      "release": {
+        "tag": "1.1.0",
+        "name": "1.1.0",
+        "url": "https://github.com/TheLimeGlass/Beamer/releases/tag/1.1.0",
+        "publishedAt": "2023-04-17T10:48:30Z"
+      },
+      "assetId": 104051055,
+      "assetName": "Beamer-1.1.0.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Beamer/releases/download/1.1.0/Beamer-1.1.0.jar",
+      "jarSha256": "87a515e27535cef8def062ca89f0607cf40a29de9b186ecc281b337c8801d7e8",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "MISSING_DEPENDENCY",
+      "errorMessage": "ProtocolLib could not be downloaded: HOST_NOT_ALLOWED: release-assets.githubusercontent.com is not an allowed download host",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Beamer",
+        "version": "1.1.0",
+        "apiVersion": "1.13"
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T17:10:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    },
+    {
       "id": "20261129-165022-1.1.0",
       "release": {
         "tag": "1.1.0",

@@ -3,7 +3,42 @@
   "slug": "floodgate-skript",
   "name": "Floodgate-Skript",
   "repo": "kejonaMC/floodgate-skript",
+  "latest": "20261129-171050-v1.2",
   "generations": [
+    {
+      "id": "20261129-171050-v1.2",
+      "release": {
+        "tag": "v1.2",
+        "name": "Release v1.2",
+        "url": "https://github.com/kejonaMC/floodgate-skript/releases/tag/v1.2",
+        "publishedAt": "2025-05-20T02:35:34Z"
+      },
+      "assetId": 256237335,
+      "assetName": "floodgate-skript.jar",
+      "jarUrl": "https://github.com/kejonaMC/floodgate-skript/releases/download/v1.2/floodgate-skript.jar",
+      "jarSha256": "d65292118e6ca864a9012803f68ee1a71db75818c5ed8feb7bd985580a9d364d",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261129-171050-v1.2.json",
+      "syntaxCount": 4,
+      "plugin": {
+        "name": "Floodgate-Skript",
+        "version": "2.3",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "floodgate"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: Geyser-Spigot. The syntaxes Floodgate-Skript only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-29T17:10:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    },
     {
       "id": "20261129-165022-v1.2",
       "release": {

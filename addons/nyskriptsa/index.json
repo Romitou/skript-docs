@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "slug": "nyskriptsa",
+  "name": "NySkriptSA",
+  "repo": "Jannick05/NySkriptSA",
+  "generations": [
+    {
+      "id": "20261129-171050-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "Second Release",
+        "url": "https://github.com/Jannick05/NySkriptSA/releases/tag/1.1",
+        "publishedAt": "2025-08-25T20:31:44Z"
+      },
+      "assetId": 286137691,
+      "assetName": "NySkriptSA-1.0.jar",
+      "jarUrl": "https://github.com/Jannick05/NySkriptSA/releases/download/1.1/NySkriptSA-1.0.jar",
+      "jarSha256": "f202a2f3590d344f6a47a2ab2fabf4dfdbb3e1e43c80ba0015b049d37d9d190e",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin NySkriptSA did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-171050-1.1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "NySkriptSA",
+        "version": "1",
+        "apiVersion": "1.8"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "NySkriptSA did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "NySkriptSA did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T17:10:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

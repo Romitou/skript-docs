@@ -1,0 +1,171 @@
+[…]
+c.lib.hikari.HikariDataSource.<init>(HikariDataSource.java:80) ~[?:?]
+	at MysticLib.jar//com.mystic.lib.database.DatabaseManager.initialize(DatabaseManager.java:99) ~[?:?]
+	at MysticLib.jar//com.mystic.lib.MysticLib.initializeDatabase(MysticLib.java:175) ~[?:?]
+	at MysticLib.jar//com.mystic.lib.MysticLib.onEnable(MysticLib.java:60) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:279) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:207) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:639) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:596) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:321) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1253) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:165) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:55) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:837) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:420) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:238) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:180) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at MysticLib.jar//com.mystic.lib.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137) ~[?:?]
+	at MysticLib.jar//com.mystic.lib.hikari.pool.PoolBase.newConnection(PoolBase.java:360) ~[?:?]
+	at MysticLib.jar//com.mystic.lib.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202) ~[?:?]
+	at MysticLib.jar//com.mystic.lib.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461) ~[?:?]
+	at MysticLib.jar//com.mystic.lib.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550) ~[?:?]
+	... 15 more
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Unknown Source) ~[?:?]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:52) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:95) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:140) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:156) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:79) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:142) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:961) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	... 23 more
+Caused by: java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[?:?]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Unknown Source) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(Unknown Source) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:144) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:53) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	... 26 more
+[17:08:21 INFO]:   [1m[38;2;62;145;255mM[38;2;77;151;255my[38;2;92;158;255ms[38;2;107;164;255mt[38;2;123;170;255mi[38;2;138;176;255mc[38;2;153;183;255mL[38;2;173;191;255mi[38;2;195;200;255mb[0m[38;2;85;85;85m | [0m[38;2;255;85;85m✗ Failed to initialize shared database![0m
+[17:08:21 INFO]:   [1m[38;2;62;145;255mM[38;2;77;151;255my[38;2;92;158;255ms[38;2;107;164;255mt[38;2;123;170;255mi[38;2;138;176;255mc[38;2;153;183;255mL[38;2;173;191;255mi[38;2;195;200;255mb[0m[38;2;85;85;85m | [0m[38;2;255;255;255mv1.0.0[0m
+[17:08:21 INFO]:   [1m[38;2;62;145;255mM[38;2;77;151;255my[38;2;92;158;255ms[38;2;107;164;255mt[38;2;123;170;255mi[38;2;138;176;255mc[38;2;153;183;255mL[38;2;173;191;255mi[38;2;195;200;255mb[0m[38;2;85;85;85m | [0m[38;2;170;170;170mDatabase disabled[0m
+[17:08:21 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[17:08:21 WARN]: The server will make no attempt to authenticate usernames. Beware.
+[17:08:21 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[17:08:21 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[17:08:21 INFO]: Preparing level "world"
+[17:08:21 INFO]: Selecting spawn point for world 'minecraft:overworld'...
+[17:08:22 INFO]: Selecting spawn point for world 'minecraft:the_nether'...
+[17:08:23 INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[17:08:23 INFO]: Preparing spawn area: 100%
+[17:08:23 INFO]: Prepared spawn area in 1972 ms
+[17:08:23 INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[17:08:23 INFO]: Preparing spawn area: 100%
+[17:08:23 INFO]: Prepared spawn area in 803 ms
+[17:08:23 INFO]: Done preparing level "world" (2.164s)
+[17:08:23 INFO]: [Skript] Enabling Skript v2.17.1
+[17:08:23 INFO]: [Skript] You're currently running a custom Skript version. No updates will be automatically installed.
+[17:08:26 INFO]: [Skript] Loaded 5684 aliases in 1142ms
+[17:08:26 INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[17:08:26 INFO]: [SkmcSyntaxExporter] Enabling SkmcSyntaxExporter v1.0.0
+[17:08:26 INFO]: [MysticPlaceholders] Enabling MysticPlaceholders v1.0.0
+[17:08:26 INFO]:   [1m[38;2;62;145;255mM[38;2;69;148;255my[38;2;76;151;255ms[38;2;83;154;255mt[38;2;90;157;255mi[38;2;97;160;255mc[38;2;104;163;255mP[38;2;111;166;255ml[38;2;119;169;255ma[38;2;126;171;255mc[38;2;134;174;255me[38;2;141;177;255mh[38;2;148;180;255mo[38;2;155;183;255ml[38;2;163;187;255md[38;2;174;191;255me[38;2;184;196;255mr[38;2;195;200;255ms[0m[38;2;85;85;85m | [0m[38;2;255;255;85m⚠ MysticLib database disabled - running in memory-only mode![0m
+[17:08:26 INFO]: [MysticPlaceholders] [Skript] Starting Skript integration initialization...
+[17:08:26 INFO]: [MysticPlaceholders] [Skript] Detected Skript version: 2.17.1
+[17:08:26 WARN]: [MysticPlaceholders] [Skript] PlaceholderAPI not found - required for Skript integration
+[17:08:26 INFO]:   [1m[38;2;62;145;255mM[38;2;77;151;255my[38;2;92;158;255ms[38;2;107;164;255mt[38;2;123;170;255mi[38;2;138;176;255mc[38;2;153;183;255mL[38;2;173;191;255mi[38;2;195;200;255mb[0m[38;2;85;85;85m | [0m[38;2;255;255;255mv1.0.0[0m
+[17:08:26 INFO]:   [1m[38;2;62;145;255mM[38;2;77;151;255my[38;2;92;158;255ms[38;2;107;164;255mt[38;2;123;170;255mi[38;2;138;176;255mc[38;2;153;183;255mL[38;2;173;191;255mi[38;2;195;200;255mb[0m[38;2;85;85;85m | [0m[38;2;170;170;170mCustom Placeholders with PlaceholderAPI Integration[0m
+[17:08:26 INFO]: [spark] Starting background profiler...
+[17:08:26 INFO]: Running delayed init tasks
+[17:08:26 INFO]: [Skript] Loading variables...
+[17:08:27 INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[17:08:27 INFO]: [Skript] All scripts loaded without errors.
+[17:08:27 INFO]: [Skript]     No scripts were found, maybe you should write some ;)
+[17:08:27 INFO]: [Skript] Finished loading.
+[17:08:27 INFO]: [SkmcSyntaxExporter] Exported 0 elements of MysticPlaceholders
+[17:08:27 INFO]: [SkmcSyntaxExporter] Wrote /output/export.json
+[17:08:27 INFO]: Done (20.134s)! For help, type "help"
+[17:08:27 INFO]: Stopping server
+[17:08:27 ERROR]: [PaperVersionFetcher] Error while parsing version list
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchMinecraftVersionList(PaperVersionFetcher.java:149) ~[paper-1.21.11.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:74) ~[paper-1.21.11.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[17:08:27 ERROR]: [PaperVersionFetcher] Error while parsing version
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchDistanceFromSiteApi(PaperVersionFetcher.java:203) ~[paper-1.21.11.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:76) ~[paper-1.21.11.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[17:08:27 ERROR]: *** Error obtaining version information! Cannot fetch version info ***
+[17:08:27 INFO]: [MysticPlaceholders] Disabling MysticPlaceholders v1.0.0
+[17:08:27 INFO]:   [1m[38;2;62;145;255mM[38;2;69;148;255my[38;2;76;151;255ms[38;2;83;154;255mt[38;2;90;157;255mi[38;2;97;160;255mc[38;2;104;163;255mP[38;2;111;166;255ml[38;2;119;169;255ma[38;2;126;171;255mc[38;2;134;174;255me[38;2;141;177;255mh[38;2;148;180;255mo[38;2;155;183;255ml[38;2;163;187;255md[38;2;174;191;255me[38;2;184;196;255mr[38;2;195;200;255ms[0m[38;2;85;85;85m | [0m[38;2;255;255;255mPlugin disabled[0m
+[17:08:27 INFO]: [SkmcSyntaxExporter] Disabling SkmcSyntaxExporter v1.0.0
+[17:08:27 INFO]: [MysticLib] Disabling MysticLib v1.0.0
+[17:08:27 INFO]:   [1m[38;2;62;145;255mM[38;2;77;151;255my[38;2;92;158;255ms[38;2;107;164;255mt[38;2;123;170;255mi[38;2;138;176;255mc[38;2;153;183;255mL[38;2;173;191;255mi[38;2;195;200;255mb[0m[38;2;85;85;85m | [0m[38;2;255;255;255mMysticLib disabled[0m
+[17:08:27 INFO]: [Skript] Disabling Skript v2.17.1
+[17:08:27 INFO]: Saving players
+[17:08:27 INFO]: Saving worlds
+[17:08:27 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:08:27 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[17:08:27 INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[17:08:27 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[17:08:28 INFO]: [ChunkHolderManager] Saved 1089 block chunks, 121 entity chunks, 0 poi chunks in world 'world' in 0.86s
+[17:08:28 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[17:08:28 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[17:08:28 INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[17:08:28 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[17:08:28 INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[17:08:28 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[17:08:28 INFO]: [ChunkHolderManager] Saved 529 block chunks, 1 entity chunks, 0 poi chunks in world 'world_nether' in 0.24s
+[17:08:28 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[17:08:28 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[17:08:28 INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[17:08:28 INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[17:08:28 INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[17:08:28 INFO]: Waiting for all RegionFile I/O tasks to complete...
+[17:08:28 INFO]: All RegionFile I/O tasks to complete
+[17:08:28 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[17:08:28 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

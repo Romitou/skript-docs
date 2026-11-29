@@ -1,0 +1,2811 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "FunnySkAddon",
+    "version": "2.5.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "guild_member_join",
+      "name": "On Guild Member Join",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz dołączy do gildii"
+      ],
+      "patterns": [
+        "guild member join"
+      ],
+      "examples": [
+        "on guild member join:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%member%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "logouts_change",
+      "name": "On Logouts Change",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się liczba asyst gracza w rankingu"
+      ],
+      "patterns": [
+        "[player] [(rank|ranking)] logouts change"
+      ],
+      "examples": [
+        "on player logouts change:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%affected player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%change%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_lives_change",
+      "name": "On Guild Lives Change",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się liczba żyć gildii"
+      ],
+      "patterns": [
+        "guild lives change"
+      ],
+      "examples": [
+        "on guild lives change:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%lives%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "points_change",
+      "name": "On Points Change",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się liczba punktów gracza w rankingu"
+      ],
+      "patterns": [
+        "[player] [(rank|ranking)] points change"
+      ],
+      "examples": [
+        "on player points change:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%affected player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%change%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_break_ally",
+      "name": "On Guild Break Ally",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gildia rozwiąże sojusz"
+      ],
+      "patterns": [
+        "guild break ally"
+      ],
+      "examples": [
+        "on guild break ally:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%ally%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "deaths_change",
+      "name": "On Deaths Change",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się liczba śmierci gracza w rankingu"
+      ],
+      "patterns": [
+        "[player] [(rank|ranking)] deaths change"
+      ],
+      "examples": [
+        "on player deaths change:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%affected player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%change%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_member_invite",
+      "name": "On Guild Member Invite",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz zostanie zaproszony do gildii"
+      ],
+      "patterns": [
+        "guild member (invite|invitation)"
+      ],
+      "examples": [
+        "on guild member invite:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%member%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "kills_change",
+      "name": "On Kills Change",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się liczba zabójstw gracza w rankingu"
+      ],
+      "patterns": [
+        "[player] [(rank|ranking)] kills change"
+      ],
+      "examples": [
+        "on player kills change:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%affected player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%change%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_revoke_ally_invitation",
+      "name": "On Guild Revoke Ally Invitation",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gildia odrzuci sojusz"
+      ],
+      "patterns": [
+        "guild revoke ally (invite|invitation)"
+      ],
+      "examples": [
+        "on guild revoke ally invitation:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%ally%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_region_leave",
+      "name": "On Guild Region Leave",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz opuści teren gildii"
+      ],
+      "patterns": [
+        "guild region leave"
+      ],
+      "examples": [
+        "on guild region leave:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_base_change",
+      "name": "On Guild Base Change",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się lokalizacja bazy gildii"
+      ],
+      "patterns": [
+        "guild base change"
+      ],
+      "examples": [
+        "on guild base change:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%new base location%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_chat_event",
+      "name": "On Guild Chat Event",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz wyśle wiadomość na chacie gildyjnym"
+      ],
+      "patterns": [
+        "guild chat"
+      ],
+      "examples": [
+        "on guild chat:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%receivers%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%message%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%type%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_create",
+      "name": "On Guild Create",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gildia zostanie utworzona"
+      ],
+      "patterns": [
+        "guild (create|creation)"
+      ],
+      "examples": [
+        "on guild create:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_pre_chat_event",
+      "name": "On Guild Pre Chat Event",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz wyśle wiadomość na chacie gildyjnym (przed otrzymaniem wiadomości przez inne gildie)"
+      ],
+      "patterns": [
+        "guild [pre( |-)]chat"
+      ],
+      "examples": [
+        "on guild pre chat:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%receivers%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%message%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%type%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_enlarge",
+      "name": "On Guild Enlarge",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się poziom powiększenia gildii"
+      ],
+      "patterns": [
+        "guild enlarge"
+      ],
+      "examples": [
+        "on guild enlarge:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_member_leave",
+      "name": "On Guild Member Leave",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz opuści gildie"
+      ],
+      "patterns": [
+        "guild member leave"
+      ],
+      "examples": [
+        "on guild member leave",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%member%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_ban",
+      "name": "On Guild Ban",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gildia zostanie zbanowana"
+      ],
+      "patterns": [
+        "guild ban"
+      ],
+      "examples": [
+        "on guild ban:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%reason%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%time%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_rename",
+      "name": "On Guild Rename",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się nazwa gildii"
+      ],
+      "patterns": [
+        "guild rename"
+      ],
+      "examples": [
+        "on guild rename:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%old name%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%new name%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_send_ally_invitation",
+      "name": "On Guild Send Ally Invitation",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zostanie wysłane zaproszenie do sojuszu"
+      ],
+      "patterns": [
+        "guild send ally (invite|invitation)"
+      ],
+      "examples": [
+        "on guild send ally invitation:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%ally%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_region_enter",
+      "name": "On Guild Region Enter",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz wejdzie na teren gildii"
+      ],
+      "patterns": [
+        "guild region enter"
+      ],
+      "examples": [
+        "on gild region enter:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_delete",
+      "name": "On Guild Delete",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gildia zostanie usunięta"
+      ],
+      "patterns": [
+        "guild (delete|deletion)"
+      ],
+      "examples": [
+        "on guild delete:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "deaths_change-2",
+      "name": "On Deaths Change",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się liczba asyst gracza w rankingu"
+      ],
+      "patterns": [
+        "[player] [(rank|ranking)] assists change"
+      ],
+      "examples": [
+        "on player assists change:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%affected player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%change%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_unban",
+      "name": "On Guild Unban",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gildia zostanie odbanowana"
+      ],
+      "patterns": [
+        "guild unban"
+      ],
+      "examples": [
+        "on guild unban:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_accept_ally_invitation",
+      "name": "On Guild Accept Ally Invitation",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gildia zaakceptuje sojusz"
+      ],
+      "patterns": [
+        "guild accept ally (invite|invitation)"
+      ],
+      "examples": [
+        "on guild accept ally invitation:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%ally%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_tag_change",
+      "name": "On Guild Tag Change",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się tag gildii"
+      ],
+      "patterns": [
+        "guild tag change"
+      ],
+      "examples": [
+        "on guild tag change:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%old tag%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%old name%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_move",
+      "name": "On Guild Move",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zmieni się lokalizacja serca gildii"
+      ],
+      "patterns": [
+        "guild move"
+      ],
+      "examples": [
+        "on guild move:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%new location%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_member_deputy",
+      "name": "On Guild Member Deputy",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zostanie wybrany nowy zastępca gildii"
+      ],
+      "patterns": [
+        "guild member deputy"
+      ],
+      "examples": [
+        "on guild member deputy:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%member%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_member_kick",
+      "name": "On Guild Member Kick",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz zostanie wyrzucony z gildii"
+      ],
+      "patterns": [
+        "guild member kick"
+      ],
+      "examples": [
+        "on guild kick:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%member%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_member_leader",
+      "name": "On Guild Member Leader",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy zostanie wybrany nowy właściciel gildii"
+      ],
+      "patterns": [
+        "guild member (leader|owner)",
+        "guild change (leader|owner)"
+      ],
+      "examples": [
+        "on guild member owner:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%member%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_member_revoke_invitation",
+      "name": "On Guild Member Revoke Invitation",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz odrzuci zaproszenie do gildii"
+      ],
+      "patterns": [
+        "guild member revoke (invite|invitation)"
+      ],
+      "examples": [
+        "on guild member revoke invitation:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%member%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_entity_explode",
+      "name": "On Guild Entity Explode",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy wybuchnie coś na terenie gildii"
+      ],
+      "patterns": [
+        "guild entity explode"
+      ],
+      "examples": [
+        "on guild entity explode:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%affected blocks%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_member_accept_invitation",
+      "name": "On Guild Member Accept Invitation",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy gracz zaakceptuje zaproszenie do gildii"
+      ],
+      "patterns": [
+        "guild member accept (invite|invitation)"
+      ],
+      "examples": [
+        "on guild member accept invitation:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%member%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "guild_extend_validity",
+      "name": "On Guild Extend Validity",
+      "documented": true,
+      "description": [
+        "Wywoływany, kiedy ważność gildii zostanie przedłużona"
+      ],
+      "patterns": [
+        "guild extend validity"
+      ],
+      "examples": [
+        "on guild extend validity:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%player%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%guild%\"",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%extend time%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "PlayerIsOwnerCondition",
+      "name": "Is Owner",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gracz jest właścicielem gildii"
+      ],
+      "patterns": [
+        "[player] %offline player% is [guild( |-)]owner",
+        "[player] %offline player% is(n't| not) [guild( |-)]owner"
+      ],
+      "examples": [
+        "if player is owner:",
+        "if player is not owner:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerHasGuildCondition",
+      "name": "Has Guild",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gracz ma gildie"
+      ],
+      "patterns": [
+        "[player] %offline player% has guild",
+        "[player] %offline player% (does not|doesn't) have guild"
+      ],
+      "examples": [
+        "if player has guild:",
+        "if player doesn′t hava guild:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildCanBeAttackedCondition",
+      "name": "Guild Can Be Attacked",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gildia może zostać zaatakowana"
+      ],
+      "patterns": [
+        "%types.guild% can be attacked",
+        "%text% [guild] can be attacked",
+        "%offline player%['s] guild can be attacked",
+        "guild at %location% can be attacked",
+        "guild at %block% can be attacked",
+        "%object%['s] guild can be attacked",
+        "%types.guild% (cannot|can't) be attacked",
+        "%text% [guild] (cannot|can't) be attacked",
+        "%offline player%['s] guild (cannot|can't) be attacked",
+        "guild at %location% (cannot|can't) be attacked",
+        "guild at %block% (cannot|can't) be attacked",
+        "%object%['s] guild (cannot|can't) be attacked"
+      ],
+      "examples": [
+        "if guild \"AC4U\" can be attacked:",
+        "if guild \"AC4U\" can't be attacked:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildIsBannedCondition",
+      "name": "Guild Is Banned",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gildia jest zbanowana"
+      ],
+      "patterns": [
+        "%types.guild% is banned",
+        "%text% [guild] is banned",
+        "%offline player%['s] guild is banned",
+        "guild at %location% is banned",
+        "guild at %block% is banned",
+        "%object%['s] guild is banned",
+        "%types.guild% is(n't| not) banned",
+        "%text% [guild] is(n't| not) banned",
+        "%offline player%['s] guild is(n't| not) banned",
+        "guild at %location% is(n't| not) banned",
+        "guild at %block% is(n't| not) banned",
+        "%object%['s] guild is(n't| not) banned"
+      ],
+      "examples": [
+        "if guild \"AC4U\" is banned:",
+        "if guild \"AC4U\" is not banned:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildPvPIsEnabledCondition",
+      "name": "Guild PvP Is Enabled",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gildia ma włączone pvp"
+      ],
+      "patterns": [
+        "%types.guild%['s] pvp is (enabled|on)",
+        "%text% [guild]['s] pvp is (enabled|on)",
+        "%offline player%['s] guild['s] pvp is (enabled|on)",
+        "guild at %location% pvp is (enabled|on)",
+        "guild at %block% pvp is (enabled|on)",
+        "%object%['s] guild['s] pvp is (enabled|on)",
+        "%types.guild%['s] pvp is (disabled|off)",
+        "%text% [guild]['s] pvp is (disabled|off)",
+        "%offline player%['s] guild['s] pvp is (disabled|off)",
+        "guild at %location% pvp is (disabled|off)",
+        "guild at %block% pvp is (disabled|off)",
+        "%object%['s] guild['s] pvp is (disabled|off)"
+      ],
+      "examples": [
+        "if guild \"AC4U\" pvp is enabled:",
+        "if guild \"AC4U\" pvp is disabled:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerIsDeputyCondition",
+      "name": "Is Deputy",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gracz jest zastępcą gildii"
+      ],
+      "patterns": [
+        "[player] %offline player% is deputy",
+        "[player] %offline player% is(n't| not) deputy"
+      ],
+      "examples": [
+        "if player is deputy:",
+        "if player is not deputy:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerIsInAnyGuildRegionCondition",
+      "name": "Is In Any Guild Region",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gracz jest na terenie jakiejkolwiek gildii"
+      ],
+      "patterns": [
+        "[player] %player% is in any guild region",
+        "[player] %player% is(n't| not) in any guild region"
+      ],
+      "examples": [
+        "if player is in any guild region:",
+        "if player is not in any guild region:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildDoesExistCondition",
+      "name": "Guild Does Exist",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gildia istnieje"
+      ],
+      "patterns": [
+        "%types.guild% [does] exist[s]",
+        "%text% [guild] [does] exist[s]",
+        "guild at %location% [does] exist[s]",
+        "guild at %block% [does] exist[s]",
+        "%offline player%['s] guild [does] exist[s]",
+        "%object%['s] guild [does] exist[s]",
+        "%types.guild% does(n't|not) exist[s]",
+        "%text% [guild] does(n't|not) exist[s]",
+        "guild at %location% does(n't|not) exist[s]",
+        "guild at %block% does(n't|not) exist[s]",
+        "%offline player%['s] guild does(n't|not)exist[s]",
+        "%object%['s] guild does(n't|not) exist[s]"
+      ],
+      "examples": [
+        "if guild \"AC4U\" exists:",
+        "if guild \"AC4U\" doesn't exists:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildCanBuildCondition",
+      "name": "Guild Can Build",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gildia może budować"
+      ],
+      "patterns": [
+        "%types.guild% can build",
+        "%text% [guild] can build",
+        "%offline player%['s] guild can build",
+        "guild at %location% can build",
+        "guild at %block% can build",
+        "%object%['s] guild can build",
+        "%types.guild% (can't|cannot|can not) build",
+        "%text% [guild] (can't|cannot|can not) build",
+        "%offline player%['s] guild (can't|cannot|can not) build",
+        "guild at %location% (can't|cannot|can not) build",
+        "guild at %block% (can't|cannot|can not) build",
+        "%object%['s] guild (can't|cannot|can not) build"
+      ],
+      "examples": [
+        "if guild \"AC4U\" can build:",
+        "if guild \"AC4U\" can't be build:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildIsLocationInRegion",
+      "name": "Is Location In Guild Region",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy dana lokacja jest na terenie danej gildii"
+      ],
+      "patterns": [
+        "[location] %location% is in %types.guild%['s] region",
+        "[location] %location% is in %text% [guild]['s] region",
+        "[location] %location% is in %offline player%['s] guild['s] region",
+        "[location] %location% is in guild at %location% region",
+        "[location] %location% is in guild at %block% region",
+        "[location] %location% is in %object%['s] guild['s] region",
+        "[location] %location% is(n't| not) in %types.guild%['s] region",
+        "[location] %location% is(n't| not) in %text% [guild]['s] region",
+        "[location] %location% is(n't| not) in %offline player%['s] guild['s] region",
+        "[location] %location% is(n't| not) in guild at %location% region",
+        "[location] %location% is(n't| not) in guild at %block% region",
+        "[location] %location% is(n't| not) in %object%['s] guild['s] region"
+      ],
+      "examples": [
+        "if location (location at (100, 100, 100) in world \"world\") is in guild \"AC4U\" region:",
+        "if location (location at (100, 100, 100) in world \"world\") is not in guild \"AC4U\" region:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerIsInGuildCondition",
+      "name": "Is In Guild",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gracz jest członkiem danej gildii"
+      ],
+      "patterns": [
+        "[player] %offline player% is in guild %object%",
+        "[player] %offline player% is(n't| not) in guild %object%"
+      ],
+      "examples": [
+        "if player is in guild \"AC4U\":",
+        "if player is not in guild \"AC4U\":"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerIsInGuildRegionCondition",
+      "name": "Is In Guild Region",
+      "documented": true,
+      "description": [
+        "Sprawdza, czy gracz jest na terenie danej gildii"
+      ],
+      "patterns": [
+        "[player] %player% is in guild %object% region",
+        "[player] %player% is(n't| not) in guild %object% region"
+      ],
+      "examples": [
+        "if player is in guild \"AC4U\" region:",
+        "if player is not in guild \"AC4U\" region:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "GuildDeleteEffect",
+      "name": "Delete Guild",
+      "documented": true,
+      "description": [
+        "Usuwa gildie"
+      ],
+      "patterns": [
+        "delete %types.guild%",
+        "delete %text% [guild]",
+        "delete %offline player%['s] [guild]",
+        "delete %location%['s] [guild]",
+        "delete %block%['s] [guild]",
+        "delete %object%['s] [guild]"
+      ],
+      "examples": [
+        "delete \"AC4U\" guild"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildAddMemberEffect",
+      "name": "Add Guild Member",
+      "documented": true,
+      "description": [
+        "Dodaje gracza do gildii\u003cbr\u003e",
+        "Alternatywa: \u003cb\u003eset %offlineplayer%['s] guild to %object%\u003c/b\u003e"
+      ],
+      "patterns": [
+        "add %offline player% to %types.guild%['s] members",
+        "add %offline player% to %text%['s] [guild]['s] members",
+        "add %offline player% to %offline player%['s] [guild] members",
+        "add %offline player% to %location%['s] [guild] members",
+        "add %offline player% to %block%['s] [guild] members",
+        "add %offline player% to %object%['s] [guild] members"
+      ],
+      "examples": [
+        "add player to \"AC4U\" guild members"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerAddKillsEffect",
+      "name": "Add Kills",
+      "documented": true,
+      "description": [
+        "Dodaje zabójstwa do rankingu gracza"
+      ],
+      "patterns": [
+        "add %number% kill[s] to %offline player%['s] [(rank|ranking)]"
+      ],
+      "examples": [
+        "add 5 kills to player's ranking"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildSetOwnerEffect",
+      "name": "Set Guild Owner",
+      "documented": true,
+      "description": [
+        "Ustawia właściciela gildii"
+      ],
+      "patterns": [
+        "set %types.guild%['s] owner to %offline player%",
+        "set %text%['s] [guild] owner to %offline player%",
+        "set %offline player%['s] [guild] owner to %offline player%",
+        "set %location%['s] [guild] owner to %offline player%",
+        "set %block%['s] [guild] owner to %offline player%",
+        "set %object%['s] [guild] owner to %offline player%"
+      ],
+      "examples": [
+        "set \"AC4U\" guild owner to player"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildRemoveFromExpirationTimeEffect",
+      "name": "Remove Expiration Time",
+      "documented": true,
+      "description": [
+        "Usuwa daną ilość czasu z daty wygaśnięcia gildii"
+      ],
+      "patterns": [
+        "remove %time span% from %types.guild%['s] (expiration|validity) [time]",
+        "remove %time span% from %text%['s] [guild] (expiration|validity) [time]",
+        "remove %time span% from %offline player%['s] [guild] (expiration|validity) [time]",
+        "remove %time span% from %location%['s] [guild] (expiration|validity) [time]",
+        "remove %time span% from %block%['s] [guild] (expiration|validity) [time]",
+        "remove %time span% from %object%['s] [guild] (expiration|validity) [time]"
+      ],
+      "examples": [
+        "remove 1 day from \"FajnaNazwa\" guild expiration time"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerAddDeathsEffect",
+      "name": "Add Deaths",
+      "documented": true,
+      "description": [
+        "Dodaje śmierci do rankingu gracza"
+      ],
+      "patterns": [
+        "add %number% death[s] to %offline player%['s] [(rank|ranking)]"
+      ],
+      "examples": [
+        "add 5 deaths to player's ranking"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildSetLivesEffect",
+      "name": "Set Guild Lives",
+      "documented": true,
+      "description": [
+        "Ustawie liczbę żyć gildii"
+      ],
+      "patterns": [
+        "set [(number|amount) of] %types.guild%['s] lives to %number%",
+        "set [(number|amount) of] %text%['s] [guild] lives to %number%",
+        "set [(number|amount) of] %object%['s] [guild] lives to %number%"
+      ],
+      "examples": [
+        "set amount \"FajnaNazwa\" guild lives to 6"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerRemoveDeathsEffect",
+      "name": "Remove Deaths",
+      "documented": true,
+      "description": [
+        "Usuwa śmierci z rankingu gracza"
+      ],
+      "patterns": [
+        "remove %number% death[s] from %offline player%['s] [(rank|ranking)]"
+      ],
+      "examples": [
+        "remove 7 deaths from player's ranking"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildRemoveMemberEffect",
+      "name": "Remove Guild Member",
+      "documented": true,
+      "description": [
+        "Usuwa członka z gildii"
+      ],
+      "patterns": [
+        "remove %offline player% from %types.guild%['s] members",
+        "remove %offline player% from %text%['s] [guild] members",
+        "remove %offline player% from %offline player%['s] [guild] members",
+        "remove %offline player% from %location%['s] [guild] members",
+        "remove %offline player% from %block%['s] [guild] members",
+        "remove %offline player% from %object%['s] [guild] members"
+      ],
+      "examples": [
+        "remove player from \"AC4U\" guild members"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildSetNameEffect",
+      "name": "Set Guild Name",
+      "documented": true,
+      "description": [
+        "Ustawia (zmienia) nazwę gildii"
+      ],
+      "patterns": [
+        "set %types.guild%['s] name to %text%",
+        "set %text%['s] [guild] name to %text%",
+        "set %offline player%['s] [guild] name to %text%",
+        "set %location%['s] [guild] name to %text%",
+        "set %block%['s] [guild] name to %text%",
+        "set %object%['s] [guild] name to %text%"
+      ],
+      "examples": [
+        "set \"AC4U\" guild name to \"FajnaNazwa\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildSetTagEffect",
+      "name": "Set Guild Tag",
+      "documented": true,
+      "description": [
+        "Ustawie (zmienia) tag gildii"
+      ],
+      "patterns": [
+        "set %types.guild%['s] tag to %text%",
+        "set %text%['s] [guild] tag to %text%",
+        "set %offline player%['s] [guild] tag to %text%",
+        "set %location%['s] [guild] tag to %text%",
+        "set %block%['s] [guild] tag to %text%",
+        "set %object%['s] [guild] tag to %text%"
+      ],
+      "examples": [
+        "set \"FajnaNazwa\" guild tag to \"AC4U\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerRemoveKillsEffect",
+      "name": "Remove Kills",
+      "documented": true,
+      "description": [
+        "Usuwa zabójstwa z rankingu gracza"
+      ],
+      "patterns": [
+        "remove %number% kill[s] from %offline player%['s] [(rank|ranking)]"
+      ],
+      "examples": [
+        "remove 7 kills from player's ranking"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildRemoveLivesEffect",
+      "name": "Remove Guild Lives",
+      "documented": true,
+      "description": [
+        "Usuwa życia z gildii"
+      ],
+      "patterns": [
+        "remove %number% live[s] from %types.guild%",
+        "remove %number% live[s] from %text%['s] [guild]",
+        "remove %number% live[s] from %offline player%['s] [guild]",
+        "remove %number% live[s] from %location%['s] [guild]",
+        "remove %number% live[s] from %block%['s] [guild]",
+        "remove %number% live[s] from %object%['s] [guild]"
+      ],
+      "examples": [
+        "remove 4 lives from \"AC4U\" guild"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildSetHomeEffect",
+      "name": "Set Guild Home",
+      "documented": true,
+      "description": [
+        "Ustawie (zmienia) lokalizacje bazy gildii"
+      ],
+      "patterns": [
+        "set %types.guild%['s] (home|base) location to %location%",
+        "set %text%['s] [guild] (home|base) location to %location%",
+        "set %offline player%['s] [guild] (home|base) location to %location%",
+        "set %location%['s] [guild] (home|base) location to %location%",
+        "set %block%['s] [guild] (home|base) location to %location%",
+        "set %object%['s] [guild] (home|base) location to %location%"
+      ],
+      "examples": [
+        "set \"FajnaNazwa\" guild home to (location at (100, 100, 100) in world \"world\")"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildAddLivesEffect",
+      "name": "Add Guild Lives",
+      "documented": true,
+      "description": [
+        "Dodaje życia do gildii"
+      ],
+      "patterns": [
+        "add %number% live[s] to %types.guild%",
+        "add %number% live[s] to %text% [guild]",
+        "add %number% live[s] to %offline player%['s] guild",
+        "add %number% live[s] to %location%['s] guild",
+        "add %number% live[s] to %block%['s] guild",
+        "add %number% live[s] to %object%['s] guild"
+      ],
+      "examples": [
+        "add 4 lives to \"AC4U\" guild"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildAddDeputyEffect",
+      "name": "Add Guild Deputy",
+      "documented": true,
+      "description": [
+        "Dodaje zastępce gildii"
+      ],
+      "patterns": [
+        "add %offline player% to %types.guild%['s] deputies",
+        "add %offline player% to %text%['s] [guild] deputies",
+        "add %offline player% to %offline player%['s] guild deputies",
+        "add %offline player% to %location%['s] guild deputies",
+        "add %offline player% to %block%['s] guild deputies",
+        "add %offline player% to %object%['s] guild deputies"
+      ],
+      "examples": [
+        "add player to \"AC4U\" guild deputies"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerSetGuildEffect",
+      "name": "Set Guild",
+      "documented": true,
+      "description": [
+        "Ustawia gildie gracza (dołącza go do niej)",
+        "Alternatywa: add %offlineplayer% to %object%(|'s) guild members"
+      ],
+      "patterns": [
+        "set %offline player%['s] guild to %object%"
+      ],
+      "examples": [
+        "set player's guild to \"AC4U\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildSetExpirationDateEffect",
+      "name": "Set Expiration Time",
+      "documented": true,
+      "description": [
+        "Ustawie date wygaśnięcia gildii"
+      ],
+      "patterns": [
+        "set (expiration|validity) [(date|time)] of %types.guild% to %date%",
+        "set (expiration|validity) [(date|time)] of %text%['s] [guild] to %date%",
+        "set (expiration|validity) [(date|time)] of %offline player%['s] [guild] to %date%",
+        "set (expiration|validity) [(date|time)] of %location%['s] [guild] to %date%",
+        "set (expiration|validity) [(date|time)] of %block%['s] [guild] to %date%",
+        "set (expiration|validity) [(date|time)] of %object%['s] [guild] to %date%"
+      ],
+      "examples": [
+        "set {_tomorrow} to 1 day later",
+        "set expiration date of \"FajnaNazwa\" guild to {_tomorrow}"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerRemovePointsEffect",
+      "name": "Remove Points",
+      "documented": true,
+      "description": [
+        "Usuwa punkty z rankingu gracza"
+      ],
+      "patterns": [
+        "remove %number% point[s] from %offline player%['s] [(rank|ranking)]"
+      ],
+      "examples": [
+        "remove 7 points from player's ranking"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerSetKillsEffect",
+      "name": "Set Kills",
+      "documented": true,
+      "description": [
+        "Ustawia zabójstwa w rankingu gracza"
+      ],
+      "patterns": [
+        "set [(number|amount) of] %offline player%['s] [(rank|ranking)] kills to %number%"
+      ],
+      "examples": [
+        "set number of player's ranking kills to 2"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildRemoveDeputyEffect",
+      "name": "Remove Guild Deputy",
+      "documented": true,
+      "description": [
+        "Usuwa zastępce z gildii"
+      ],
+      "patterns": [
+        "remove %offline player% from %types.guild%['s] deputies",
+        "remove %offline player% from %text%['s] [guild] deputies",
+        "remove %offline player% from %offline player%['s] [guild] deputies",
+        "remove %offline player% from %location%['s] [guild] deputies",
+        "remove %offline player% from %block%['s] [guild] deputies",
+        "remove %offline player% from %object%['s] [guild] deputies"
+      ],
+      "examples": [
+        "remove player from \"AC4U\" guild deputies"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerSetPointsEffect",
+      "name": "Set Points",
+      "documented": true,
+      "description": [
+        "Ustawia punkty w rankingu gracza"
+      ],
+      "patterns": [
+        "set [(number|amount) of] %offline player%['s] [(rank|ranking)] points to %number%"
+      ],
+      "examples": [
+        "set number of player's ranking points to 1050"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerAddPointsEffect",
+      "name": "Add Points",
+      "documented": true,
+      "description": [
+        "Dodaje punkty do rankingu gracza"
+      ],
+      "patterns": [
+        "add %number% point[s] to %offline player%['s] [(rank|ranking)]"
+      ],
+      "examples": [
+        "add 5 points to player's ranking"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildSetEnlargeEffect",
+      "name": "Set Guild Enlarge",
+      "documented": true,
+      "description": [
+        "Ustawie poziom powiększenia gildii"
+      ],
+      "patterns": [
+        "set enlarge [(level|lvl)] of %types.guild% to %number%",
+        "set enlarge [(level|lvl)] of %text%['s] [guild] to %number%",
+        "set enlarge [(level|lvl)] of %offline player%['s] [guild] to %number%",
+        "set enlarge [(level|lvl)] of %location%['s] [guild] to %number%",
+        "set enlarge [(level|lvl)] of %block%['s] [guild] to %number%",
+        "set enlarge [(level|lvl)] of %object%['s] [guild] to %number%"
+      ],
+      "examples": [
+        "set enlarge level of \"FajnaNazwa\" guild to 40"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "GuildAddToExpirationTimeEffect",
+      "name": "Add To Expiration Time",
+      "documented": true,
+      "description": [
+        "Dodaje daną ilość czasu do daty wygaśnięcia gildii"
+      ],
+      "patterns": [
+        "add %time span% to %types.guild%['s] (expiration|validity) [(date|time)]",
+        "add %time span% to %text%['s] [guild] (expiration|validity) [(date|time)]",
+        "add %time span% to %offline player%['s] [guild] (expiration|validity) [(date|time)]",
+        "add %time span% to %location%['s] [guild] (expiration|validity) [(date|time)]",
+        "add %time span% to %block%['s] [guild] (expiration|validity) [(date|time)]",
+        "add %time span% to %object%['s] [guild] (expiration|validity) [(date|time)]"
+      ],
+      "examples": [
+        "add 1 day to \"FajnaNazwa\" guild expiration time"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerSetDeathsEffect",
+      "name": "Set Deaths",
+      "documented": true,
+      "description": [
+        "Ustawia śmierci w rankingu gracza"
+      ],
+      "patterns": [
+        "set [(number|amount) of] %offline player%['s] [(rank|ranking)] deaths to %number%"
+      ],
+      "examples": [
+        "set number of player's ranking deaths to 2"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "EventChatTypeExpression",
+      "name": "Chat Type",
+      "documented": true,
+      "description": [
+        "Zwraca typ wiadomości na chacie gildyjnym: PRIVATE, ALLY, ALL"
+      ],
+      "patterns": [
+        "[the] [chat( |-)]type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "EventCauseExpression",
+      "name": "Cause",
+      "documented": true,
+      "description": [
+        "Zwraca przyczynę wydarzenia"
+      ],
+      "patterns": [
+        "[the] cause"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "cause"
+    },
+    {
+      "id": "EventLocationExpression",
+      "name": "Location",
+      "documented": true,
+      "description": [
+        "Zwraca lokalizację"
+      ],
+      "patterns": [
+        "[the] [new( |-)]location",
+        "[the] [new( |-)][base( |-)]]location"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "EventReceiversExpression",
+      "name": "Receivers",
+      "documented": true,
+      "description": [
+        "Zwraca gildie, które otrzymały wiadomość z chatu gildyjnego"
+      ],
+      "patterns": [
+        "[the] [message( |-)]receivers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "EventAlliedGuildExpression",
+      "name": "Ally",
+      "documented": true,
+      "description": [
+        "Zwraca gildię sojuszniczą, która uczestniczyła w wydarzeniu"
+      ],
+      "patterns": [
+        "[the] allied-guild|ally"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "EventMessageExpression",
+      "name": "Message",
+      "documented": true,
+      "description": [
+        "Zwraca wiadomość, którą otrzymały gildie przez użycie chatu gildyjnego"
+      ],
+      "patterns": [
+        "[the] [chat( |-)]message"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EventReasonExpression",
+      "name": "Reason",
+      "documented": true,
+      "description": [
+        "Zwraca przyczynę bana"
+      ],
+      "patterns": [
+        "[the] reason"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EventAffectedBlocksExpression",
+      "name": "Blocks",
+      "documented": true,
+      "description": [
+        "Zwraca bloki, które wybuchły"
+      ],
+      "patterns": [
+        "[the] [affected( |-)]blocks"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "EventTagExpression",
+      "name": "Tag",
+      "documented": true,
+      "description": [
+        "Zwraca tag gildii przed lub po jego zmianie"
+      ],
+      "patterns": [
+        "[the] new( |-)tag",
+        "[the] old( |-)tag"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EventTimeExpression",
+      "name": "Time",
+      "documented": true,
+      "description": [
+        "Zwraca czas"
+      ],
+      "patterns": [
+        "[the] time",
+        "[the] [extend( |-)]time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "EventAffectedPlayerExpression",
+      "name": "Player",
+      "documented": true,
+      "description": [
+        "Zwraca gracza, który uczestniczył w wydarzeniu"
+      ],
+      "patterns": [
+        "[the] [kills( |-)change( |-)]affected( |-)player",
+        "[the] [deaths( |-)change( |-)]affected( |-)player",
+        "[the] [assists( |-)change( |-)]affected( |-)player",
+        "[the] [logouts( |-)change( |-)]affected( |-)player",
+        "[the] [points( |-)change( |-)]affected( |-)player"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "EventMemberExpression",
+      "name": "Member",
+      "documented": true,
+      "description": [
+        "Zwraca członka, który uczestniczył w wydarzeniu"
+      ],
+      "patterns": [
+        "[the] member"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "EventNameExpression",
+      "name": "Name",
+      "documented": true,
+      "description": [
+        "Zwraca nazwę gildii przed lub po jej zmianie"
+      ],
+      "patterns": [
+        "[the] new( |-)name",
+        "[the] old( |-)name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EventGuildExpression",
+      "name": "Guild",
+      "documented": true,
+      "description": [
+        "Zwraca gildie, której dotyczy wydarzenie"
+      ],
+      "patterns": [
+        "[the] guild",
+        "[the] [created( |-)]guild",
+        "[the] [deleted( |-)]guild",
+        "[the] [banned( |-)]guild",
+        "[the] [unbanned( |-)]guild",
+        "[the] [moved( |-)]guild",
+        "[the] [renamed( |-)]guild",
+        "[the] (([retaged( |-)]guild)|guild with changed tag)",
+        "[the] [enlarged( |-)]guild",
+        "[the] [entered( |-)]guild",
+        "[the] [leaved( |-)]guild"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "EventNewLivesExpression",
+      "name": "Lives",
+      "documented": true,
+      "description": [
+        "Zwraca liczbę żyć gildii po ich zmianie"
+      ],
+      "patterns": [
+        "[the] [new( |-)]lives"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "EventPlayerExpression",
+      "name": "Player",
+      "documented": true,
+      "description": [
+        "Zwraca gracza, który uczestniczył w wydarzeniu"
+      ],
+      "patterns": [
+        "[the] (player|doer)",
+        "[the] [kills( |-)change( |-)](player|doer)|",
+        "[the] [deaths( |-)change( |-)](player|doer)",
+        "[the] [assists( |-)change( |-)](player|doer)",
+        "[the] [logouts( |-)change( |-)](player|doer)",
+        "[the] [points( |-)change( |-)](player|doer)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "EventChangeExpression",
+      "name": "Change",
+      "documented": true,
+      "description": [
+        "Zwraca zmianę w rankingu"
+      ],
+      "patterns": [
+        "[the] [rank|ranking] [kills( |-)]change",
+        "[the] [rank|ranking] [deaths( |-)]change",
+        "[the] [rank|ranking] [assists( |-)]change",
+        "[the] [rank|ranking] [logouts( |-)]change",
+        "[the] [rank|ranking] [points( |-)]change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ConfigItemsToTeleportGuildExpression",
+      "name": "Items To Teleport Guild",
+      "documented": true,
+      "description": [
+        "Zwraca przedmioty potrzebne aby teleportować się do gildii"
+      ],
+      "patterns": [
+        "[required] items (to|for) teleport guild[( |-)(home|base)]"
+      ],
+      "examples": [
+        "send \"%required items to teleport guild base%\"",
+        "set {_items} to required items to teleport guild bas"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ConfigItemsToEnlargeGuildExpression",
+      "name": "Items To Enlarge Guild",
+      "documented": true,
+      "description": [
+        "Zwraca przedmioty potrzebne aby zwiększyć gildie"
+      ],
+      "patterns": [
+        "[required] items (to|for) enlarge guild"
+      ],
+      "examples": [
+        "send \"%required items to enlarge guild%\"",
+        "set {_items} to required items to enlarge guild"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ConfigItemsForGuildVipExpression",
+      "name": "Items To Create Guild Vip",
+      "documented": true,
+      "description": [
+        "Zwraca przedmioty potrzebne do założenia gildii dla graczy z vipem (odpowiednim uprawnieniem)"
+      ],
+      "patterns": [
+        "[required] items (to create|for) guild [(for|with)] vip"
+      ],
+      "examples": [
+        "send \"%required items to create guild with vip%\"",
+        "set {_items} to required items to create guild with vip"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "GuildListExpression",
+      "name": "All Guilds",
+      "documented": true,
+      "description": [
+        "Zwraca wszystkie gildie"
+      ],
+      "patterns": [
+        "[all] guilds [list]"
+      ],
+      "examples": [
+        "loop all guilds:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "ConfigExpForGuildVipExpression",
+      "name": "Exp To Create Guild Vip",
+      "documented": true,
+      "description": [
+        "Zwraca doświadczenie potrzebne do założenia gildii dla graczy z vipem (odpowiednim uprawnieniem)"
+      ],
+      "patterns": [
+        "[required] (exp|experience) (to create|for) guild [(for|with)] vip"
+      ],
+      "examples": [
+        "send \"%required experience to create guild with vip%\"",
+        "set {_exp} to required experience to create guild with vip"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ConfigMoneyForGuildVipExpression",
+      "name": "Money To Create Guild",
+      "documented": true,
+      "description": [
+        "Zwraca pieniądze potrzebne do założenia gildii dla graczy z vipem (odpowiednim uprawnieniem)"
+      ],
+      "patterns": [
+        "[required] money (to create|for) guild [(for|with)] vip"
+      ],
+      "examples": [
+        "send \"%required money to create guild with vip%\"",
+        "set {_money} to required money to create guild with vip"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ConfigItemsToExtensionValidityGuildExpression",
+      "name": "Items To Extension Validity",
+      "documented": true,
+      "description": [
+        "Zwraca przedmioty potrzebne aby zwiększyć ważność gildii"
+      ],
+      "patterns": [
+        "[required] items (to|for) extension [guild] validity"
+      ],
+      "examples": [
+        "send \"%required items to extension validity%\"",
+        "set {_items} to extension validity"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ConfigItemsToJoinGuildExpression",
+      "name": "Items To Join Guild",
+      "documented": true,
+      "description": [
+        "Zwraca przedmioty potrzebne aby dołączyć do gildii"
+      ],
+      "patterns": [
+        "[required] items (to|for) join guild"
+      ],
+      "examples": [
+        "send \"%required items to join guild%\"",
+        "set {_items} to required items to join guild"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ConfigItemsForGuildExpression",
+      "name": "Items To Create Guild",
+      "documented": true,
+      "description": [
+        "Zwraca przedmioty potrzebne do założenia gildii"
+      ],
+      "patterns": [
+        "[required] items (to create|for) guild"
+      ],
+      "examples": [
+        "send \"%required items to create guild%\"",
+        "set {_items} to required items to create guild"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ConfigMoneyForGuildExpression",
+      "name": "Money To Create Guild",
+      "documented": true,
+      "description": [
+        "Zwraca pieniądze potrzebne do założenia gildii"
+      ],
+      "patterns": [
+        "[required] money (to create|for) guild"
+      ],
+      "examples": [
+        "send \"%required money to create guild%\"",
+        "set {_money} to required money to create guild"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ConfigExpForGuildExpression",
+      "name": "Exp To Create Guild",
+      "documented": true,
+      "description": [
+        "Zwraca doświadczenie potrzebne do założenia gildii"
+      ],
+      "patterns": [
+        "[required] (exp|experience) (to create|for) guild"
+      ],
+      "examples": [
+        "send \"%required experience to create guild%\"",
+        "set {_exp} to required experience to create guild"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "GuildNameFromTagExpression",
+      "name": "Guild Name From Tag",
+      "documented": true,
+      "description": [
+        "Zwraca nazwę gildii po jej tagu\u003cbr\u003e",
+        "\u003cs\u003eNie wiadomo po co\u003c/s\u003e"
+      ],
+      "patterns": [
+        "guild name from tag %text%",
+        "guild name with tag %text%"
+      ],
+      "examples": [
+        "send \"%guild name from tag \"AD4U\"%\"",
+        "set {_name} to guild name with tag \"AD4U\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "GuildFromNameExpression",
+      "name": "Guild From Name",
+      "documented": true,
+      "description": [
+        "Zwraca gildie po nazwie"
+      ],
+      "patterns": [
+        "guild from name %text%",
+        "guild with name %text%"
+      ],
+      "examples": [
+        "set {_guild} to guild with name \"FajnaGildia\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "PlayerKillsExpression",
+      "name": "Player Kills",
+      "documented": true,
+      "description": [
+        "Zwraca liczbę zabójstw gracza"
+      ],
+      "patterns": [
+        "%offline player%['s] [(rank|ranking)] kills [(amount|count)]"
+      ],
+      "examples": [
+        "send \"%player kills%\"",
+        "set {_kills} to player's kills"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "GuildLivesExpression",
+      "name": "Guild Lives",
+      "documented": true,
+      "description": [
+        "Zwraca liczbę żyć gildii"
+      ],
+      "patterns": [
+        "%object%['s] [guild] lives [(amount|count)]",
+        "%types.guild%['s] lives [(amount|count)]",
+        "%text%['s] [guild] lives [(amount|count)]",
+        "%offline player%['s] guild['s] lives [(amount|count)]",
+        "%location%['s] guild['s] lives [(amount|count)]",
+        "%block%['s] guild['s] lives [(amount|count)]",
+        "%object%['s] guild['s] lives [(amount|count)]"
+      ],
+      "examples": [
+        "send \"%\"\"FajnaGildia\"\" guild lives%\"",
+        "set {_lives} to \"FajnaGildia\" guild lives"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "GuildDeputiesExpression",
+      "name": "Guild Deputies",
+      "documented": true,
+      "description": [
+        "Zwraca zastępców gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] deputies",
+        "%text%['s] [guild] deputies",
+        "%offline player%['s] guild['s] deputies",
+        "%location%['s] guild['s] deputies",
+        "%block%['s] guild['s] deputies",
+        "%object%['s] guild['s] deputies"
+      ],
+      "examples": [
+        "loop player's guild deputies:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "GuildEndercrystalLocationExpression",
+      "name": "Guild Endercrystal Location",
+      "documented": true,
+      "description": [
+        "Zwraca lokalizację gildii (jej kryształu/serca)"
+      ],
+      "patterns": [
+        "%types.guild%['s] (endercrystal|core) [location]",
+        "%text%['s] [guild] (endercrystal|core) [location]",
+        "%offline player%['s] guild['s] (endercrystal|core) [location]",
+        "%location%['s] guild['s] (endercrystal|core) [location]",
+        "%block%['s] guild['s] (endercrystal|core) [location]",
+        "%object%['s] guild['s] (endercrystal|core) [location]"
+      ],
+      "examples": [
+        "send \"%\"\"AC4U\"\" guild endercrystal location%\"",
+        "set {_enderCrystal} to \"AC4U\" guild endercrystal location"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "GuildValidityTimeExpression",
+      "name": "Guild Validity Time",
+      "documented": true,
+      "description": [
+        "Zwraca czas przez jaki gildia jeszcze jest ważna"
+      ],
+      "patterns": [
+        "%types.guild%['s] validity time",
+        "%text%['s] [guild] validity time",
+        "%offline player%['s] guild['s] validity time",
+        "%location%['s] guild['s] validity time",
+        "%block%['s] guild['s] validity time",
+        "%object%['s] guild['s] validity time"
+      ],
+      "examples": [
+        "send \"%\"AC4U\" guild validity time%\"",
+        "set {_time} to \"AC4U\" guild validity time"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "GuildTagExpression",
+      "name": "Guild Tag",
+      "documented": true,
+      "description": [
+        "Zwraca tag gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] tag",
+        "%text%['s] [guild] tag",
+        "%offline player%['s] guild['s] tag",
+        "%location%['s] guild['s] tag",
+        "%block%['s] guild['s] tag",
+        "%object%['s] guild['s] tag"
+      ],
+      "examples": [
+        "send \"%player's guild tag%\"",
+        "set {_tag} to player's guild tag"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "PlayerPointsExpression",
+      "name": "Player Points",
+      "documented": true,
+      "description": [
+        "Zwraca liczbę punktów rankingowych gracza"
+      ],
+      "patterns": [
+        "%offline player%['s] [(rank|ranking)] points [(amount|count)]"
+      ],
+      "examples": [
+        "send \"%player points%\"",
+        "set {_points} to player's points"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "GuildPointsExpression",
+      "name": "Guild Points",
+      "documented": true,
+      "description": [
+        "Zwraca liczbę punktów gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s]  [(rank|ranking)] points [(amount|count)]",
+        "%text%['s] [guild] [(rank|ranking)] points [(amount|count)]",
+        "%offline player%['s] guild['s]  [(rank|ranking)] points [(amount|count)]",
+        "%location%['s] guild['s]  [(rank|ranking)] points [(amount|count)]",
+        "%block%['s] guild['s]  [(rank|ranking)] points [(amount|count)]",
+        "%object%['s] guild['s]  [(rank|ranking)] points [(amount|count)]"
+      ],
+      "examples": [
+        "send \"%\"\"FajnaGildia\"\" guild points%\"",
+        "set {_points} to \"FajnaGildia\" guild points"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "GuildMembersExpression",
+      "name": "Guild Members",
+      "documented": true,
+      "description": [
+        "Zwraca członków gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] members",
+        "%text%['s] [guild] members",
+        "%offline player%['s] guild['s] members",
+        "%location%['s] guild['s] members",
+        "%block%['s] guild['s] members",
+        "%object%['s] guild['s] members"
+      ],
+      "examples": [
+        "loop player's guild members:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "GuildPvPExpression",
+      "name": "Guild PvP",
+      "documented": true,
+      "description": [
+        "Zwraca czy pvp w gildii jest włączone czy wyłączone"
+      ],
+      "patterns": [
+        "%types.guild%['s] pvp [[is] enabled]",
+        "%text%['s] [guild] pvp [[is] enabled]",
+        "%offline player%['s] guild['s] pvp [[is] enabled]",
+        "%location%['s] guild['s] pvp [[is] enabled]",
+        "%block%['s] guild['s] pvp [[is] enabled]",
+        "%object%['s] guild['s] pvp [[is] enabled]"
+      ],
+      "examples": [
+        "send \"%\"AC4U\" guild pvp%\"",
+        "set {_pvpStatus} to \"AC4U\" guild pvp"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "GuildAlliesExpression",
+      "name": "Guild Allies",
+      "documented": true,
+      "description": [
+        "Zwraca gildie sojusznicze gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] allies",
+        "%text%['s] [guild] allies",
+        "%offline player%['s] guild['s] allies",
+        "%location%['s] guild['s] allies",
+        "%block%['s] guild['s] allies",
+        "%object%['s] guild['s] allies"
+      ],
+      "examples": [
+        "loop \"AC4U\" guild allies:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "GuildDeathsExpression",
+      "name": "Guild Deaths",
+      "documented": true,
+      "description": [
+        "Zwraca liczbę śmierci gildii (sumę wszystkich śmierci jej członków)"
+      ],
+      "patterns": [
+        "%types.guild%['s] [(rank|ranking)] deaths [(amount|count)]",
+        "%text%['s] [guild] [(rank|ranking)] deaths [(amount|count)]",
+        "%offline player%['s] guild['s] [(rank|ranking)] deaths [(amount|count)]",
+        "%location%['s] guild['s] [(rank|ranking)] deaths [(amount|count)]",
+        "%block%['s] guild['s] [(rank|ranking)] deaths [(amount|count)]",
+        "%object%['s] guild['s] [(rank|ranking)] deaths [(amount|count)]"
+      ],
+      "examples": [
+        "send \"%\"\"FajnaGildia\"\" guild deaths%\"",
+        "set {_deaths} to \"FajnaGildia\" guild deaths"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "PlayerGuildExpression",
+      "name": "Player Guild",
+      "documented": true,
+      "description": [
+        "Zwraca gildię gracza"
+      ],
+      "patterns": [
+        "%offline player%['s] guild"
+      ],
+      "examples": [
+        "send \"%player guild%\"",
+        "set {_guild} to player's guild"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "GuildNameExpression",
+      "name": "Guild Name",
+      "documented": true,
+      "description": [
+        "Zwraca nazwę gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] name",
+        "%text%['s] [guild] name",
+        "%offline player%['s] guild['s] name",
+        "%location%['s] guild['s] name",
+        "%block%['s] guild['s] name",
+        "%object%['s] guild['s] name"
+      ],
+      "examples": [
+        "send \"%player's guild name%\"",
+        "set {_name} to player's guild name"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "GuildKillsExpression",
+      "name": "Guild Kills",
+      "documented": true,
+      "description": [
+        "Zwraca liczbę zabójstw gildii (sumę wszystkich zabójstw jej członków)"
+      ],
+      "patterns": [
+        "%types.guild%['s] [(rank|ranking)] kills [(amount|count)]",
+        "%text%['s] [guild] [(rank|ranking)] kills [(amount|count)]",
+        "%offline player%['s] guild['s] [(rank|ranking)] kills [(amount|count)]",
+        "%location%['s] guild['s] [(rank|ranking)] kills [(amount|count)]",
+        "%block%['s] guild['s] [(rank|ranking)] kills [(amount|count)]",
+        "%object%['s] guild['s] [(rank|ranking)] kills [(amount|count)]"
+      ],
+      "examples": [
+        "send \"%\"\"FajnaGildia\"\" guild kills%\"",
+        "set {_kills} to \"FajnaGildia\" guild kills"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "GuildAtPlayerLocationExpression",
+      "name": "Guild At Player Location",
+      "documented": true,
+      "description": [
+        "Zwraca gildie znajdującą się w lokalizacji gracza (Gildia na której terenie znajduje sie gracz)"
+      ],
+      "patterns": [
+        "guild at %offline player%['s] location"
+      ],
+      "examples": [
+        "send \"%guild at player's location%\"",
+        "set {_guild} to guild at player's location"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "GuildUpperBoundLocationExpression",
+      "name": "Guild Upper Bound Location",
+      "documented": true,
+      "description": [
+        "Zwraca górny skrajny punkt regionu gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] [region] (upper|up) (bound|point) [location]",
+        "%text%['s] [guild] [region] (upper|up) (bound|point) [location]",
+        "%offline player%['s] guild['s] [region] (upper|up) (bound|point) [location]",
+        "%location%['s] guild['s] [region] (upper|up) (bound|point) [location]",
+        "%block%['s] guild['s] [region] (upper|up) (bound|point) [location]",
+        "%object%['s] guild['s] [region] (upper|up) (bound|point) [location]"
+      ],
+      "examples": [
+        "send \"%\"AC4U\" guild region upper bound%\"",
+        "set {_upperBound} to \"AC4U\" guild region upper bound"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "GuildOwnerExpression",
+      "name": "Guild Owner",
+      "documented": true,
+      "description": [
+        "Zwraca właściciela gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] (owner|leader)",
+        "%text%['s] [guild] (owner|leader)",
+        "%offline player%['s] guild['s] (owner|leader)",
+        "%location%['s] guild['s] (owner|leader)",
+        "%block%['s] guild['s] (owner|leader)",
+        "%object%['s] guild['s] (owner|leader)"
+      ],
+      "examples": [
+        "send \"%player's guild owner%\"",
+        "set {_owner} to player's guild owner"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "PlayerKDRExpression",
+      "name": "Player KDR",
+      "documented": true,
+      "description": [
+        "Zwraca KDR gracza"
+      ],
+      "patterns": [
+        "%offline player%['s] [(rank|ranking)] (kdr|kills to deaths ratio)"
+      ],
+      "examples": [
+        "send \"%player kdr%\"",
+        "set {_kdr} to player's kdr"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "GuildOnlineMembersExpression",
+      "name": "Guild Online Members",
+      "documented": true,
+      "description": [
+        "Zwraca członków gildii, którzy są online"
+      ],
+      "patterns": [
+        "%types.guild%['s] online members",
+        "%text%['s] [guild] online members",
+        "%offline player%['s] guild['s] online members",
+        "%location%['s] guild['s] online members",
+        "%block%['s] guild['s] online members",
+        "%object%['s] guild['s] online members"
+      ],
+      "examples": [
+        "loop player's guild online members:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "PlayerDeathsExpression",
+      "name": "Player Deaths",
+      "documented": true,
+      "description": [
+        "Zwraca liczbę śmierci gracza"
+      ],
+      "patterns": [
+        "%offline player%['s] [(rank|ranking)] deaths [(amount|count)]"
+      ],
+      "examples": [
+        "send \"%player deaths%\"",
+        "set {_deaths} to player's deaths"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "GuildPlayersInRegionExpression",
+      "name": "Players In Guild Region",
+      "documented": true,
+      "description": [
+        "Zwraca listę graczy znajdujących się na terenie gildii"
+      ],
+      "patterns": [
+        "players in %types.guild%['s] region",
+        "players in %text%['s] [guild] region",
+        "players in %offline player%['s] [guild] region",
+        "players in %location%['s] [guild] region",
+        "players in %block%['s] [guild] region",
+        "players in %object%['s] [guild] region"
+      ],
+      "examples": [
+        "loop players in (location at (100, 100, 100) in world \"world\") guild region:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "GuildValidityDateExpression",
+      "name": "Guild Validity Date",
+      "documented": true,
+      "description": [
+        "Zwraca date do kiedy ważna jest gildia"
+      ],
+      "patterns": [
+        "%types.guild%['s] validity date",
+        "%text%['s] [guild] validity date",
+        "%offline player%['s] guild['s] validity date",
+        "%location%['s] guild['s] validity date",
+        "%block%['s] guild['s] validity date",
+        "%object%['s] guild['s] validity date"
+      ],
+      "examples": [
+        "send \"%\"AC4U\" guild validity date%\"",
+        "set {_time} to \"AC4U\" guild validity date"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "GuildAreaExpression",
+      "name": "Guild Area",
+      "documented": true,
+      "description": [
+        "Zwraca powierzchnie regionu gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] [region] area",
+        "%text%['s] [guild] [region] area",
+        "%offline player%['s] guild['s] [region] area",
+        "%location%['s] guild['s] [region] area",
+        "%block%['s] guild['s] [region] area",
+        "%object%['s] guild['s] [region] area"
+      ],
+      "examples": [
+        "send \"%\"\"AC4U\"\" guild region area%\"",
+        "set {_area} to \"AC4U\" guild region area"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "GuildOnlineDeputiesExpression",
+      "name": "Guild Online Deputies",
+      "documented": true,
+      "description": [
+        "Zwraca zastępców gildii którzy są online"
+      ],
+      "patterns": [
+        "%object%['s] [guild] online deputies",
+        "%types.guild%['s] online deputies",
+        "%text%['s] [guild] online deputies",
+        "%offline player%['s] guild['s] online deputies",
+        "%location%['s] guild['s] online deputies",
+        "%block%['s] guild['s] online deputies",
+        "%object%['s] guild['s] online deputies"
+      ],
+      "examples": [
+        "loop player's guild online deputies:",
+        "\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "GuildFromTagExpression",
+      "name": "Guild From Tag",
+      "documented": true,
+      "description": [
+        "Zwraca gildie po tagu"
+      ],
+      "patterns": [
+        "guild from tag %text%",
+        "guild with tag %text%"
+      ],
+      "examples": [
+        "set {_guild} to guild with tag \"AC4U\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "GuildBornExpression",
+      "name": "Guild Born",
+      "documented": true,
+      "description": [
+        "Zwraca date narodzin gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] born [date]",
+        "%text%['s] [guild] born [date]",
+        "%offline player%['s] guild['s] born [date]",
+        "%location%['s] guild['s] born [date]",
+        "%block%['s] guild['s] born [date]",
+        "%object%['s] guild['s] born [date]"
+      ],
+      "examples": [
+        "send \"%\"\"AC4U\"\" guild born date%\"",
+        "set {_born} to \"AC4U\" guild born date"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "GuildKDRExpression",
+      "name": "Guild KDR",
+      "documented": true,
+      "description": [
+        "Zwraca KDR gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] [(rank|ranking)] kdr",
+        "%text%['s] [guild] [(rank|ranking)] kdr",
+        "%offline player%['s] guild['s] [(rank|ranking)] kdr",
+        "%location%['s] guild['s] [(rank|ranking)] kdr",
+        "%block%['s] guild['s] [(rank|ranking)] kdr",
+        "%object%['s] guild['s] [(rank|ranking)] kdr"
+      ],
+      "examples": [
+        "send \"%\"\"FajnaGildia\"\" guild kdr%\"",
+        "set {_kdr} to \"FajnGildia\" guild kdr"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "GuildLowerBoundLocationExpression",
+      "name": "Guild Lower Bound Location",
+      "documented": true,
+      "description": [
+        "Zwraca dolny skrajny punkt regionu gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] [region] (lower|down) (bound|point) [location]",
+        "%text%['s] [guild] [region] (lower|down) (bound|point) [location]",
+        "%offline player%['s] guild['s] [region] (lower|down) (bound|point) [location]",
+        "%location%['s] guild['s] [region] (lower|down) (bound|point) [location]",
+        "%block%['s] guild['s] [region] (lower|down) (bound|point) [location]",
+        "%object%['s] guild['s] [region] (lower|down) (bound|point) [location]"
+      ],
+      "examples": [
+        "send \"%\"AC4U\" guild region lower bound%\"",
+        "set {_lowerBound} to \"AC4U\" guild region lower bound"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "GuildHomeLocationExpression",
+      "name": "Guild Home Location",
+      "documented": true,
+      "description": [
+        "Zwraca lokalizację bazy gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] (home|base) [location]",
+        "%text%['s] [guild] (home|base) [location]",
+        "%offline player%['s] guild['s] (home|base) [location]",
+        "%location%['s] guild['s] (home|base) [location]",
+        "%block%['s] guild['s] (home|base) [location]",
+        "%object%['s] guild['s] (home|base) [location]"
+      ],
+      "examples": [
+        "send \"%\"AC4U\" guild home location%\"",
+        "set {_home} to \"AC4U\" guild home location"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "GuildEnlargeLevelExpression",
+      "name": "Guild Enlarge Level",
+      "documented": true,
+      "description": [
+        "Zwraca poziom powiększenia gildii"
+      ],
+      "patterns": [
+        "%types.guild%['s] [region] enlarge (level|lvl)",
+        "%text%['s] [guild] [region] enlarge (level|lvl)",
+        "%offline player%['s] guild['s] [region] enlarge (level|lvl)",
+        "%location%['s] guild['s] [region] enlarge (level|lvl)",
+        "%block%['s] guild['s] [region] enlarge (level|lvl)",
+        "%object%['s] guild['s] [region] enlarge (level|lvl)"
+      ],
+      "examples": [
+        "send \"%\"AC4U\" guild enlarge level%\"",
+        "set {_enlarge} to \"AC4U\" guild enlarge level"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "GuildAtLocationExpression",
+      "name": "Guild At Location",
+      "documented": true,
+      "description": [
+        "Zwraca gildie w danej lokalizacji"
+      ],
+      "patterns": [
+        "guild at [location] %location%"
+      ],
+      "examples": [
+        "set {_guild} to guild at player's location"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "TopGuildExpression",
+      "name": "Guild In Position",
+      "documented": true,
+      "description": [
+        "Zwraca gildie na danej pozycji w rankingu"
+      ],
+      "patterns": [
+        "guild in position %number% [of (top|rank|ranking)]",
+        "guild in position %number% [of %text% (top|rank|ranking)]"
+      ],
+      "examples": [
+        "send \"%guild in position 1%\"",
+        "set {_guildOnPosition} to guild in position 4"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "guild"
+    },
+    {
+      "id": "GuildPositionExpression",
+      "name": "Guild Top Position",
+      "documented": true,
+      "description": [
+        "Zwraca pozycje gildii w rankingu"
+      ],
+      "patterns": [
+        "%types.guild%['s] [(rank|ranking)] position [of %text%]",
+        "%text%['s] [guild] [(rank|ranking)] position [of %text%]",
+        "%offline player%['s] guild['s] [(rank|ranking)] position [of %text%]",
+        "%location%['s] guild['s] [(rank|ranking)] position [of %text%]",
+        "%block%['s] guild['s] [(rank|ranking)] position [of %text%]",
+        "%object%['s] guild['s] [(rank|ranking)] position [of %text%]"
+      ],
+      "examples": [
+        "send \"%player's guild top position%\"",
+        "set {_position} to player's guild top position"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "TopPlayerExpression",
+      "name": "Player In Position",
+      "documented": true,
+      "description": [
+        "Zwraca gracza na danej pozycji w rankingu"
+      ],
+      "patterns": [
+        "player in position %number% [of (top|rank|ranking)]",
+        "player in position %number% [of %text% (top|rank|ranking)]"
+      ],
+      "examples": [
+        "send \"%player in position 1%\"",
+        "set {_playerOnPosition} to player in position 4"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "PlayerPositionExpression",
+      "name": "Player Top Position",
+      "documented": true,
+      "description": [
+        "Zwraca pozycje gracza w rankingu"
+      ],
+      "patterns": [
+        "%offline player%['s] [(top|rank|ranking)] position [of %text%]"
+      ],
+      "examples": [
+        "send \"%player top position%\"",
+        "set {_position} to player's top position"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "cause",
+      "name": "cause",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "cause"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "guild",
+      "name": "guild",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "guild"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 139,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

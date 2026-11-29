@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "slug": "mythicskriptaddon",
+  "name": "MythicSkriptAddon",
+  "repo": "BerndiVader/MythicSkriptAddon",
+  "generations": [
+    {
+      "id": "20261129-171050-0.99.7",
+      "release": {
+        "tag": "0.99.7",
+        "name": "MythicSkript 0.99.7",
+        "url": "https://github.com/BerndiVader/MythicSkriptAddon/releases/tag/0.99.7",
+        "publishedAt": "2024-04-12T19:59:57Z"
+      },
+      "assetId": 161806323,
+      "assetName": "MythicSkriptAddon-0.99.7.jar",
+      "jarUrl": "https://github.com/BerndiVader/MythicSkriptAddon/releases/download/0.99.7/MythicSkriptAddon-0.99.7.jar",
+      "jarSha256": "1d4aee45b5da1e4b6895ec8eb626506e574b2e89d67a66bf67b36f5f2b263067",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "MISSING_DEPENDENCY",
+      "errorMessage": "MythicSkriptAddon requires MythicMobs, absent from deps.json",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "MythicSkriptAddon",
+        "version": "0.99.7",
+        "apiVersion": "1.13"
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T17:10:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

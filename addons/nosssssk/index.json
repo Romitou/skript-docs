@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "nosssssk",
+  "name": "Nosssssk",
+  "repo": "nosssy-croissant/Nosssssk",
+  "latest": "20261129-171050-v1.0.0",
+  "generations": [
+    {
+      "id": "20261129-171050-v1.0.0",
+      "release": {
+        "tag": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/nosssy-croissant/Nosssssk/releases/tag/v1.0.0",
+        "publishedAt": "2025-07-19T20:05:39Z"
+      },
+      "assetId": 274435404,
+      "assetName": "Nosssssk-1.0.jar",
+      "jarUrl": "https://github.com/nosssy-croissant/Nosssssk/releases/download/v1.0.0/Nosssssk-1.0.jar",
+      "jarSha256": "00630b619acaa7688d6624223f71e29088a0dbe6652d4c8c3be4c52344b44461",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-171050-v1.0.0.json",
+      "syntaxCount": 1,
+      "plugin": {
+        "name": "Nosssssk",
+        "version": "1.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T17:10:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

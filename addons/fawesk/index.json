@@ -5,6 +5,43 @@
   "repo": "TheLimeGlass/Fawesk",
   "generations": [
     {
+      "id": "20261129-171050-2.5",
+      "release": {
+        "tag": "2.5",
+        "name": "2.5",
+        "url": "https://github.com/TheLimeGlass/Fawesk/releases/tag/2.5",
+        "publishedAt": "2026-04-16T03:32:47Z"
+      },
+      "assetId": 397490041,
+      "assetName": "Fawesk-2.5.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Fawesk/releases/download/2.5/Fawesk-2.5.jar",
+      "jarSha256": "c6cb304b46e39f9b7a623b92a7f16465f8c89d882727acadfb9963f1a636ad42",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_FOUND",
+      "errorMessage": "No plugin named 'Fawesk' is installed",
+      "log": "20261129-171050-2.5.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Fawesk",
+        "version": "2.5",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "FastAsyncWorldEdit"
+      ],
+      "warnings": [
+        "Fawesk did not load on Minecraft 1.21.11 (TARGET_NOT_FOUND)",
+        "Fawesk did not load on Minecraft 26.3 (TARGET_NOT_FOUND)"
+      ],
+      "generatedAt": "2026-11-29T17:10:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    },
+    {
       "id": "20261129-165022-2.5",
       "release": {
         "tag": "2.5",
