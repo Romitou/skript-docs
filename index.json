@@ -458,19 +458,6 @@
       }
     },
     {
-      "slug": "proxyhandler",
-      "name": "ProxyHandler",
-      "repo": "0backs/ProxyHandler",
-      "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-191440-Update",
-        "release": "Update",
-        "status": "failed",
-        "errorCode": "NO_PLUGIN_YML"
-      }
-    },
-    {
       "slug": "quickshop-skript",
       "name": "QuickShop-Skript",
       "repo": "lRENyaaa/quickshop-skript",
@@ -500,19 +487,6 @@
         "generation": "20261129-191440-v1.2.3",
         "release": "v1.2.3",
         "status": "succeeded"
-      }
-    },
-    {
-      "slug": "sastore",
-      "name": "SAStore",
-      "repo": "supermcdk/store_plugin",
-      "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-191440-V1.2.1",
-        "release": "V1.2.1",
-        "status": "failed",
-        "errorCode": "NO_SYNTAX"
       }
     },
     {
@@ -1025,19 +999,6 @@
         "generation": "20261129-193350-1.0",
         "release": "1.0",
         "status": "succeeded"
-      }
-    },
-    {
-      "slug": "sknothing",
-      "name": "SkNothing",
-      "repo": "Asleeepp/SkNothing",
-      "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-193350-v1.0",
-        "release": "v1.0",
-        "status": "failed",
-        "errorCode": "NO_SYNTAX"
       }
     },
     {
