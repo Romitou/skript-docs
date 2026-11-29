@@ -1,0 +1,497 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skGull",
+    "version": "0.0.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "zone_boundary",
+      "name": "On Zone Boundary",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "zone (enter|exit) [of %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "click_hold",
+      "name": "On Click Hold",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "hold [left|right] click [for %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_see_entity",
+      "name": "On Player See Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player (see|witness) [a|an] [%entity type%] [within %number% [blocks]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_look_at_entity",
+      "name": "On Player Look At Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player look[ing] at [%entity types%] [within %number% [blocks]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_looking_at_entity",
+      "name": "On Player Looking At Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player looking at [%entity type%] [within %number% [blocks]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsHolding",
+      "name": "Is Holding",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% is holding [left|right] click",
+        "%player% is(n't| not) holding [left|right] click"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsVisible",
+      "name": "Is Visible",
+      "documented": true,
+      "description": [
+        "Checks if a player has a clear line of sight to an entity (not blocked by walls)."
+      ],
+      "patterns": [
+        "%entity% is visible to %player%",
+        "%entity% is(n't| not) visible to %player%"
+      ],
+      "examples": [
+        "if targeted entity is visible to player:",
+        "    send \"I see you!\"",
+        "if {target} is not visible to player:",
+        "    send \"They are behind cover!\""
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondInZone",
+      "name": "Is In Zone (Cuboid)",
+      "documented": true,
+      "description": [
+        "Checks if an entity is within a cuboid region defined by two locations."
+      ],
+      "patterns": [
+        "%entity% is (within|in) zone %location% to %location%"
+      ],
+      "examples": [
+        "if player is in zone {loc1} to {loc2}:"
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffFakeBorder",
+      "name": "Fake Border",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "show fake [world] border (to|for) %players%",
+        "remove fake [world] border (from|for) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAIControl",
+      "name": "AI Control",
+      "documented": true,
+      "description": [
+        "Enable or disable the AI (awareness) of one or more mobs. Disabled mobs will not move or target players."
+      ],
+      "patterns": [
+        "(enable|turn on) [the] ai of %entities%",
+        "(disable|turn off) [the] ai of %entities%"
+      ],
+      "examples": [
+        "disable ai of target entity",
+        "enable the ai of all zombies in radius 10"
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMakeShiny",
+      "name": "Make Item Shiny",
+      "documented": true,
+      "description": [
+        "Adds an enchantment glint (shiny effect) to an item. Uses the 1.21+ glint override with a legacy fallback (Enchantment + Hide Flags)."
+      ],
+      "patterns": [
+        "make %item stacks% [look] shiny"
+      ],
+      "examples": [
+        "make player's held item shiny",
+        "make {_item} look shiny"
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMakeDull",
+      "name": "Make Item Dull",
+      "documented": true,
+      "description": [
+        "Removes the enchantment glint (shiny effect) from an item, including the 1.21+ glint override."
+      ],
+      "patterns": [
+        "make %item stacks% [look] (dull|unshiny)"
+      ],
+      "examples": [
+        "make player's held item dull",
+        "make all items in player's inventory unshiny"
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetHold",
+      "name": "Reset Hold",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset [click] hold [state] of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteZone",
+      "name": "Delete Zone",
+      "documented": true,
+      "description": [
+        "Removes an existing zone by its name."
+      ],
+      "patterns": [
+        "(delete|remove) zone %text%"
+      ],
+      "examples": [
+        "delete zone \"Sector-7\""
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEntityDoorPower",
+      "name": "Entity Door Power",
+      "documented": true,
+      "description": [
+        "Allows or disallows an entity from opening and passing through doors.",
+        "This increases the mob's follow range and updates their pathfinding flags.",
+        "It also enables a physical door-opening task if the 'allow' syntax is used."
+      ],
+      "patterns": [
+        "allow %entity% to (pass|open) doors",
+        "disallow %entity% from (passing|opening) doors"
+      ],
+      "examples": [
+        "allow target entity to open doors",
+        "disallow all zombies from passing doors"
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPersonalBorder",
+      "name": "Personal Border",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set personal border for %players% to center %location% with size %number%",
+        "reset personal border for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetEntityPath",
+      "name": "Set Entity Path",
+      "documented": true,
+      "description": [
+        "Forces a mob to follow a list of locations sequentially. The pathing will pause if the mob acquires a combat target and resume once the target is cleared."
+      ],
+      "patterns": [
+        "force %entity% to follow path %locations% at speed %number%"
+      ],
+      "examples": [
+        "force target entity to follow path {waypoints::*} at speed 1.2"
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPathfind",
+      "name": "Pathfind Entity",
+      "documented": true,
+      "description": [
+        "Calculates and executes a path for an entity to a specific location using the built-in Minecraft pathfinder."
+      ],
+      "patterns": [
+        "pathfind %entity% to %location% [at speed %number%]",
+        "make %entity% pathfind to %location% [at speed %number%]"
+      ],
+      "examples": [
+        "pathfind target entity to player's location at speed 1.5",
+        "make last spawned zombie pathfind to {objective.loc}"
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEntityPatrol",
+      "name": "Force Entity Patrol",
+      "documented": true,
+      "description": [
+        "Forces a mob to indefinitely patrol a list of locations. If the mob acquires a target, it will pause the patrol to fight, then resume once the target is lost."
+      ],
+      "patterns": [
+        "force %entity% to (patrol|loop path) %locations% at speed %number%"
+      ],
+      "examples": [
+        "force target entity to patrol {points::*} at speed 1.2"
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetMenuSlot",
+      "name": "Set Menu Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set menu slot %number% of %player% to %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateZone",
+      "name": "Create Zone",
+      "documented": true,
+      "description": [
+        "Creates and registers a new zone using two locations as the corners of a cuboid."
+      ],
+      "patterns": [
+        "create [a] [new] zone named %text% from %location% to %location%"
+      ],
+      "examples": [
+        "create a new  zone named \"Sector-7\" from {loc1} to {loc2}"
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSphereRaycast",
+      "name": "Sphere Raycast",
+      "documented": true,
+      "description": [
+        "Performs a 'thick' raycast (sphere-based) from a location to detect entities and blocks, with an optional result storage."
+      ],
+      "patterns": [
+        "sphere raycast from %location% with radius %number% for %number% blocks [and store [result] in %objects%]"
+      ],
+      "examples": [
+        "sphere raycast from player with radius 1.5 for 20 blocks",
+        "sphere raycast from eye location of player with radius 0.5 for 10 blocks and store result in {_hit}"
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAskGroq",
+      "name": "Ask Groq",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "ask groq %text% with key %text% [and system %text%] and store [result] in %~objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEmitSound",
+      "name": "Emit Sound Loop",
+      "documented": true,
+      "description": [
+        "Causes an entity to emit a specific sound at regular intervals. If a sound is already being emitted, starting a new one will replace it."
+      ],
+      "patterns": [
+        "emit %text% from %entity% every %time span% [with volume %number%] [with pitch %number%]",
+        "stop emitting [sounds] from %entity%"
+      ],
+      "examples": [
+        "emit \"block.note_block.bit\" from player every 10 ticks with volume 0.5 with pitch 1.0",
+        "stop emitting sounds from player"
+      ],
+      "since": [
+        "0.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOpenPagedMenu",
+      "name": "Open Paged Menu",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open paged menu named %text% with %number% rows using %item stacks% to %player% [max pages %number%] [always show buttons] with buttons %item stack% at %number% and %item stack% at %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAnimateArmorStand",
+      "name": "Animate Armor Stand",
+      "documented": true,
+      "description": [
+        "Smoothly animates a specific part of an armor stand to a new rotation over a period of ticks.",
+        "Indices: 0:head, 1:body, 2:left arm, 3:right arm, 4:left leg, 5:right leg"
+      ],
+      "patterns": [
+        "animate %entity%'s [part] %number% to %number%, %number%, %number% over %number% ticks"
+      ],
+      "examples": [
+        "animate target entity's part 3 to 90, 0, 0 over 20 ticks"
+      ],
+      "since": [
+        "0.0.3"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprHitPart",
+      "name": "Hit Part",
+      "documented": true,
+      "description": [
+        "Returns the specific part of an entity (head, body, or feet) that was hit/looked at in a look event."
+      ],
+      "patterns": [
+        "[the] [hit] (part|bone|section) [of [the] entity]"
+      ],
+      "examples": [
+        "on player look at zombie:\n    send \"You are looking at the zombie's %hit part%\""
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAllZones",
+      "name": "All Active Zones",
+      "documented": true,
+      "description": [
+        "Returns a list of all currently active zones."
+      ],
+      "patterns": [
+        "[all] [active] zones"
+      ],
+      "examples": [
+        "set {_zones::*} to all active zones"
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprHoldTime",
+      "name": "Hold Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [current] hold duration of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 29,
+    "ambiguous": 0,
+    "undocumented": 13
+  }
+}

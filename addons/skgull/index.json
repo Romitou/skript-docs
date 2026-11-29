@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "skgull",
+  "name": "skGull",
+  "repo": "SerratedGull401/skGull",
+  "latest": "20261129-193350-skGull_0.0.5",
+  "generations": [
+    {
+      "id": "20261129-193350-skGull_0.0.5",
+      "release": {
+        "tag": "skGull_0.0.5",
+        "name": "skGull 0.0.5",
+        "url": "https://github.com/SerratedGull401/skGull/releases/tag/skGull_0.0.5",
+        "publishedAt": "2026-03-20T18:55:30Z"
+      },
+      "assetId": 378114513,
+      "assetName": "skGull-0.0.5.jar",
+      "jarUrl": "https://github.com/SerratedGull401/skGull/releases/download/skGull_0.0.5/skGull-0.0.5.jar",
+      "jarSha256": "004a03ff380a48f58620e1e40ab377e4352641bd1857d6fcf6e16839ce94734b",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-193350-skGull_0.0.5.json",
+      "syntaxCount": 29,
+      "plugin": {
+        "name": "skGull",
+        "version": "0.0.3",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:33:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

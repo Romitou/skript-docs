@@ -1,0 +1,329 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skNoise",
+    "version": "1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "CellularDistanceExpr",
+      "name": "Cellular Distance Function",
+      "documented": true,
+      "description": [
+        "Get/Change the cellular distance function used in a cellular generator"
+      ],
+      "patterns": [
+        "[sknoise] (cellular|voronoi) distance [function] of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set cellular distance of {_gen} to Hybrid"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "cellular distance type"
+    },
+    {
+      "id": "GainExpr",
+      "name": "Gain of Generator",
+      "documented": true,
+      "description": [
+        "Get/Change the gain of a generator (Generator must have a fractal type active)"
+      ],
+      "patterns": [
+        "[sknoise] gain of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set gain of {_gen} to 0.05",
+        "add 0.5 to gain of {_gen}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "FractalExpr",
+      "name": "Fractal Type of Generator",
+      "documented": true,
+      "description": [
+        "Get/Change the fractal type of a generator"
+      ],
+      "patterns": [
+        "[sknoise] fractal [type] of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set fractal type of {_gen} to Ridged",
+        "reset fractal type of {_gen}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fractal type"
+    },
+    {
+      "id": "WeightedStrengthExpr",
+      "name": "Weighted Strength of Generator",
+      "documented": true,
+      "description": [
+        "Get/Change the weighted strength of a generator (Generator must have a fractal type active)"
+      ],
+      "patterns": [
+        "[sknoise] weighted strength of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set weighted strength of {_gen} to 0.05",
+        "add 0.5 to weighted strength of {_gen}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "LacunarityExpr",
+      "name": "Lacunarity of Generator",
+      "documented": true,
+      "description": [
+        "Get/Change the lacunarity of a generator (Generator must have a fractal type active)"
+      ],
+      "patterns": [
+        "[sknoise] lacunarity of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set lacunarity of {_gen} to 0.05",
+        "add 0.5 to lacunarity of {_gen}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "CellularJitterExpr",
+      "name": "Cellular Jitter of Generator",
+      "documented": true,
+      "description": [
+        "Get/Change the cellular jitter of a generator (Generator must have fractal type set to Cellular)"
+      ],
+      "patterns": [
+        "[sknoise] (cellular|voronoi) jitter of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set cellular jitter of {_gen} to 0.05",
+        "add 0.5 to cellular jitter of {_gen}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "OctavesExpr",
+      "name": "Octave Count of Generator",
+      "documented": true,
+      "description": [
+        "Get/Change the octaves of a generator (Generator must have a fractal type active)"
+      ],
+      "patterns": [
+        "[sknoise] octave[s] [count] of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set octave count of {_gen} to 4",
+        "add 1 to octave count of {_gen}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "PingPongStrengthExpr",
+      "name": "PingPong Strength of Generator",
+      "documented": true,
+      "description": [
+        "Get/Change the ping pong strength of a generator (Generator must have fractal type set to PingPong)"
+      ],
+      "patterns": [
+        "[sknoise] ping[ ]pong strength of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set ping pong strength of {_gen} to 2",
+        "add 0.5 to ping pong strength of {_gen}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "CellularReturnExpr",
+      "name": "Cellular Return Type",
+      "documented": true,
+      "description": [
+        "Get/Change the cellular return type of a generator (Only for cellular generators)"
+      ],
+      "patterns": [
+        "[sknoise] (cellular|voronoi) return type of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set cellular return type of {_gen} to CellValue"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "cellular return type"
+    },
+    {
+      "id": "AverageExpr",
+      "name": "Average of Numbers",
+      "documented": true,
+      "description": [
+        "Get the average of a list of numbers"
+      ],
+      "patterns": [
+        "[sknoise] av(erage|g) of %numbers%"
+      ],
+      "examples": [
+        "set {_v} to avg of {_nums::*}",
+        "set {_v} to average of 1, 2, 3"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "FrequencyExpr",
+      "name": "Frequency of Generator",
+      "documented": true,
+      "description": [
+        "Get/Change the frequency of a generator"
+      ],
+      "patterns": [
+        "[sknoise] frequency of %types.noisegenerator%"
+      ],
+      "examples": [
+        "set frequency of {_gen} to 0.05",
+        "add 0.5 to frequency of {_gen}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "NewGeneratorExpr",
+      "name": "New Generator",
+      "documented": true,
+      "description": [
+        "Create a new generator object"
+      ],
+      "patterns": [
+        "[sknoise] new %types.generatortype% [noise] generator [with seed %number%]"
+      ],
+      "examples": [
+        "set {_gen} to new perlin generator with seed 69",
+        "set {_gen} to new cellular generator"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "noise generator"
+    },
+    {
+      "id": "GetValueExpr",
+      "name": "Get Value of Generator",
+      "documented": true,
+      "description": [
+        "Returns a value at a given location using the provided generator"
+      ],
+      "patterns": [
+        "[sknoise] value (of|using) %types.noisegenerator% at %location%",
+        "[sknoise] value (of|using) %types.noisegenerator% at %number%[,] %number%[,] [and] %number%"
+      ],
+      "examples": [
+        "value of {_generator} at player's location"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "cellulardistancetype",
+      "name": "cellular distance type",
+      "documented": true,
+      "description": [
+        "Type of a cellular distance. Valid: Euclidean, EuclideanSq, Manhattan, Hybrid"
+      ],
+      "patterns": [
+        "cellulardistancetype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "cellularreturntype",
+      "name": "cellular return type",
+      "documented": true,
+      "description": [
+        "Type of a cellular return. Valid: CellValue, Distance, Distance2, Distance2Add, Distance2Sub, Distance2Mul, Distance2Div"
+      ],
+      "patterns": [
+        "cellularreturntype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "fractaltype",
+      "name": "fractal type",
+      "documented": true,
+      "description": [
+        "Type of a fractal. Valid: None, FBm, Ridged, PingPong, DomainWarpProgressive, DomainWarpIndependent"
+      ],
+      "patterns": [
+        "fractaltype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "noisegenerator",
+      "name": "noise generator",
+      "documented": true,
+      "description": [
+        "Represents a noise generator"
+      ],
+      "patterns": [
+        "noisegenerator"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "generatortype",
+      "name": "generator type",
+      "documented": true,
+      "description": [
+        "Type of a generator. Valid: Perlin, Cellular/Voronoi, Simplex, Value"
+      ],
+      "patterns": [
+        "generatortype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 18,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

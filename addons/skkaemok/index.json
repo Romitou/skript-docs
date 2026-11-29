@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "skkaemok",
+  "name": "skkaemok",
+  "repo": "kkaemok/Skkaemok",
+  "latest": "20261129-193350-1.9",
+  "generations": [
+    {
+      "id": "20261129-193350-1.9",
+      "release": {
+        "tag": "1.9",
+        "name": "1.9",
+        "url": "https://github.com/kkaemok/Skkaemok/releases/tag/1.9",
+        "publishedAt": "2026-10-15T10:28:39Z"
+      },
+      "assetId": 643496770,
+      "assetName": "skkaemok-1.9.jar",
+      "jarUrl": "https://github.com/kkaemok/Skkaemok/releases/download/1.9/skkaemok-1.9.jar",
+      "jarSha256": "5dab20829fba62f18dbf2be84d18523b2a0a5d2a1ba4f6593e0aa770d9d02c64",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-193350-1.9.json",
+      "syntaxCount": 17,
+      "plugin": {
+        "name": "skkaemok",
+        "version": "1.9",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib",
+        "LuckPerms"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: TAB. The syntaxes skkaemok only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-29T19:33:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

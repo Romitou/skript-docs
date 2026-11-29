@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "slug": "sklunar",
+  "name": "SkLunar",
+  "repo": "tarna/SkLunar",
+  "generations": [
+    {
+      "id": "20261129-193350-0.4.0",
+      "release": {
+        "tag": "0.4.0",
+        "name": "Release 0.4.0",
+        "url": "https://github.com/tarna/SkLunar/releases/tag/0.4.0",
+        "publishedAt": "2024-12-13T04:16:23Z"
+      },
+      "assetId": 213051743,
+      "assetName": "SkLunar-0.4.0.jar",
+      "jarUrl": "https://github.com/tarna/SkLunar/releases/download/0.4.0/SkLunar-0.4.0.jar",
+      "jarSha256": "ad21b54992db1c9c15de8a05a3a08f2cbb9f3371d800cdcfd53bce87f18f064e",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "MISSING_DEPENDENCY",
+      "errorMessage": "SkLunar requires Apollo-Bukkit, absent from deps.json",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkLunar",
+        "version": "0.2.0",
+        "apiVersion": "1.13"
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:33:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

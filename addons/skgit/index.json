@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "skgit",
+  "name": "SkGit",
+  "repo": "ryanpeng69/SkGit",
+  "latest": "20261129-193350-1.0.0",
+  "generations": [
+    {
+      "id": "20261129-193350-1.0.0",
+      "release": {
+        "tag": "1.0.0",
+        "name": "1.0.0",
+        "url": "https://github.com/ryanpeng69/SkGit/releases/tag/1.0.0",
+        "publishedAt": "2026-11-17T14:58:14Z"
+      },
+      "assetId": 759476603,
+      "assetName": "SkGit-1.0.0.jar",
+      "jarUrl": "https://github.com/ryanpeng69/SkGit/releases/download/1.0.0/SkGit-1.0.0.jar",
+      "jarSha256": "a8fe2a6182a9e53016062e9d13f52dec0adb8937a01edcb29b2b2887af641836",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-193350-1.0.0.json",
+      "syntaxCount": 30,
+      "plugin": {
+        "name": "SkGit",
+        "version": "1.0.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "SkGit did not load on Minecraft 1.21.11 (TARGET_NOT_FOUND)"
+      ],
+      "generatedAt": "2026-11-29T19:33:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

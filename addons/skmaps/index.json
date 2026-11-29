@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skmaps",
+  "name": "SkMaps",
+  "repo": "meowaphina/SkMaps",
+  "latest": "20261129-193350-v1.2.0",
+  "generations": [
+    {
+      "id": "20261129-193350-v1.2.0",
+      "release": {
+        "tag": "v1.2.0",
+        "name": "1.2.0",
+        "url": "https://github.com/meowaphina/SkMaps/releases/tag/v1.2.0",
+        "publishedAt": "2023-02-03T16:22:47Z"
+      },
+      "assetId": 94198187,
+      "assetName": "SkMaps-1.2.0.jar",
+      "jarUrl": "https://github.com/meowaphina/SkMaps/releases/download/v1.2.0/SkMaps-1.2.0.jar",
+      "jarSha256": "b1e43ae061b0ac22ce79b602bf5b6d03b07b83cdbe009203eb5e5cce42f7b742",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-193350-v1.2.0.json",
+      "syntaxCount": 16,
+      "plugin": {
+        "name": "SkMaps",
+        "version": "1.2.0",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:33:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "slug": "sknothing",
+  "name": "SkNothing",
+  "repo": "Asleeepp/SkNothing",
+  "generations": [
+    {
+      "id": "20261129-193350-v1.0",
+      "release": {
+        "tag": "v1.0",
+        "name": "v1.0",
+        "url": "https://github.com/Asleeepp/SkNothing/releases/tag/v1.0",
+        "publishedAt": "2026-02-07T13:50:13Z"
+      },
+      "assetId": 352191805,
+      "assetName": "SkNothing-1.0.jar",
+      "jarUrl": "https://github.com/Asleeepp/SkNothing/releases/download/v1.0/SkNothing-1.0.jar",
+      "jarSha256": "0a90eb2ab7b3c0c2fefa04c20afcecb6669c3f91d4eea46e7c12a66ebbef402e",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "NO_SYNTAX",
+      "errorMessage": "The add-on registered no syntax on this server.",
+      "log": "20261129-193350-v1.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkNothing",
+        "version": "1.0",
+        "apiVersion": "1.21.11"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:33:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkGit",
+    "version": "1.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondGitIsClean",
+      "name": "Git Is Clean",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%git% (is|are) clean",
+        "%git% (isn't|is not|aren't|are not) clean"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffGitInit",
+      "name": "Git Init",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "git init[ialize] [(in|at) %text%]",
+        "init[ialize] git [repository] [(in|at) %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGitAdd",
+      "name": "Git Add",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "git add (%texts%|all) (to|in) %git%",
+        "add (%texts%|all) (to|in) git %git%",
+        "%git% add (%texts%|all)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGitReset",
+      "name": "Git Reset",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%git% reset [with mode] (soft|mixed|hard) [and (set|change) [the] (ref|head) to %text%]",
+        "git reset %git% [with mode] (soft|mixed|hard) [and (set|change) [the] (ref|head) to %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGitRemove",
+      "name": "Git Remove",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "git (remove|rm) [and delete] (%texts%|all [files]) (from|in) %git%",
+        "(remove|rm) [and delete] (%texts%|all [files]) (from|in) git %git%",
+        "%git% (remove|rm) [and delete] (%texts%|all [files])"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGitFetch",
+      "name": "Git Fetch",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[git] fetch %git% [[from] [the] [remote] %text%]",
+        "%git% fetch [[from] [the] [remote] %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGitCommit",
+      "name": "Git Commit",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[git] commit %git% [with [message|msg] %text%] [amend]",
+        "%git% commit [with [message|msg]|-m] %text% [amend]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGitPull",
+      "name": "Git Pull",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%git% pull [(rebase|[with strategy] (ours|theirs))]",
+        "git pull %git% [(rebase|[with strategy] (ours|theirs))]",
+        "%git% pull from branch %text% [[of [the]] [remote] %text%] [(rebase|[with strategy] (ours|theirs))]",
+        "git pull %git% from branch %text% [[of [the]] [remote] %text%] [(rebase|[with strategy] (ours|theirs))]",
+        "%git% pull from remote %text% [(rebase|[with strategy] (ours|theirs))]",
+        "git pull %git% from remote %text% [(rebase|[with strategy] (ours|theirs))]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGitPush",
+      "name": "Git Push",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%git% (push [force]|[force] push)",
+        "git (push [force]|[force] push) %git%",
+        "%git% (push [force]|[force] push) from [[the] branch] %text% to [[the] branch] %text% [of [the [remote]] %text%]",
+        "git (push [force]|[force] push) %git% from [[the] branch] %text% to [[the] branch] %text% [of [the [remote]] %text%]",
+        "%git% (push [force]|[force] push) to remote %text%",
+        "git (push [force]|[force] push) %git% to remote %text%",
+        "%git% (push [force]|[force] push) to branch %text% [of [the [remote]] %text%]",
+        "git (push [force]|[force] push) %git% to branch %text% [of [the [remote]] %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastInitializedGitRepository",
+      "name": "Last Initialized Git Repository",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "last [created|initialized] [git] repo[sitory]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.gitrepository"
+    },
+    {
+      "id": "ExprGitStatusAdded",
+      "name": "Git Status Added",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (added|new) files of %git%",
+        "%git%'[s] (added|new) files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGitRemotes",
+      "name": "Git Remotes",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [git] remote[s] of %git%",
+        "%git%'[s] [git] remote[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.gitremote"
+    },
+    {
+      "id": "ExprGitRepo",
+      "name": "Git Repo",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [git] repo[sitory] of %git%",
+        "%git%'[s] [git] repo[sitory]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.gitrepository"
+    },
+    {
+      "id": "ExprPersonIdentTimeZoneOffset",
+      "name": "Person Ident Time Zone Offset",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [person] time[ ]zone offset of %personident%",
+        "%personident%'[s] [person] time[ ]zone offset"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprGitRepositoryAt",
+      "name": "Git Repository At",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [local] [git] repo[sitory] (at|in|of) ([path] %text%|root [dir|directory])"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.gitrepository"
+    },
+    {
+      "id": "ExprRepoGitInstance",
+      "name": "Repo Git Instance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] git [instance] of %gitrepository%",
+        "%gitrepository%'[s] git [instance]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.git"
+    },
+    {
+      "id": "ExprPersonIdentEmail",
+      "name": "Person Ident Email",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [person] email of %personident%",
+        "%personident%'[s] [person] email"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGitCommitAuthor",
+      "name": "Git Commit Author",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [commit] (author|creator) of %gitcommit%",
+        "%gitcommit%'[s] [commit] (author|creator)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.personident"
+    },
+    {
+      "id": "ExprGitStatusChanged",
+      "name": "Git Status Changed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (changed|modified) files of %git%",
+        "%git%'[s] (changed|modified) files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGitStatusIgnored",
+      "name": "Git Status Ignored",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (ignored|excluded) files of %git%",
+        "%git%'[s] (ignored|excluded) files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGitBranches",
+      "name": "Git Branches",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [git] branch[es] of %git%",
+        "%git%'[s] [git] branch[es]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGitCommits",
+      "name": "Git Commits",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [git] commit[s] of %git%",
+        "%git%'[s] [git] commit[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.gitcommit"
+    },
+    {
+      "id": "ExprGitStatusUntracked",
+      "name": "Git Status Untracked",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] untracked files of %git%",
+        "%git%'[s] untracked files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRepoHead",
+      "name": "Repo Head",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] head [name] of %gitrepository%",
+        "%gitrepository%'[s] head [name]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGitCommitTime",
+      "name": "Git Commit Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [commit] creation (time|date) of %gitcommit%",
+        "%gitcommit%'[s] [commit] creation (time|date)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprGitStatusRemoved",
+      "name": "Git Status Removed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (removed|deleted) files of %git%",
+        "%git%'[s] (removed|deleted) files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGitCommitMessage",
+      "name": "Git Commit Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [commit] (message|msg) of %gitcommit%",
+        "%gitcommit%'[s] [commit] (message|msg)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGitStatusMissing",
+      "name": "Git Status Missing",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] missing files of %git%",
+        "%git%'[s] missing files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGitStatusConflicting",
+      "name": "Git Status Conflicting",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] conflicting files of %git%",
+        "%git%'[s] conflicting files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTypeGitRemote",
+      "name": "Type Git Remote",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the|a|new|a new] [git] remote (named|with name) %text% with (uri|url|link) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.gitremote"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 30,
+    "ambiguous": 0,
+    "undocumented": 30
+  }
+}

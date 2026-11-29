@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "slug": "skematic",
+  "name": "Skematic",
+  "repo": "Efnilite/skematic",
+  "generations": [
+    {
+      "id": "20261129-193350-v3.0.5",
+      "release": {
+        "tag": "v3.0.5",
+        "name": "v3.0.5 - Hotfix",
+        "url": "https://github.com/Efnilite/skematic/releases/tag/v3.0.5",
+        "publishedAt": "2024-08-28T21:36:17Z"
+      },
+      "assetId": 188945086,
+      "assetName": "Skematic-3.0.5.jar",
+      "jarUrl": "https://github.com/Efnilite/skematic/releases/download/v3.0.5/Skematic-3.0.5.jar",
+      "jarSha256": "9cb593e0dc57ceddfc3d5296047011e0ed022a58c52d67f0fada7c62c97f0d8b",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "EXPORT_CRASHED",
+      "errorMessage": "java.lang.annotation.AnnotationTypeMismatchException: Incorrectly typed data found for annotation element public abstract java.lang.String[] ch.njol.skript.doc.Since.value() (Found data of type java.lang.String[3.0.0, 3.0.3 (centered)])",
+      "log": "20261129-193350-v3.0.5.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Skematic",
+        "version": "3.0.5",
+        "apiVersion": "1.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:33:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

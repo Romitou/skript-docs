@@ -719,6 +719,326 @@
         "release": "v1.1",
         "status": "succeeded"
       }
+    },
+    {
+      "slug": "skellett",
+      "name": "Skellett",
+      "repo": "TheLimeGlass/Skellett",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-2.0.10",
+        "release": "2.0.10",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skelocity",
+      "name": "Skelocity",
+      "repo": "TyladYT/Skelocity",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-1.1",
+        "release": "1.1",
+        "file": "addons/skelocity/20261129-193350-1.1.json",
+        "syntaxCount": 6,
+        "jarSha256": "0f0045172c6adc69ecd6aef9bcbe1b496801e6aae471b17ddfd019a85f341367",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-1.1",
+        "release": "1.1",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skemail",
+      "name": "SkEmail",
+      "repo": "Olyno/SkEmail",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-2.0",
+        "release": "2.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skematic",
+      "name": "Skematic",
+      "repo": "Efnilite/skematic",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-v3.0.5",
+        "release": "v3.0.5",
+        "status": "failed",
+        "errorCode": "EXPORT_CRASHED"
+      }
+    },
+    {
+      "slug": "skent",
+      "name": "Skent",
+      "repo": "Olyno/skent",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-3.4.0",
+        "release": "3.4.0",
+        "file": "addons/skent/20261129-193350-3.4.0.json",
+        "syntaxCount": 62,
+        "jarSha256": "223b6916d5c5590195111602128eb745f3c740356fc13a9b9f343fd6fda47068",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-3.4.0",
+        "release": "3.4.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skessentials",
+      "name": "SkEssentials",
+      "repo": "EquipableMC/SkEssentials",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-v1.2.0",
+        "release": "v1.2.0",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skester",
+      "name": "Skester",
+      "repo": "Olyno/skester",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-1.2.0",
+        "release": "1.2.0",
+        "status": "failed",
+        "errorCode": "EXPORT_CRASHED"
+      }
+    },
+    {
+      "slug": "skgit",
+      "name": "SkGit",
+      "repo": "ryanpeng69/SkGit",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-1.0.0",
+        "release": "1.0.0",
+        "file": "addons/skgit/20261129-193350-1.0.0.json",
+        "syntaxCount": 30,
+        "jarSha256": "a8fe2a6182a9e53016062e9d13f52dec0adb8937a01edcb29b2b2887af641836",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-1.0.0",
+        "release": "1.0.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skglow",
+      "name": "SkGlow",
+      "repo": "MinecraftMan1013number2/skGlow",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-v2.0.1",
+        "release": "v2.0.1",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skgull",
+      "name": "skGull",
+      "repo": "SerratedGull401/skGull",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-skGull_0.0.5",
+        "release": "skGull_0.0.5",
+        "file": "addons/skgull/20261129-193350-skGull_0.0.5.json",
+        "syntaxCount": 29,
+        "jarSha256": "004a03ff380a48f58620e1e40ab377e4352641bd1857d6fcf6e16839ce94734b",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-skGull_0.0.5",
+        "release": "skGull_0.0.5",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skhttp",
+      "name": "SkHttp",
+      "repo": "NikitaRTN/SkHttp-Rework",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-v1.6.1",
+        "release": "v1.6.1",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skitch",
+      "name": "Skitch",
+      "repo": "TrasonCo/Skitch",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-1.4.4",
+        "release": "1.4.4",
+        "file": "addons/skitch/20261129-193350-1.4.4.json",
+        "syntaxCount": 71,
+        "jarSha256": "596f0f800529b1c95b0c5f8c1f6559cdd7562d4f714fe9e9b796f7156a92f501",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-1.4.4",
+        "release": "1.4.4",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skjade",
+      "name": "SkJade",
+      "repo": "Ankoki/SkJade",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-1.4.3",
+        "release": "1.4.3",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skjson",
+      "name": "SkJson",
+      "repo": "cooffeeRequired/skJson",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-6.0.0",
+        "release": "6.0.0",
+        "file": "addons/skjson/20261129-193350-6.0.0.json",
+        "syntaxCount": 50,
+        "jarSha256": "42ccb1d64706322b13076b9e0e27a7e25168b462217cd2673c7bfb04014c5e5d",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-6.0.0",
+        "release": "6.0.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skkaemok",
+      "name": "skkaemok",
+      "repo": "kkaemok/Skkaemok",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-1.9",
+        "release": "1.9",
+        "file": "addons/skkaemok/20261129-193350-1.9.json",
+        "syntaxCount": 17,
+        "jarSha256": "5dab20829fba62f18dbf2be84d18523b2a0a5d2a1ba4f6593e0aa770d9d02c64",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-1.9",
+        "release": "1.9",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "sklunar",
+      "name": "SkLunar",
+      "repo": "tarna/SkLunar",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-0.4.0",
+        "release": "0.4.0",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skmaps",
+      "name": "SkMaps",
+      "repo": "meowaphina/SkMaps",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-v1.2.0",
+        "release": "v1.2.0",
+        "file": "addons/skmaps/20261129-193350-v1.2.0.json",
+        "syntaxCount": 16,
+        "jarSha256": "b1e43ae061b0ac22ce79b602bf5b6d03b07b83cdbe009203eb5e5cce42f7b742",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-v1.2.0",
+        "release": "v1.2.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "sknetwork",
+      "name": "skNetwork",
+      "repo": "ahmadmsaleem/skNetwork",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-v1.1.0",
+        "release": "v1.1.0",
+        "file": "addons/sknetwork/20261129-193350-v1.1.0.json",
+        "syntaxCount": 34,
+        "jarSha256": "f32fbfd8fd69446cdb854b82ede402779eac950273b09e19bd15c64a4fb79491",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-v1.1.0",
+        "release": "v1.1.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "sknoise",
+      "name": "skNoise",
+      "repo": "ReportCardsMC/SKNoise",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-193350-1.0",
+        "release": "1.0",
+        "file": "addons/sknoise/20261129-193350-1.0.json",
+        "syntaxCount": 18,
+        "jarSha256": "f59f720d83370e1f32fe5762b7f94533025a1a66483ad32df48c89ecdec58b69",
+        "generatedAt": "2026-11-29T19:33:50Z"
+      },
+      "last": {
+        "generation": "20261129-193350-1.0",
+        "release": "1.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "sknothing",
+      "name": "SkNothing",
+      "repo": "Asleeepp/SkNothing",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-193350-v1.0",
+        "release": "v1.0",
+        "status": "failed",
+        "errorCode": "NO_SYNTAX"
+      }
     }
   ]
 }

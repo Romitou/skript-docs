@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "sknoise",
+  "name": "skNoise",
+  "repo": "ReportCardsMC/SKNoise",
+  "latest": "20261129-193350-1.0",
+  "generations": [
+    {
+      "id": "20261129-193350-1.0",
+      "release": {
+        "tag": "1.0",
+        "name": "skNoise | Official 1.0 Release!",
+        "url": "https://github.com/ReportCardsMC/SKNoise/releases/tag/1.0",
+        "publishedAt": "2021-11-10T04:57:31Z"
+      },
+      "assetId": 49045878,
+      "assetName": "skNoise-1.0.jar",
+      "jarUrl": "https://github.com/ReportCardsMC/SKNoise/releases/download/1.0/skNoise-1.0.jar",
+      "jarSha256": "f59f720d83370e1f32fe5762b7f94533025a1a66483ad32df48c89ecdec58b69",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-193350-1.0.json",
+      "syntaxCount": 18,
+      "plugin": {
+        "name": "skNoise",
+        "version": "1",
+        "apiVersion": "1.16"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:33:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

@@ -1,0 +1,1294 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skitch",
+    "version": "1.4.4",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "private_message_event",
+      "name": "On Private Message Event",
+      "documented": true,
+      "description": [
+        "Triggered when a user send a private message to the bot.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch private message [event]"
+      ],
+      "examples": [
+        "on twitch private message event:\n\tset {_user} to event-liveuser\n\tset {_message} to event-livemessage\n\tsend \"\u0026a[\u00265TWITCH\u0026a]\u00266 \u0026a%{_user}%\u00266 sent a private message: \u0026a%{_message}%\u0026r\" to console"
+      ],
+      "since": [
+        "1.4.3"
+      ],
+      "requiredPlugins": [
+        "Skript 2.8.*"
+      ]
+    },
+    {
+      "id": "live_chat_message",
+      "name": "On Live Chat Message",
+      "documented": true,
+      "description": [
+        "Triggered when a message is written in the given stream.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch [channel] message"
+      ],
+      "examples": [
+        "on twitch message:\n\tset {_channel} to event-livechannel\n\tset {_user} to event-liveuser\n\tset {_message} to event-livemessage\n\tsend \"\u00266[%{_channel}%] \u0026b| \u00266[%{_user}%] :\u0026a %{_message}%%nl%\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "going_live",
+      "name": "On Going Live",
+      "documented": true,
+      "description": [
+        "Called when a given Twitch channel goes Live",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch [channel] (goes|going) live"
+      ],
+      "examples": [
+        "on twitch channel goes life:\n\tset {_channel} to event-livechannel\n\tsend \"\u0026a[\u00265TWITCH\u0026a]\u00266 The channel \u0026a%{_livechannel}%\u00266 is now \u0026cLive\u0026r\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "custom_reward_event",
+      "name": "On Custom Reward Event",
+      "documented": true,
+      "description": [
+        "Triggered when a user redeem a custom reward in the given stream.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch reward redeemed [event]"
+      ],
+      "examples": [
+        "on twitch reward redeemed:\n\tset {_channel} to event-livechannel\n\tset {_user} to event-liveuser\n\tset {_reward} to event-rewardtitle\n\tsend \"\u0026a[\u00265TWITCH\u0026a]\u00266 \u0026a%{_user}%\u00266 redeemed the reward \u0026a%{_reward}%\u00266 in the channel \u0026a%{_livechannel}%\u0026r\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "cheer_event",
+      "name": "On Cheer Event",
+      "documented": true,
+      "description": [
+        "Triggered when a user cheer in the given stream.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch cheer [event]"
+      ],
+      "examples": [
+        "on twitch cheer event:\n\tset {_channel} to event-livechannel\n\tset {_user} to event-liveuser\n\tset {_bits} to event-cheerbits\n\tsend \"\u0026a[\u00265TWITCH\u0026a]\u00266 \u0026a%{_suer}%\u00266 cheered \u0026a%{_bits}%\u00266 bits to the channel \u0026a%{_livechannel}%\u0026r\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "gift_subscription_event",
+      "name": "On Gift Subscription Event",
+      "documented": true,
+      "description": [
+        "Triggered when a user subscribe in the given stream.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch giftsub [event]"
+      ],
+      "examples": [
+        "on twitch giftsub event:\n\tset {_channel} to event-livechannel\n\tset {_user} to event-liveuser\n\tset {_amount} to event-subamount\n\tsend \"\u0026a[\u00265TWITCH\u0026a]\u00266 \u0026a%{_suer}%\u00266 gifted \u0026a%{_amount}%\u00266 subs to the channel \u0026a%{_livechannel}%\u0026r\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "stop_live",
+      "name": "On Stop Live",
+      "documented": true,
+      "description": [
+        "Called when a given Twitch channel goes Offline",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch [channel] (goes|going) offline"
+      ],
+      "examples": [
+        "on twitch channel goes offline:\n\tset {_channel} to event-livechannel\n\tsend \"\u0026a[\u00265TWITCH\u0026a]\u00266 The channel \u0026a%{_livechannel}%\u00266 is now \u0026bOFFLINE\u0026r\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "raid_event",
+      "name": "On Raid Event",
+      "documented": true,
+      "description": [
+        "Triggered when a user raid in the given stream.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch raid [event]"
+      ],
+      "examples": [
+        "on twitch raid event:\n\tset {_channel} to event-livechannel\n\tset {_user} to event-liveuser\n\tset {_viewers} to event-raidviewers\n\tsend \"\u0026a[\u00265TWITCH\u0026a]\u00266 \u0026a%{_user}%\u00266 raided the channel \u0026a%{_livechannel}%\u00266 with \u0026a%{_viewers}%\u00266 viewers\u0026r\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "game_change_event",
+      "name": "On Game Change Event",
+      "documented": true,
+      "description": [
+        "Triggered when a game changed in the given stream.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch game change [event]",
+        "send event-gametitle to console"
+      ],
+      "examples": [
+        "on twitch game change event:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "follow_event",
+      "name": "On Follow Event",
+      "documented": true,
+      "description": [
+        "Triggered when a user follow in the given stream.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch follow [event]"
+      ],
+      "examples": [
+        "on twitch follow event:\n\tset {_channel} to event-livechannel\n\tset {_user} to event-liveuser\n\tsend \"\u0026a[\u00265TWITCH\u0026a]\u00266 \u0026a%{_suer}%\u00266 followed the channel \u0026a%{_livechannel}%\u0026r\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "prediction_event",
+      "name": "On Prediction Event",
+      "documented": true,
+      "description": [
+        "Triggered when a prediction is ended in the given stream."
+      ],
+      "patterns": [
+        "twitch prediction resolve [event]"
+      ],
+      "examples": [
+        "on twitch prediction event:\n\tset {_toppredictor} to event-toppredictor\n\tsend \"%{_toppredictor}%\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "clip_create_event",
+      "name": "On Clip Create Event",
+      "documented": true,
+      "description": [
+        "Triggered when a clip is created in the given stream.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch clip create [event]"
+      ],
+      "examples": [
+        "on twitch clip create event:\n\tset {_clipTitle} to event-cliptitle\n\tset {_clipCreator} to event-liveuser\n\tset {_clipChannel} to event-livechannel\n\tset {_clipThumbnailUrl} to event-clipurl"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "subscription_event",
+      "name": "On Subscription Event",
+      "documented": true,
+      "description": [
+        "Triggered when a user subscribe in the given stream.",
+        "Please note that the Channels have to mention in the Login Code"
+      ],
+      "patterns": [
+        "twitch sub [event]"
+      ],
+      "examples": [
+        "on twitch sub event:\n\tset {_channel} to event-livechannel\n\tset {_user} to event-liveuser\n\tset {_tier} to event-subtier\n\tsend \"\u0026a[\u00265TWITCH\u0026a]\u00266 \u0026a%{_suer}%\u00266 subscribed to the channel \u0026a%{_livechannel}%\u00266 with a \u0026a%{_tier}%\u00266 sub!\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    },
+    {
+      "id": "skitch_command",
+      "name": "On Skitch Command",
+      "documented": true,
+      "description": [
+        "TODO: Write a description about this."
+      ],
+      "patterns": [
+        "skitch command \u003c([^\\s]+)( .+)?$\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffLiveReply",
+      "name": "Twitch Reply",
+      "documented": true,
+      "description": [
+        "Reply to a twitch chat message"
+      ],
+      "patterns": [
+        "twitch reply with %text%"
+      ],
+      "examples": [
+        "twitch reply with \"Hello!\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveChannelModerator",
+      "name": "Twitch Remove Channel Moderator",
+      "documented": true,
+      "description": [
+        "Removes a moderator from the broadcasterâ€™s chat room.\nThe bot needs broadcaster permission!!! (So only selfbots work here!)"
+      ],
+      "patterns": [
+        "remove [twitch] channel moderator %text%"
+      ],
+      "examples": [
+        "remove twitch channel moderator \"username\""
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAddChannelVip",
+      "name": "Twitch Add Channel VIP",
+      "documented": true,
+      "description": [
+        "Adds a VIP to the broadcasterâ€™s chat room.\nThe bot needs broadcaster permission!!! (So only selfbots work here!)"
+      ],
+      "patterns": [
+        "add [twitch] channel vip %text%"
+      ],
+      "examples": [
+        "add twitch channel vip \"username\""
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetSubscribersOnlyMode",
+      "name": "Set Subscribers Only Mode",
+      "documented": true,
+      "description": [
+        "Set the subscribers only mode of the chat to the specified value.\nSubscribers only mode is a feature on Twitch that allows you to limit how often each user can send messages in a chat. When subscribers only mode is enabled, only subscribers of the channel can send messages.\nThis effect requires the broadcaster/moderator permission to set subscribers only mode."
+      ],
+      "patterns": [
+        "set [twitch] subscribers only mode to %boolean (yes/no)%"
+      ],
+      "examples": [
+        "set subscribers only mode to true\nset subscribers only mode to false"
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetUniqueChatMode",
+      "name": "Set Unique Chat Mode",
+      "documented": true,
+      "description": [
+        "Set the unique chat mode of the chat to the specified value.\nA Boolean value that determines whether the broadcaster requires users to post only unique messages in the chat room.\nWhen unique chat mode is enabled, only unique users can send messages in the chat.\nThis effect requires the broadcaster/moderator permission to set unique chat mode."
+      ],
+      "patterns": [
+        "set [twitch] unique chat mode to %boolean (yes/no)%"
+      ],
+      "examples": [
+        "set unique chat mode to true\nset unique chat mode to false"
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveBlockedTerm",
+      "name": "Twitch Remove Blocked Term",
+      "documented": true,
+      "description": [
+        "Removes a word or phrase from the broadcasterâ€™s list of blocked terms. These are the terms that broadcasters donâ€™t want used in their chat room.\n\nThe term must contain a minimum of 2 characters and may contain up to a maximum of 500 characters.\n\nTerms can use a wildcard character (*). The wildcard character must appear at the beginning or end of a word, or set of characters. For example, *foo or foo*.\nThe bot needs to be at least Moderator!!!"
+      ],
+      "patterns": [
+        "remove blocked [twitch] term %text%"
+      ],
+      "examples": [
+        "remove blocked twitch term \"example\""
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAddChannelModerator",
+      "name": "Twitch Add Channel Moderator",
+      "documented": true,
+      "description": [
+        "Adds a moderator to the broadcasterâ€™s chat room.\nThe bot needs broadcaster permission!!! (So only selfbots work here!)"
+      ],
+      "patterns": [
+        "add [twitch] channel moderator %text%"
+      ],
+      "examples": [
+        "add twitch channel moderator \"username\""
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTwitchUnBan",
+      "name": "Twitch Un Ban",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "twitch unban %text%"
+      ],
+      "examples": [
+        "twitch unban \"UserName\""
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAddBlockedTerm",
+      "name": "Twitch Add Blocked Term",
+      "documented": true,
+      "description": [
+        "Adds a word or phrase to the broadcasterâ€™s list of blocked terms. These are the terms that broadcasters donâ€™t want used in their chat room.\n\nThe term must contain a minimum of 2 characters and may contain up to a maximum of 500 characters.\n\nTerms can use a wildcard character (*). The wildcard character must appear at the beginning or end of a word, or set of characters. For example, *foo or foo*.\nThe bot needs to be at least Moderator!!!"
+      ],
+      "patterns": [
+        "add blocked [twitch] term %text%"
+      ],
+      "examples": [
+        "add blocked twitch term \"example\""
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetEmoteOnlyMode",
+      "name": "Set Emote Only Mode",
+      "documented": true,
+      "description": [
+        "Set the emote only mode of the chat to the specified value.\nEmote only mode is a feature on Twitch that allows you to limit what user can send messages in a chat. When emote only mode is enabled, only emotes can be sent in the chat.\nThis effect requires the broadcaster/moderator permission to set emote only mode.\nA Boolean value that determines whether chat messages must contain only emotes."
+      ],
+      "patterns": [
+        "set [twitch] emote only mode to %boolean (yes/no)%"
+      ],
+      "examples": [
+        "set emote only mode to true\nset emote only mode to false"
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendShoutOut",
+      "name": "Twitch Send Shoutout",
+      "documented": true,
+      "description": [
+        "Send a shoutout to a channel!."
+      ],
+      "patterns": [
+        "send shoutout to livechat %text%"
+      ],
+      "examples": [
+        "on twitch message:\n\tsend shoutout to \"channel\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveChannelVip",
+      "name": "Remove Channel Vip",
+      "documented": false,
+      "description": [
+        "Removes a VIP from the broadcasterâ€™s chat room.\nThe bot needs broadcaster permission!!! (So only selfbots work here!)"
+      ],
+      "patterns": [
+        "remove [twitch] channel vip %text%"
+      ],
+      "examples": [
+        "remove twitch channel vip \"username\""
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetFollowerOnlyMode",
+      "name": "Set Follower Only Mode",
+      "documented": true,
+      "description": [
+        "Set the follower only mode of the chat to the specified value.\nFollower only mode is a feature on Twitch that allows you to limit how often each user can send messages in a chat. When follower only mode is enabled, only followers of the channel can send messages.\nThis effect requires the broadcaster/moderator permission to set follower only mode."
+      ],
+      "patterns": [
+        "set [twitch] follower only mode to %boolean (yes/no)%"
+      ],
+      "examples": [
+        "set follower only mode to true"
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetSlowMode",
+      "name": "Set SlowMode",
+      "documented": true,
+      "description": [
+        "Set the slowmode of the chat to the specified value.\nSlowmode is a feature on Twitch that allows you to limit how often each user can send messages in a chat. When slow mode is enabled, users can only send one message every x seconds.\nThis effect requires the broadcaster/moderator permission to set slowmode.\nIf you don't specify a delay, the default delay is 5 seconds. The value has to be in a range of 3 to 120 seconds."
+      ],
+      "patterns": [
+        "set [twitch] slowmode to %boolean (yes/no)% [with delay %integer% seconds]"
+      ],
+      "examples": [
+        "set slowmode to true with delay 10 seconds\nset slowmode to true\nset slowmode to false"
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteMessages",
+      "name": "Twitch Delete Message",
+      "documented": true,
+      "description": [
+        "Delete a message from a channel!(Message Id is needed!)"
+      ],
+      "patterns": [
+        "twitch delete %text% from channel %text%"
+      ],
+      "examples": [
+        "on twitch message:\n\ttwitch delete \"messageID\" from channel \"channelID\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAnnounce",
+      "name": "Twitch Send Announce",
+      "documented": true,
+      "description": [
+        "Send a announce to a channel!.\nColors: BLUE, GREEN, PURPLE, PRIMARY\nIf color is set to primary, the channelâ€™s accent color is used to highlight the announcement"
+      ],
+      "patterns": [
+        "make twitch announce %text% with color %text%"
+      ],
+      "examples": [
+        "on twitch message:\n\tmake twitch announce \"message\" with color \"blue\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendLiveMessage",
+      "name": "Twitch Bot Send Live Message",
+      "documented": true,
+      "description": [
+        "This is to send a message to your Twitch Live Chat"
+      ],
+      "patterns": [
+        "send %text/prediction% to [the] livechat %text%"
+      ],
+      "examples": [
+        "on command /test:",
+        "\tsend \"Hello World!\" to the livechat \"trason\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTwitchBan",
+      "name": "Twitch Ban",
+      "documented": true,
+      "description": [
+        "This is to ban a user in your Twitch Live Chat"
+      ],
+      "patterns": [
+        "twitch ban %text% from channel %text% with reason %text%"
+      ],
+      "examples": [
+        "on command /test:",
+        "\ttwitch ban \"event-liveuser\" from channel \"event-livechannel\" with reason \"Testing\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTimeout",
+      "name": "Twitch Timeout",
+      "documented": true,
+      "description": [
+        "This is to timeout a user in your Twitch Live Chat",
+        "The duration is in seconds"
+      ],
+      "patterns": [
+        "twitch timeout %text% from channel %text% for duration %integer% with reason %text%"
+      ],
+      "examples": [
+        "on command /test:",
+        "\ttwitch timeout \"event-liveuser\" from channel \"event-livechannel\" for duration 600 with reason \"Testing\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLoginTwitchBot",
+      "name": "Twitch Bot Login",
+      "documented": true,
+      "description": [
+        "This is to login your Twitch Bot Account"
+      ],
+      "patterns": [
+        "twitch login to client %text% with token %text% with secret %text% to overview %text%"
+      ],
+      "examples": [
+        "on load:",
+        "\ttwitch login to client %string% with token %string% with secret %string% to overview %string%"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Skript 2.6.3+"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLiveUser",
+      "name": "Live User",
+      "documented": true,
+      "description": [
+        "Returns the user name of the event."
+      ],
+      "patterns": [
+        "[event-]liveuser"
+      ],
+      "examples": [
+        "on twitch cheer:\n\tbroadcast \"%event-liveuser%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCheerBits",
+      "name": "Cheer Bits",
+      "documented": true,
+      "description": [
+        "Returns the amount of bits cheered in a cheer event."
+      ],
+      "patterns": [
+        "[event-]cheerbits"
+      ],
+      "examples": [
+        "on twitch cheer:\n\tbroadcast \"%event-cheerbits%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLiveChannel",
+      "name": "Live Channel",
+      "documented": true,
+      "description": [
+        "Returns the channel name of the event."
+      ],
+      "patterns": [
+        "[event-]livechannel"
+      ],
+      "examples": [
+        "on twitch cheer:\n\tbroadcast \"%event-livechannel%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprStreamTitle",
+      "name": "Stream Title",
+      "documented": true,
+      "description": [
+        "Returns the title of the stream."
+      ],
+      "patterns": [
+        "[event-]streamtitle"
+      ],
+      "examples": [
+        "on twitch message:\n\tbroadcast \"%event-streamtitle%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPredictionTopPredictor",
+      "name": "Top Predictor",
+      "documented": true,
+      "description": [
+        "Returns the top predictor of the event."
+      ],
+      "patterns": [
+        "[event-]toppredictor"
+      ],
+      "examples": [
+        "on twitch prediction resolve:\n\tbroadcast \"%event-toppredictor%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetBlockedTerms",
+      "name": "Blocked Terms",
+      "documented": true,
+      "description": [
+        "Gets the broadcasterâ€™s list of non-private, blocked words or phrases. These are the terms that the broadcaster or moderator added manually, or that were denied by AutoMod.\nThe bot needs to be at least Moderator!!!"
+      ],
+      "patterns": [
+        "[event-]blocked [twitch-]terms"
+      ],
+      "examples": [
+        "set {_blockedterms::*} to blocked twitch-terms"
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprChatters",
+      "name": "Chatters",
+      "documented": true,
+      "description": [
+        "Returns the chatters in the channel."
+      ],
+      "patterns": [
+        "[event-]chatter"
+      ],
+      "examples": [
+        "set {_chatters::*} to chatters"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGameTitle",
+      "name": "Game Title",
+      "documented": true,
+      "description": [
+        "Returns the game title of the streamer. If the streamer is not currently streaming, it will NOT work"
+      ],
+      "patterns": [
+        "[event-]gametitle"
+      ],
+      "examples": [
+        "set {_game} to event-gametitle"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetModerators",
+      "name": "Get Moderators",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[event-][twitch-]moderators"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRewardTitle",
+      "name": "Reward Title",
+      "documented": true,
+      "description": [
+        "Returns the title of the reward."
+      ],
+      "patterns": [
+        "[event-]rewardtitle"
+      ],
+      "examples": [
+        "on twitch reward redeemed:\n\tbroadcast \"%event-rewardtitle%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLiveMessage",
+      "name": "Live Message",
+      "documented": true,
+      "description": [
+        "Returns the message of the event."
+      ],
+      "patterns": [
+        "[event-]livemessage"
+      ],
+      "examples": [
+        "on twitch chat:\n\tbroadcast \"%event-livemessage%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLiveChannelId",
+      "name": "Live Channel ID",
+      "documented": true,
+      "description": [
+        "Returns the channel ID of the event."
+      ],
+      "patterns": [
+        "[event-]livechannelid"
+      ],
+      "examples": [
+        "on twitch cheer:\n\tbroadcast \"%event-livechannelid%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGiftSubAmount",
+      "name": "Gift Sub Amount",
+      "documented": true,
+      "description": [
+        "Returns the amount of subs gifted in a gift sub event"
+      ],
+      "patterns": [
+        "[event-]subamount"
+      ],
+      "examples": [
+        "on twitch giftsub:\n\tbroadcast \"%event-subamount%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprClipTitle",
+      "name": "Clip Title",
+      "documented": true,
+      "description": [
+        "Returns the title of the clip."
+      ],
+      "patterns": [
+        "[event-]clipurl"
+      ],
+      "examples": [
+        "set {_title} to cliptitle"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLiveMessageId",
+      "name": "Live Message ID",
+      "documented": true,
+      "description": [
+        "Returns the message ID of the event-livemessage."
+      ],
+      "patterns": [
+        "[event-]livemessageid"
+      ],
+      "examples": [
+        "on twitch chat:\n\tbroadcast \"%event-livemessageid%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprChatColor",
+      "name": "Chat Color",
+      "documented": true,
+      "description": [
+        "Returns the chat color of a userThis expression returns the chat color of a user in HEX format only if the user has set a chat color by himself.If the user has not set a chat color, this expression will return nothing."
+      ],
+      "patterns": [
+        "[twitch] chat color"
+      ],
+      "examples": [
+        "set {_chatcolor} to chat color"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetSubscriberMonths",
+      "name": "Subscriber Months",
+      "documented": true,
+      "description": [
+        "Gets the number of months the subscriber has been subscribed to the channel."
+      ],
+      "patterns": [
+        "[event-]subscriber months"
+      ],
+      "examples": [
+        "set {_months} to subscriber months"
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprLiveUptime",
+      "name": "Live Uptime",
+      "documented": true,
+      "description": [
+        "Returns the uptime of the event."
+      ],
+      "patterns": [
+        "[event-]uptime"
+      ],
+      "examples": [
+        "on twitch message:\n\tbroadcast \"%event-liveuptime%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSubTier",
+      "name": "Sub Tier",
+      "documented": true,
+      "description": [
+        "Returns the sub tier of the sub. NONE, TIER1, TIER2, TIER3, TWITCH_PRIME"
+      ],
+      "patterns": [
+        "[event-]subtier"
+      ],
+      "examples": [
+        "on twitch sub:\n\tbroadcast \"%event-subtier%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRewardCost",
+      "name": "Reward Cost",
+      "documented": true,
+      "description": [
+        "Returns the cost of the reward."
+      ],
+      "patterns": [
+        "[event-]rewardcost"
+      ],
+      "examples": [
+        "on twitch reward redeemed:\n\tbroadcast \"%event-rewardcost%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprChannelImageUrl",
+      "name": "Channel Image",
+      "documented": true,
+      "description": [
+        "Returns the channel image of the channel.",
+        "This expression returns the channel image Url of the channel.",
+        "The Image is a 300x300 pixel image."
+      ],
+      "patterns": [
+        "[event-]channelimage"
+      ],
+      "examples": [
+        "set {_channelimage} to channelimage"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprChannelVips",
+      "name": "Channel Vips",
+      "documented": true,
+      "description": [
+        "Gets a list of the channelâ€™s VIPs."
+      ],
+      "patterns": [
+        "[event-]channel vips"
+      ],
+      "examples": [
+        "set {_vips::*} to channel vips"
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLiveUserId",
+      "name": "Live User ID",
+      "documented": true,
+      "description": [
+        "Returns the user ID of the event."
+      ],
+      "patterns": [
+        "[event-]liveuserid"
+      ],
+      "examples": [
+        "on twitch cheer:\n\tbroadcast \"%event-liveuserid%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprClipTitle-2",
+      "name": "Clip Title",
+      "documented": true,
+      "description": [
+        "Returns the title of the clip."
+      ],
+      "patterns": [
+        "[event-]cliptitle"
+      ],
+      "examples": [
+        "set {_title} to cliptitle"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprUserImageUrl",
+      "name": "User Image",
+      "documented": true,
+      "description": [
+        "Returns the user image of the user.",
+        "This expression returns the user image Url of the user.",
+        "The Image is a 300x300 pixel image."
+      ],
+      "patterns": [
+        "[event-]userimage"
+      ],
+      "examples": [
+        "set {_userimage} to userimage"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPermissions",
+      "name": "Permissions",
+      "documented": true,
+      "description": [
+        "Returns the permissions of the event-liveuser."
+      ],
+      "patterns": [
+        "[event-]twitchperms"
+      ],
+      "examples": [
+        "on twitch message:\n\tbroadcast \"%event-event-twitchperms%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLastPrediction",
+      "name": "Last Prediction",
+      "documented": true,
+      "description": [
+        "Returns the last prediction."
+      ],
+      "patterns": [
+        "[last] [used] prediction"
+      ],
+      "examples": [
+        "set {_prediction} to last prediction"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.prediction"
+    },
+    {
+      "id": "ExprLiveThumbnail",
+      "name": "Live Thumbnail",
+      "documented": true,
+      "description": [
+        "Returns the thumbnail of the event as URL."
+      ],
+      "patterns": [
+        "[event-]livethumbnail"
+      ],
+      "examples": [
+        "on twitch message:\n\tbroadcast \"%event-livethumbnail%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSubscriber",
+      "name": "Subscriber Status",
+      "documented": true,
+      "description": [
+        "Returns a boolean value if the user is a Subscriber, true or false."
+      ],
+      "patterns": [
+        "sub[scribe]-status"
+      ],
+      "examples": [
+        "if sub-status is true:\n\tsend \"event-liveuser is a subscriber!\" to console"
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprArgument",
+      "name": "Skitch Command Argument",
+      "documented": true,
+      "description": [
+        "Works same as Skript's command argument. You can specify the argument number or the argument type (in case there's only one user or member for example) to get the selected value."
+      ],
+      "patterns": [
+        "[][the] last arg[ument][s]",
+        "[][the] arg[ument][s](-| )\u003c(\\d+)\u003e",
+        "[][the] \u003c(\\d*1)st|(\\d*2)nd|(\\d*3)rd|(\\d*[4-90])th\u003e arg[ument][s]",
+        "[][the] arg[ument][s]",
+        "[][the] %*type%( |-)arg[ument][( |-)\u003c\\d+\u003e]",
+        "[][the] arg[ument]( |-)%*type%[( |-)\u003c\\d+\u003e]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprIsOnline",
+      "name": "Twitch Channel Status",
+      "documented": true,
+      "description": [
+        "Returns the status of the Channel! If the channel is online, it will return 'ONLINE' else 'OFFLINE'. needs the channel name as input."
+      ],
+      "patterns": [
+        "twitch channel status of %text%"
+      ],
+      "examples": [
+        "on twitch message:\n\tbroadcast \"%twitch channel status of event-channel%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprViewerCount",
+      "name": "Viewer Count",
+      "documented": true,
+      "description": [
+        "Returns the viewer count of the Channel when he is Live!."
+      ],
+      "patterns": [
+        "[event-]viewer[count] [of [the] [channel] %text%]"
+      ],
+      "examples": [
+        "on twitch message:\n\tbroadcast \"%event-viewercount%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPredictionTitle",
+      "name": "Prediction Title",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] prediction title of %prediction%",
+        "%prediction%'[s] prediction title"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPredictionTime",
+      "name": "Prediction Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] prediction time of %prediction%",
+        "%prediction%'[s] prediction time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPredictionOutcome",
+      "name": "Prediction Outcome",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] prediction outcome of %prediction%",
+        "%prediction%'[s] prediction outcome"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprChannelId",
+      "name": "Channel Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] prediction target of %prediction%",
+        "%prediction%'[s] prediction target"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecPrediction",
+      "name": "Prediction",
+      "documented": true,
+      "description": [
+        "Create a new prediction"
+      ],
+      "patterns": [
+        "make new prediction"
+      ],
+      "examples": [
+        "make new prediction:\n\tset prediction target of last prediction to event-livechannelid\n\tset prediction title of last prediction to \"test\"\n\tadd \"test1\" to prediction outcome of last prediction\n\tadd \"test2\" to prediction outcome of last prediction\n\tset prediction time of last prediction to 10\nsend last prediction to livechat event-livechannel"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 71,
+    "ambiguous": 0,
+    "undocumented": 7
+  }
+}

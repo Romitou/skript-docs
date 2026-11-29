@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "sknetwork",
+  "name": "skNetwork",
+  "repo": "ahmadmsaleem/skNetwork",
+  "latest": "20261129-193350-v1.1.0",
+  "generations": [
+    {
+      "id": "20261129-193350-v1.1.0",
+      "release": {
+        "tag": "v1.1.0",
+        "name": "skNetwork v1.1.0",
+        "url": "https://github.com/ahmadmsaleem/skNetwork/releases/tag/v1.1.0",
+        "publishedAt": "2026-09-15T07:02:49Z"
+      },
+      "assetId": 565114150,
+      "assetName": "skNetwork-1.1.0.jar",
+      "jarUrl": "https://github.com/ahmadmsaleem/skNetwork/releases/download/v1.1.0/skNetwork-1.1.0.jar",
+      "jarSha256": "f32fbfd8fd69446cdb854b82ede402779eac950273b09e19bd15c64a4fb79491",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-193350-v1.1.0.json",
+      "syntaxCount": 34,
+      "plugin": {
+        "name": "skNetwork",
+        "version": "1.1.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:33:50Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

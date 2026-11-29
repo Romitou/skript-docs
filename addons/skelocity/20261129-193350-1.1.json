@@ -1,0 +1,103 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skelocity",
+    "version": "1.1-EXPERIMENTAL",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffectBroadcastGlobalMessage",
+      "name": "Broadcast Global Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|velocity|global|network) broadcast %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffectKickPlayer",
+      "name": "Kick Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|velocity) kick %player% [(with reason|due to) %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExpressionProxyCount",
+      "name": "Proxy Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [total] [(proxy|velocity)] proxy player count"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExpressionFindPlayer",
+      "name": "Find Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(sk|v)elocity] server of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExpressionServerCount",
+      "name": "Server Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [total] player count of [(proxy|velocity)] server %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExpressionProxyPlayers",
+      "name": "Proxy Players",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] (proxy|velocity) players [on [server] %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 6,
+    "ambiguous": 0,
+    "undocumented": 6
+  }
+}

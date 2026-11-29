@@ -1,0 +1,1223 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skent",
+    "version": "3.4.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "file_executed",
+      "name": "On File Executed",
+      "documented": true,
+      "description": [
+        "When a file is executed."
+      ],
+      "patterns": [
+        "file (execute[d]|start[ed]|running)"
+      ],
+      "examples": [
+        "on file executed:\n\tbroadcast \"My file %event-path% has been executed!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "filedirectory_renamed",
+      "name": "On File/Directory Renamed",
+      "documented": true,
+      "description": [
+        "When a file or directory is renamed."
+      ],
+      "patterns": [
+        "(file|dir[ector(ies|y)]|path) rename[d]"
+      ],
+      "examples": [
+        "on file renamed:\n\tbroadcast \"My file %event-path% has been renamed!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "filedirectory_copied",
+      "name": "On File/Directory Copied",
+      "documented": true,
+      "description": [
+        "When a file or directory is copied."
+      ],
+      "patterns": [
+        "(file|dir[ector(ies|y)]|path) cop(y|ied)"
+      ],
+      "examples": [
+        "on file copied:\n\tbroadcast \"My file %event-path% has been copied!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "filedirectory_unziped",
+      "name": "On File/Directory Unziped",
+      "documented": true,
+      "description": [
+        "When files are unzipped."
+      ],
+      "patterns": [
+        "(file|dir[ector(ies|y)]|path) unzip[ed]"
+      ],
+      "examples": [
+        "on file unziped:\n\tbroadcast \"My file %event-path% has been unziped!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "file_execution_completed",
+      "name": "On File Execution Completed",
+      "documented": true,
+      "description": [
+        "When a file finished to be executed."
+      ],
+      "patterns": [
+        "(file|dir[ector(ies|y)]|path) execution (end[ed]|complete[d]|finish[ed])"
+      ],
+      "examples": [
+        "on file execution completed:\n\tbroadcast \"My file %event-path% has been finished!\""
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "filedirectory_changed",
+      "name": "On File/Directory Changed",
+      "documented": true,
+      "description": [
+        "When a file or directory change."
+      ],
+      "patterns": [
+        "(file|dir[ector(ies|y)]|path) change[d]"
+      ],
+      "examples": [
+        "on file changed:\n\tbroadcast \"My file %event-path% has been changed!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "file_downloaded",
+      "name": "On File Downloaded",
+      "documented": true,
+      "description": [
+        "When a file or directory is downloaded."
+      ],
+      "patterns": [
+        "file download[(ing|ed)]"
+      ],
+      "examples": [
+        "on file downloaded:\n\tbroadcast \"My file %event-path% has been downloaded!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "file_fetched",
+      "name": "On File Fetched",
+      "documented": true,
+      "description": [
+        "When a file is fetched."
+      ],
+      "patterns": [
+        "file fetch[ed]"
+      ],
+      "examples": [
+        "on file fetched:\n\tbroadcast \"My file %event-path% has been fetched!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "filedirectory_created",
+      "name": "On File/Directory Created",
+      "documented": true,
+      "description": [
+        "When a file or directory is created."
+      ],
+      "patterns": [
+        "(file|dir[ector(ies|y)]|path) creat(e[d]|ion)"
+      ],
+      "examples": [
+        "on file created:\n\tbroadcast \"My file %event-path% has been created!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "filedirectory_moved",
+      "name": "On File/Directory Moved",
+      "documented": true,
+      "description": [
+        "When a file or directory is moved."
+      ],
+      "patterns": [
+        "(file|dir[ector(ies|y)]|path) mov(ed|ing|e)"
+      ],
+      "examples": [
+        "on file moved:\n\tbroadcast \"My file %event-path% has been moved!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "filedirectory_deleted",
+      "name": "On File/Directory Deleted",
+      "documented": true,
+      "description": [
+        "When a file or directory is deleted."
+      ],
+      "patterns": [
+        "(file|dir[ector(ies|y)]|path) delet(e[d]|ion)"
+      ],
+      "examples": [
+        "on file deleted:\n\tbroadcast \"My file %event-path% has been deleted :/\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "filedirectory_ziped",
+      "name": "On File/Directory Ziped",
+      "documented": true,
+      "description": [
+        "When files or directories are zipped."
+      ],
+      "patterns": [
+        "(file|dir[ector(ies|y)]|path) zip[ed]"
+      ],
+      "examples": [
+        "on file ziped:\n\tbroadcast \"My file %event-path% has been ziped!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "cron_task",
+      "name": "On Cron task",
+      "documented": true,
+      "description": [
+        "Peridically execute a task (cron)."
+      ],
+      "patterns": [
+        "cron %text% start"
+      ],
+      "examples": [
+        "on cron \"0 0/1 * * *\" start:\n\tbroadcast \"New time yeay!\""
+      ],
+      "since": [
+        "3.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "watch_filedirectory",
+      "name": "On Watch File/Directory",
+      "documented": true,
+      "description": [
+        "When something changed in a path"
+      ],
+      "patterns": [
+        "[watch[ing] [for]] (file|dir[ectory]) creation[s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%",
+        "[watch[ing] [for]] (file|dir[ectory]) change[s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%",
+        "[watch[ing] [for]] (file|dir[ectory]) deletion[s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%",
+        "[watch[ing] [for]] (file|dir[ectory]) overflow[s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%",
+        "[watch[ing] [for]] (any|every) (file|dir[ectory]) change[s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%"
+      ],
+      "examples": [
+        "watching file creation at \"plugins/Skript/scripts\":\n\tbroadcast \"I added a new script!\""
+      ],
+      "since": [
+        "2.1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondZipIsEncrypted",
+      "name": "File Is Encrypted?",
+      "documented": true,
+      "description": [
+        "Checks if the file is encrypted."
+      ],
+      "patterns": [
+        "%types.path% is encrypted",
+        "%types.path% is(n't| not) encrypted"
+      ],
+      "examples": [
+        "command exists:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/all_my_secret_assets.zip\" is encrypted:\n\t\t\tbroadcast \"No one will have access to them!!!\""
+      ],
+      "since": [
+        "3.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileExists",
+      "name": "File or directory exists?",
+      "documented": true,
+      "description": [
+        "Checks if the file or directory exists or not."
+      ],
+      "patterns": [
+        "%types.path% (is available|is(n't| not) (missing|non[(-| )]existent))",
+        "%types.path% (is (missing|non[(-| )]existent)|is(n't| not) available)"
+      ],
+      "examples": [
+        "command exists:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/myAwesomeScript.sk\" is not missing:\n\t\t\tbroadcast \"Awesome!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsFile",
+      "name": "File is a file?",
+      "documented": true,
+      "description": [
+        "Checks if the file is a file or not."
+      ],
+      "patterns": [
+        "%types.path% (is|are) [a] file",
+        "%types.path% (isn't|is not|aren't|are not) [a] file"
+      ],
+      "examples": [
+        "command file:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/myAwesomeScript.sk\" is a file:\n\t\t\tbroadcast \"Sure!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsSystem",
+      "name": "File is System?",
+      "documented": true,
+      "description": [
+        "Checks if the file is a system or not."
+      ],
+      "patterns": [
+        "%types.path% (is|are) [a[n]] system (file|dir[ectory]|path)",
+        "%types.path% (isn't|is not|aren't|are not) [a[n]] system (file|dir[ectory]|path)"
+      ],
+      "examples": [
+        "command system:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/myAwesomeGame.exe\" is system file:\n\t\t\tbroadcast \"Oh, probably the bios!\""
+      ],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsReadable",
+      "name": "File is readable?",
+      "documented": true,
+      "description": [
+        "Checks if the file is readable or not."
+      ],
+      "patterns": [
+        "%types.path% (is|are) [a[n]] readable (file|dir[ectory]|path)",
+        "%types.path% (isn't|is not|aren't|are not) [a[n]] readable (file|dir[ectory]|path)"
+      ],
+      "examples": [
+        "command readable:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/myAwesomeScript.sk\" is readable file:\n\t\t\tbroadcast \"Sure!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondProcessIsAlive",
+      "name": "Process is alive?",
+      "documented": true,
+      "description": [
+        "Checks if the process is still alive."
+      ],
+      "patterns": [
+        "%types.processe% (is|are) (alive|[still] running)",
+        "%types.processe% (isn't|is not|aren't|are not) (alive|[still] running)"
+      ],
+      "examples": [
+        "command alive:\n\ttrigger:\n\t\tif process with pid \"54621\" is still running:\n\t\t\tbroadcast \"It still works mwahahah!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsWritable",
+      "name": "File is writable?",
+      "documented": true,
+      "description": [
+        "Checks if the file is writable or not."
+      ],
+      "patterns": [
+        "%types.path% can written",
+        "%types.path% (can't|cannot|can not) written"
+      ],
+      "examples": [
+        "command readable:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/myAwesomeScript.sk\" is writable file:\n\t\t\tbroadcast \"Sure!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsWritable-2",
+      "name": "File is writable?",
+      "documented": true,
+      "description": [
+        "Checks if the file is writable or not."
+      ],
+      "patterns": [
+        "%types.path% (is|are) writable",
+        "%types.path% (isn't|is not|aren't|are not) writable"
+      ],
+      "examples": [
+        "command readable:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/myAwesomeScript.sk\" is writable file:\n\t\t\tbroadcast \"Sure!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsExecutable",
+      "name": "File is executable?",
+      "documented": true,
+      "description": [
+        "Checks if the file is executable or not."
+      ],
+      "patterns": [
+        "%types.path% (is|are) [a[n]] exe[cutable] (file|dir[ectory]|path)",
+        "%types.path% (isn't|is not|aren't|are not) [a[n]] exe[cutable] (file|dir[ectory]|path)"
+      ],
+      "examples": [
+        "command executable:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/myAwesomeGame.exe\" is executable file:\n\t\t\tbroadcast \"Oh, probably a game!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsDir",
+      "name": "File is a directory?",
+      "documented": true,
+      "description": [
+        "Checks if the file is a directory or not."
+      ],
+      "patterns": [
+        "%types.path% (is|are) [a] dir[ectory]",
+        "%types.path% (isn't|is not|aren't|are not) [a] dir[ectory]"
+      ],
+      "examples": [
+        "command dir:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/myAwesomeScript.sk\" is a dir:\n\t\t\tbroadcast \"Nah!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsHidden",
+      "name": "File is hidden?",
+      "documented": true,
+      "description": [
+        "Checks if the file is hidden or not."
+      ],
+      "patterns": [
+        "%types.path% (is|are) [a[n]] hidden (file|dir[ectory]|path)",
+        "%types.path% (isn't|is not|aren't|are not) [a[n]] hidden (file|dir[ectory]|path)"
+      ],
+      "examples": [
+        "command hidden:\n\ttrigger:\n\t\tif file path \"plugins/twitch.txt\" is hidden file:\n\t\t\tbroadcast \"I'm sneeeaaaakyy!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsArchive",
+      "name": "File is archive?",
+      "documented": true,
+      "description": [
+        "Checks if the file is an archive or not."
+      ],
+      "patterns": [
+        "%types.path% (is|are) [a[n]] archive (file|dir[ectory]|path)",
+        "%types.path% (isn't|is not|aren't|are not) [a[n]] archive (file|dir[ectory]|path)"
+      ],
+      "examples": [
+        "command archive:\n\ttrigger:\n\t\tif file path \"plugins/Skript/scripts/myAwesomeGame.exe\" is archive file:\n\t\t\tbroadcast \"Maybe is it the trash?\""
+      ],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffFetch",
+      "name": "Fetch Url",
+      "documented": true,
+      "description": [
+        "Fetch an url asynchronously. Able you to get an huge content and store it in a file later."
+      ],
+      "patterns": [
+        "[(sync|async)] fetch (url|link) %text%"
+      ],
+      "examples": [
+        "command fetch:\n\ttrigger:\n\t\tfetch url \"https://raw.githubusercontent.com/SkriptLang/Skript/master/README.md\"\n\t\tbroadcast fetched url content"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteFileDir",
+      "name": "Delete File or directory",
+      "documented": true,
+      "description": [
+        "Deletes a file or a directory."
+      ],
+      "patterns": [
+        "[(sync|async)] delete %types.path%"
+      ],
+      "examples": [
+        "command delete:\n\ttrigger:\n\t\tdelete file path \"plugins/Skript/scripts/myAwesomeScript.sk\"\n\t\tbroadcast \"Oh no, my awesome script!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.\n# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand delete:\n\ttrigger:\n\t\tsync delete file path \"plugins/Skript/scripts/myAwesomeScript.sk\"\n\t\tbroadcast \"Oh no, my awesome script!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffProcessDestroy",
+      "name": "Destroy/Kill process",
+      "documented": true,
+      "description": [
+        "Kills a process."
+      ],
+      "patterns": [
+        "[(sync|async)] (kill|destroy|finish|stop) %types.processe%",
+        "[(sync|async)] force [to] (kill|destroy|finish|stop) %types.processe%"
+      ],
+      "examples": [
+        "command killProcess:\n\ttrigger:\n\t\tkill process with pid \"55412\"\n\t\tbroadcast \"Killed!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.\n# The code after this effect section will be executed when the effect has finished to be executed.\n\ncommand killProcess:\n\ttrigger:\n\t\tsync kill process with pid \"55412\"\n\t\tbroadcast \"Killed!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRenameFileDir",
+      "name": "Rename File or directory",
+      "documented": true,
+      "description": [
+        "Renames a file or a directory."
+      ],
+      "patterns": [
+        "[(sync|async)] rename %types.path% to %text%",
+        "[(sync|async)] rename %types.path% to %text% (overwriting|replacing) existing one[s]"
+      ],
+      "examples": [
+        "command rename:\n\ttrigger:\n\t\trename file path \"plugins/Skript/scripts/test1.txt\" to \"secret.txt\"\n\t\tbroadcast \"Now my file is secret!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand rename:\n\ttrigger:\n\t\trename file path \"plugins/Skript/scripts/test1.txt\" to \"secret.txt\"\n\t\tbroadcast \"Now my file is secret!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAppendFile",
+      "name": "Appends Text File",
+      "documented": true,
+      "description": [
+        "Appends any text to a file."
+      ],
+      "patterns": [
+        "[(sync|async)] append %texts% to %types.path%"
+      ],
+      "examples": [
+        "command append:\n\ttrigger:\n\t\tcreate file path \"plugins/Skript/scripts/test1.txt\" with \"My name is\"\n\t\tappend \"secret\" to file path \"plugins/Skript/scripts/test1.txt\"\n\t\tbroadcast \"The text has been added!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.\n# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand append:\n\ttrigger:\n\t\tsync create file path \"plugins/Skript/scripts/test1.txt\" with \"My name is\"\n\t\tappend \"secret\" to file path \"plugins/Skript/scripts/test1.txt\"\n\t\tbroadcast \"The text has been added!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateFileDir",
+      "name": "Create File or directory",
+      "documented": true,
+      "description": [
+        "Creates a file or a directory. If the file exists, then it will be replaced by the new one."
+      ],
+      "patterns": [
+        "[(sync|async)] create %types.path%",
+        "[(sync|async)] create %types.path% with [(text|string|content)] %texts%"
+      ],
+      "examples": [
+        "command create:\n\ttrigger:\n\t\tcreate file path \"plugins/Skript/scripts/myAwesomeScript.sk\" with text \"command awesome:\", \"\ttrigger:\" and \"\t\tbroadcast \"\"Awesome!!!\"\"\"\n\t\tbroadcast \"Created!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.\n# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand create:\n\ttrigger:\n\t\tsync create file path \"plugins/Skript/scripts/myAwesomeScript.sk\" with text \"command awesome:\", \"\ttrigger:\" and \"\t\tbroadcast \"\"Awesome!!!\"\"\"\n\t\tbroadcast \"Created!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDownloadFile",
+      "name": "Download File",
+      "documented": true,
+      "description": [
+        "Downloads a file from a url."
+      ],
+      "patterns": [
+        "[(sync|async)] download [file] from [url] %text% to %types.path%"
+      ],
+      "examples": [
+        "command download:\n\ttrigger:\n\t\tdownload from url \"https://github.com/Olyno/skent/releases/latest/download/skent-all.jar\" to file path \"plugins/Skent.jar\"\n\t\tbroadcast \"Skent downloaded!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.\n# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand download:\n\ttrigger:\n\t\tdownload from url \"https://github.com/Olyno/skent/releases/latest/download/skent-all.jar\" to file path \"plugins/Skent.jar\"\n\t\tbroadcast \"Skent downloaded!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMoveFileDir",
+      "name": "Move File or directory",
+      "documented": true,
+      "description": [
+        "Moves a file or a directory."
+      ],
+      "patterns": [
+        "[(sync|async)] move %types.path% to %types.path%",
+        "[(sync|async)] move %types.path% to %types.path% (overwriting|replacing) existing one[s]"
+      ],
+      "examples": [
+        "command move:\n\ttrigger:\n\t\tmove file path \"plugins/Skript/config.sk\" to file path \"plugins/config.sk\"\n\t\tbroadcast \"Got a new config!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand move:\n\ttrigger:\n\t\tmove file path \"plugins/Skript/config.sk\" to file path \"plugins/config.sk\"\n\t\tbroadcast \"Got a new config!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCopyFileDir",
+      "name": "Copy File or directory",
+      "documented": true,
+      "description": [
+        "Copy a file or a directory to another."
+      ],
+      "patterns": [
+        "[(sync|async)] copy %types.path% to %types.path%"
+      ],
+      "examples": [
+        "# /!\\ if the copied file already exist, it will be replaced /!\\ \n\ncommand copy:\n\ttrigger:\n\t\tcopy file path \"plugins/Skript/scrips/MyAwesomeScript.sk\" to file path \"plugins/Skript/scrips/MyAwesomeScriptCopy.sk\"\n\t\tbroadcast \"Copied!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.\n# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand copy:\n\ttrigger:\n\t\tsync copy file path \"plugins/Skript/scrips/MyAwesomeScript.sk\" to file path \"plugins/Skript/scrips/MyAwesomeScriptCopy.sk\"\n\t\tbroadcast \"Copied!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffExecuteFile",
+      "name": "Run/Execute File",
+      "documented": true,
+      "description": [
+        "Runs/Executes a file."
+      ],
+      "patterns": [
+        "[(sync|async)] (execute|run|start) %types.path% [with arg[ument][s] %texts% [and]] [with env[ironment file[s]] %types.path% [and]] [(with (logs|output))]"
+      ],
+      "examples": [
+        "command execute:\n\ttrigger:\n\t\texecute file path \"plugins/myAwesomeBat.bat\"\n\t\tbroadcast \"File executed! I'm now a hacker!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.\n# The code after this effect section will be executed when the effect has finished to be executed.\n\ncommand execute:\n\ttrigger:\n\t\tsync execute file path \"plugins/myAwesomeBat.bat\"\n\t\tbroadcast \"File executed! I'm now a hacker!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffZipFileDir",
+      "name": "Zip File or Directory",
+      "documented": true,
+      "description": [
+        "Zips files and/or directories."
+      ],
+      "patterns": [
+        "[(sync|async)] zip %types.path% to %types.path% with [password] %text%",
+        "[(sync|async)] zip %types.path% to %types.path%"
+      ],
+      "examples": [
+        "command zip:\n\ttrigger:\n\t\tzip dir path \"plugins/Skript/scripts\" to dir path \"plugins/Skript/scripts.zip\"\n\t\tbroadcast \"Nice I did a backup!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand zip:\n\ttrigger:\n\t\tzip dir path \"plugins/Skript/scripts\" to dir path \"plugins/Skript/scripts.zip\"\n\t\tbroadcast \"Nice I did a backup!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffInsertLine",
+      "name": "Insert Line",
+      "documented": true,
+      "description": [
+        "Inserts a line in a file."
+      ],
+      "patterns": [
+        "[(sync|async)] insert %texts% at line %number% of %types.path%"
+      ],
+      "examples": [
+        "command insert:\n\ttrigger:\n\t\tcreate file path \"plugins/Skript/scripts/test1.txt\" with text \"Hey\", \"I'm\" and \"nice to meet you!\"\n\t\tinsert \"the creator\" at line 2 of file path \"plugins/Skript/scripts/test1.txt\"\n\t\tbroadcast \"Of course I'm the creator!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.\n# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand insert:\n\ttrigger:\n\t\tsync create file path \"plugins/Skript/scripts/test1.txt\" with text \"Hey\", \"I'm\" and \"nice to meet you!\"\n\t\tinsert \"the creator\" at line 2 of file path \"plugins/Skript/scripts/test1.txt\"\n\t\tbroadcast \"Of course I'm the creator!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnzipFileDir",
+      "name": "Unzip File or Directory",
+      "documented": true,
+      "description": [
+        "Unzips files and/or directories."
+      ],
+      "patterns": [
+        "[(sync|async)] (unzip|extract) all files (in|of|from) %types.path% to %types.path% with [password] %text%",
+        "[(sync|async)] (unzip|extract) all files (in|of|from) %types.path% to %types.path%",
+        "[(sync|async)] (unzip|extract) %types.path% (in|of|from) %types.path% to %types.path% with [password] %text%",
+        "[(sync|async)] (unzip|extract) %types.path% (in|of|from) %types.path% to %types.path%"
+      ],
+      "examples": [
+        "command unzip:\n\ttrigger:\n\t\tunzip all files in file path \"plugins/Skript/scripts.zip\" to dir path \"plugins/Skript\"\n\t\tbroadcast \"Nice I retrieved my backup!\"",
+        "# If you need to wait the end of the effect before execute a part of your code, you can\n# use the keyword \"sync\" before.# The code after this effect section will be executed when the effect section has finished to be executed.\n\ncommand unzip:\n\ttrigger:\n\t\tunzip all files in file path \"plugins/Skript/scripts.zip\" to dir path \"plugins/Skript\"\n\t\tbroadcast \"Nice I retrieved my backup!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprFetchedUrlContent",
+      "name": "Fetched Url Content",
+      "documented": true,
+      "description": [
+        "Returns the content from the latest fetched url. Can only be used in a fetch scope."
+      ],
+      "patterns": [
+        "[the] fetched url content"
+      ],
+      "examples": [
+        "command content:\n\ttrigger:\n\t\tset {_content} to fetched url content\n\t\tbroadcast \"Yep, it's the README of Skript's github:\"\n\t\tbroadcast {_content}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprContent",
+      "name": "Content from file",
+      "documented": true,
+      "description": [
+        "Returns the content of a file. Can be changed."
+      ],
+      "patterns": [
+        "[the] content of %types.path%",
+        "[the] %types.path%'s content"
+      ],
+      "examples": [
+        "command content:\n\ttrigger:\n\t\tset {_content::*} to content of file path \"plugins/Skript/config.sk\"\n\t\tbroadcast \"Look that config:\"\n\t\tloop {_content::*}:\n\t\t\tbroadcast loop-value"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprFileDirectory",
+      "name": "File/Directory",
+      "documented": true,
+      "description": [
+        "Returns a file or directory from its path. Can return a list of file."
+      ],
+      "patterns": [
+        "[the] (file[s]|dir[ector(y|ies)]) path %texts%"
+      ],
+      "examples": [
+        "command create:\n\ttrigger:\n\t\tcreate file path \"plugins/Skript/scripts/test1.txt\" with \"hey\", \"just\", \"a\" and \"test\"\n\t\tremove \"hey\" from file path \"plugins/Skript/scripts/test1.txt\"\n\t\tadd \"with Skent\" to file path \"plugins/Skript/scripts/test1.txt\"\n\t\tbroadcast \"Finished!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Path"
+    },
+    {
+      "id": "ExprProcessWithPid",
+      "name": "Process",
+      "documented": true,
+      "description": [
+        "Returns the process from its PID or the last started one."
+      ],
+      "patterns": [
+        "process with pid[s] %texts%",
+        "last [started] process"
+      ],
+      "examples": [
+        "set {_process} to process with pid \"65632\"\nbroadcast \"Here is the pid of the running process: %pid of {_process}%\""
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Process"
+    },
+    {
+      "id": "ExprLine",
+      "name": "Line of file",
+      "documented": true,
+      "description": [
+        "Returns a specific line of a file.\nBe carefull: when you remove a content from a line, it uses regex! So if you're using special chars as \":\" or \"()\" it will convert it in regex.\nUses \"\\\" before the character to avoid that."
+      ],
+      "patterns": [
+        "[the] line %number% (from|of|in) %types.path%",
+        "[all] [the] lines (from|of|in) %types.path%"
+      ],
+      "examples": [
+        "command line:\n\ttrigger:\n\t\tset line 1 of file path \"plugins/Skript/scripts/myAwesomeScript.sk\" to \"command awesometest\"\n\t\tadd \":\" to line 1 of file path \"plugins/Skript/scripts/myAwesomeScript.sk\"\n\t\tremove \"test\" from line 1 of file path \"plugins/Skript/scripts/myAwesomeScript.sk\"\n\t\tbroadcast line 1 of file path \"plugins/Skript/scripts/myAwesomeScript.sk\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAllFileDirectory",
+      "name": "All File/Directory",
+      "documented": true,
+      "description": [
+        "Returns all files or directories in a dir."
+      ],
+      "patterns": [
+        "all [the] files and [all] [the] dir[ectorie]s (in|of|from) %types.path%",
+        "all [the] files (in|of|from) %types.path%",
+        "all [the] dir[ectorie]s (in|of|from) %types.path%",
+        "all [the] sub[(-| )]files and [all] [the] sub[(-| )]dir[ectorie]s (in|of|from) %types.path%",
+        "all [the] sub[(-| )]dir[ectorie]s (in|of|from) %types.path%",
+        "all [the] sub[(-| )]files (in|of|from) %types.path%",
+        "glob (files|dir[ectorie]s) %text% (in|of|from) %types.path%"
+      ],
+      "examples": [
+        "command allFiles:\n\ttrigger:\n\t\tset {_files::*} to all files of dir path \"plugins/Skript\"\n\t\tbroadcast \"Wow Skript has %amount of {_files::*}% files: %{_files::*}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Path"
+    },
+    {
+      "id": "ExprSize",
+      "name": "Size of File/Directory",
+      "documented": true,
+      "description": [
+        "Returns the size of a file or a directory in bytes."
+      ],
+      "patterns": [
+        "[the] (file|dir[ectory]) size of %types.path%",
+        "%types.path%'[s] (file|dir[ectory]) size"
+      ],
+      "examples": [
+        "command size:\n\ttrigger:\n\t\tset {_size} to size of file path \"plugins/Skript/config.sk\"\n\t\tbroadcast \"The size of the config file is %{_extension}%\""
+      ],
+      "since": [
+        "1.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprProcessPid",
+      "name": "Process PID",
+      "documented": true,
+      "description": [
+        "Returns the pid of a process."
+      ],
+      "patterns": [
+        "[the] pid of %types.processe%",
+        "%types.processe%'[s] pid"
+      ],
+      "examples": [
+        "on file executed:\n\tset {_pid} to pid of event-process\n\tbroadcast \"Here is the pid of the running process: %{_pid}%\""
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprParent",
+      "name": "Parent of File",
+      "documented": true,
+      "description": [
+        "Returns the parent of a file."
+      ],
+      "patterns": [
+        "[the] parent [path] of %types.path%",
+        "%types.path%'[s] parent [path]"
+      ],
+      "examples": [
+        "command parent:\n\ttrigger:\n\t\tset {_parent} to parent of file path \"plugins/Skript/config.sk\"\n\t\tbroadcast \"The parent of the config file is %{_parent}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Path"
+    },
+    {
+      "id": "ExprCreatedAt",
+      "name": "Creation date of File/Directory",
+      "documented": true,
+      "description": [
+        "Returns the date of the creation of a file or directory."
+      ],
+      "patterns": [
+        "[the] creat(ed|ion) (date|time) of %types.path%",
+        "%types.path%'[s] creat(ed|ion) (date|time)"
+      ],
+      "examples": [
+        "command created at:\n\ttrigger:\n\t\tset {_date} to creation time of file path \"plugins/Skript/scripts/MyAwesomeScript.sk\"\n\t\tbroadcast \"Oh, I recently created this script, awesome!: %{_date}%\""
+      ],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprFileName",
+      "name": "File/Directory name",
+      "documented": true,
+      "description": [
+        "Returns the name path of a file or directory."
+      ],
+      "patterns": [
+        "[the] (file|dir[ectory]) name of %types.path%",
+        "%types.path%'[s] (file|dir[ectory]) name"
+      ],
+      "examples": [
+        "command name:\n\ttrigger:\n\t\tset {_name} to file name of file path \"plugins/Skript/config.sk\"\n\t\tbroadcast \"The name of the config file is %{_path}%\" (of course lol)"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprExtension",
+      "name": "Extension of File",
+      "documented": true,
+      "description": [
+        "Returns the extension of a file."
+      ],
+      "patterns": [
+        "[the] extension of %types.path%",
+        "%types.path%'[s] extension"
+      ],
+      "examples": [
+        "command extension:\n\ttrigger:\n\t\tset {_extension} to extension of file path \"plugins/Skript/config.sk\"\n\t\tbroadcast \"The extension of the config file is %{_extension}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLastAccess",
+      "name": "Last Access date of File/Directory",
+      "documented": true,
+      "description": [
+        "Returns the date of the last access of a file or directory."
+      ],
+      "patterns": [
+        "[the] last access (date|time) of %types.path%",
+        "%types.path%'[s] last access (date|time)"
+      ],
+      "examples": [
+        "command last access:\n\ttrigger:\n\t\tset {_date} to last access time of file path \"passwords.txt\"\n\t\tbroadcast \"An hacker saw my file recently!: %{_date}%\""
+      ],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprUnallocatedSpace",
+      "name": "Unallocated Space",
+      "documented": true,
+      "description": [
+        "Returns the unallocated space of a directory in bytes."
+      ],
+      "patterns": [
+        "[the] unallocated space of %types.path%",
+        "%types.path%'[s] unallocated space"
+      ],
+      "examples": [
+        "command space:\n\ttrigger:\n\t\tset {_space} to unallocated space of directory path \"plugins/Skript\"\n\t\tbroadcast \"I should allocate more resource: %{_space}%\""
+      ],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprLastModified",
+      "name": "Last modified of File/Directory",
+      "documented": true,
+      "description": [
+        "Returns the date of the last modified date of a file or directory."
+      ],
+      "patterns": [
+        "[the] last modified (date|time) of %types.path%",
+        "%types.path%'[s] last modified (date|time)"
+      ],
+      "examples": [
+        "command last modified:\n\ttrigger:\n\t\tset {_date} to last modified time of file path \"plugins/Skript\"\n\t\tbroadcast \"Oh, I recently coded in Skript: %{_date}%\""
+      ],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprAbsolutePath",
+      "name": "Absolute path",
+      "documented": true,
+      "description": [
+        "Returns the absolute path of a file."
+      ],
+      "patterns": [
+        "[the] absolute path of %types.path%",
+        "%types.path%'[s] absolute path"
+      ],
+      "examples": [
+        "command absolute:\n\ttrigger:\n\t\tset {_path} to absolute path of file path \"plugins/Skript/config.sk\"\n\t\tbroadcast \"The path of the config file is %{_path}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Path"
+    },
+    {
+      "id": "ExprProcessOutput",
+      "name": "Process Output",
+      "documented": true,
+      "description": [
+        "Returns the output of a process."
+      ],
+      "patterns": [
+        "[the] (output|log)[s] of %types.processe%",
+        "%types.processe%'[s] (output|log)[s]"
+      ],
+      "examples": [
+        "on file executed:\n\tset {_output} to output of event-process\n\tbroadcast \"Hello %{_output}%\" # Hello World"
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTotalSpace",
+      "name": "Total Space",
+      "documented": true,
+      "description": [
+        "Returns the total space of a directory in bytes."
+      ],
+      "patterns": [
+        "[the] total space of %types.path%",
+        "%types.path%'[s] total space"
+      ],
+      "examples": [
+        "command space:\n\ttrigger:\n\t\tset {_space} to total space of directory path \"plugins/Skript\"\n\t\tbroadcast \"Wow I should work more on my script, I have enought space available: %{_space}%\""
+      ],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprNormalizePath",
+      "name": "Normalize Path",
+      "documented": true,
+      "description": [
+        "Returns normalized path of file."
+      ],
+      "patterns": [
+        "[the] normalize[d] [path] of %types.path%",
+        "%types.path%'[s] normalize[d] [path]"
+      ],
+      "examples": [
+        "command normalize:\n\ttrigger:\n\t\tset {_normalize} to normalize path of file path \"plugins/Skript/./config.sk\"\n\t\tbroadcast \"The normalize path of the config file is %{_normalize}%\""
+      ],
+      "since": [
+        "1.8"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Path"
+    },
+    {
+      "id": "ExprUsableSpace",
+      "name": "Usable Space",
+      "documented": true,
+      "description": [
+        "Returns the usable space of a directory in bytes."
+      ],
+      "patterns": [
+        "[the] usable space of %types.path%",
+        "%types.path%'[s] usable space"
+      ],
+      "examples": [
+        "command space:\n\ttrigger:\n\t\tset {_space} to usable space of directory path \"plugins/Skript\"\n\t\tbroadcast \"Wow I should work more on my script, I have enought space available: %{_space}%\""
+      ],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprOwner",
+      "name": "Owner of File/Directory",
+      "documented": true,
+      "description": [
+        "Returns the owner of a file or directory."
+      ],
+      "patterns": [
+        "[the] [file] owner of %types.path%",
+        "%types.path%'[s] [file] owner"
+      ],
+      "examples": [
+        "command owner:\n\ttrigger:\n\t\tset {_owner} to owner of file path \"plugins/Skript/config.sk\"\n\t\tbroadcast \"Hey boi, look I'm my computer is the owner: %{_owner}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "path",
+      "name": "Path",
+      "documented": true,
+      "description": [
+        "The path type. Can be a file or a directory."
+      ],
+      "patterns": [
+        "path"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "processe",
+      "name": "Process",
+      "documented": true,
+      "description": [
+        "A process running. Can be get from execute effect."
+      ],
+      "patterns": [
+        "processe"
+      ],
+      "examples": [],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 62,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}
