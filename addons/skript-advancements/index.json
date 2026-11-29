@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-advancements",
+  "name": "skript-advancements",
+  "repo": "hotpoc/skript-advancements",
+  "latest": "20261129-194541-2.0.5.1",
+  "generations": [
+    {
+      "id": "20261129-194541-2.0.5.1",
+      "release": {
+        "tag": "2.0.5.1",
+        "name": "2.0.5-probably-doesn't-work-idk",
+        "url": "https://github.com/hotpoc/skript-advancements/releases/tag/2.0.5.1",
+        "publishedAt": "2026-11-04T23:30:33Z"
+      },
+      "assetId": 711316862,
+      "assetName": "skript-advancements-2.0.5.jar",
+      "jarUrl": "https://github.com/hotpoc/skript-advancements/releases/download/2.0.5.1/skript-advancements-2.0.5.jar",
+      "jarSha256": "ce616f7bf244360147e6c6e4894afff6fcdfc0817c7b02d0ba301a8f52b5e9e6",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-194541-2.0.5.1.json",
+      "syntaxCount": 58,
+      "plugin": {
+        "name": "skript-advancements",
+        "version": "2",
+        "apiVersion": "1.16"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

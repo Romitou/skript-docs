@@ -1,0 +1,248 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skRayFall",
+    "version": "1.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "crafting_click",
+      "name": "On Crafting Click",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "crafting click in slot %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondisScoreboardSet",
+      "name": "Condis Scoreboard Set",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "side bar is set for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffRemoveScoreBelowName",
+      "name": "Remove Score Below Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(wipe|erase) below score[s] for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveScoreboard",
+      "name": "Remove Scoreboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(wipe|erase|delete) %player%['s] sidebar"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveScoreTab",
+      "name": "Remove Score Tab",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(wipe|erase|delete) %player%['s] tab[list]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteScore",
+      "name": "Delete Score",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "delete score %text% in sidebar of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMaxHealth",
+      "name": "Max Health",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set rf max[imum] h(p|ealth) of %living entities% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffNameOfScore",
+      "name": "Name Of Score",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set name of sidebar of %player% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffActionBar",
+      "name": "Action Bar",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set action bar of %player% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScore",
+      "name": "Set Score",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set score %text% in sidebar of %player% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScoreTab",
+      "name": "Set Score Tab",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set tab[list] score of %player% to %number% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTabTitles",
+      "name": "Tab Titles",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set tab header to %text% and footer to %text% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlaySoundPacket",
+      "name": "Play Sound Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play %text% to %player% [at volume %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScoreBelowName",
+      "name": "Set Score Below Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set score %text% below %player% to %number% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTitle",
+      "name": "Title",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send %player% title %text% [with subtitle %text%] [for %time span%] [with %time span% fade in and %time span% fade out]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffParticles",
+      "name": "Particles",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "show %number% %text% particle[s] at %location% for %player% [offset by %number%, %number% (and|,) %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprNoNBT",
+      "name": "No NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stacks% no nbt"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprShinyItem",
+      "name": "Shiny Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "shiny %item stacks%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 18,
+    "ambiguous": 0,
+    "undocumented": 18
+  }
+}

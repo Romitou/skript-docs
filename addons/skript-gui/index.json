@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-gui",
+  "name": "skript-gui",
+  "repo": "APickledWalrus/skript-gui",
+  "latest": "20261129-194541-1.4.0",
+  "generations": [
+    {
+      "id": "20261129-194541-1.4.0",
+      "release": {
+        "tag": "1.4.0",
+        "name": "Release 1.4.0",
+        "url": "https://github.com/APickledWalrus/skript-gui/releases/tag/1.4.0",
+        "publishedAt": "2026-07-20T15:54:46Z"
+      },
+      "assetId": 483620381,
+      "assetName": "skript-gui-1.4.0.jar",
+      "jarUrl": "https://github.com/APickledWalrus/skript-gui/releases/download/1.4.0/skript-gui-1.4.0.jar",
+      "jarSha256": "2e59842bf5a01d38fb546027b223aeb248a0e3d5abef007e2feb39cda9d61b16",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-194541-1.4.0.json",
+      "syntaxCount": 22,
+      "plugin": {
+        "name": "skript-gui",
+        "version": "1.4.0",
+        "apiVersion": "1.21.1"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

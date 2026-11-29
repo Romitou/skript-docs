@@ -1039,6 +1039,308 @@
         "status": "failed",
         "errorCode": "NO_SYNTAX"
       }
+    },
+    {
+      "slug": "skore",
+      "name": "Skore",
+      "repo": "TheLimeGlass/Skore",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-194541-2.0.6",
+        "release": "2.0.6",
+        "file": "addons/skore/20261129-194541-2.0.6.json",
+        "syntaxCount": 5,
+        "jarSha256": "d60e35185d4fd2bef939614474eae8ea60f5c2f006dd8f8646b039f2ac583859",
+        "generatedAt": "2026-11-29T19:45:41Z"
+      },
+      "last": {
+        "generation": "20261129-194541-2.0.6",
+        "release": "2.0.6",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skpackets",
+      "name": "skPackets",
+      "repo": "CrebsTheCoder/skPackets",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-1.0.4",
+        "release": "1.0.4",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skrage",
+      "name": "SkRage",
+      "repo": "akon1248/SkRage",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-2.5.0",
+        "release": "2.5.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skrayfall",
+      "name": "skRayFall",
+      "repo": "eyesniper2/skRayFall",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-194541-1.3",
+        "release": "1.3",
+        "file": "addons/skrayfall/20261129-194541-1.3.json",
+        "syntaxCount": 18,
+        "jarSha256": "02370375cfd7795f4527745639eadd00064fd8cf739a2fb90c040f484ba6d6f9",
+        "generatedAt": "2026-11-29T19:45:41Z"
+      },
+      "last": {
+        "generation": "20261129-194541-1.3",
+        "release": "1.3",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skreloader",
+      "name": "SkReloader",
+      "repo": "erenkarakal/SkReloader",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-1.0.2",
+        "release": "1.0.2",
+        "status": "failed",
+        "errorCode": "NO_SYNTAX"
+      }
+    },
+    {
+      "slug": "skript-advancements",
+      "name": "skript-advancements",
+      "repo": "hotpoc/skript-advancements",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-194541-2.0.5.1",
+        "release": "2.0.5.1",
+        "file": "addons/skript-advancements/20261129-194541-2.0.5.1.json",
+        "syntaxCount": 58,
+        "jarSha256": "ce616f7bf244360147e6c6e4894afff6fcdfc0817c7b02d0ba301a8f52b5e9e6",
+        "generatedAt": "2026-11-29T19:45:41Z"
+      },
+      "last": {
+        "generation": "20261129-194541-2.0.5.1",
+        "release": "2.0.5.1",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skript-anvilgui",
+      "name": "Skript-AnvilGUI",
+      "repo": "DereWah/Skript-AnvilGUI",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-1.4",
+        "release": "1.4",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skript-citizenmodern",
+      "name": "Skript-CitizenModern",
+      "repo": "finder1793/Skript-CitizenModern",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-1.0.0",
+        "release": "1.0.0",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skript-citizens",
+      "name": "skript-citizens",
+      "repo": "nylhus/skript-citizens",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-v1.0.0",
+        "release": "v1.0.0",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skript-cuts",
+      "name": "skript-cuts",
+      "repo": "hyperwolfe/Sk-Math",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-194541-v1.1.3",
+        "release": "v1.1.3",
+        "file": "addons/skript-cuts/20261129-194541-v1.1.3.json",
+        "syntaxCount": 4,
+        "jarSha256": "42558db0837b920117fad7e29b1d43cc11ed77bbe6fc8cb7f0aa4fc139304363",
+        "generatedAt": "2026-11-29T19:45:41Z"
+      },
+      "last": {
+        "generation": "20261129-194541-v1.1.3",
+        "release": "v1.1.3",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skript-db",
+      "name": "skript-db",
+      "repo": "btk5h/skript-db",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-194541-v0.2.1",
+        "release": "v0.2.1",
+        "file": "addons/skript-db/20261129-194541-v0.2.1.json",
+        "syntaxCount": 4,
+        "jarSha256": "b3fbf50e11cbba9de55b942480304ad67fa14d4d3c16b6dadb56cfee0cfa1e77",
+        "generatedAt": "2026-11-29T19:45:41Z"
+      },
+      "last": {
+        "generation": "20261129-194541-v0.2.1",
+        "release": "v0.2.1",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skript-frame",
+      "name": "Skript-Frame",
+      "repo": "Anarchick/skript-frame",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-v1.0",
+        "release": "v1.0",
+        "status": "failed",
+        "errorCode": "EXPORT_CRASHED"
+      }
+    },
+    {
+      "slug": "skript-gpt",
+      "name": "Skript-GPT",
+      "repo": "DereWah/Skript-GPT",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-1.1",
+        "release": "1.1",
+        "status": "failed",
+        "errorCode": "EXPORT_CRASHED"
+      }
+    },
+    {
+      "slug": "skript-gui",
+      "name": "skript-gui",
+      "repo": "APickledWalrus/skript-gui",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-194541-1.4.0",
+        "release": "1.4.0",
+        "file": "addons/skript-gui/20261129-194541-1.4.0.json",
+        "syntaxCount": 22,
+        "jarSha256": "2e59842bf5a01d38fb546027b223aeb248a0e3d5abef007e2feb39cda9d61b16",
+        "generatedAt": "2026-11-29T19:45:41Z"
+      },
+      "last": {
+        "generation": "20261129-194541-1.4.0",
+        "release": "1.4.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skript-ncp",
+      "name": "Skript-NCP",
+      "repo": "squareq/skript-ncp",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-1.0-PROD",
+        "release": "1.0-PROD",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skript-nexo",
+      "name": "skript-nexo",
+      "repo": "finder1793/skript-nexo",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-2.2.4",
+        "release": "2.2.4",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skript-packet",
+      "name": "Skript-Packet",
+      "repo": "Anarchick/skript-packet",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-3.0.0",
+        "release": "3.0.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skript-particle",
+      "name": "skript-particle",
+      "repo": "sovdeeth/skript-particle",
+      "tracked": true,
+      "latest": {
+        "generation": "20261129-194541-v1.4.1",
+        "release": "v1.4.1",
+        "file": "addons/skript-particle/20261129-194541-v1.4.1.json",
+        "syntaxCount": 54,
+        "jarSha256": "61a82d608c496601c31ddd4874d0d97cf08487d5f26fee5b52b585789da6114d",
+        "generatedAt": "2026-11-29T19:45:41Z"
+      },
+      "last": {
+        "generation": "20261129-194541-v1.4.1",
+        "release": "v1.4.1",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skript-paynow",
+      "name": "skript-paynow",
+      "repo": "CJH3139/skript-paynow",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-1.0.0",
+        "release": "1.0.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_FOUND"
+      }
+    },
+    {
+      "slug": "skript-placeholders",
+      "name": "skript-placeholders",
+      "repo": "APickledWalrus/skript-placeholders",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261129-194541-1.7.1",
+        "release": "1.7.1",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
     }
   ]
 }

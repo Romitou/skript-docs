@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-frame",
+  "name": "Skript-Frame",
+  "repo": "Anarchick/skript-frame",
+  "generations": [
+    {
+      "id": "20261129-194541-v1.0",
+      "release": {
+        "tag": "v1.0",
+        "name": "First release",
+        "url": "https://github.com/Anarchick/skript-frame/releases/tag/v1.0",
+        "publishedAt": "2020-12-05T17:43:32Z"
+      },
+      "assetId": 29189703,
+      "assetName": "skript-frame-1.0.jar",
+      "jarUrl": "https://github.com/Anarchick/skript-frame/releases/download/v1.0/skript-frame-1.0.jar",
+      "jarSha256": "dc9f9bbc128793ef2a2725b9b40871b9132584b77b3f027885bc28c62eb5897b",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "EXPORT_CRASHED",
+      "errorMessage": "java.lang.annotation.AnnotationTypeMismatchException: Incorrectly typed data found for annotation element public abstract java.lang.String[] ch.njol.skript.doc.Since.value() (Found data of type java.lang.String[1.0])",
+      "log": "20261129-194541-v1.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Skript-Frame",
+        "version": "1",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: BKCommonLib. The syntaxes Skript-Frame only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

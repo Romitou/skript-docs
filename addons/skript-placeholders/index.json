@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-placeholders",
+  "name": "skript-placeholders",
+  "repo": "APickledWalrus/skript-placeholders",
+  "generations": [
+    {
+      "id": "20261129-194541-1.7.1",
+      "release": {
+        "tag": "1.7.1",
+        "name": "1.7.1",
+        "url": "https://github.com/APickledWalrus/skript-placeholders/releases/tag/1.7.1",
+        "publishedAt": "2026-03-31T17:01:16Z"
+      },
+      "assetId": 385671487,
+      "assetName": "skript-placeholders-1.7.1.jar",
+      "jarUrl": "https://github.com/APickledWalrus/skript-placeholders/releases/download/1.7.1/skript-placeholders-1.7.1.jar",
+      "jarSha256": "39435e44c4f9cdb39515d48d73e02ccab4b32030a33dc186b9442999e56b13fe",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin skript-placeholders did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-194541-1.7.1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "skript-placeholders",
+        "version": "1.7.1",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: MVdWPlaceholderAPI, PlaceholderAPI. The syntaxes skript-placeholders only registers when they are installed are missing.",
+        "skript-placeholders did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "skript-placeholders did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

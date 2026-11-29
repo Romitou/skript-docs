@@ -1,0 +1,1092 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-advancements",
+    "version": "2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "advancement_progression_update",
+      "name": "On Advancement Progression Update",
+      "documented": true,
+      "description": [
+        "Called when an advancement's progression is changed for a player."
+      ],
+      "patterns": [
+        "advancement progress[ion] [update]"
+      ],
+      "examples": [
+        "on advancement progression:"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "advancement_complete",
+      "name": "On Advancement Complete",
+      "documented": true,
+      "description": [
+        "Called when an advancement is completed by a player."
+      ],
+      "patterns": [
+        "advancement [(done|complete[d]|grant[ed])]"
+      ],
+      "examples": [
+        "on advancement:"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "custom_advancement_complete",
+      "name": "On Custom Advancement Complete",
+      "documented": true,
+      "description": [
+        "Called when a custom advancement is completed by a player."
+      ],
+      "patterns": [
+        "custom advancement [(done|complete[d]|grant[ed])] [[of] %texts%]"
+      ],
+      "examples": [
+        "on custom advancement:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondCustomAnnouncesToChat",
+      "name": "Does Custom Advancement Announce to Chat",
+      "documented": true,
+      "description": [
+        "Checks if a custom advancement announces to the chat"
+      ],
+      "patterns": [
+        "%types.customadvancement% [do[es]] show[s] toast",
+        "%types.customadvancement% (doesn't|does not|don't|do not) show toast"
+      ],
+      "examples": [
+        "if the custom advancement \"tabName/advancementName\" announces to the chat"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCustomAnnouncesToChat-2",
+      "name": "Does Custom Advancement Announce to Chat",
+      "documented": true,
+      "description": [
+        "Checks if a custom advancement announces to the chat"
+      ],
+      "patterns": [
+        "%types.customadvancement% [do[es]] announce[s] to [the] chat",
+        "%types.customadvancement% (doesn't|does not|don't|do not) announce to [the] chat"
+      ],
+      "examples": [
+        "if the custom advancement \"tabName/advancementName\" announces to the chat"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsHidden",
+      "name": "Is Advancement Hidden",
+      "documented": true,
+      "description": [
+        "Checks if an advancement is hidden."
+      ],
+      "patterns": [
+        "%types.advancement% (is hidden|(isn't|is not) visible)",
+        "%types.advancement% (is visible|(isn't|is not) hidden)"
+      ],
+      "examples": [
+        "if the advancement \"tabName/advancementName\" is hidden"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondShowsToast",
+      "name": "Does Advancement Show Toast",
+      "documented": true,
+      "description": [
+        "Checks if an advancement shows toast."
+      ],
+      "patterns": [
+        "%types.advancement% [do[es]] show[s] toast",
+        "%types.advancement% (doesn't|does not|don't|do not) show toast"
+      ],
+      "examples": [
+        "if the advancement \"tabName/advancementName\" shows toast"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondAnnouncesToChat",
+      "name": "Does Advancement Announce to Chat",
+      "documented": true,
+      "description": [
+        "Checks if an advancement announces to the chat."
+      ],
+      "patterns": [
+        "%types.advancement% [do[es]] announce to [the] chat",
+        "%types.advancement% (doesn't|does not|don't|do not) announce to [the] chat"
+      ],
+      "examples": [
+        "if the advancement \"tabName/advancementName\" announces to the chat"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCustomIsHidden",
+      "name": "Is Custom Advancement Hidden",
+      "documented": true,
+      "description": [
+        "Checks if a custom advancement is not shown to a player."
+      ],
+      "patterns": [
+        "%types.customadvancement% (is hidden|(isn't|is not) visible) (to|for) %players%",
+        "%types.customadvancement% (is visible|(isn't|is not) hidden) (to|for) %players%"
+      ],
+      "examples": [
+        "if the custom advancement \"tabName/advancementName\" is hidden for player"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffBuildAdvancement",
+      "name": "Creation - Build Advancement",
+      "documented": true,
+      "description": [
+        "Builds the last created advancement.",
+        "This can only be used inside of the advancement section."
+      ],
+      "patterns": [
+        "build [[the] last (created|made)] [custom] advancement"
+      ],
+      "examples": [
+        "build advancement"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBuildTab",
+      "name": "Creation - Build Advancement Tab",
+      "documented": true,
+      "description": [
+        "Builds the last created advancement tab.",
+        "This can only be used inside of the advancement tab section."
+      ],
+      "patterns": [
+        "build [[the] last (created|made)] [advancement] tab"
+      ],
+      "examples": [
+        "build advancement tab"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisableVanillaAdvancements",
+      "name": "Disable Vanilla Advancement",
+      "documented": true,
+      "description": [
+        "Disables all of the vanilla advancements. This can be undone by restarting the server by turning it off and back on, just so no one gets confused.",
+        "WARNING: This quite literally disables ALL vanilla advancements, including recipes! It will spam your console with warnings as well."
+      ],
+      "patterns": [
+        "disable [all] [vanilla] advancements"
+      ],
+      "examples": [
+        "disable all vanilla advancements"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisposeTab",
+      "name": "Dispose Tab",
+      "documented": true,
+      "description": [
+        "Disables an advancement tab. This can be useful when a tab is registered after you remove an advancement tab creation section from a script."
+      ],
+      "patterns": [
+        "(dispose|disable|unregister) [the] [advancement] tab [(titled|named)] %text%"
+      ],
+      "examples": [
+        "dispose tab \"myTab\""
+      ],
+      "since": [
+        "1.4.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAdvancementToast",
+      "name": "Display Advancement's Toast",
+      "documented": true,
+      "description": [
+        "Displays the toast of an advancement."
+      ],
+      "patterns": [
+        "(show|display) [the] toast (of|from) %types.advancement% to %players%",
+        "(show|display) %types.advancement%'[s] toast to %players%"
+      ],
+      "examples": [
+        "display toast of the advancement \"adventure/root\" to player"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCustomAdvancementToast",
+      "name": "Display Custom Advancement's Toast",
+      "documented": true,
+      "description": [
+        "Displays the toast of a custom advancement."
+      ],
+      "patterns": [
+        "(show|display) [the] toast (of|from) %types.customadvancement% to %players%",
+        "(show|display) %types.customadvancement%'[s] toast to %players%"
+      ],
+      "examples": [
+        "display toast of the advancement \"adventure/root\" to player"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCustomToast",
+      "name": "Display Custom Toast",
+      "documented": true,
+      "description": [
+        "Displays a custom toast message."
+      ],
+      "patterns": [
+        "(show|display) [the] toast using [[the] icon] %item type%(,| and) [[the] title] %text%(,| and) [[the] frame] %types.frame% to %players%"
+      ],
+      "examples": [
+        "display toast using diamond, \"My Title!\" and challenge to player"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllVanillaAdvancements",
+      "name": "All Vanilla Advancements",
+      "documented": true,
+      "description": [
+        "Allows you to get all of the vanilla advancements."
+      ],
+      "patterns": [
+        "all [[of] the] [vanilla] advancements"
+      ],
+      "examples": [
+        "broadcast all advancements"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Advancement"
+    },
+    {
+      "id": "ExprAdvancementVisibility",
+      "name": "Creation - Advancement Visibility",
+      "documented": true,
+      "description": [
+        "Sets the visibility of a custom advancement to visible, hidden, or visible when the parent is granted."
+      ],
+      "patterns": [
+        "[the] visibility [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] visibility"
+      ],
+      "examples": [
+        "set visibility of advancement to visible",
+        "set visibility of advancement to hidden",
+        "set visibility of advancement to parent granted"
+      ],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Advancement Visibility"
+    },
+    {
+      "id": "ExprAdvancementTitle",
+      "name": "Creation - Advancement Title",
+      "documented": true,
+      "description": [
+        "Sets the title of a custom advancement to a string."
+      ],
+      "patterns": [
+        "[the] title [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] title"
+      ],
+      "examples": [
+        "set title of advancement to \"Epic Advancement!\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAdvancementIcon",
+      "name": "Creation - Advancement Icon",
+      "documented": true,
+      "description": [
+        "Sets the icon of a custom advancement to any item."
+      ],
+      "patterns": [
+        "[the] icon [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] icon"
+      ],
+      "examples": [],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprAdvancementBackgroundString",
+      "name": "Creation - Advancement Background Texture",
+      "documented": true,
+      "description": [
+        "Sets the background of a custom advancement to any texture in a resource pack (not sure how else to explain it)."
+      ],
+      "patterns": [
+        "[the] background texture [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] background texture"
+      ],
+      "examples": [
+        "set the background texture of advancement to \"textures/particle/bubble.png\""
+      ],
+      "since": [
+        "1.5.8"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAllCustomAdvancements",
+      "name": "All Custom Advancements",
+      "documented": true,
+      "description": [
+        "Allows you to get all of the custom advancements."
+      ],
+      "patterns": [
+        "all [[of] the] custom advancements"
+      ],
+      "examples": [
+        "broadcast all custom advancements"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Custom Advancement"
+    },
+    {
+      "id": "ExprAdvancementMaxProgression",
+      "name": "Creation - Advancement Max Progression",
+      "documented": true,
+      "description": [
+        "Sets the max progression of a custom advancement to an integer."
+      ],
+      "patterns": [
+        "[the] max[imum] progress[ion] [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] max[imum] progress[ion]"
+      ],
+      "examples": [
+        "set the max progression of advancement to 3"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprAdvancementMessage",
+      "name": "Advancement Message",
+      "documented": true,
+      "description": [
+        "Allows you to get and set the advancement message in the advancement event."
+      ],
+      "patterns": [
+        "[the] advancement message",
+        "advancement's message",
+        "[the] message of [the] advancement"
+      ],
+      "examples": [
+        "set advancement message to \"%player% got the advancement %event-advancement%\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAdvancementColumn",
+      "name": "Creation - Advancement Column",
+      "documented": true,
+      "description": [
+        "Sets the column of a custom advancement to a number."
+      ],
+      "patterns": [
+        "[the] column [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] column"
+      ],
+      "examples": [
+        "set column of advancement to 5"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprAdvancementAnnouncement",
+      "name": "Creation - Advancement Announcement",
+      "documented": true,
+      "description": [
+        "Sets the announcement message of a custom advancement to true or false."
+      ],
+      "patterns": [
+        "[the] announcement [message] [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] announcement [message]"
+      ],
+      "examples": [
+        "set the announcement of the advancement to true"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprAdvancementBackground",
+      "name": "Creation - Advancement Background",
+      "documented": true,
+      "description": [
+        "Sets the background of a custom advancement to any solid block."
+      ],
+      "patterns": [
+        "[the] background [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] background"
+      ],
+      "examples": [
+        "set the background of advancement to diamond block"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprAdvancementDescription",
+      "name": "Creation - Advancement Description",
+      "documented": true,
+      "description": [
+        "Sets the description of a custom advancement to a string."
+      ],
+      "patterns": [
+        "[the] description [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] description"
+      ],
+      "examples": [
+        "set description of advancement to \"My new advancement!\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAdvancementToast",
+      "name": "Creation - Advancement Toast",
+      "documented": true,
+      "description": [
+        "Sets the toast of a custom advancement to true or false."
+      ],
+      "patterns": [
+        "[the] toast [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] toast"
+      ],
+      "examples": [
+        "set toast of advancement to true"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprAdvancementRoot",
+      "name": "Creation - Advancement Root",
+      "documented": true,
+      "description": [
+        "Sets the root of a custom advancement to true or false."
+      ],
+      "patterns": [
+        "[the] root [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] root"
+      ],
+      "examples": [
+        "set root of advancement to true"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprAdvancementParent",
+      "name": "Creation - Advancement Parent",
+      "documented": true,
+      "description": [
+        "Sets the parent of a custom advancement to any custom advancement represented as a string.",
+        "Remember to NOT use the custom advancement expression, use a string instead!"
+      ],
+      "patterns": [
+        "[the] parent[s] [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] parent[s]"
+      ],
+      "examples": [
+        "set parent of advancement to \"tabName/advancementName\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAdvancementFrame",
+      "name": "Creation - Advancement Frame",
+      "documented": true,
+      "description": [
+        "Sets the frame of a custom advancement to any advancement frame."
+      ],
+      "patterns": [
+        "[the] frame [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] frame"
+      ],
+      "examples": [
+        "set frame of advancement to task"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Advancement Frame"
+    },
+    {
+      "id": "ExprAdvancementRow",
+      "name": "Creation - Advancement Row",
+      "documented": true,
+      "description": [
+        "Sets the row of a custom advancement to a number."
+      ],
+      "patterns": [
+        "[the] row [of [the] [last (created|made)] [custom] advancement]",
+        "[the] [[last (created|made)] [custom] advancement[']s] row"
+      ],
+      "examples": [
+        "set row of advancement to 5"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprCustomDisplayedTitle",
+      "name": "Display - Custom Advancement Title",
+      "documented": true,
+      "description": [
+        "Allows you to get the displayed title of a custom advancement"
+      ],
+      "patterns": [
+        "[the] displayed title[s] of %types.customadvancement%"
+      ],
+      "examples": [
+        "broadcast displayed title of the custom advancement \"tabName/advancementName\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCustomDisplayedIcon",
+      "name": "Display - Custom Advancement Icon",
+      "documented": true,
+      "description": [
+        "Allows you to get the displayed icon of a custom advancement"
+      ],
+      "patterns": [
+        "[the] displayed icon[s] of %types.customadvancement%"
+      ],
+      "examples": [
+        "give player the displayed icon of the custom advancement \"tabName/advancementName\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprDisplayedFrame",
+      "name": "Display - Advancement Frame",
+      "documented": true,
+      "description": [
+        "Allows you to get the displayed frame of an advancement"
+      ],
+      "patterns": [
+        "[the] displayed frame[s] of %types.advancement%"
+      ],
+      "examples": [
+        "broadcast displayed frame of the advancement \"adventure/root\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Advancement Frame"
+    },
+    {
+      "id": "ExprCustomAdvancementsFromTab",
+      "name": "Custom Advancements From Tab",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] [the] [custom] advancements from [the] tab %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Custom Advancement"
+    },
+    {
+      "id": "ExprDisplayedTitle",
+      "name": "Display - Advancement Title",
+      "documented": true,
+      "description": [
+        "Allows you to get the displayed title of an advancement"
+      ],
+      "patterns": [
+        "[the] displayed title[s] of %types.advancement%"
+      ],
+      "examples": [
+        "broadcast displayed title of the advancement \"adventure/root\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprDisplayedIcon",
+      "name": "Display - Advancement Icon",
+      "documented": true,
+      "description": [
+        "Allows you to get the displayed icon of an advancement"
+      ],
+      "patterns": [
+        "[the] displayed icon[s] of %types.advancement%"
+      ],
+      "examples": [
+        "give player the displayed icon of the advancement \"adventure/root\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprDisplayedDescription",
+      "name": "Displayed Description",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] displayed description[s] of %types.advancement%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayersVanillaAdvancements",
+      "name": "Vanilla Advancements of Player",
+      "documented": true,
+      "description": [
+        "Allows you to get and change the vanilla advancements of a player."
+      ],
+      "patterns": [
+        "[all [[of] the]] [vanilla] advancements of %players%",
+        "[all [[of] the]] %players%'[s] [vanilla] advancements"
+      ],
+      "examples": [
+        "broadcast player's advancements"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Advancement"
+    },
+    {
+      "id": "ExprCustomAdvancement",
+      "name": "Custom Advancement",
+      "documented": true,
+      "description": [
+        "Allows you to get a custom advancement."
+      ],
+      "patterns": [
+        "[the] custom advancement %text%"
+      ],
+      "examples": [
+        "add the custom advancement \"tabName/myAdvancement\" to custom advancements of player"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Custom Advancement"
+    },
+    {
+      "id": "ExprCustomDisplayedFrame",
+      "name": "Display - Custom Advancement Frame",
+      "documented": true,
+      "description": [
+        "Allows you to get the displayed frame of a custom advancement"
+      ],
+      "patterns": [
+        "[the] displayed frame[s] of %types.customadvancement%"
+      ],
+      "examples": [
+        "broadcast displayed frame of the custom advancement \"tabName/advancementName\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Advancement Frame"
+    },
+    {
+      "id": "ExprMaxProgression",
+      "name": "Max Progression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] max[imum] progress[ion] (of|for) %types.customadvancement%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPlayersCustomAdvancements",
+      "name": "Custom Advancements of Player",
+      "documented": true,
+      "description": [
+        "Creates a custom advancement."
+      ],
+      "patterns": [
+        "[all [[of] the]] custom advancements of %players%",
+        "[all [[of] the]] %players%'[s] custom advancements"
+      ],
+      "examples": [
+        "broadcast player's custom advancements"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Custom Advancement"
+    },
+    {
+      "id": "ExprCustomDisplayedDescription",
+      "name": "Display - Custom Advancement Description",
+      "documented": true,
+      "description": [
+        "Allows you to get the displayed description of a custom advancement"
+      ],
+      "patterns": [
+        "[the] displayed description[s] of %types.customadvancement%"
+      ],
+      "examples": [
+        "broadcast displayed description of the custom advancement \"tabName/advancementName\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAdvancement",
+      "name": "Advancement",
+      "documented": true,
+      "description": [
+        "Allows you to get a vanilla advancement or an advancement created by a plugin or datapack."
+      ],
+      "patterns": [
+        "[the] advancement %text%"
+      ],
+      "examples": [
+        "add the advancement \"adventure/root\" to advancements of player"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Advancement"
+    },
+    {
+      "id": "ExprAdvancementProgression",
+      "name": "Advancement Progression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [advancement] progress[ion] of %types.advancement% (for|of) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCustomAdvancementProgression",
+      "name": "Custom Advancement Progression",
+      "documented": true,
+      "description": [
+        "Allows you to get and set the custom advancement progression for a player."
+      ],
+      "patterns": [
+        "[the] [advancement] progress[ion] of %types.customadvancement% (for|of) %players%"
+      ],
+      "examples": [
+        "set the progress of the custom advancement \"tabName/advancementName\" for player to 3"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprDateAwarded",
+      "name": "Date Awarded",
+      "documented": true,
+      "description": [
+        "Allows you to get the date awarded of a player's advancement."
+      ],
+      "patterns": [
+        "[the] date awarded of %types.advancement% for %players%",
+        "%types.advancement%'[s] date awarded for %players%"
+      ],
+      "examples": [
+        "broadcast date awarded of the advancement \"minecraft:adventure/root\" for player"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprBackgroundFrom",
+      "name": "Background From",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] background of %item type%",
+        "%item type%'[s] background"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecAdvancementTab",
+      "name": "Advancement Tab Section",
+      "documented": true,
+      "description": [
+        "Creates a custom advancement tab."
+      ],
+      "patterns": [
+        "create [a[n]] [new] advancement tab named %text%"
+      ],
+      "examples": [],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecAdvancement",
+      "name": "Advancement Section",
+      "documented": true,
+      "description": [
+        "Creates a custom advancement."
+      ],
+      "patterns": [
+        "create [a[n]] [new] advancement named %text%"
+      ],
+      "examples": [],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecComplete",
+      "name": "Complete",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(trigger|complete) [on] \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "frame",
+      "name": "Advancement Frame",
+      "documented": true,
+      "description": [
+        "Represents an advancement frame. (Challenge, Goal, Task)"
+      ],
+      "patterns": [
+        "task, goal, challenge"
+      ],
+      "examples": [],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "customadvancement",
+      "name": "Custom Advancement",
+      "documented": true,
+      "description": [
+        "Represents an advancement made with skript-advancements."
+      ],
+      "patterns": [
+        "customadvancement"
+      ],
+      "examples": [],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "visibility",
+      "name": "Advancement Visibility",
+      "documented": true,
+      "description": [
+        "Represents an advancement visibility. (Visible, Hidden, Parent Granted)"
+      ],
+      "patterns": [
+        "parent, visible, shown, hidden, is parent granted, invisible, parent granted, parent is granted"
+      ],
+      "examples": [],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "advancement",
+      "name": "Advancement",
+      "documented": true,
+      "description": [
+        "Represents an advancement."
+      ],
+      "patterns": [
+        "advancement"
+      ],
+      "examples": [],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 58,
+    "ambiguous": 0,
+    "undocumented": 6
+  }
+}

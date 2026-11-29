@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-gpt",
+  "name": "Skript-GPT",
+  "repo": "DereWah/Skript-GPT",
+  "generations": [
+    {
+      "id": "20261129-194541-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "Skript-GPT 1.1: Conversation Persistence!",
+        "url": "https://github.com/DereWah/Skript-GPT/releases/tag/1.1",
+        "publishedAt": "2023-03-28T18:32:17Z"
+      },
+      "assetId": 101740839,
+      "assetName": "Skript-GPT-1.1.jar",
+      "jarUrl": "https://github.com/DereWah/Skript-GPT/releases/download/1.1/Skript-GPT-1.1.jar",
+      "jarSha256": "9c7cf553ffa10a7b19d2d98b0d30a1df88dc69dfae58b9b5dd7ff9e5bb2a44a4",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "EXPORT_CRASHED",
+      "errorMessage": "java.lang.annotation.AnnotationTypeMismatchException: Incorrectly typed data found for annotation element public abstract java.lang.String[] ch.njol.skript.doc.Since.value() (Found data of type java.lang.String[1.0])",
+      "log": "20261129-194541-1.1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Skript-GPT",
+        "version": "1.1",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "slug": "skrayfall",
+  "name": "skRayFall",
+  "repo": "eyesniper2/skRayFall",
+  "latest": "20261129-194541-1.3",
+  "generations": [
+    {
+      "id": "20261129-194541-1.3",
+      "release": {
+        "tag": "1.3",
+        "name": "skRayFall 1.3",
+        "url": "https://github.com/eyesniper2/skRayFall/releases/tag/1.3",
+        "publishedAt": "2015-03-19T05:13:26Z"
+      },
+      "assetId": 479743,
+      "assetName": "skRayFall-1.3.jar",
+      "jarUrl": "https://github.com/eyesniper2/skRayFall/releases/download/1.3/skRayFall-1.3.jar",
+      "jarSha256": "02370375cfd7795f4527745639eadd00064fd8cf739a2fb90c040f484ba6d6f9",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-194541-1.3.json",
+      "syntaxCount": 18,
+      "plugin": {
+        "name": "skRayFall",
+        "version": "1.3",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: Builder, Citizens, EffectLib, Votifier. The syntaxes skRayFall only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

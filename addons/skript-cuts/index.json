@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-cuts",
+  "name": "skript-cuts",
+  "repo": "hyperwolfe/Sk-Math",
+  "latest": "20261129-194541-v1.1.3",
+  "generations": [
+    {
+      "id": "20261129-194541-v1.1.3",
+      "release": {
+        "tag": "v1.1.3",
+        "name": "1.1.3 Gamma Functions",
+        "url": "https://github.com/hyperwolfe/Sk-Math/releases/tag/v1.1.3",
+        "publishedAt": "2023-06-24T13:08:09Z"
+      },
+      "assetId": 114162121,
+      "assetName": "skript-math-1.1.3.jar",
+      "jarUrl": "https://github.com/hyperwolfe/Sk-Math/releases/download/v1.1.3/skript-math-1.1.3.jar",
+      "jarSha256": "42558db0837b920117fad7e29b1d43cc11ed77bbe6fc8cb7f0aa4fc139304363",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-194541-v1.1.3.json",
+      "syntaxCount": 4,
+      "plugin": {
+        "name": "skript-cuts",
+        "version": "1.1.3",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-db",
+    "version": "0.2.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffExecuteStatement",
+      "name": "Execute Statement",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[synchronously] execute %text% (in|on) %datasource% [and store [[the] (output|result)[s]] (to|in) [the] [var[iable]] %objects%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprDBError",
+      "name": "DB Error",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [last] (sql|db|data(base|[ ]source)) error"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprUnsafe",
+      "name": "Unsafe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unsafe %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprDataSource",
+      "name": "Data Source",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] data(base|[ ]source) [(of|at)] %text% [with [a] [max[imum]] [connection] life[ ]time of %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.datasource"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 4,
+    "ambiguous": 0,
+    "undocumented": 4
+  }
+}

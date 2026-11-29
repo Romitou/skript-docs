@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-db",
+  "name": "skript-db",
+  "repo": "btk5h/skript-db",
+  "latest": "20261129-194541-v0.2.1",
+  "generations": [
+    {
+      "id": "20261129-194541-v0.2.1",
+      "release": {
+        "tag": "v0.2.1",
+        "name": "v0.2.1",
+        "url": "https://github.com/btk5h/skript-db/releases/tag/v0.2.1",
+        "publishedAt": "2019-06-26T08:58:04Z"
+      },
+      "assetId": 13439013,
+      "assetName": "skript-db-0.2.1-all.jar",
+      "jarUrl": "https://github.com/btk5h/skript-db/releases/download/v0.2.1/skript-db-0.2.1-all.jar",
+      "jarSha256": "b3fbf50e11cbba9de55b942480304ad67fa14d4d3c16b6dadb56cfee0cfa1e77",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-194541-v0.2.1.json",
+      "syntaxCount": 4,
+      "plugin": {
+        "name": "skript-db",
+        "version": "0.2.1",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

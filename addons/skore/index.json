@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "skore",
+  "name": "Skore",
+  "repo": "TheLimeGlass/Skore",
+  "latest": "20261129-194541-2.0.6",
+  "generations": [
+    {
+      "id": "20261129-194541-2.0.6",
+      "release": {
+        "tag": "2.0.6",
+        "name": "2.0.6",
+        "url": "https://github.com/TheLimeGlass/Skore/releases/tag/2.0.6",
+        "publishedAt": "2023-04-17T09:22:56Z"
+      },
+      "assetId": 104038795,
+      "assetName": "Skore-2.0.6.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Skore/releases/download/2.0.6/Skore-2.0.6.jar",
+      "jarSha256": "d60e35185d4fd2bef939614474eae8ea60f5c2f006dd8f8646b039f2ac583859",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261129-194541-2.0.6.json",
+      "syntaxCount": 5,
+      "plugin": {
+        "name": "Skore",
+        "version": "2.0.6",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}

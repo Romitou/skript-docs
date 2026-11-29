@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-anvilgui",
+  "name": "Skript-AnvilGUI",
+  "repo": "DereWah/Skript-AnvilGUI",
+  "generations": [
+    {
+      "id": "20261129-194541-1.4",
+      "release": {
+        "tag": "1.4",
+        "name": "Skript-AnvilGUI 1.4",
+        "url": "https://github.com/DereWah/Skript-AnvilGUI/releases/tag/1.4",
+        "publishedAt": "2023-10-12T19:23:01Z"
+      },
+      "assetId": 130309117,
+      "assetName": "Skript-AnvilGUI-1.4.jar",
+      "jarUrl": "https://github.com/DereWah/Skript-AnvilGUI/releases/download/1.4/Skript-AnvilGUI-1.4.jar",
+      "jarSha256": "a0fe2ab59961f0ed22d165c46d01d605bd6d93f7088c3d664bb0eea9128c4af4",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Skript-AnvilGUI did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-194541-1.4.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Skript-AnvilGUI",
+        "version": "1.4",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Skript-AnvilGUI did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Skript-AnvilGUI did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T19:45:41Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "74dcccdff9885912"
+    }
+  ]
+}
