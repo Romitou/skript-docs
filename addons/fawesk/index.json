@@ -3,7 +3,42 @@
   "slug": "fawesk",
   "name": "Fawesk",
   "repo": "TheLimeGlass/Fawesk",
+  "latest": "20261129-200607-2.5",
   "generations": [
+    {
+      "id": "20261129-200607-2.5",
+      "release": {
+        "tag": "2.5",
+        "name": "2.5",
+        "url": "https://github.com/TheLimeGlass/Fawesk/releases/tag/2.5",
+        "publishedAt": "2026-04-16T03:32:47Z"
+      },
+      "assetId": 397490041,
+      "assetName": "Fawesk-2.5.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Fawesk/releases/download/2.5/Fawesk-2.5.jar",
+      "jarSha256": "c6cb304b46e39f9b7a623b92a7f16465f8c89d882727acadfb9963f1a636ad42",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261129-200607-2.5.json",
+      "syntaxCount": 8,
+      "plugin": {
+        "name": "Fawesk",
+        "version": "2.5",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "FastAsyncWorldEdit"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 1 library from plugin.yml (org.jetbrains.kotlin:kotlin-stdlib:2.3.20)."
+      ],
+      "generatedAt": "2026-11-29T20:06:07Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
     {
       "id": "20261129-171050-2.5",
       "release": {

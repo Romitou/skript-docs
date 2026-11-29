@@ -5,6 +5,34 @@
   "repo": "CosinePlugin/CosmeticsCoreBridge",
   "generations": [
     {
+      "id": "20261129-200607-1.0.1",
+      "release": {
+        "tag": "1.0.1",
+        "name": "1.0.1",
+        "url": "https://github.com/CosinePlugin/CosmeticsCoreBridge/releases/tag/1.0.1",
+        "publishedAt": "2023-10-03T07:47:21Z"
+      },
+      "assetId": 128800359,
+      "assetName": "CosmeticsCoreBridge-1.0.1.jar",
+      "jarUrl": "https://github.com/CosinePlugin/CosmeticsCoreBridge/releases/download/1.0.1/CosmeticsCoreBridge-1.0.1.jar",
+      "jarSha256": "4037ebb88ad14491836d2ac49d74d44f5abbf67f15ef10d13f5e26c51be24bc1",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "MISSING_DEPENDENCY",
+      "errorMessage": "CosmeticsCoreBridge requires CosmeticsCore, absent from deps.json",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "CosmeticsCoreBridge",
+        "version": "1.0.1",
+        "apiVersion": "1.16"
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-29T20:06:07Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
+    {
       "id": "20261129-171050-1.0.1",
       "release": {
         "tag": "1.0.1",

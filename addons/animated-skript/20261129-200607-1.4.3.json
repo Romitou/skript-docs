@@ -1,0 +1,1006 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Animated-Skript",
+    "version": "1.4.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "animation_frame_set",
+      "name": "On Animation Frame Set",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] animation frame set"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "animation_resumed",
+      "name": "On Animation Resumed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] animation (unpaused||resumed)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "hitbox_attacked",
+      "name": "On Hitbox Attacked",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] hitbox attacked"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "model_spawned",
+      "name": "On Model Spawned",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] model spawned"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "animation_started",
+      "name": "On Animation Started",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] animation started"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "animation_paused",
+      "name": "On Animation Paused",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] animation paused"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "model_removed",
+      "name": "On Model Removed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] model removed"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "hitbox_interact",
+      "name": "On Hitbox Interact",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] hitbox interact"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "animation_ended",
+      "name": "On Animation Ended",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] animation ended"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "reload",
+      "name": "On Reload",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "animated-skript reloaded"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffReloadModels",
+      "name": "Reload Models",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] reload (model-configs|active-models)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetActiveVariant",
+      "name": "Reset Active Variant",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] reset %types.activemodel%('s|s) variant"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetScale",
+      "name": "Reset Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] reset %types.activemodel%('s|s) scale"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetTint",
+      "name": "Reset Tint",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] reset %types.activemodel%('s|s) tint colo[u]r"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetRotation",
+      "name": "Reset Rotation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] reset %types.activemodel%('s|s) rotation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStopAllAnimations",
+      "name": "Stop All Animations",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] stop all of %types.activemodel%('s|s) current animations"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveActiveModel",
+      "name": "Remove Active Model",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] remove [the] active-model %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAnimationControl",
+      "name": "Animation Control",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] (play|stop) animation %text% of %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetRotation",
+      "name": "Set Rotation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] set %types.activemodel%('s|s) rotation [to] %quaternion%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetPersistence",
+      "name": "Set Persistence",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] set %types.activemodel%('s|s) persistence to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTeleportActiveModel",
+      "name": "Teleport Active Model",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] teleport active-model %types.activemodel% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScale",
+      "name": "Set Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] set %types.activemodel%('s|s) scale to %double%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStopAnimation",
+      "name": "Stop Animation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] stop current-animation %text% of %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetTint",
+      "name": "Set Tint",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] set %types.activemodel%('s|s) tint [colo[u]r] to %color%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetActiveVariant",
+      "name": "Set Active Variant",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] set %types.activemodel%('s|s) active variant [to] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetTeleportDuration",
+      "name": "Set Teleport Duration",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] set %types.activemodel%('s|s) teleport duration [to] %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPauseAnimation",
+      "name": "Pause Animation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] (pause||unpause||resume) the active animation %text% of [the] %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDefaultVisibility",
+      "name": "Default Visibility",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] set %types.activemodel%('s|s) default visibility %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnLoadedModel",
+      "name": "Spawn Loaded Model",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] spawn [the] loaded-model %text% at [the] %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetVisibility",
+      "name": "Set Visibility",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] set %types.activemodel%('s|s) visibility [to] %boolean (yes/no)% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprGetAllActiveModels",
+      "name": "Get All Active Models",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] all [the] active-models"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemodel"
+    },
+    {
+      "id": "ExprEventGetEventNewFrame",
+      "name": "Event Get Event New Frame",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] event-future frame"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprEventGetEventCritical",
+      "name": "Event Get Event Critical",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] event-is critical"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprEventGetEventFinalDamage",
+      "name": "Event Get Event Final Damage",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] event-final damage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprEventGetEventDamager",
+      "name": "Event Get Event Damager",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] event-damage source"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Damage Source"
+    },
+    {
+      "id": "ExprEventGetEventDamage",
+      "name": "Event Get Event Damage",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] event-damage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprGetAllLoadedModels",
+      "name": "Get All Loaded Models",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] all [the] loaded-models"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEventGetEventCurrentFrame",
+      "name": "Event Get Event Current Frame",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] event-current frame"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprEventGetEventDamageCause",
+      "name": "Event Get Event Damage Cause",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] event-damage cause"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Damage Cause"
+    },
+    {
+      "id": "ExprLastSpawnedActiveModel",
+      "name": "Last Spawned Active Model",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] last spawned active-model"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemodel"
+    },
+    {
+      "id": "ExprEventGetEventUuid",
+      "name": "Event Get Event Uuid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] event-hitbox uuid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "UUID"
+    },
+    {
+      "id": "ExprGetAnimationUuid",
+      "name": "Get Animation Uuid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] %types.activemodelanimation%('s|s) uuid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "UUID"
+    },
+    {
+      "id": "ExprGetVariantsDisplayName",
+      "name": "Get Variants Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] get %types.activemodelvariant%('s|s) display name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetActiveModelsAnimations",
+      "name": "Get Active Models Animations",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [all|the] %types.activemodel%('s|s) animations"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "animation"
+    },
+    {
+      "id": "ExprGetAnimationLoopMode",
+      "name": "Get Animation Loop Mode",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] %types.activemodelanimation%('s|s) loopmode"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetNodeUuid",
+      "name": "Get Node Uuid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] active-node %types.activemodelnode%('s|s) uuid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "UUID"
+    },
+    {
+      "id": "ExprGetActiveModelsNodes",
+      "name": "Get Active Models Nodes",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the||all] nodes of %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "node"
+    },
+    {
+      "id": "ExprGetCurrentAnimationsIsPaused",
+      "name": "Get Current Animations Is Paused",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] current-animation %types.activemodelanimation%('s|s) paused state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprGetActiveModelsType",
+      "name": "Get Active Models Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] %types.activemodel%('s|s) model type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetActiveModelsActiveVariant",
+      "name": "Get Active Models Active Variant",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] get %types.activemodel%('s|s) active variant"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetActiveModelsLocation",
+      "name": "Get Active Models Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] location of active-model %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprGetAnimationLoopDelay",
+      "name": "Get Animation Loop Delay",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] %types.activemodelanimation%('s|s) loopdelay"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprGetAnimationMaxFrameTime",
+      "name": "Get Animation Max Frame Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] %types.activemodelanimation%('s|s) (max frame time|maxframetime)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprGetActiveModel",
+      "name": "Get Active Model",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] active-model %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemodel"
+    },
+    {
+      "id": "ExprIsPersistent",
+      "name": "Is Persistent",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] %types.activemodel%('s|s) persistence"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprGetVariantsUuid",
+      "name": "Get Variants Uuid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] get %types.activemodelvariant%('s|s) uuid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "UUID"
+    },
+    {
+      "id": "ExprGetCurrentAnimationsCurrentFrameTime",
+      "name": "Get Current Animations Current Frame Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] current-animation %types.activemodelanimation%('s|s) (current frame time|current-frame)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprGetActiveModelsDisplayNodes",
+      "name": "Get Active Models Display Nodes",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the||all] display nodes of %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Display Entity"
+    },
+    {
+      "id": "ExprGetNodeTransformation",
+      "name": "Get Node Transformation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] active-node %types.activemodelnode%('s|s) transform"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprGetNodeType",
+      "name": "Get Node Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] active-node %types.activemodelnode%('s|s) type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetVariantsName",
+      "name": "Get Variants Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] get %types.activemodelvariant%('s|s) name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetActiveModelsVariants",
+      "name": "Get Active Models Variants",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] get all %types.activemodel%('s|s) variant"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "variant"
+    },
+    {
+      "id": "ExprGetActiveModelsScale",
+      "name": "Get Active Models Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] %types.activemodel%('s|s) scale"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprGetActiveModelsActiveAnimations",
+      "name": "Get Active Models Active Animations",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [all|the] %types.activemodel%('s|s) active-animations"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "animation"
+    },
+    {
+      "id": "ExprGetActiveModelsRotation",
+      "name": "Get Active Models Rotation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] %types.activemodel%('s|s) rotation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Quaternion"
+    },
+    {
+      "id": "ExprGetNodeName",
+      "name": "Get Node Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] active-node %types.activemodelnode%('s|s) name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetOrigin",
+      "name": "Get Origin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] %types.activemodel%('s|s) origin"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Display Entity"
+    },
+    {
+      "id": "ExprGetAnimationDuration",
+      "name": "Get Animation Duration",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] %types.activemodelanimation%('s|s) duration"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprGetActiveModelsNode",
+      "name": "Get Active Models Node",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] node %text% of %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "node"
+    },
+    {
+      "id": "ExprGetAnimationFrame",
+      "name": "Get Animation Frame",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] %types.activemodel%('s|s) current-animation %text% (frame|max frame)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprGetActiveModelsDisplayNode",
+      "name": "Get Active Models Display Node",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] display node %text% of %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Display Entity"
+    },
+    {
+      "id": "ExprGetAnimationFromActiveModel",
+      "name": "Get Animation From Active Model",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[animated-skript] [get] [the] animation %text% from active-model %types.activemodel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "animation"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "activemodel",
+      "name": "activemodel",
+      "documented": true,
+      "description": [
+        "N/A"
+      ],
+      "patterns": [
+        "activemodel"
+      ],
+      "examples": [
+        "N/A"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "activemodelanimation",
+      "name": "animation",
+      "documented": true,
+      "description": [
+        "N/A"
+      ],
+      "patterns": [
+        "activemodelanimation"
+      ],
+      "examples": [
+        "N/A"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "activemodelnode",
+      "name": "node",
+      "documented": true,
+      "description": [
+        "N/A"
+      ],
+      "patterns": [
+        "activemodelnode"
+      ],
+      "examples": [
+        "N/A"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "activemodelvariant",
+      "name": "variant",
+      "documented": true,
+      "description": [
+        "N/A"
+      ],
+      "patterns": [
+        "activemodelvariant"
+      ],
+      "examples": [
+        "N/A"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 76,
+    "ambiguous": 0,
+    "undocumented": 72
+  }
+}

@@ -3,7 +3,41 @@
   "slug": "animated-skript",
   "name": "Animated-Skript",
   "repo": "DRAGNIL68/animated-skript",
+  "latest": "20261129-200607-1.4.3",
   "generations": [
+    {
+      "id": "20261129-200607-1.4.3",
+      "release": {
+        "tag": "1.4.3",
+        "name": "1.4.3",
+        "url": "https://github.com/DRAGNIL68/animated-skript/releases/tag/1.4.3",
+        "publishedAt": "2026-05-29T09:33:45Z"
+      },
+      "assetId": 432899709,
+      "assetName": "animated-skript-1.4.3.jar",
+      "jarUrl": "https://github.com/DRAGNIL68/animated-skript/releases/download/1.4.3/animated-skript-1.4.3.jar",
+      "jarSha256": "f2eccc01df1b5ff205fd7e3195d2d56dd489cdb8f4c40b689ecd28b1be4ba036",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261129-200607-1.4.3.json",
+      "syntaxCount": 76,
+      "plugin": {
+        "name": "Animated-Skript",
+        "version": "1.4.3",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: outmodedlib. The syntaxes Animated-Skript only registers when they are installed are missing.",
+        "Downloaded beforehand: 1 library from plugin.yml (com.mysql:mysql-connector-j:9.2.0)."
+      ],
+      "generatedAt": "2026-11-29T20:06:07Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
     {
       "id": "20261129-171050-1.4.3",
       "release": {

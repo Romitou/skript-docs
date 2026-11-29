@@ -3,7 +3,40 @@
   "slug": "hippo",
   "name": "Hippo",
   "repo": "Pesekjak/Hippo",
+  "latest": "20261129-200607-1.3.1",
   "generations": [
+    {
+      "id": "20261129-200607-1.3.1",
+      "release": {
+        "tag": "1.3.1",
+        "name": "1.3.1",
+        "url": "https://github.com/Pesekjak/Hippo/releases/tag/1.3.1",
+        "publishedAt": "2026-02-03T19:32:52Z"
+      },
+      "assetId": 350178171,
+      "assetName": "Hippo.jar",
+      "jarUrl": "https://github.com/Pesekjak/Hippo/releases/download/1.3.1/Hippo.jar",
+      "jarSha256": "f22c6f8eb6e474d66d47e66878f8443331d11d1af4288fc7d7edc23aef1ca32c",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261129-200607-1.3.1.json",
+      "syntaxCount": 20,
+      "plugin": {
+        "name": "Hippo",
+        "version": "1.3.1",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "skript-reflect"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-29T20:06:07Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
     {
       "id": "20261129-171050-1.3.1",
       "release": {

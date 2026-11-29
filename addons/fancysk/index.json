@@ -3,7 +3,41 @@
   "slug": "fancysk",
   "name": "FancySK",
   "repo": "lostsucks/FancySK",
+  "latest": "20261129-200607-1.1",
   "generations": [
+    {
+      "id": "20261129-200607-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "FancySK v1.1",
+        "url": "https://github.com/lostsucks/FancySK/releases/tag/1.1",
+        "publishedAt": "2025-04-04T00:17:04Z"
+      },
+      "assetId": 243374196,
+      "assetName": "FancySK-1.1.jar",
+      "jarUrl": "https://github.com/lostsucks/FancySK/releases/download/1.1/FancySK-1.1.jar",
+      "jarSha256": "557899caa77360c6fcff75b78547554b670d167be023a3816ef386c968bb77bc",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261129-200607-1.1.json",
+      "syntaxCount": 13,
+      "plugin": {
+        "name": "FancySK",
+        "version": "1.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "FancyHolograms",
+        "FancyNpcs"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-29T20:06:07Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
     {
       "id": "20261129-171050-1.1",
       "release": {

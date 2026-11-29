@@ -5,6 +5,44 @@
   "repo": "BerndiVader/MythicSkriptAddon",
   "generations": [
     {
+      "id": "20261129-200607-0.99.7",
+      "release": {
+        "tag": "0.99.7",
+        "name": "MythicSkript 0.99.7",
+        "url": "https://github.com/BerndiVader/MythicSkriptAddon/releases/tag/0.99.7",
+        "publishedAt": "2024-04-12T19:59:57Z"
+      },
+      "assetId": 161806323,
+      "assetName": "MythicSkriptAddon-0.99.7.jar",
+      "jarUrl": "https://github.com/BerndiVader/MythicSkriptAddon/releases/download/0.99.7/MythicSkriptAddon-0.99.7.jar",
+      "jarSha256": "1d4aee45b5da1e4b6895ec8eb626506e574b2e89d67a66bf67b36f5f2b263067",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin MythicSkriptAddon did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-200607-0.99.7.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "MythicSkriptAddon",
+        "version": "0.99.7",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "MythicMobs"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 4 libraries from plugin.yml (net.kyori:adventure-api:4.16.0, net.kyori:adventure-platform-bukkit:4.3.2, net.kyori:adventure-text-minimessage:4.16.0, net.kyori:adventure-text-serializer-gson:4.16.0).",
+        "MythicSkriptAddon did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "MythicSkriptAddon did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T20:06:07Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
+    {
       "id": "20261129-171050-0.99.7",
       "release": {
         "tag": "0.99.7",

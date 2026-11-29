@@ -1,0 +1,182 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "FancySK",
+    "version": "1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffRemoveNPC",
+      "name": "Remove NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(remove|delete) [the] npc [named] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRefreshNPC",
+      "name": "Refresh NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "refresh [the] npc [named] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateNPC",
+      "name": "Create NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [an] npc [named] %text% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTeleportHologram",
+      "name": "Teleport Hologram",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "teleport [the] holo[gram] [named] %text% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetText",
+      "name": "Set Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set text of [the] holo[gram] [named] %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTeleportNPC",
+      "name": "Teleport NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "teleport [the] npc [named] %text% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAddLine",
+      "name": "Add Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add[ ]line %text% to holo[gram] [named] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetNPCDisplayName",
+      "name": "Set NPC Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] [display] name of [the] npc [named] %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveLine",
+      "name": "Remove Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove line %integer% from %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetHologramScale",
+      "name": "Set Hologram Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] scale of holo[gram] [named] %text% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetNPCScale",
+      "name": "Set NPC Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] scale of [the] npc [named] %text% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetNPCSkin",
+      "name": "Set NPC Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] skin of npc [named] %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetNPCAttribute",
+      "name": "Set NPC Attribute",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] attribute %text% of npc [named] %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 13,
+    "ambiguous": 0,
+    "undocumented": 13
+  }
+}

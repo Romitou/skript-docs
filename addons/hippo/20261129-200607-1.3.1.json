@@ -1,0 +1,434 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Hippo",
+    "version": "1.3.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffAnnotations",
+      "name": "Annotations",
+      "documented": true,
+      "description": [
+        "Adds annotations to the next class element."
+      ],
+      "patterns": [
+        "%*annotations%"
+      ],
+      "examples": [
+        "public class Elephant extends Animal:",
+        "\t@Override, @NotNull",
+        "\tpublic int[] values():",
+        "\t\treturn new int[0]"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEnum",
+      "name": "Enum",
+      "documented": true,
+      "description": [
+        "Adds new enum constant to the custom enum class."
+      ],
+      "patterns": [
+        "enum \u003c^[a-zA-Z_$][a-zA-Z_$0-9]*$\u003e\\[[\u003c.+\u003e]\\]\\([%objects%]\\)"
+      ],
+      "examples": [
+        "public enum Blob:",
+        "\tpublic int value",
+        "\tBLOB[int](1)",
+        "\tFOO[int](10)",
+        "\tpublic Blob(int value):",
+        "\t\tsuper[]()",
+        "\t\tset this.value to {_value}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffThrow",
+      "name": "Throw an Exception",
+      "documented": true,
+      "description": [
+        "Throws an exception inside of a method of a constructor."
+      ],
+      "patterns": [
+        "throw %object%"
+      ],
+      "examples": [
+        "public class Elephant extends Animal:",
+        "\t@Override",
+        "\tpublic void fly() throws Exception:",
+        "\t\tthrow new UnsupportedOperationException()"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffField",
+      "name": "Field",
+      "documented": true,
+      "description": [
+        "Adds new field to the custom class."
+      ],
+      "patterns": [
+        "%*modifiers% %*parameter% [= %object%]"
+      ],
+      "examples": [
+        "public class Blob:",
+        "\tpublic int value = 5"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMethod",
+      "name": "Abstract Method",
+      "documented": true,
+      "description": [
+        "Adds new abstract method to the custom class."
+      ],
+      "patterns": [
+        "%*modifiers% %*parameter%\\([%*parameters%[(\\.\\.\\.)]]\\) [throws %javatypes%]"
+      ],
+      "examples": [
+        "public abstract class Blob:",
+        "\tpublic, abstract void run()"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSuperConstructorCall",
+      "name": "Superclass Constructor Call",
+      "documented": true,
+      "description": [
+        "Calls constructor of the parent class."
+      ],
+      "patterns": [
+        "super\\[[\u003c.+\u003e]\\]\\([%objects%]\\)"
+      ],
+      "examples": [
+        "public class Elephant extends Animal:",
+        "\tpublic Elephant():",
+        "\t\tsuper[String](\"elephant\")"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSuperMethodCall",
+      "name": "Superclass Method Call",
+      "documented": true,
+      "description": [
+        "Calls method of the parent class."
+      ],
+      "patterns": [
+        "[(try)] super.\u003c^[a-zA-Z_$][a-zA-Z_$0-9]*$\u003e[\\[[\u003c.+\u003e]\\]]\\([%objects%]\\)",
+        "[(try)] super..%text%[\\[[\u003c.+\u003e]\\]]\\([%objects%]\\)"
+      ],
+      "examples": [
+        "public class Elephant extends Animal:",
+        "\t@Override",
+        "\tpublic int value():",
+        "\t\tsuper.helloWorld()",
+        "\t\treturn 1"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprThis",
+      "name": "This Instance",
+      "documented": true,
+      "description": [
+        "Reference to the current class instance variable."
+      ],
+      "patterns": [
+        "this"
+      ],
+      "examples": [
+        "public class Blob:",
+        "\tprivate String name",
+        "\tpublic Blob(String name):",
+        "\t\tsuper[]()",
+        "\t\tset this.name to {_name}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprSuperMethodCall",
+      "name": "Result of Superclass Method Call",
+      "documented": true,
+      "description": [
+        "Calls method of the parent class."
+      ],
+      "patterns": [
+        "[(try)] super.\u003c^[a-zA-Z_$][a-zA-Z_$0-9]*$\u003e[\\[[\u003c.+\u003e]\\]]\\([%objects%]\\)",
+        "[(try)] super..%text%[\\[[\u003c.+\u003e]\\]]\\([%objects%]\\)"
+      ],
+      "examples": [
+        "public class Elephant extends Animal:",
+        "\t@Override",
+        "\tpublic int value():",
+        "\t\tset {_v} to super.value()",
+        "\t\treturn {_v} + 1"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecStatic",
+      "name": "Static Block",
+      "documented": true,
+      "description": [
+        "Adds new static block to the custom class."
+      ],
+      "patterns": [
+        "static"
+      ],
+      "examples": [
+        "public class Blob:",
+        "\tstatic:",
+        "\t\tbroadcast \"Hello Blob!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecMethod",
+      "name": "Method",
+      "documented": true,
+      "description": [
+        "Adds new method to the custom class."
+      ],
+      "patterns": [
+        "[override] %*modifiers% %*parameter%\\([%*parameters%[(\\.\\.\\.)]]\\) [throws %javatypes%]"
+      ],
+      "examples": [
+        "public class Blob:",
+        "\tpublic void run(@Nullable String value):",
+        "\t\tbroadcast \"Hello %{_value}%!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecConstructor",
+      "name": "Constructor",
+      "documented": true,
+      "description": [
+        "Adds new constructor to the custom class."
+      ],
+      "patterns": [
+        "%*modifiers% %javatype%\\([%*parameters%[(\\.\\.\\.)]]\\) [throws %javatypes%]"
+      ],
+      "examples": [
+        "public class Blob:",
+        "\tprivate String name",
+        "\tpublic Blob(String name):",
+        "\t\tsuper[]()",
+        "\t\tset this.name to {_name}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [
+    {
+      "id": "StructPreImport",
+      "name": "Pre-Import",
+      "documented": true,
+      "description": [
+        "Pre-imports new classes to the script."
+      ],
+      "patterns": [
+        "pre[-]import"
+      ],
+      "examples": [
+        "pre-import:",
+        "\thippo.Blob",
+        "\tjava.lang.RuntimeException as RTE"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "StructClassAnnotations",
+      "name": "Class Annotations",
+      "documented": true,
+      "description": [
+        "Adds annotations to custom classes."
+      ],
+      "patterns": [
+        "%annotations%"
+      ],
+      "examples": [
+        "@HelloWorld(value = true)",
+        "public class Blob:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "StructNewClass",
+      "name": "New Class",
+      "documented": true,
+      "description": [
+        "Creates new java class."
+      ],
+      "patterns": [
+        "%modifiers% (class|interface|enum) %preimport% [extends %preimport/javatype%] [implements %preimports/javatypes%]"
+      ],
+      "examples": [
+        "public class Blob:",
+        "public interface Elephant implements Animal:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [
+    {
+      "id": "modifier",
+      "name": "Modifier",
+      "documented": true,
+      "description": [
+        "Represents a Java modifier."
+      ],
+      "patterns": [
+        "synchronized, private, default, static, public, protected, transient, native, final, volatile, abstract, strict"
+      ],
+      "examples": [
+        "public, static int hello"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "annotation",
+      "name": "Annotation",
+      "documented": true,
+      "description": [
+        "Represents a Java annotation."
+      ],
+      "patterns": [
+        "annotation"
+      ],
+      "examples": [
+        "@Override"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "parameter",
+      "name": "Named Parameter",
+      "documented": true,
+      "description": [
+        "Represents a named parameter."
+      ],
+      "patterns": [
+        "parameter"
+      ],
+      "examples": [
+        "public void method(@Nullable String param)"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "preimport",
+      "name": "Pre-Import",
+      "documented": true,
+      "description": [
+        "Represents a pre-imported class"
+      ],
+      "patterns": [
+        "preimport"
+      ],
+      "examples": [
+        "public void run() throws PreImportedException"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "character",
+      "name": "Character",
+      "documented": true,
+      "description": [
+        "Represents a single character"
+      ],
+      "patterns": [
+        "character"
+      ],
+      "examples": [
+        "set {_c} to 'A'"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 20,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

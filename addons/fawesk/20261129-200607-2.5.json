@@ -1,0 +1,159 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Fawesk",
+    "version": "2.5",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffRamStructureStorageClear",
+      "name": "Clear RAM Structure Storage",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "clear [the] [fawesk] ram [structure] storage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPasteSchematic",
+      "name": "Paste Schematic",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "paste schematic %text% at %location% [using [clipboard] [format] %clipboard format, clipboard formats/built-in clipboard format, built-in clipboard formats, built in clipboard format%] [exclud[ing|e] air] [exclud[ing|e] entities]"
+      ],
+      "examples": [
+        "paste schematic \"example.schematic\" at location",
+        "paste schematic \"example.sponge\" at location using sponge v3",
+        "paste schematic \"example.schem\" at location using fast v3 excluding air excluding entities"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSaveSchematic",
+      "name": "Save Schematic",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(save|create) schematic %text% from [pos1] %location% [to] [pos2] %location% [using [clipboard] [format] %clipboard format, clipboard formats/built-in clipboard format, built-in clipboard formats, built in clipboard format%] [with origin %location%] [includ[ing|e] entities] [[and] includ[ing|e] biome[s]]"
+      ],
+      "examples": [
+        "save schematic \"example.schematic\" from {pos1} to {pos2}",
+        "save schematic \"example.sponge\" from {pos1} to {pos2} using sponge v3",
+        "save schematic \"example.schem\" from {pos1} to {pos2} with origin player's location",
+        "save schematic \"example.schematic\" from {pos1} to {pos2} using fast v3 with origin player's location including entities and including biomes"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprRamStructureStorage",
+      "name": "RAM Structure Storage",
+      "documented": true,
+      "description": [
+        "Stores objects in a RAM-based map, allowing retrieval by structure.",
+        "Skript is very laggy with local variable lists.",
+        "This can slow down high-performance iterations like Fawesk syntaxes.",
+        "Use the 'single' option to make the object being retrieved a single object or a list."
+      ],
+      "patterns": [
+        "[fawesk] [single] ram [structure] storage %texts% [from script %*text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprSchematicBlocks",
+      "name": "Schematic Blocks",
+      "documented": false,
+      "description": [
+        "This expression retrieves blocks from WorldEdit schematics, allowing you to filter and manipulate them.",
+        "You can specify a clipboard format and apply conditions to filter the blocks.",
+        "If the vectors as locations option is used, the blocks will be returned with their BlockState locations set to the vector within the clipboard."
+      ],
+      "patterns": [
+        "[the] (worldedit|fawe) blocks of schematic[s] %texts% [[with] origin %location%] [using [clipboard] [format] %clipboard format, clipboard formats/built-in clipboard format, built-in clipboard formats, built in clipboard format%] (where|that match) \\[\u003c.+\u003e\\]",
+        "[the] (worldedit|fawe) blocks of schematic[s] %texts% [[with] origin %location%] [using [clipboard] [format] %clipboard format, clipboard formats/built-in clipboard format, built-in clipboard formats, built in clipboard format%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprLocations",
+      "name": "Locations",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(worldedit|fawe) locations (within|from) %location% (to|and) %location%",
+        "(worldedit|fawe) locations (within|from) %location% (to|and) %location% (where|that match) \\[\u003c.+\u003e\\]",
+        "[surface [tolerance %number%] of] (worldedit|fawe) locations in radius %number% around %location%",
+        "[surface [tolerance %number%] of] (worldedit|fawe) locations in radius %number% around %location% (where|that match) \\[\u003c.+\u003e\\]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprBlocks",
+      "name": "Blocks",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(worldedit|fawe) (blocks|things) (within|from) %location% (to|and) %location%",
+        "(worldedit|fawe) (blocks|things) (within|from) %location% (to|and) %location% (where|that match) \\[\u003c.+\u003e\\]",
+        "[the] (worldedit|fawe) (block|thing)[s] %directions% %locations%",
+        "[the] (worldedit|fawe) (block|thing)[s] %directions% %locations% (where|that match) \\[\u003c.+\u003e\\]",
+        "[the] [surface [tolerance %number%] of] (worldedit|fawe) (block|thing)[s] in radius %number% around %location%",
+        "[the] [surface [tolerance %number%] of] (worldedit|fawe) (block|thing)[s] in radius %number% around %location% (where|that match) \\[\u003c.+\u003e\\]"
+      ],
+      "examples": [
+        "parallel set fawe blocks from {test1} to {test2} where [block input is not air] to air # Use parallel for unordered large updates",
+        "set fawe blocks from {test1} to {test2} to wheat[age=5]",
+        "loop fawe blocks within {test1} to {test2} where [block input is a diamond block or a grass block] to air"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "clipboardformat",
+      "name": "Clipboard Format",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clipboardformat"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 8,
+    "ambiguous": 0,
+    "undocumented": 5
+  }
+}

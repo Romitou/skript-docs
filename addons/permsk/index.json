@@ -5,6 +5,45 @@
   "repo": "iPlexy/PermSk",
   "generations": [
     {
+      "id": "20261129-200607-2.0.0",
+      "release": {
+        "tag": "2.0.0",
+        "name": "PermSk v2.0 Release - Unleashing Enhanced Performance and Bug Fixes",
+        "url": "https://github.com/iPlexy/PermSk/releases/tag/2.0.0",
+        "publishedAt": "2024-01-14T20:30:43Z"
+      },
+      "assetId": 145572319,
+      "assetName": "PermSk-2.0.0.jar",
+      "jarUrl": "https://github.com/iPlexy/PermSk/releases/download/2.0.0/PermSk-2.0.0.jar",
+      "jarSha256": "0a48e74952d14ab6aeba2a33031d3fccd181ce2bd12a5bb7c012e968235bafb0",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin PermSk did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-200607-2.0.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "PermSk",
+        "version": "2.0.0",
+        "apiVersion": "1.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "LuckPerms",
+        "Vault"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: GroupManager, PermissionsEx, UltraPermissions. The syntaxes PermSk only registers when they are installed are missing.",
+        "PermSk did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "PermSk did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T20:06:07Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
+    {
       "id": "20261129-171050-2.0.0",
       "release": {
         "tag": "2.0.0",

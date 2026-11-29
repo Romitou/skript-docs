@@ -5,6 +5,44 @@
   "repo": "UnderscoreTud/diskuise",
   "generations": [
     {
+      "id": "20261129-200607-v0.3.4",
+      "release": {
+        "tag": "v0.3.4",
+        "name": "Diskuise 0.3.4",
+        "url": "https://github.com/UnderscoreTud/diskuise/releases/tag/v0.3.4",
+        "publishedAt": "2023-01-06T16:07:56Z"
+      },
+      "assetId": 90800095,
+      "assetName": "Diskuise.jar",
+      "jarUrl": "https://github.com/UnderscoreTud/diskuise/releases/download/v0.3.4/Diskuise.jar",
+      "jarSha256": "2bb4b7cb3945e50a84eb79c1b3a57553e08d9d8ca179e7bf08f4468a0c1fd3cb",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Diskuise did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261129-200607-v0.3.4.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Diskuise",
+        "version": "0.3.4",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: LibsDisguises. The syntaxes Diskuise only registers when they are installed are missing.",
+        "Diskuise did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Diskuise did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-29T20:06:07Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    },
+    {
       "id": "20261129-171050-v0.3.4",
       "release": {
         "tag": "v0.3.4",
