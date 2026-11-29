@@ -71,12 +71,26 @@ type Resolution struct {
 // checksum.
 type Fetcher func(ctx context.Context, entry CatalogEntry, dir string) (string, error)
 
-// FetchEntry is the real Fetcher: https only, from the entry's own host, checksum required.
+// dependencyHosts are the hosts a dependency's download may go through: its link's own, and for a
+// GitHub release, the hosts GitHub redirects release files to. The checksum is checked anyway.
+func dependencyHosts(rawURL string) []string {
+	u, err := url.Parse(rawURL)
+	if err != nil {
+		return nil
+	}
+	host := strings.ToLower(u.Hostname())
+	if host == "github.com" {
+		return splitList(DefaultAllowedHosts)
+	}
+	return []string{host}
+}
+
+// FetchEntry is the real Fetcher: https only, from the entry's own host (and GitHub's release
+// file hosts for a GitHub link), checksum required.
 func FetchEntry(maxBytes int64) Fetcher {
 	return func(ctx context.Context, entry CatalogEntry, dir string) (string, error) {
-		u, _ := url.Parse(entry.URL)
 		path := filepath.Join(dir, safeFileName(entry.Name)+".jar")
-		sum, err := Download(ctx, entry.URL, path, []string{strings.ToLower(u.Hostname())}, maxBytes)
+		sum, err := Download(ctx, entry.URL, path, dependencyHosts(entry.URL), maxBytes)
 		if err != nil {
 			return "", fail("MISSING_DEPENDENCY", "%s could not be downloaded: %v", entry.Name, err)
 		}

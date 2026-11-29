@@ -161,3 +161,13 @@ func TestSanitize(t *testing.T) {
 		}
 	}
 }
+
+func TestDependencyHosts(t *testing.T) {
+	github := dependencyHosts("https://github.com/dmulloy2/ProtocolLib/releases/download/5.4.0/ProtocolLib.jar")
+	if !slices.Contains(github, "release-assets.githubusercontent.com") || !slices.Contains(github, "objects.githubusercontent.com") {
+		t.Errorf("a GitHub release link must allow GitHub's file hosts, got %v", github)
+	}
+	if got := dependencyHosts("https://cdn.modrinth.com/data/x/y.jar"); !slices.Equal(got, []string{"cdn.modrinth.com"}) {
+		t.Errorf("any other link allows its own host only, got %v", got)
+	}
+}
