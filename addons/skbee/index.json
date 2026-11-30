@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "skbee",
+  "name": "SkBee",
+  "repo": "ShaneBeee/SkBee",
+  "latest": "20261130-151617-3.26.0",
+  "generations": [
+    {
+      "id": "20261130-151617-3.26.0",
+      "release": {
+        "tag": "3.26.0",
+        "name": "Small Update",
+        "url": "https://modrinth.com/plugin/skbee/version/FUHfTDWo",
+        "publishedAt": "2026-09-26T16:52:37.555836Z"
+      },
+      "assetId": 0,
+      "assetName": "SkBee-3.26.0.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/a0tlbHZO/versions/FUHfTDWo/SkBee-3.26.0.jar",
+      "jarSha256": "68c0bc5a98478ffe16ad08e179bdf3825bbb4efcc4c68bfe81345e28b79ed4a2",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-3.26.0.json",
+      "syntaxCount": 508,
+      "plugin": {
+        "name": "SkBee",
+        "version": "3.26.0",
+        "apiVersion": "1.21.11"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: SkQuery. The syntaxes SkBee only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

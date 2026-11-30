@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "slug": "packeteventssk",
+  "name": "PacketEventsSK",
+  "repo": "3add/PacketEventsSK",
+  "latest": "20261130-151617-1.1.3",
+  "generations": [
+    {
+      "id": "20261130-151617-1.1.3",
+      "release": {
+        "tag": "1.1.3",
+        "name": "PacketEventsSK 1.1.3",
+        "url": "https://modrinth.com/plugin/packeteventssk/version/ZymauMmW",
+        "publishedAt": "2026-05-21T19:01:32.414213Z"
+      },
+      "assetId": 0,
+      "assetName": "PacketEventsSK-1.1.3.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/CmkvxP9q/versions/ZymauMmW/PacketEventsSK-1.1.3.jar",
+      "jarSha256": "5dbd48955442157a4fc918278b3c7436d3ea29e49606c7262d7af80eb493d557",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-1.1.3.json",
+      "syntaxCount": 26,
+      "plugin": {
+        "name": "PacketEventsSK",
+        "version": "1.1.3",
+        "apiVersion": "1.21.10"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "packetevents",
+        "SkBee"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

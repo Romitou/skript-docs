@@ -1,0 +1,1292 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skLambda",
+    "version": "1.6.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondListenerState",
+      "name": "Listener State",
+      "documented": true,
+      "description": [
+        "Checks whether a listener is registered, paused, or resumed (running)."
+      ],
+      "patterns": [
+        "%listener% is registered [listener]",
+        "%listener% (isn't|is not) registered [listener]",
+        "%listener% is paused [listener]",
+        "%listener% (isn't|is not) paused [listener]",
+        "%listener% is (resumed|running|active) [listener]",
+        "%listener% (isn't|is not) (resumed|running|active) [listener]"
+      ],
+      "examples": [
+        "if {shield_listener} is paused:\n\tresume {shield_listener}"
+      ],
+      "since": [
+        "0.0.2-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFutureState",
+      "name": "Future State",
+      "documented": true,
+      "description": [
+        "Checks whether a future is done (resolved), still pending, or failed.",
+        "\tSkBee also defines `%advancementprogress% is done` and claims that wording first, so write `future {_f} is done` (or `{_f} is resolved`) when both addons are installed."
+      ],
+      "patterns": [
+        "%future% is (done|complete[d]|resolved)",
+        "%future% (isn't|is not) (done|complete[d]|resolved)",
+        "%future% is pending",
+        "%future% (isn't|is not) pending",
+        "%future% (has failed|is failed)",
+        "%future% (hasn't|has not) failed",
+        "[the] future [of] %future% is (done|complete[d]|resolved)",
+        "[the] future [of] %future% (isn't|is not) (done|complete[d]|resolved)",
+        "[the] future [of] %future% is pending",
+        "[the] future [of] %future% (isn't|is not) pending",
+        "[the] future [of] %future% (has failed|is failed)",
+        "[the] future [of] %future% (hasn't|has not) failed"
+      ],
+      "examples": [
+        "if future {_f} is done:\n\tsend \"result: %result of {_f}%\"\nif {_f} is resolved:\n\tsend \"same check, unambiguous wording\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondPredicatePasses",
+      "name": "Predicate Passes",
+      "documented": true,
+      "description": [
+        "Treats a lambda as a predicate: invokes it with the given arguments and checks whether it returned true.",
+        "With a list of lambdas, an optional quantifier decides how many must pass:",
+        "\t`all of` (the default) passes only if **every** predicate passes. `{checks::*} passes` and`all of {checks::*} passes` mean the same thing.",
+        "\t`any of` passes if **at least one** predicate passes (OR semantics).",
+        "\t`none of` passes if **no** predicate passes.",
+        "\t`at least N of`, `at most N of`, and `exactly N of` pass when the number of passing predicates is at least, at most, or exactly N.",
+        "\tThe negated forms (`doesn't pass`, or a leading `not`) invert the result. A lambda that isn't a predicate (doesn't return true) counts as not passing. An empty list never passes `all of`/`any of` and always passes `none of`.",
+        "\tPredicates run in their own context, so write them to take the value(s) they test as parameters and supply them after `for`.",
+        "Using a stored predicate with Skript's own list operations. skLambda deliberately does NOT add filter/count/first-match syntax, because Skript already has it: drop `[{_pred} passes for input]` into these and they work with any lambda.",
+        "\tFilter: `%objects% where [{_pred} passes for input]`",
+        "\tCount matching: `amount of (%objects% where [{_pred} passes for input])`",
+        "\tFirst match: `first element of (%objects% where [{_pred} passes for input])`",
+        "\tMap with index: `%objects% transformed using [input index]` (Skript's `input index` works on a variable)",
+        "\tDescending sort: Skript's `sort %~objects% in descending order`"
+      ],
+      "patterns": [
+        "[not] [(all|any|none) of] %objects% pass[es] [for %objects%]",
+        "[not] [(all|any|none) of] %objects% (match[es]|hold[s]) [for %objects%]",
+        "[(all|any|none) of] %objects% (doesn't|does not|do not|don't) (pass|match|hold) [for %objects%]",
+        "[not] (at least|at most|exactly) %number% of %objects% pass[es] [for %objects%]",
+        "[not] (at least|at most|exactly) %number% of %objects% (match[es]|hold[s]) [for %objects%]",
+        "(at least|at most|exactly) %number% of %objects% (doesn't|does not|do not|don't) (pass|match|hold) [for %objects%]"
+      ],
+      "examples": [
+        "set {is-op} to lambda (p: player): {_p} is op\nif {is-op} passes for player:\n\tsend \"you're staff\" to player\n\nif any of {is-mod::*} passes for {_p}:\n\tsend \"mod access\" to {_p}\n\nif none of {is-banned::*} passes for {_p}:\n\tsend \"welcome\" to {_p}\n\nif at least 2 of {requirements::*} passes for {_p}:\n\tsend \"you qualify\" to {_p}\n\nif not {is-op} passes for {_p}:\n\tsend \"not opped\" to {_p}\n\nlisten for block break where {is-stone} passes for event-block:\n\ton trigger: send \"stone!\" to event-player",
+        "# a stored predicate drives Skript's own list operations\nset {_big} to lambda (n: number): {_n} \u003e 3\nset {_nums::*} to 1, 5, 2 and 9\nset {_kept::*} to {_nums::*} where [{_big} passes for input]\nsend \"%amount of ({_nums::*} where [{_big} passes for input])% over 3\"\nsend \"first: %first element of ({_nums::*} where [{_big} passes for input])%\""
+      ],
+      "since": [
+        "0.0.3-alpha"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCancelListener",
+      "name": "Cancel / Unregister Listener (in trigger)",
+      "documented": true,
+      "description": [
+        "Silently stops the surrounding `listen`. Does not fire `on completion` or `on timeout`, but `on end` still runs (with `end reason` = `cancelled`). Only valid inside `on trigger`. `unregister listener` and `cancel listener` are aliases."
+      ],
+      "patterns": [
+        "unregister listener",
+        "cancel listener"
+      ],
+      "examples": [
+        "listen for block break:\n\ton trigger:\n\t\tif event-block is stone:\n\t\t\tunregister listener"
+      ],
+      "since": [
+        "0.0.1-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSkipTrigger",
+      "name": "Skip Trigger",
+      "documented": true,
+      "description": [
+        "Skips the current event inside `on trigger`. The listener stays registered, `remaining triggers` is not decremented, and the rest of the on trigger body is not executed."
+      ],
+      "patterns": [
+        "skip [this] trigger"
+      ],
+      "examples": [
+        "listen for damage where victim is {_p}:\n\ton trigger:\n\t\tif damage cause is not fall:\n\t\t\tskip trigger\n\t\tcancel event"
+      ],
+      "since": [
+        "0.0.2-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPauseListener",
+      "name": "Pause / Resume Listener",
+      "documented": true,
+      "description": [
+        "Pauses or resumes a listener. While paused, events are ignored and the countdown is frozen.",
+        "\tPausing runs the listener's `on pause:` callback; resuming runs `on resume:`.",
+        "\t`pause all listeners owned by %object%` pauses every listener scoped to that owner (see the `owner:` entry on `listen`); `resume all listeners owned by %object%` is the inverse.",
+        "\tOther addons also use `pause`/`resume`; prefix with `skLambda` (e.g. `skLambda pause {x}`) to force this effect when there's a clash."
+      ],
+      "patterns": [
+        "[sklambda] pause [listener] %listener%",
+        "[sklambda] resume [listener] %listener%",
+        "[sklambda] pause all listeners owned by %object%",
+        "[sklambda] resume all listeners owned by %object%"
+      ],
+      "examples": [
+        "pause {shield_listener}\nresume {shield_listener}\nskLambda pause {shield_listener}\npause all listeners owned by player"
+      ],
+      "since": [
+        "0.0.2-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffManageListeners",
+      "name": "Unregister All / Last / Owned Listeners",
+      "documented": true,
+      "description": [
+        "Bulk listener cleanup:",
+        "\t`unregister all listeners` stops every active listener on the server (across all scripts).",
+        "\t`unregister the last created listener` stops the most recently created one that is still active.",
+        "\t`unregister all listeners owned by %object%` stops only the listeners scoped to that owner (see the `owner:` entry on `listen`).",
+        "None of these fire `on completion` or `on timeout`, but each stopped listener's `on end` callback still runs (with `end reason` = `unregistered`)."
+      ],
+      "patterns": [
+        "unregister all listeners",
+        "unregister [the] last [created] listener",
+        "unregister all listeners owned by %object%"
+      ],
+      "examples": [
+        "unregister all listeners\nunregister the last created listener\nunregister all listeners owned by player"
+      ],
+      "since": [
+        "0.0.3-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetCommandVisibility",
+      "name": "Reset Command Visibility",
+      "documented": true,
+      "description": [
+        "Puts command lists back to normal.",
+        "\tWithout players, removes every `show only commands` and `hide commands where` rule from all scripts, and every player's hides.",
+        "\tWith players, only removes the hides those players got from `hide commands ... from`; the rules still apply."
+      ],
+      "patterns": [
+        "reset [the] command visibility [(for|of) %players%]"
+      ],
+      "examples": [
+        "reset command visibility\nreset command visibility for victim"
+      ],
+      "since": [
+        "1.6.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnregisterListener",
+      "name": "Unregister Listener",
+      "documented": true,
+      "description": [
+        "Stops an active listener silently (no `on completion` or `on timeout` fires). Its `on end` callback still runs, with `end reason` = `unregistered`. No-op if already inactive."
+      ],
+      "patterns": [
+        "unregister %listener%"
+      ],
+      "examples": [
+        "unregister {my_listener}"
+      ],
+      "since": [
+        "0.0.1-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffHideCommandsWhere",
+      "name": "Hide Commands Where",
+      "documented": true,
+      "description": [
+        "Hides every command a predicate lambda passes for, for all players. The lambda is called with the command label as the player receives it (e.g. `essentials:warp`), then the player.",
+        "\tPlayers can still run a hidden command by typing it. Players' lists update right away. Running the same line again replaces its old rule, and reloading the script removes it."
+      ],
+      "patterns": [
+        "hide command[s] where %object% pass[es]"
+      ],
+      "examples": [
+        "on load:\n\tset {_namespaced} to lambda (cmd: text): {_cmd} contains \":\"\n\thide commands where {_namespaced} passes"
+      ],
+      "since": [
+        "1.6.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRegisterListener",
+      "name": "Register Listener",
+      "documented": true,
+      "description": [
+        "Activates a listener that was defined with `set %~object% to listener for ...:`. No-op if already active."
+      ],
+      "patterns": [
+        "register %listener%"
+      ],
+      "examples": [
+        "set {my_listener} to listener for chat:\n\ton trigger:\n\t\tsend \"%message%\" to console\nregister {my_listener}"
+      ],
+      "since": [
+        "0.0.1-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCompleteFuture",
+      "name": "Complete Future",
+      "documented": true,
+      "description": [
+        "Resolves one or more futures with a value (or nothing), waking any trigger waiting on them. A future that is already resolved is left unchanged."
+      ],
+      "patterns": [
+        "complete %futures% with %object%",
+        "(complete|resolve) %futures%"
+      ],
+      "examples": [
+        "set {_f} to a new future\ncomplete {_f} with \"done\"\ncomplete {_pending::*} with 0"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRunLambda",
+      "name": "Run Lambda",
+      "documented": true,
+      "description": [
+        "Runs a lambda, ignoring any return value. Also spelled `call` or `invoke`; reach for the `call lambda` expression instead when you want the value back."
+      ],
+      "patterns": [
+        "run lambda %object% [with %objects%]",
+        "(call|invoke) lambda %object% [with %objects%]"
+      ],
+      "examples": [
+        "run lambda {_greet} with player\nrun lambda {_log_action}\ncall lambda {_log_action}"
+      ],
+      "since": [
+        "0.0.1-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlayerCommands",
+      "name": "Hide or Show Commands for Players",
+      "documented": true,
+      "description": [
+        "Hides commands from specific players, or shows them again. Players can still run a hidden command by typing it.",
+        "\tA hide lasts until the matching `show` runs (logging out does not clear it), the script that hid it is reloaded, or the server restarts.",
+        "\t`show` only undoes `hide ... from`: it can't bring back a command a `show only` or `hide commands where` rule removes, or one the player has no permission for. Names match the exact label, ignoring case and a leading `/`."
+      ],
+      "patterns": [
+        "hide command[s] %texts% from %players%",
+        "show command[s] %texts% to %players%"
+      ],
+      "examples": [
+        "on damage of player:\n\thide commands \"spawn\" and \"home\" from victim\n\twait 10 seconds\n\tshow commands \"spawn\" and \"home\" to victim"
+      ],
+      "since": [
+        "1.6.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFailFuture",
+      "name": "Fail Future",
+      "documented": true,
+      "description": [
+        "Fails one or more futures, waking any trigger waiting on them into its `on failure:` branch. A future that is already resolved or already failed is left unchanged (same rule as `complete`).",
+        "\tWithout a `with` clause the reason defaults to \"future failed\", so `failure reason of` always reads for a failed future.",
+        "\tRead the reason back with `failure reason of %future%`, and test for it with `%future% has failed`."
+      ],
+      "patterns": [
+        "fail %futures% [with %text%]",
+        "reject %futures% [with %text%]"
+      ],
+      "examples": [
+        "set {_f} to a new future\n\nlisten for quit where event-player is {_p}:\n\towner: {_p}\n\ttriggers: 1\n\ton trigger:\n\t\tfail {_f} with \"player disconnected\"\n\nwait for {_f} for at most 30 seconds:\n\tsend \"\u003cgreen\u003eGot: %result of {_f}%\" to {_p}\n\ton failure:\n\t\t# to console, not to {_p}: the failure above fires because they left.\n\t\tsend \"\u003cred\u003eFailed: %failure reason of {_f}%\" to console\n\ton timeout:\n\t\tsend \"\u003cyellow\u003eTimed out.\" to {_p}"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShowOnlyCommands",
+      "name": "Show Only Commands",
+      "documented": true,
+      "description": [
+        "Limits the commands players see when they press `/` to the ones listed. Players can still run a hidden command by typing it.",
+        "\tThe `where` condition is checked for each player whenever their command list is sent, with `player` being that player, so it can check permissions even from `on load`. Local variables from where the line ran can be used in it.",
+        "\tSeveral rules add up: a player sees every command from each rule whose condition passes for them. Once any rule exists, a player who matches none of them sees no commands.",
+        "\tNames match the exact label, ignoring case and a leading `/`, so aliases and `plugin:command` labels need listing separately. Players' lists update right away. Running the same line again replaces its old rule, and reloading the script removes it."
+      ],
+      "patterns": [
+        "show only command[s] %texts% [where \u003c.+\u003e]"
+      ],
+      "examples": [
+        "on load:\n\tshow only commands \"help\", \"msg\", \"r\" and \"tpa\" where player has permission \"group.default\"\n\tshow only commands \"ban\", \"kick\" and \"mute\" where player has permission \"group.mod\"\n\tshow only commands {admin-commands::*} where player has permission \"group.admin\""
+      ],
+      "since": [
+        "1.6.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprWatchValue",
+      "name": "Watched Value",
+      "documented": true,
+      "description": [
+        "Inside a watcher's `on change` block, the value before the change (`old value`) and after it (`new value`)."
+      ],
+      "patterns": [
+        "[the] (old|previous|former) value",
+        "[the] (new|current|changed) value"
+      ],
+      "examples": [
+        "watch (level of {_p}) every 2 seconds:\n\ton change:\n\t\tsend \"level: %old value% -\u003e %new value%\" to {_p}"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNewFuture",
+      "name": "New Future",
+      "documented": true,
+      "description": [
+        "Creates an unresolved future (a promise). Complete it later with `complete %future% with ...`, and await it with `wait for`."
+      ],
+      "patterns": [
+        "a [new] [empty|pending] future"
+      ],
+      "examples": [
+        "set {_f} to a new future\ncomplete {_f} with \"ready\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Future"
+    },
+    {
+      "id": "ExprCallLambda",
+      "name": "Call Lambda",
+      "documented": true,
+      "description": [
+        "Calls a lambda, optionally passing arguments, and returns its result."
+      ],
+      "patterns": [
+        "[the] result[s] of calling lambda %object% [with %objects%]",
+        "calling lambda %object% [with %objects%]",
+        "(call|invoke) lambda %object% [with %objects%]"
+      ],
+      "examples": [
+        "set {_x} to call lambda {_double} with 5\nset {_t} to invoke lambda {_now_ms}"
+      ],
+      "since": [
+        "0.0.1-alpha"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFunctionLambda",
+      "name": "Function Lambda",
+      "documented": true,
+      "description": [
+        "Wraps an existing Skript function in a lambda, so it can be stored, passed around, and later invoked with `call`/`run`/`passes` like any other lambda.",
+        "The function is looked up by name at runtime. Arguments supplied when the lambda is called are forwarded positionally to the function."
+      ],
+      "patterns": [
+        "function lambda %text%"
+      ],
+      "examples": [
+        "function double(amount: number) :: number:\n\treturn {_amount} * 2\n\nset {_reward} to function lambda \"double\"\nset {_result} to call lambda {_reward} with 5    # 10"
+      ],
+      "since": [
+        "0.0.3-alpha"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Lambda"
+    },
+    {
+      "id": "ExprListenerOrigin",
+      "name": "Listener Origin",
+      "documented": true,
+      "description": [
+        "Where a listener came from and how long it has existed, so `/sklambda listeners` output and leak hunting can be done from a script.",
+        "\t`script of %listener%` is the script file it was declared in, without the line number.",
+        "\t`creation date of %listener%` is when it was created.",
+        "\t`age of %listener%` is how long ago that was. Note this counts from CREATION, not registration: a watcher declared with `set ... to a watcher on ...` and registered later already has an age."
+      ],
+      "patterns": [
+        "[the] script of %listener%",
+        "[the] creation date of %listener%",
+        "[the] age of %listener%"
+      ],
+      "examples": [
+        "loop all active listeners:\n\tif age of loop-value \u003e 10 minutes:\n\t\tsend \"\u003cyellow\u003estale listener from %script of loop-value%\" to console\n\t\tunregister loop-value"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprListenerOwner",
+      "name": "Listener Owner",
+      "documented": true,
+      "description": [
+        "The owner a listener was scoped to via its `owner:` entry, or nothing if it has none.",
+        "\tForms: `owner of %listener%` and `%listener%'s owner`."
+      ],
+      "patterns": [
+        "[the] owner of %listener%",
+        "%listener%'[s] owner"
+      ],
+      "examples": [
+        "set {shield} to listener for block break:\n\towner: player\n\ton trigger:\n\t\tbroadcast \"broken by %owner of {shield}%\"\nregister {shield}"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNegatedLambda",
+      "name": "Negated Lambda",
+      "documented": true,
+      "description": [
+        "Inverts a predicate lambda: the result passes exactly when the original does not. Handy with `passes`, and with Skript's own `%objects% where [\u003ccondition\u003e]` and `sort ... by`: write `[{_pred} passes for input]` to use a stored lambda inside them. Also the complement of `always()` / `never()`.",
+        "\tThe negated lambda keeps the original's parameters and returns a boolean. A lambda that isn't a predicate (null/non-boolean result) counts as not passing, so its negation passes."
+      ],
+      "patterns": [
+        "negated %object%",
+        "negation of %object%"
+      ],
+      "examples": [
+        "set {_is-op} to lambda (p: player): {_p} is op\nset {_not-op} to negated {_is-op}\nset {_visitors::*} to all players where [{_not-op} passes for input]"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Lambda"
+    },
+    {
+      "id": "ExprListenerTriggers",
+      "name": "Listener Triggers Remaining",
+      "documented": true,
+      "description": [
+        "How many more times a listener will fire before completion.",
+        "Forms:",
+        "\t- `remaining triggers` (no operand) only works inside an `on trigger` block.",
+        "\t- `triggers of %listener%` and `%listener%'s triggers` work anywhere.",
+        "Supports `add`, `set`, and `remove`."
+      ],
+      "patterns": [
+        "[the] remaining triggers",
+        "[the] [remaining] triggers of %listener%",
+        "%listener%'[s] [remaining] triggers"
+      ],
+      "examples": [
+        "listen for chat:\n\ttriggers: 5\n\ton trigger:\n\t\tsend \"triggers left: %remaining triggers%\" to console\nadd 1 to {shield}'s triggers\nset triggers of {shield} to 3"
+      ],
+      "since": [
+        "0.0.2-alpha"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprSettledFuture",
+      "name": "Settled Future",
+      "documented": true,
+      "description": [
+        "A future that is already finished, for returning a known answer where an async one is expected.",
+        "\t`a completed future with %object%` is resolved with that value (or with nothing, if omitted).",
+        "\t`a failed future with %string%` has already failed with that reason.",
+        "\tThis is what makes a \"sometimes cached, sometimes async\" API uniform: callers always get a future and can always `wait for` it, whether or not any work actually happened."
+      ],
+      "patterns": [
+        "[a] (completed|resolved) future [(with|of) %object%]",
+        "[a] failed future [with %text%]"
+      ],
+      "examples": [
+        "set {_lookup} to lambda (p: player) -\u003e object:\n\tif {cache::%uuid of {_p}%} is set:\n\t\treturn a completed future with {cache::%uuid of {_p}%}\n\treturn future of calling lambda {_slow-lookup} with {_p}"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Future"
+    },
+    {
+      "id": "ExprFutureError",
+      "name": "Future Failure Reason",
+      "documented": true,
+      "description": [
+        "Why one or more futures failed. Returns nothing for futures that are still pending or that resolved successfully, so it doubles as a failure test.",
+        "\tFor a future failed with `fail ... with \"reason\"`, this is that reason. For one failed by a background lambda throwing, it is the exception's message (or its type, when it has none). It is never nothing for a failed future."
+      ],
+      "patterns": [
+        "[the] (error|failure reason|failure|exception) of %futures%"
+      ],
+      "examples": [
+        "if {_f} has failed:\n\tsend \"\u003cred\u003e%failure reason of {_f}%\" to console"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprFutureResult",
+      "name": "Future Result",
+      "documented": true,
+      "description": [
+        "The resolved value(s) of one or more futures, or nothing for futures that aren't done yet (or that failed). Read it after a `wait for`, when the future is guaranteed resolved."
+      ],
+      "patterns": [
+        "[the] result[s] of %futures%"
+      ],
+      "examples": [
+        "wait for {_f} for at most 5 seconds:\n\tset {_value} to result of {_f}\nset {_all::*} to results of {_futures::*}"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprListeners",
+      "name": "Active Listeners",
+      "documented": true,
+      "description": [
+        "The listeners currently registered on the server, in creation order, the same set `/sklambda listeners` shows.",
+        "\t- `[all] active listeners` is every active listener, across all scripts.",
+        "\t- `listeners owned by %object%` is only those scoped to that owner (see the `owner:` entry on `listen`).",
+        "\t- `the last created listener` is the single most recently created one that is still active, or nothing."
+      ],
+      "patterns": [
+        "[all] active listeners",
+        "[all] listeners owned by %object%",
+        "[the] last [created] listener"
+      ],
+      "examples": [
+        "send \"%amount of all active listeners% listeners running\" to console\nloop listeners owned by player:\n\tunregister loop-value\nsend \"newest: %owner of the last created listener%\" to console"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Listener"
+    },
+    {
+      "id": "ExprListenerCountdown",
+      "name": "Listener Countdown Remaining",
+      "documented": true,
+      "description": [
+        "How much time is left before a listener's countdown fires `on timeout`.",
+        "Forms:",
+        "\t- `remaining countdown` (no operand) only works inside an `on trigger` block.",
+        "\t- `countdown of %listener%` and `%listener%'s countdown` work anywhere.",
+        "Adding or removing time reschedules the pending timeout so `on timeout` fires at the new instant."
+      ],
+      "patterns": [
+        "[the] remaining countdown",
+        "[the] [remaining] countdown of %listener%",
+        "%listener%'[s] [remaining] countdown"
+      ],
+      "examples": [
+        "listen for damage:\n\tcountdown: 30 seconds\n\ton trigger:\n\t\tsend \"time left: %remaining countdown%\" to victim\nadd 10 seconds to {shield}'s countdown\nset countdown of {shield} to 1 minute"
+      ],
+      "since": [
+        "0.0.2-alpha"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprEndReason",
+      "name": "Listener End Reason",
+      "documented": true,
+      "description": [
+        "Why a listener stopped: `completion`, `timeout`, `cancelled`, or `unregistered`.",
+        "Forms:",
+        "\t- `end reason` (no operand) only works inside an `on end` block.",
+        "\t- `end reason of %listener%` and `%listener%'s end reason` work anywhere (null until it ends)."
+      ],
+      "patterns": [
+        "[the] end reason",
+        "[the] end reason of %listener%",
+        "%listener%'[s] end reason"
+      ],
+      "examples": [
+        "listen for chat:\n\tcountdown: 10 seconds\n\ton end:\n\t\tif end reason is timeout:\n\t\t\tsend \"listener timed out\" to console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Listener End Reason"
+    },
+    {
+      "id": "ExprListenerCooldown",
+      "name": "Listener Cooldown",
+      "documented": true,
+      "description": [
+        "A listener's `cooldown:` debounce window, the span ignored after each accepted trigger.",
+        "\tForms: `cooldown of %listener%` and `%listener%'s cooldown`.",
+        "\tSupports `add`, `set`, and `remove`; a zero (or shorter) value disables the cooldown."
+      ],
+      "patterns": [
+        "[the] cooldown of %listener%",
+        "%listener%'[s] cooldown"
+      ],
+      "examples": [
+        "set {shield} to listener for block break:\n\tcooldown: 3 seconds\n\ton trigger:\n\t\tbroadcast \"cooldown is %cooldown of {shield}%\"\nregister {shield}\nset cooldown of {shield} to 5 seconds"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprBoundLambda",
+      "name": "Partially Applied Lambda",
+      "documented": true,
+      "description": [
+        "Pre-binds the leading arguments of a lambda, returning a smaller-arity lambda that supplies the rest. Binding `5` to a `(a, b)` lambda gives a one-argument lambda that calls the original with `5` as its first argument.",
+        "\tThe original's captured scope is kept (it performs the real call), and the new lambda's declared parameters are the leftover ones."
+      ],
+      "patterns": [
+        "%object% with %objects% bound"
+      ],
+      "examples": [
+        "set {_add} to lambda (a: number, b: number) -\u003e number: return {_a} + {_b}\nset {_add5} to {_add} with 5 bound\nsend \"%call lambda {_add5} with 10%\"      # 15"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Lambda"
+    },
+    {
+      "id": "ExprMapped",
+      "name": "Mapped List",
+      "documented": true,
+      "description": [
+        "Transforms every element of a list with a one-argument value lambda, returning a new list the same size.",
+        "\tThe lambda is invoked once per element, with the element as its single argument; its return value takes that element's place. Elements whose lambda returns nothing are dropped."
+      ],
+      "patterns": [
+        "%objects% mapped (with|using|through) %object%"
+      ],
+      "examples": [
+        "# {_double} = lambda (n: number) -\u003e number: return {_n} * 2\nset {_doubled::*} to {_nums::*} mapped with {_double}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTakenWhile",
+      "name": "Taken/Dropped While",
+      "documented": true,
+      "description": [
+        "Splits a list at the FIRST element that fails a predicate. Unlike a filter these depend on position, which is why Skript's `%objects% where [...]` cannot express them.",
+        "\t`taken while` keeps the leading run of elements that pass, and stops at the first that doesn't.",
+        "\t`dropped while` is the complement: everything from that first failing element onward.",
+        "\tTogether they always partition the list: `taken while` + `dropped while` rebuilds the original.",
+        "\tA lambda that isn't a predicate (doesn't return true) counts as not passing, so it ends the run. If the first element already fails, `taken while` is empty and `dropped while` is the whole list.",
+        "\tTo filter regardless of position, use Skript's own `%objects% where [{_pred} passes for input]`."
+      ],
+      "patterns": [
+        "%objects% taken while %object% passes",
+        "%objects% dropped while %object% passes"
+      ],
+      "examples": [
+        "set {_positive} to lambda (n: number): {_n} \u003e 0\nset {_prefix::*} to (5, 3, 1, -2, 4) taken while {_positive} passes    # 5, 3, 1\nset {_rest::*} to (5, 3, 1, -2, 4) dropped while {_positive} passes    # -2, 4"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPiped",
+      "name": "Piped Value",
+      "documented": true,
+      "description": [
+        "Threads a value left-to-right through a chain of one-argument lambdas, feeding each lambda's result into the next. `pipe x through a, b, c` is `call c with (call b with (call a with x))`.",
+        "\tEach lambda is called with the running value as its single argument. A list entry that isn't a lambda is skipped, leaving the value unchanged."
+      ],
+      "patterns": [
+        "pipe %object% through %objects%"
+      ],
+      "examples": [
+        "# {_trim}, {_lowercase}, {_capitalize} are single-argument lambdas\nset {_name} to pipe \" STEVE \" through {_trim}, {_lowercase}, and {_capitalize}\n# \"Steve\""
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFutureOfLambda",
+      "name": "Future of Lambda",
+      "documented": true,
+      "description": [
+        "Starts a lambda off the main thread immediately and returns a future for its result.",
+        "\tWARNING: the lambda runs on a background thread, so its body MUST be thread-safe: pure computation or I/O only, with no Bukkit API (no blocks, entities, inventories, players, or other server state). Touching the server from a background thread will throw or corrupt state. Arguments are evaluated on the main thread before the lambda starts.",
+        "\tAwait the result with `wait for %future%`, which suspends the trigger without blocking the server.",
+        "\tIf the lambda body errors, the future FAILS rather than resolving to nothing: `wait for` routes to `on failure:`, `%future% has failed` is true, and `failure reason of %future%` explains why."
+      ],
+      "patterns": [
+        "[a] future of (calling|running|invoking) lambda %object% [with %objects%]",
+        "[a] future of lambda %object% [with %objects%]"
+      ],
+      "examples": [
+        "set {_hash} to lambda (text: string) -\u003e string:\n\treturn {_text} hashed with SHA-256\nset {_f} to future of calling lambda {_hash} with \"payload\"\nwait for {_f} for at most 5 seconds:\n\tsend \"hash: %result of {_f}%\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Future"
+    },
+    {
+      "id": "ExprMinMaxBy",
+      "name": "Min / Max By",
+      "documented": true,
+      "description": [
+        "Returns the element of a list with the smallest (`lowest`) or largest (`highest`) key, where a one-argument lambda pulls the key out of each element. Unlike `sorted by`, this hands back the element itself, not the key, and stops at a single result.",
+        "\tElements whose key is nothing are ignored. Ties keep the first element seen. An empty list (or one with no comparable keys) returns nothing."
+      ],
+      "patterns": [
+        "[the] (lowest|minimum|min) [element] of %objects% by %object%",
+        "[the] (highest|maximum|max) [element] of %objects% by %object%"
+      ],
+      "examples": [
+        "# {_score} = lambda (p: player) -\u003e number: return {_p}'s level\nset {_top} to highest of all players by {_score}\nset {_weakest} to lowest of {_mobs::*} by lambda (e: entity) -\u003e number: health of {_e}"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprSorted",
+      "name": "Sorted List",
+      "documented": true,
+      "description": [
+        "Orders a list using a lambda that pulls a sort key out of each element. The lambda is called once per element and returns a comparable value (a number, text, etc.); the list is returned ordered by those keys, ascending.",
+        "\tThe sort is stable: elements with equal keys keep their original relative order. Elements whose lambda returns nothing sink to the end, and keys of different kinds are grouped by kind, so one odd element no longer leaves the whole list unsorted."
+      ],
+      "patterns": [
+        "%objects% sorted by %object%"
+      ],
+      "examples": [
+        "# {_score} = lambda (p: player) -\u003e number: return {_p}'s level\nset {_ranked::*} to {_players::*} sorted by {_score}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFutureMapped",
+      "name": "Chained Future",
+      "documented": true,
+      "description": [
+        "Chains a lambda onto a future: `%future% then %lambda%` returns a NEW future that resolves with the lambda applied to the original's result. The source future is unchanged, so it can still be awaited on its own.",
+        "\tSpelled `then` (or `chained with`), NOT `mapped with`: that form belongs to list mapping.",
+        "\tWARNING: the lambda runs on a background thread, so its body MUST be thread-safe: pure computation or I/O only, with no Bukkit API (no blocks, entities, inventories, players, or other server state). Touching the server from a background thread will throw or corrupt state.",
+        "\tIf the source future fails, the chained future fails with the same reason and the lambda is never called. If the lambda itself throws, the chained future fails with that message.",
+        "\tChains as far as you like: each `then` adds a stage that runs once the previous one resolves."
+      ],
+      "patterns": [
+        "%object% (then|chained with) %object%"
+      ],
+      "examples": [
+        "set {_hash} to lambda (text: string) -\u003e string:\n\treturn {_text} hashed with SHA-256\nset {_shorten} to lambda (h: string) -\u003e string:\n\treturn first 8 characters of {_h}\n\nset {_full} to future of calling lambda {_hash} with \"payload\"\nset {_short} to {_full} then {_shorten}\n\nwait for {_short} for at most 10 seconds:\n\tsend \"\u003cgreen\u003e%result of {_short}%\" to {_p}\n\ton failure:\n\t\tsend \"\u003cred\u003e%failure reason of {_short}%\" to {_p}"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Future"
+    },
+    {
+      "id": "ExprPageCount",
+      "name": "Page / Window Count",
+      "documented": true,
+      "description": [
+        "How many pages or windows of a given size a list splits into, for sizing GUI navigation.",
+        "\t`page count of %objects% by S` is the number of size-S chunks (rounded up, so a partial last page still counts).",
+        "\t`window count of %objects% by S` is the number of size-S sliding windows: `length - S + 1`, or 0 if the list is shorter than S."
+      ],
+      "patterns": [
+        "[the] (page count|number of pages) of %objects% by %number%",
+        "[the] (window count|number of windows) of %objects% by %number%"
+      ],
+      "examples": [
+        "set {_pages} to page count of {_items::*} by 9\nloop {_pages} times:\n\tset {_slots::*} to page loop-value of {_items::*} by 9"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprScanned",
+      "name": "Scanned List",
+      "documented": true,
+      "description": [
+        "Like `reduced`, but keeps every intermediate result instead of just the final one, so it's handy for cumulative totals.",
+        "\tThe list is combined pairwise left-to-right with a two-argument lambda (accumulator, next element), and each running result is emitted. For `3, 5, 2` and an adding lambda this yields `3, 8, 10`.",
+        "\tWithout a seed, a one-element list scans to that element and an empty list scans to nothing. With `from %object%`, that value seeds the accumulator and is itself the first result, so `3, 5, 2` from 100 yields `100, 103, 108, 110` and an empty list scans to just the seed."
+      ],
+      "patterns": [
+        "%objects% scanned (with|using) %object% from %object%",
+        "%objects% scanned (with|using) %object%"
+      ],
+      "examples": [
+        "# {_add} = lambda (a: number, b: number) -\u003e number: return {_a} + {_b}\nset {_totals::*} to {_nums::*} scanned with {_add}\nset {_totals::*} to {_nums::*} scanned with {_add} from 100   # 100, then each running total"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPaged",
+      "name": "Page / Window of a List",
+      "documented": true,
+      "description": [
+        "A single fixed-size slice of a list (1-based), the building block for paging a list into a GUI.",
+        "\t`page N of %objects% by S` returns the Nth non-overlapping chunk of size S; the last page may be shorter, and a page past the end is empty. Pair it with `page count of ... by ...`.",
+        "\t`window N of %objects% by S` returns the Nth overlapping window of size S, sliding one element at a time (window 1 is items 1 to S, window 2 is items 2 to S+1). Only full windows exist, so a window that would run past the end is empty."
+      ],
+      "patterns": [
+        "page %number% of %objects% by %number%",
+        "window %number% of %objects% by %number%"
+      ],
+      "examples": [
+        "# deal {_items::*} into rows of 9 for a paged GUI\nset {_slots::*} to page {_page} of {_items::*} by 9\n\nset {_w::*} to window 2 of (1, 2, 3, 4) by 3   # 2, 3, 4"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprZipped",
+      "name": "Zipped Lists",
+      "documented": true,
+      "description": [
+        "Walks two lists in lockstep, combining each pair of elements with a two-argument value lambda and returning a new list of the results.",
+        "\tThe lambda is invoked once per index with the matching elements as its two arguments. Iteration stops at the shorter list, and results whose lambda returns nothing are dropped."
+      ],
+      "patterns": [
+        "%objects% zipped with %objects% (with|using|through) %object%"
+      ],
+      "examples": [
+        "# {_add} = lambda (a: number, b: number) -\u003e number: return {_a} + {_b}\nset {_sums::*} to (1, 2, 3) zipped with (10, 20, 30) using {_add}\n# 11, 22, 33"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprReduced",
+      "name": "Reduced List",
+      "documented": true,
+      "description": [
+        "Folds a whole list down to a single value with a two-argument lambda.",
+        "\tThe list is combined pairwise left-to-right: the first argument is the running result (the accumulator), the second is the next element. For `3, 5, 2` and an adding lambda this runs `add(3, 5)` → 8, then `add(8, 2)` → 10.",
+        "\tWithout a seed, a one-element list reduces to that element (the lambda is never called) and an empty list reduces to nothing. With `from %object%`, that value seeds the accumulator: the lambda runs for every element (`add(seed, first)` first), an empty list reduces to the seed, and the seed's type can differ from the elements' (e.g. fold a list of items into a text)."
+      ],
+      "patterns": [
+        "%objects% reduced (with|using) %object% from %object%",
+        "%objects% reduced (with|using) %object%"
+      ],
+      "examples": [
+        "# {_add} = lambda (a: number, b: number) -\u003e number: return {_a} + {_b}\nset {_total} to {_nums::*} reduced with {_add}\nset {_total} to {_nums::*} reduced with {_add} from 100   # 100 + every element"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprLambda",
+      "name": "Inline Lambda",
+      "documented": true,
+      "description": [
+        "Creates a lambda on a single line, usable anywhere an expression is. The body after `:` is one of:",
+        "\t- a condition: the lambda returns whether it holds (a predicate, see `passes`),",
+        "\t- an effect: the lambda runs it and returns nothing, or",
+        "\t- a value: `return \u003cexpression\u003e` (or just a bare expression) makes the lambda return that value.",
+        "A parameter may declare a default with `name: type = value`, used when the caller leaves that (trailing) argument off, e.g. `lambda (n: number = 1) -\u003e number:`.",
+        "Parameters become locals (`{_p}`) inside the body. The lambda also closes over the local variables in scope where it is written, a snapshot taken when the expression is evaluated, readable inside the body when the lambda is later called (parameters shadow captured locals of the same name). For multi-line bodies, use the `set %object% to lambda ...:` section form instead."
+      ],
+      "patterns": [
+        "lambda[ ]\u003c.+\u003e"
+      ],
+      "examples": [
+        "set {is-op} to lambda (p: player): {_p} is op\nadd lambda (n: number): {_n} \u003e 0 to {positive-checks::*}\nrun lambda (p: player): send \"hi\" with player\nset {_add} to lambda (a: number, b: number): return {_a} + {_b}\nset {_double} to lambda (n: number): {_n} * 2"
+      ],
+      "since": [
+        "0.0.3-alpha"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Lambda"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecStrayBlock",
+      "name": "Stray Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "on timeout",
+        "on failure"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecAwaitFuture",
+      "name": "Await Future",
+      "documented": true,
+      "description": [
+        "Suspends the trigger until one or more futures resolve (or an optional timeout elapses), then continues. The server keeps ticking while the trigger waits: it suspends rather than blocking.",
+        "\t`wait for %future% [(within|for at most) %timespan%]:` waits for a single future.",
+        "\t`wait for all of %futures% [...]:` waits until every future resolves (when-all).",
+        "\t`wait for any of %futures% [...]:` waits until the first one resolves (when-any).",
+        "\tThe section body runs once the wait resolves; read values with `result of %future%` (the future is resolved by then). Optional `on failure:` and `on timeout:` blocks, nested inside alongside the body, run instead if a future fails or the timeout elapses. Locals set in whichever branch runs carry forward to the code after the block.",
+        "\t`on failure:` fires when `wait for all of` sees its FIRST failure (it short-circuits), or when every future given to `wait for any of` has failed. Read why with `failure reason of %future%`.",
+        "\tWithout an `on failure:` block a failure falls through to the main body, where `result of` reads as nothing."
+      ],
+      "patterns": [
+        "wait for [(all|every|both|any) of] %futures% [(within|for at most|for up to) %time span%]"
+      ],
+      "examples": [
+        "set {_f} to future of calling lambda {_slow} with {_p}\n# ... other work runs while it computes ...\nwait for {_f} for at most 5 seconds:\n\tset {_r} to result of {_f}\n\tsend \"got %{_r}%\" to {_p}\n\ton failure:\n\t\tsend \"failed: %failure reason of {_f}%\" to {_p}\n\ton timeout:\n\t\tsend \"timed out\" to {_p}"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecWatch",
+      "name": "Watch Section (Listener)",
+      "documented": true,
+      "description": [
+        "Polls a value on a timer and runs `on change:` whenever it differs from the last poll (change detection built in).",
+        "\t`watch %value% every %timespan%:` re-evaluates the expression each interval.",
+        "\t`watch %lambda% for %arguments% every %timespan%:` calls the lambda with those arguments each interval.",
+        "\tInside `on change:`, `old value` and `new value` hold the previous and current values.",
+        "\tOptional entry: `owner: %offlineplayer/entity/chunk/world/inventory%` auto-stops the watcher when the owner goes away. An inventory owner stops it when the last viewer closes that menu, which is how a watcher driving an open GUI cleans itself up.",
+        "\tOptional blocks: `on timeout:` (needs `within %timespan%`) and `on end:` (runs whenever the watcher stops, for teardown).",
+        "\tThe result is a normal listener handle: `pause`, `resume`, `unregister`, `is registered`, and `/sklambda listeners` all work. Declare one with `set %~object% to a watcher on ...` then `register` it, or use the bare `watch ...` form to start immediately.",
+        "\tThe value is read on the main thread, so the watched expression/lambda must be safe there (the usual Skript rule)."
+      ],
+      "patterns": [
+        "watch %object% [(with|for) %objects%] every %time span% [(within|timeout after) %time span%]",
+        "set %~object% to [a|the] watcher (on|of|over) %object% [(with|for) %objects%] every %time span% [(within|timeout after) %time span%]"
+      ],
+      "examples": [
+        "set {_p} to sender\nwatch (level of {_p}) every 2 seconds within 5 minutes:\n\ton change:\n\t\tsend \"level: %old value% -\u003e %new value%\" to {_p}\n\ton timeout:\n\t\tsend \"stopped watching your level\" to {_p}"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecAwait",
+      "name": "Await Section",
+      "documented": true,
+      "description": [
+        "Pauses the trigger until an event fires (or an optional timeout elapses), then continues with the code that follows.",
+        "\tThe section body runs when the awaited event arrives, with that event's values in scope (e.g. `message` for `chat`).",
+        "\tAn optional `on timeout:` block, nested inside the section alongside the body, runs instead if the timeout elapses; it runs in the original event's context (the awaited event never fired).",
+        "\tWhichever branch runs, locals it sets carry forward, so the linear code after the block can read them.",
+        "\t`wait for next \u003cevent\u003e [where \u003ccondition\u003e] [(within|for at most) \u003ctimespan\u003e]:`",
+        "\tFilter with a trailing `where` clause; the timeout clause comes last. Without a timeout the await waits indefinitely, so it will show in `/sklambda listeners` and the leak notifier; prefer giving one.",
+        "\tBecause the awaited event has already dispatched by the time the body runs (and async events resume on the main thread the next tick), the body cannot cancel or modify the triggering event."
+      ],
+      "patterns": [
+        "wait for next \u003c.+\u003e",
+        "await [the] next \u003c.+\u003e"
+      ],
+      "examples": [
+        "set {_p} to sender\nsend \"say something in chat within 30 seconds...\" to {_p}\nwait for next chat where player is {_p} for at most 30 seconds:\n\tset {_reply} to message\n\ton timeout:\n\t\tset {_reply} to \"\u003cno reply\u003e\"\nsend \"you said: %{_reply}%\" to {_p}"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecListen",
+      "name": "Listen Section (Listener)",
+      "documented": true,
+      "description": [
+        "Declarative event listener. Two forms are available:",
+        "\t`  - listen for event [where cond]:` registers immediately.",
+        "\t`  - set %~object% to listener for event [where cond]:` defines the listener for later activation via `register`.",
+        "Optional entries:",
+        "\t`  - countdown: timespan` sets an auto-timeout duration. Required when `on timeout:` is used.",
+        "\t`  - triggers: number` caps how many times the listener fires before `on completion:` runs.",
+        "\t`  - cooldown: timespan` debounces the listener: after an accepted trigger, further events within this window are ignored, so they don't run `on trigger:` and don't count toward `triggers:`. Per-listener, so scope it to a player (via `owner:`/`where`) for a per-player cooldown.",
+        "\t`  - owner: offlineplayer/entity/chunk/world/inventory` scopes the listener to that owner and auto-unregisters when the owner goes away: a player disconnecting, an entity being removed from the world (death/despawn), a chunk/world unloading, or the last viewer closing an inventory (which is how a watcher driving an open menu stops itself). Any owner can be bulk-cleaned with `unregister all listeners owned by %object%`.",
+        "Optional sections:",
+        "\t`  - where:` adds extra filter conditions that must all pass. Combines with any inline `where` clause.",
+        "\t`  - every timespan:` runs its body on a repeating timer while the listener is active (and is paused along with the listener). Useful for live displays, e.g. an action-bar countdown.",
+        "\t`  - on trigger:` runs each time the event fires after filters pass. Inside it, `cancel listener` stops early without firing completion or timeout, and `skip trigger` ignores the current event without consuming a `triggers:` slot.",
+        "\t`  - on completion:` runs once `triggers:` is reached.",
+        "\t`  - on timeout:` runs when `countdown:` elapses.",
+        "\t`  - on end:` runs whenever the listener stops, however it stops: after completion, after timeout, and on `cancel listener`/`unregister`/owner-disconnect cleanup. Use it for teardown; `end reason` tells you why it stopped.",
+        "\t`  - on pause:` runs each time the listener is paused (via `pause %listener%`), after the countdown freezes.",
+        "\t`  - on resume:` runs each time the listener is resumed (via `resume %listener%`), after the countdown restarts.",
+        "\t`  - on register:` runs once the listener becomes active (immediately for `listen for ...:`, or when `register %listener%` activates a declared one), symmetric with `on end:` for setup/teardown.",
+        "Expressions valid inside any callback:",
+        "\t`  - remaining triggers` reports the fires left before completion.",
+        "\t`  - remaining countdown` reports the time left before timeout.",
+        "\t`  - end reason` (inside `on end:`) is `completion`, `timeout`, `cancelled`, or `unregistered`.",
+        "Events that fire off the main thread (e.g. async chat) are supported, but their callbacks are run on the main thread the following tick, so they cannot cancel or modify the triggering event."
+      ],
+      "patterns": [
+        "listen for \u003c.+\u003e",
+        "set %~object% to listener for \u003c.+\u003e"
+      ],
+      "examples": [
+        "listen for block break where event-block is stone:\n\twhere:\n\t\tevent-player is sneaking\n\tcountdown: 30 seconds\n\ttriggers: 10\n\tcooldown: 1 second\n\ton trigger:\n\t\tif event-world is not \"world\":\n\t\t\tskip trigger\n\t\tsend \"keep going... (%remaining triggers% left)\" to event-player\n\tevery 5 seconds:\n\t\tsend action bar \"%remaining countdown% left\" to event-player\n\ton completion:\n\t\tsend \"you did it!\" to event-player\n\ton timeout:\n\t\tsend \"too slow! (%remaining triggers% left to break)\" to event-player\n\ton pause:\n\t\tsend \"challenge paused (%remaining countdown% left)\" to event-player\n\ton resume:\n\t\tsend \"challenge resumed!\" to event-player\n\ton end:\n\t\tsend \"challenge over (%end reason%)\" to event-player"
+      ],
+      "since": [
+        "0.0.1-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecLambdaDefine",
+      "name": "Lambda Definition",
+      "documented": true,
+      "description": [
+        "Defines a lambda and assigns it to a variable.",
+        "\tThe lambda closes over the local variables (`{_x}`) in scope where it is defined: a snapshot is taken at definition time and is readable inside the body when the lambda is later called. Parameters shadow any captured local of the same name. The snapshot is by value, so laterchanges to the outer local are not seen, and changes inside the body don't leak out."
+      ],
+      "patterns": [
+        "set %~object% to lambda[ \u003c.+\u003e]"
+      ],
+      "examples": [
+        "set {_double} to lambda (n: number) -\u003e number:\n\treturn {_n} * 2\n\nset {_greet} to lambda (p: player):\n\tsend \"Hello %{_p}%!\" to {_p}\n\nset {_now_ms} to lambda -\u003e number:\n\treturn unix timestamp of now"
+      ],
+      "since": [
+        "0.0.1-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecWatchCondition",
+      "name": "Watch Condition (Listener)",
+      "documented": true,
+      "description": [
+        "Edge-triggered condition watcher: polls a condition on a timer and fires on the transition, not on every poll.",
+        "\t`watch when \u003ccondition\u003e every %timespan%:` with `on rising:` (the moment it goes false -\u003e true) and/or `on falling:` (true -\u003e false).",
+        "\tThis is \"do X the moment Y first becomes true\" without writing a poll loop. By default the condition's state at the first poll is the baseline, so a transition is needed to fire: a condition ALREADY true at the start won't fire `on rising` until it goes false then true again.",
+        "\tOptional entry: `initial: %boolean%` declares the state to assume before the first poll, which removes that trap. `initial: false` makes an already-true condition fire `on rising:` on the very first poll; `initial: true` does the same for `on falling:`. Omit it for the baseline behaviour above.",
+        "\tOptional entry: `owner: %offlineplayer/entity/chunk/world%` auto-stops the watcher when the owner goes away.",
+        "\tOptional blocks: `on timeout:` (needs `within %timespan%`) and `on end:`.",
+        "\tThe result is a normal listener handle: `pause`, `resume`, `unregister`, `is registered`, and `/sklambda listeners` all work. The condition is checked on the main thread."
+      ],
+      "patterns": [
+        "watch (when|whether) \u003c.+\u003e",
+        "set %~object% to [a|the] watcher (when|whether) \u003c.+\u003e"
+      ],
+      "examples": [
+        "set {_p} to sender\nwatch when (health of {_p} \u003c 6) every 1 second within 10 minutes:\n\ton rising:\n\t\tsend \"\u003cred\u003elow health!\" to {_p}\n\ton falling:\n\t\tsend \"\u003cgreen\u003eback to safe health\" to {_p}",
+        "# initial: false assumes it started false, so an already-hurt player fires straight away\nwatch when (health of {_p} \u003c 6) every 1 second:\n\tinitial: false\n\ton rising:\n\t\tsend \"\u003cred\u003elow health!\" to {_p}"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "lambda",
+      "name": "Lambda",
+      "documented": true,
+      "description": [
+        "A callable lambda with optional typed parameters and return type."
+      ],
+      "patterns": [
+        "lambda"
+      ],
+      "examples": [],
+      "since": [
+        "0.0.1-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "future",
+      "name": "Future",
+      "documented": true,
+      "description": [
+        "An eventual result (a promise) you can store, complete, combine, and await with `wait for`."
+      ],
+      "patterns": [
+        "future"
+      ],
+      "examples": [],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "listener",
+      "name": "Listener",
+      "documented": true,
+      "description": [
+        "A declared event listener that can be registered or unregistered at runtime."
+      ],
+      "patterns": [
+        "listener"
+      ],
+      "examples": [],
+      "since": [
+        "0.0.1-alpha"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "endreason",
+      "name": "Listener End Reason",
+      "documented": true,
+      "description": [
+        "Why a listener stopped, available inside `on end`: completion, timeout, cancelled, or unregistered."
+      ],
+      "patterns": [
+        "completion, timeout, cancelled, unregistered"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [
+    {
+      "id": "never",
+      "name": "never",
+      "documented": true,
+      "description": [
+        "A predicate lambda that never passes: it ignores its arguments and returns false."
+      ],
+      "patterns": [
+        "never()"
+      ],
+      "examples": [
+        "set {_no} to never()",
+        "if never() doesn't pass for player:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Lambda"
+    },
+    {
+      "id": "always",
+      "name": "always",
+      "documented": true,
+      "description": [
+        "A predicate lambda that always passes: it ignores its arguments and returns true."
+      ],
+      "patterns": [
+        "always()"
+      ],
+      "examples": [
+        "set {_yes} to always()",
+        "if always() passes for player:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Lambda"
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 58,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

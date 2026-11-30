@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "skbriggy",
+  "name": "SkBriggy",
+  "repo": "ShaneBeee/SkBriggy",
+  "latest": "20261130-151617-1.8.0",
+  "generations": [
+    {
+      "id": "20261130-151617-1.8.0",
+      "release": {
+        "tag": "1.8.0",
+        "name": "SkBriggy 1.8.0",
+        "url": "https://modrinth.com/plugin/skbriggy/version/2i9oZHTK",
+        "publishedAt": "2026-05-11T16:49:59.453199Z"
+      },
+      "assetId": 0,
+      "assetName": "SkBriggy-1.8.0.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/EU37SyNH/versions/2i9oZHTK/SkBriggy-1.8.0.jar",
+      "jarSha256": "39ec972ad97fee4fe0a39b2ef682ad851f5df40c23041ceb213d07191d4d879d",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-1.8.0.json",
+      "syntaxCount": 17,
+      "plugin": {
+        "name": "SkBriggy",
+        "version": "1.8.0",
+        "apiVersion": "1.20.0"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "SkBee"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

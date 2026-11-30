@@ -5,6 +5,42 @@
   "repo": "NikitaRTN/SkHttp-Rework",
   "generations": [
     {
+      "id": "20261130-151617-v1.6.1",
+      "release": {
+        "tag": "v1.6.1",
+        "name": "v1.6.1",
+        "url": "https://github.com/NikitaRTN/SkHttp-Rework/releases/tag/v1.6.1",
+        "publishedAt": "2026-09-03T03:44:11Z"
+      },
+      "assetId": 542150471,
+      "assetName": "SkHttp-1.6.1.jar",
+      "jarUrl": "https://github.com/NikitaRTN/SkHttp-Rework/releases/download/v1.6.1/SkHttp-1.6.1.jar",
+      "jarSha256": "62cbd6b76fb75239e95484ea18778954274b545443829d84e2f28337b9a2e285",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin SkHttp did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-151617-v1.6.1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkHttp",
+        "version": "1.6.1",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "SkJson"
+      ],
+      "warnings": [
+        "SkHttp did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
+    {
       "id": "20261129-203342-v1.6.1",
       "release": {
         "tag": "v1.6.1",

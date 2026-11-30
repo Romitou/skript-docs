@@ -5,6 +5,41 @@
   "repo": "Olyno/SkEmail",
   "generations": [
     {
+      "id": "20261130-151617-2.0",
+      "release": {
+        "tag": "2.0",
+        "name": "New async system \u0026 co",
+        "url": "https://github.com/Olyno/SkEmail/releases/tag/2.0",
+        "publishedAt": "2023-03-21T22:01:07Z"
+      },
+      "assetId": 100354093,
+      "assetName": "SkEmail-2.0-all.jar",
+      "jarUrl": "https://github.com/Olyno/SkEmail/releases/download/2.0/SkEmail-2.0-all.jar",
+      "jarSha256": "21b2406ffd69b4d3203f3bff422796e104415bdd78b81dad5c6d3c63ab1dc7bc",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin SkEmail did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-151617-2.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkEmail",
+        "version": "2.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "SkEmail did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "SkEmail did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
+    {
       "id": "20261129-203342-2.0",
       "release": {
         "tag": "2.0",

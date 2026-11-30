@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "slug": "sklib",
+  "name": "skLib",
+  "repo": "lmaoskript/skLib",
+  "generations": [
+    {
+      "id": "20261130-151617-0.1.0",
+      "release": {
+        "tag": "0.1.0",
+        "name": "v0.1.0",
+        "url": "https://github.com/lmaoskript/skLib/releases/tag/0.1.0",
+        "publishedAt": "2025-04-25T09:40:14Z"
+      },
+      "assetId": 249418149,
+      "assetName": "skLib-0.1.0.jar",
+      "jarUrl": "https://github.com/lmaoskript/skLib/releases/download/0.1.0/skLib-0.1.0.jar",
+      "jarSha256": "80e1bdc621f61b4eef72b2598f164dfaeb4958566ba28ad3f61b16b2ab3c4afe",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "NOT_A_SKRIPT_ADDON",
+      "errorMessage": "skLib does not depend on Skript (plugin.yml depend/softdepend)",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "skLib",
+        "version": "0.1.0",
+        "apiVersion": "1.20"
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

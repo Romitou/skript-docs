@@ -1,0 +1,6722 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkBee",
+    "version": "3.26.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "villager_acquire_trade",
+      "name": "On Villager Acquire Trade",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "villager acquire trade"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "unknown_command",
+      "name": "On Unknown Command",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unknown command"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_fail_move",
+      "name": "On Player Fail Move",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player fail move"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_item_group_cooldown",
+      "name": "On Player Item Group Cooldown",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player item group cooldown",
+        "player item cooldown"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "entity_place",
+      "name": "On Entity Place",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity place",
+        "player place entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "entities_loading",
+      "name": "On Entities Loading",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entities [un]load[ed]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "shear_entity",
+      "name": "On Shear Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] shear entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "entity_dye",
+      "name": "On Entity Dye",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity dye"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "block_explode",
+      "name": "On Block Explode",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block explode"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "block_physical_interact_event",
+      "name": "On Block Physical Interact Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block (interact|trample)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "skeleton_horse_trap_event",
+      "name": "On Skeleton Horse Trap Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skeleton horse trap"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "entity_air_change",
+      "name": "On Entity Air Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[entity] air change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "block_lock_check",
+      "name": "On Block Lock Check",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block lock check"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_advancement",
+      "name": "On Player Advancement",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] advancement done"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "entity_unleash",
+      "name": "On Entity Unleash",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity unleash"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "anvil_prepare_event",
+      "name": "On Anvil Prepare Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skbee] anvil prepare"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "entity_remove_from_world",
+      "name": "On Entity Remove from World",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity remove[d] [from world]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "recipe_-_discover_event",
+      "name": "On Recipe - Discover Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "recipe discover[y]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "server_resources_reloaded",
+      "name": "On Server Resources Reloaded",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server resources reload[ed]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_leash",
+      "name": "On Player Leash",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player leash entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "tick_start_event",
+      "name": "On Tick Start Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server tick start"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_pickup_experience_orb",
+      "name": "On Player Pickup Experience Orb",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player pickup (experience|xp) [orb]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "entity_add_to_world",
+      "name": "On Entity Add to World",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity add[ed] to world"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "block_damage_abort",
+      "name": "On Block Damage Abort",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block damage abort"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "async_chat",
+      "name": "On Async Chat",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "async chat"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "entity_pathfind",
+      "name": "On Entity Pathfind",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity start[s] pathfinding"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "tick_end_event",
+      "name": "On Tick End Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server tick end"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "entity_zap",
+      "name": "On Entity Zap",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity (zap|struck by lightning)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_interact",
+      "name": "On Player Interact",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player interact",
+        "player interact (at|on) entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "trade_select",
+      "name": "On Trade Select",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "trade select"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "pre_phantom_spawn",
+      "name": "On Pre Phantom Spawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pre phantom spawn[ing]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "entity_inside_block",
+      "name": "On Entity Inside Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity inside block"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_exhaustion",
+      "name": "On Player Exhaustion",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player exhaustion"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "recipe_-_crafter_craft_event",
+      "name": "On Recipe - Crafter Craft Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "crafter craft"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "unchecked_sign_change",
+      "name": "On Unchecked Sign Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unchecked sign change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "statistic_-_increment",
+      "name": "On Statistic - Increment",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player statistic increment"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "async_player_connection_configure",
+      "name": "On Async Player Connection Configure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "async player connection configure"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "entity_pose_change",
+      "name": "On Entity Pose Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity pose change",
+        "entity changed pose"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_stop_using_item",
+      "name": "On Player Stop Using Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] stop using item"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_purchase",
+      "name": "On Player Purchase",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player purchase"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "moisture_change",
+      "name": "On Moisture Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "moisture change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_chunk_unload",
+      "name": "On Player Chunk Unload",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player chunk unload"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "world_gamerule_change",
+      "name": "On World GameRule Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "world game[ ]rule change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "entity_change_block",
+      "name": "On Entity Change Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity change block"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_chunk_load",
+      "name": "On Player Chunk Load",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player chunk (send|load)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "entity_spell_cast",
+      "name": "On Entity Spell Cast",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[entity] spell cast"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_spawn_change",
+      "name": "On Player Spawn Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player spawn change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_elytra_boost",
+      "name": "On Player Elytra Boost",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] elytra boost"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "recipe_book_click_event",
+      "name": "On Recipe Book Click Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] recipe book click"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_custom_click_event",
+      "name": "On Player Custom Click Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] custom (click|payload)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_attempt_item_pickup",
+      "name": "On Player Attempt Item Pickup",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player attempt item pickup"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_connection_validate_login",
+      "name": "On Player Connection Validate Login",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player connection validate (login|config[uration])",
+        "connection validate (login|config[uration])"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_trackuntrack_entity",
+      "name": "On Player Track/Untrack Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player track entity",
+        "player untrack entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_click_unknown_entity",
+      "name": "On Player Click Unknown Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] click unknown entity [with (main|off) hand]",
+        "[player] right[( |-)]click unknown entity [with (main|off) hand]",
+        "[player] left[( |-)]click unknown entity [with (main|off) hand]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "player_shear_block",
+      "name": "On Player Shear Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player shear block"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_velocity",
+      "name": "On Player Velocity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player velocity",
+        "player velocity change",
+        "player velocity changed"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "experience_orb_merge",
+      "name": "On Experience Orb Merge",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(experience|[e]xp) orb merge"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "tab_complete",
+      "name": "On Tab Complete",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skbee] tab complete [(of|for) %texts%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "pre_creature_spawn",
+      "name": "On Pre Creature Spawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pre [creature] spawn[ing] [of %entity types%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "spawner_spawn",
+      "name": "On Spawner Spawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawner spawn[ing] [of %entity types%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "block_receive_game_event",
+      "name": "On Block Receive Game Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block receive game[ ]event [%gameevent%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "bound_-_exit",
+      "name": "On Bound - Exit",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(bound exit|exit bound) [with id %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "bound_-_enter",
+      "name": "On Bound - Enter",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(bound enter|enter bound) [with id %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "pre_spawner_spawn",
+      "name": "On Pre Spawner Spawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pre spawner spawn[ing] [of %entity types%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "generic_game_event",
+      "name": "On Generic Game Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[generic] game[ ]event [%gameevent%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "damage_by_block",
+      "name": "On Damage By Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "damag(e|ing) [of %entity type%] (by|from) (block|%item types/block datas%)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "async_periodical",
+      "name": "On Async Periodical",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "every %time span% async [in [world[s]] %worlds%]",
+        "async every %time span% [in [world[s]] %worlds%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "entity_knockback",
+      "name": "On Entity Knockback",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entity types% knockback[ed] [by %entity types%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondServerTickSprintStep",
+      "name": "Server Tick Sprint Step",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(server|game) (is|(isn't|is not)) [currently] (sprinting|stepping)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondServerTickServerFrozen",
+      "name": "Server Tick Server Frozen",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(server|game) (is|(isn't|is not)) [currently] (frozen|running normally)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondServerIsPaused",
+      "name": "Server Is Paused",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server is paused",
+        "server (is not|isn't) paused"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCriticalHit",
+      "name": "Critical Hit",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "hit (is|(isn't|is not)) [a] critical"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondResourcePackStatusIntermediate",
+      "name": "Resource Pack Status Intermediate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%resourcepackstatus% (is|are) intermediate",
+        "%resourcepackstatus% (isn't|is not|aren't|are not) intermediate"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondNBTIsBlank",
+      "name": "NBT Is Blank",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%nbtcompounds% (is|are) [a[n]] (blank|empty) nbt compound",
+        "%nbtcompounds% (isn't|is not|aren't|are not) [a[n]] (blank|empty) nbt compound"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsLocked",
+      "name": "Is Locked",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%blocks% (is|are) locked",
+        "%blocks% (isn't|is not|aren't|are not) locked"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondEntityStorageBlockFull",
+      "name": "Entity Storage Block Full",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity storage of %block% is full",
+        "entity storage of %block% is(n't| not) full"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondObjModifiable",
+      "name": "Obj Modifiable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] scores of %criterias/objectives% are modifiable",
+        "[the] scores of %criterias/objectives% (aren't|are not) modifiable"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondAdvancementDone",
+      "name": "Advancement Done",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%advancementpro% is done",
+        "%advancementpro% (isn't|is not) done"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondPlayerIsTransferred",
+      "name": "Player Is Transferred",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%players/playerconnections% (is|are) transferred",
+        "%players/playerconnections% (is|are)(n't| not) transferred"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondServerTickEntityFrozen",
+      "name": "Server Tick Entity Frozen",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entities% (is|are) tick frozen",
+        "%entities% (isn't|is not|aren't|are not) tick frozen"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondWorldExists",
+      "name": "World Exists",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "world file %text% (exists|(does not|doesn't) exist)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBlockCanRandomTick",
+      "name": "Block Can Random Tick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%blocks/block datas/item types% can random[ly] tick",
+        "%blocks/block datas/item types% (can't|cannot) random[ly] tick"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondDamageSourceProperties",
+      "name": "Damage Source Properties",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%damage sources% (is|are) (indirect|scaled with difficulty)",
+        "%damage sources% (isn't|is not|aren't|are not) (indirect|scaled with difficulty)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBoundIsTemporary",
+      "name": "Bound Is Temporary",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%bounds% (is|are) [a] temporary bound[s]",
+        "%bounds% (isn't|is not|aren't|are not) [a] temporary bound[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFastBoardOn",
+      "name": "Fast Board On",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[score|fast]board of %player% is (on|true)",
+        "[score|fast]board of %player% is(n't| not) on",
+        "[score|fast]board of %player% is (off|false)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondNBTFileExists",
+      "name": "NBT File Exists",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "nbt file %text% (exists|doesn't exist)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondStructureExists",
+      "name": "Structure Exists",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "structure template %text% exists",
+        "structure template %text% (doesn't|does not) exist"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondSpawnerIsActivated",
+      "name": "Spawner Is Activated",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%blocks% (is|are) activated",
+        "%blocks% (isn't|is not|aren't|are not) activated"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasComponent",
+      "name": "Has Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stacks/item types/slots% (has|doesn't have) (item|data) component %datacomponenttypes%",
+        "%item stacks/item types/slots% (has|doesn't have) %datacomponenttypes% (item|data) component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondChunkContainsBlockData",
+      "name": "Chunk Contains Block Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%chunks% (has|have) block[ ]data %block data%",
+        "%chunks% (doesn't|does not|do not|don't) have block[ ]data %block data%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasNBTTag",
+      "name": "Has NBT Tag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%nbtcompounds% (has|have) [nbt] tag %text%",
+        "%nbtcompounds% (doesn't|does not|do not|don't) have [nbt] tag %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsPlayerListed",
+      "name": "Is Player Listed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%players% (is|are) listed for %players%",
+        "%players% (is|are)(n't| not) listed for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondTeamRegistered",
+      "name": "Team Registered",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "team[s] [named|with id] %texts% [(of|for) %scoreboard%] (is|are) registered",
+        "team[s] [named] %texts% [(of|for) %scoreboard%] (isn't|is not|are not|aren't) registered"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondEntityTrackedByPlayer",
+      "name": "Entity Tracked By Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entities% (is|are) tracked by %players%",
+        "%entities% (isn't|are not) tracked by %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasDiscoveredRecipe",
+      "name": "Has Discovered Recipe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%players% (has|have) discovered recipe[s] %texts%",
+        "%players% (has|have) not discovered recipe[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBoundContainsLocation",
+      "name": "Bound Contains Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%locations% (is|are) [with]in [bound[s]] %bounds%",
+        "%locations% (isn't|is not|aren't|are not) [with]in [bound[s]] %bounds%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondEntityWouldCollideWith",
+      "name": "Entity Would Collide With",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entities% (would|will) collide (with|at) %entity/location/block%",
+        "%entities% (wouldn't|would not|will not) collide (with|at) %entity/location/block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBoundIntersects",
+      "name": "Bound Intersects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%bound% (intersects with|overlaps) %location% and %location%",
+        "%bound% (intersects with|overlaps) %bound%",
+        "%bound% doesn't (intersect with|overlap) %location% and %location%",
+        "%bound% doesn't (intersect with|overlap) %bound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsOwnedByRegion",
+      "name": "Is Owned By Region",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entities/blocks/locations% (is|are)[n't] owned by current region",
+        "chunk at %integer%,[ ]%integer% (in|of) %world% is[n't] owned by current region"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffUpdateRecipeResources",
+      "name": "Update Recipe Resources",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "update server recipes",
+        "update server resources"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAbortSpawn",
+      "name": "Abort Spawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[un]abort creature spawn"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSleepThread",
+      "name": "Sleep Thread",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(sleep|halt) thread for %time span%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLoadWorld",
+      "name": "Load World",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "load world from [[world] creator] %worldcreator%",
+        "load world %namespacedkey%",
+        "unload [world] %world% [and (save|(do not|don't) save)]",
+        "delete world file for [world] %text%",
+        "delete world file for world with key %namespacedkey%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFastBoardToggle",
+      "name": "Fast Board Toggle",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "toggle [score|fast]board[s] of %players% [[to ]((on|true)|(off|false))]",
+        "toggle %players%'[s] [score|fast]board[s] [[to ]((on|true)|(off|false))]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTaskStop",
+      "name": "Task Stop",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(stop|cancel) task[s] with id[s] %numbers%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffServerTickSprint",
+      "name": "Server Tick Sprint",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "request (game|server) to sprint %time span%",
+        "stop sprinting (game|server)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStructureSave",
+      "name": "Structure Save",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(save|delete) structure[s] %structuretemplates%",
+        "(save|delete) structure template[s] %structuretemplates%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDropItem",
+      "name": "Drop Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(make|force) %players% [to] drop [all of] [their] held item[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFishHookPullIn",
+      "name": "Fish Hook Pull In",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pull in hooked entit(y|ies) of %entities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShowDemo",
+      "name": "Show Demo",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "show demo screen to %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBlockRandomlyTick",
+      "name": "Block Randomly Tick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "random[ly] tick %blocks%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveRecipe",
+      "name": "Remove Recipe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove [(custom|mc|minecraft)] recipe[s] %texts%",
+        "remove all [((mc|minecraft))] recipe[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSaveNBTFile",
+      "name": "Save NBT File",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "save nbt file[s] (from|for|of) %nbtcompounds%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnerResetTimer",
+      "name": "Spawner Reset Timer",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset spawner timer [of %blocks%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffServerTickStep",
+      "name": "Server Tick Step",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "step (game|server) [if frozen] [by] %time span%",
+        "stop stepping (game|server)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFastBoardClear",
+      "name": "Fast Board Clear",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear [score|fast]board[s] of %players%",
+        "clear %players%'[s] [score|fast]board[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOpenContainerAnimation",
+      "name": "Open Container Animation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play (open|close) animation on %blocks%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffParseEffect",
+      "name": "Parse Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "parse effect[s] %texts% [from %command sender%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOpenMerchant",
+      "name": "Open Merchant",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open merchant %merchant/entity% to %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffApplyToComponent",
+      "name": "Apply To Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply -\u003e %potion effects%",
+        "apply -\u003e %potion effects% with probability %number%",
+        "apply -\u003e remove effects %potion effect types/typedkeys%",
+        "apply -\u003e clear all effects",
+        "apply -\u003e teleport randomly within [[a] diameter [of]] %number% [blocks|meters]",
+        "apply -\u003e play sound %text/typedkey%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPopulateTree",
+      "name": "Populate Tree",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "populate %bukkittreetype% at %vectors%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisconnectConnection",
+      "name": "Disconnect Connection",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "disconnect %players/playerconnections% [due to %text component%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffHurtAnimation",
+      "name": "Hurt Animation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play hurt animation on %entities% [with yaw %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendComponent",
+      "name": "Send Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send [(text|action[[ ]bar])] component[s] %objects% [to %audiences%]",
+        "broadcast [text] component[s] %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffVillagerEffects",
+      "name": "Villager Effects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "zombify %living entities%",
+        "wake[ ]up %living entities%",
+        "make %living entities% shake [(his|their)] head[s]",
+        "make %living entities% sleep at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResourcePackRemove",
+      "name": "Resource Pack Remove",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove all resource packs from %players%",
+        "remove resource pack[s] with (uuid|id)[s] %texts% from %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEntityUseItem",
+      "name": "Entity Use Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %living entities% start using item [in %equipment slot%]",
+        "make %living entities% stop using active item",
+        "make %living entities% complete using active item"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRecipeDiscovery",
+      "name": "Recipe Discovery",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(discover|unlock) [(custom|mc|minecraft)] recipe[s] [with id[s]] %texts% for %players%",
+        "(undiscover|lock) [(custom|mc|minecraft)] recipe[s] [with id[s]] %texts% for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChunkDataStructurePlace",
+      "name": "Chunk Data Structure Place",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "place chunk[ ]data structure %structuretemplate% at %vector%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBreakBlocksWithEffects",
+      "name": "Break Blocks With Effects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "break %blocks% [naturally] with effects [[and] with (experience|exp|xp)] [using %item type%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOpenDialog",
+      "name": "Open Dialog",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "close dialog[s] of %audiences%",
+        "open dialog with id %text/namespacedkey% to %audiences%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRecipeSetIngredient",
+      "name": "Recipe Set Ingredient",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set ingredient (of|for) %text% to %item stack/recipechoice/minecraft tag%",
+        "add %item stack/recipechoice/minecraft tag% to ingredients"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShowHideEntity",
+      "name": "Show Hide Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %entities% (appear|disappear) (for|to|from) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBlockLock",
+      "name": "Block Lock",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply lock to %blocks% using %item stack%",
+        "(remove|clear) lock (of|from) %blocks%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGiveOrDrop",
+      "name": "Give Or Drop",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "give or drop %item types% to %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTagDelete",
+      "name": "Tag Delete",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "delete tag[s] %texts% of %nbtcompound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFreezePlayerConnection",
+      "name": "Freeze Player Connection",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "freeze connection %playerconnection/audience% [with timeout message %textcomp%]",
+        "unfreeze connection %playerconnection/audience% [and disconnect due to %textcomp%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBlockstateUpdate",
+      "name": "Blockstate Update",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[force] update %blockstates% [without (neighbour|physics) updates]",
+        "[force] apply %blockstates% (to|into|onto) %block/location% [without (neighbour|physics) updates]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffClearComponent",
+      "name": "Clear Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(clear|remove|unset|reset) %datacomponenttypes% (item|data) component[s] of %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAdvancementLoad",
+      "name": "Advancement Load",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "load advancement %text% with (key|id) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlayerBreakBlock",
+      "name": "Player Break Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %player% break %blocks%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAdvancementCriteriaAward",
+      "name": "Advancement Criteria Award",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(award|revoke) criteria %text% of %advancementpros%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlayerListed",
+      "name": "Player Listed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[un]list %players% for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWorldCreatorSetGenerator",
+      "name": "World Creator Set Generator",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set chunk generator of %worldcreator% to chunk generator with id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStructureFill",
+      "name": "Structure Fill",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fill [structure [template]] %structuretemplate% (between|within) %location% and %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChunkLoad",
+      "name": "Chunk Load",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[async] load chunk at %number%,[ ]%number% (in|of) [world] %world% [with ticket]",
+        "[async] load chunk with [chunk ]key %number% (in|of) [world] %world% [with ticket]",
+        "[async] load chunk at %location% [with ticket]",
+        "[async] load [all] chunks within %location% and %location% [with ticket[s]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRangedAttack",
+      "name": "Ranged Attack",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %living entity% range attack %living entities% [with charge %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffKnowledgeBook",
+      "name": "Knowledge Book",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add [(custom|(mc|minecraft))] recipe[s] [with id[s]] %texts% [from plugin %text%] to %item type%",
+        "remove [(custom|(mc|minecraft))] recipe[s] [with id[s]] %texts% [from plugin %text%] from %item type%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChunkUnload",
+      "name": "Chunk Unload",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unload chunk at %number%,[ ]%number% (in|of) [world] %world% [without saving]",
+        "unload chunk at %location% [without saving]",
+        "unload %chunks% [without saving]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDispatchCommand",
+      "name": "Dispatch Command",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "dispatch %command sender% command %text% [with permission %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBoundResize",
+      "name": "Bound Resize",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "resize [full] bound %bound% (within|between) %block/location% and %block/location%",
+        "resize full bound %bound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTransferCookieStore",
+      "name": "Transfer Cookie Store",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "store cookie %text% with key %namespacedkey/text% on %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffComponentReplace",
+      "name": "Component Replace",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "component [regex] replace [first] %texts% with %object% in %~textcomps% [with case sensitivity]",
+        "component [regex] replace [first] %texts% in %~textcomps% with %object% [with case sensitivity]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChunkRefresh",
+      "name": "Chunk Refresh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "refresh [chunk[s]] %chunks%",
+        "refresh chunk at %number%,[ ]%number% (in|of) [world] %world%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWeightedListAddEntry",
+      "name": "Weighted List Add Entry",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add %object% to %weightedlist% with [a] weight [of] %number%",
+        "add %object% with [a] weight [of] %number% to %weightedlist%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEntityDamageEntity",
+      "name": "Entity Damage Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %entity% damage %living entities% by %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOpenRealInventory",
+      "name": "Open Real Inventory",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open real anvil [inventory] [at %location%] [named %text%] to %players%",
+        "open real cartography [table] [inventory] [at %location%] [named %text%] to %players%",
+        "open real enchanting [table] [inventory] [at %location%] [named %text%] to %players%",
+        "open real grindstone [inventory] [at %location%] [named %text%] to %players%",
+        "open real loom [inventory] [at %location%] [named %text%] to %players%",
+        "open real smithing [table] [inventory] [at %location%] [named %text%] to %players%",
+        "open real stonecutter [inventory] [at %location%] [named %text%] to %players%",
+        "open real workbench [inventory] [at %location%] [named %text%] to %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResourcePackApply",
+      "name": "Resource Pack Apply",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply [resource] pack with url %text% [and] with (uuid|id) %uuid% [and with hash %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEntityBlockStorage",
+      "name": "Entity Block Storage",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "release [all] entities from [storage of] %blocks% [for %time span%] [into %objects%]",
+        "add %entities% to storage of %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEntityDamageSource",
+      "name": "Entity Damage Source",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skbee|le] damage %entities% by %number% (with|using) %damage source%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAttributeModifierRemoveByKey",
+      "name": "Attribute Modifier Remove By Key",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove [%attribute types%] attribute modifier with key %text/namespacedkey% from %item types/entities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEquipmentChange",
+      "name": "Equipment Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %players% see %equipment slots% of %living entities% as %item type%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendBlockDamage",
+      "name": "Send Block Damage",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %players% see damage of %block% as %number% [(by|from) %entity/number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCraftingRecipe",
+      "name": "Crafting Recipe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [new] (shaped|shapeless) recipe for %item type% (using|with ingredients) %item types/recipechoices% with id %text% [in group %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStonecuttingRecipe",
+      "name": "Stonecutting Recipe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [new] stone[ ]cutt(ing|er) recipe for %item type% (using|with ingredient) %item type/recipechoice% with id %text% [in group %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendSignChange",
+      "name": "Send Sign Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %players% see [front|back] sign lines (at|of) %blocks% as %textcomps% [with color %color%] [and glowing]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResourcePackSend",
+      "name": "Resource Pack Send",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send [the] resource pack [from [[the] URL]] %text% with (uuid|id) %text% [with hash %text%] [with prompt %text%] to %players% [with force]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCookingRecipe",
+      "name": "Cooking Recipe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [new] (furnace|(blast furnace|blasting)|smok(er|ing)|campfire) recipe for %item type% (using|with ingredient) %item type/recipechoice% with id %text% [[and ]with exp[erience] %number%] [[and ]with cook[ ]time %time span%] [in group %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendComponentTitle",
+      "name": "Send Component Title",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send title [component] %textcomp/text% [with subtitle [component] %textcomp/text%] [to %audiences%] [for %time span%] [with fade[(-| )]in %time span%] [(and|with) fade[(-| )]out %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCase",
+      "name": "Case",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "case %objects% -\u003e \u003c.+\u003e",
+        "default -\u003e \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOpenSign",
+      "name": "Open Sign",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open [virtual] sign [gui] [(front|back)] [(for|of)] [%direction%] %location% to %players%",
+        "open [%direction%] %location%'[s] [virtual] sign [gui] [(front|back)] to %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetBlockNBT",
+      "name": "Set Block NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set (nbt[(-| )]block|tile[(-| )]entity) %directions% %locations% to %item type/block data% with [nbt] %nbtcompound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnFallingBlockData",
+      "name": "Spawn Falling Block Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(skbee|le) spawn falling %block data% [%directions% %locations%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStructurePlace",
+      "name": "Structure Place",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "place [structure [template]] %structuretemplate% [using palette %number%] %directions% %locations%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnEntityNBT",
+      "name": "Spawn Entity NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn %entity types% [%directions% %locations%] with [nbt] %nbtcompound%",
+        "spawn %number% of %entity types% [%directions% %locations%] with [nbt] %nbtcompound%",
+        "spawn falling %block data% [%directions% %locations%] with [nbt] %nbtcompound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffParticle",
+      "name": "Particle",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(lerp|draw|make) %number% [of] %minecraftparticle% [particle] [using %object%] %directions% %locations% [with (delta|offset) %vector%] [with extra %number%] [with force] [(for|to) %players%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprChunkGenHeight",
+      "name": "Chunk Gen Height",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chunk[ ]data height"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprServerPlatform",
+      "name": "Server Platform",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server platform"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGameEventRadius",
+      "name": "Game Event Radius",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "game[ ]event radius"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBlockDrops",
+      "name": "Block Drops",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block dropped (items|item entities)",
+        "block dropped itemtypes"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprLoadedCustomWorlds",
+      "name": "Loaded Custom Worlds",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] loaded (custom|skbee) worlds"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "World"
+    },
+    {
+      "id": "ExprDamageSourceEvent",
+      "name": "Damage Source Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] damage source"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Damage Source"
+    },
+    {
+      "id": "ExprShootBowShotBow",
+      "name": "Shoot Bow Shot Bow",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "shot bow"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprSignedMessage",
+      "name": "Signed Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "signed [chat] message"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "signed message"
+    },
+    {
+      "id": "ExprChunkDataXZ",
+      "name": "Chunk Data XZ",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chunk[ ]data chunk (x|z)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprKnockbackAttackerVictim",
+      "name": "Knockback Attacker Victim",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] knockback (attacker|victim)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprServerTickRate",
+      "name": "Server Tick Rate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server tick rate"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprServerTickFrozenState",
+      "name": "Server Tick Frozen State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server (frozen|freeze) state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprAvailableMaterials",
+      "name": "Available Materials",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] available materials",
+        "[all] available item[ ]types",
+        "[all] available block[ ]types",
+        "[all] available block[ ]datas",
+        "[all] available entity[ ]types",
+        "[all] available game[ ]rules",
+        "[all] available loot tables",
+        "[all] available minecraftparticles",
+        "[all] available potion effect types",
+        "[all] available entity effects",
+        "[all] available attributes",
+        "[all] available biomes",
+        "[all] available damage types",
+        "[all] available enchantments",
+        "[all] available game events",
+        "[all] available minecraft entity[ ]types",
+        "[all] available statistics",
+        "[all] available trim materials",
+        "[all] available trim patterns",
+        "[all] available sounds"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprRecipeResultSlot",
+      "name": "Recipe Result Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "recipe result [slot]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Slot"
+    },
+    {
+      "id": "ExprScoreboard",
+      "name": "Scoreboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] (new|custom) scoreboard",
+        "[the] (vanilla|main|server|default) scoreboard"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard"
+    },
+    {
+      "id": "ExprWorldCreatorSection",
+      "name": "World Creator Section",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[[a ]new] world creator"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "world creator"
+    },
+    {
+      "id": "ExprFishEventState",
+      "name": "Fish Event State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fish[ing] [event] state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Fishing State"
+    },
+    {
+      "id": "ExprLastCreatedBound",
+      "name": "Last Created Bound",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] last[ly] created bound"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "bound"
+    },
+    {
+      "id": "ExprAdvancementAll",
+      "name": "Advancement All",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] available advancements"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "advancement"
+    },
+    {
+      "id": "ExprTransferCookie",
+      "name": "Transfer Cookie",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "transfer cookie"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprShootBowForce",
+      "name": "Shoot Bow Force",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "shoot force",
+        "shot force",
+        "launch force",
+        "bow force"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprShootBowProjectile",
+      "name": "Shoot Bow Projectile",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "projectile entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprMessageComponent",
+      "name": "Message Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "component join message",
+        "component (quit|kick) message",
+        "component death message",
+        "component unknown command message"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprBiomeParamPoint",
+      "name": "Biome Param Point",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "biome parameter point"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "biome parameter point"
+    },
+    {
+      "id": "SecExprMusicalInstrument",
+      "name": "Expr Musical Instrument",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "new [music] instrument"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "instrument"
+    },
+    {
+      "id": "ExprAverageTickTime",
+      "name": "Average Tick Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "average tick time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprShootBowConsumable",
+      "name": "Shoot Bow Consumable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "consumed item"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprFishEventEntity",
+      "name": "Fish Event Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fish[ing] [event] caught entity",
+        "fish[ing] [event] hook"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprShootBowShouldConsume",
+      "name": "Shoot Bow Should Consume",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "should consume item"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprWeightedListCreate",
+      "name": "Weighted List Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new weighted[ ]list"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "weighted list"
+    },
+    {
+      "id": "ExprKnockbackVelocity",
+      "name": "Knockback Velocity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] knockback velocity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    },
+    {
+      "id": "ExprServerPauseTime",
+      "name": "Server Pause Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server pause when empty time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "SecExprBlankNBTCompound",
+      "name": "Expr Blank NBT Compound",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a[n]] (blank|empty|new) nbt compound"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "nbt compound"
+    },
+    {
+      "id": "ExprTaskID",
+      "name": "Task ID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(current|last [created]) task id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprAsyncChatMessage",
+      "name": "Async Chat Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "async chat (format|message)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprAsyncChatViewers",
+      "name": "Async Chat Viewers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[async] chat viewers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Command Sender"
+    },
+    {
+      "id": "ExprFishingExperience",
+      "name": "Fishing Experience",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fish[ing] [event] experience"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Experience"
+    },
+    {
+      "id": "ExprMaterialChoice",
+      "name": "Material Choice",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "material choice of %item types/minecraft tags%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "recipe choice"
+    },
+    {
+      "id": "ExprEntityVisibility",
+      "name": "Entity Visibility",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] visibility of %entities%",
+        "%entities%'[s] visibility"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprBlockDataItem",
+      "name": "Block Data Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] item [block[ ]](data|state) of %item types%",
+        "%item types%'[s] item [block[ ]](data|state)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "ExprFishHookHookedEntity",
+      "name": "Fish Hook Hooked Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] hooked entity of %entities%",
+        "%entities%'[s] hooked entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprItemName",
+      "name": "Item Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] component (item|(custom|display)) name of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] component (item|(custom|display)) name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprPlayerIdleTime",
+      "name": "Player Idle Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] idle (time|duration) of %players%",
+        "%players%'[s] idle (time|duration)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprBoundFullState",
+      "name": "Bound Full State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] bound full state of %bounds%",
+        "%bounds%'[s] bound full state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprTextDisplayTextComponent",
+      "name": "Text Display Text Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] display [text] component of %displays%",
+        "%displays%'[s] display [text] component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprArmorTrimItem",
+      "name": "Armor Trim Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] armor trim of %item types%",
+        "%item types%'[s] armor trim"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "armor trim"
+    },
+    {
+      "id": "ExprSpellcasterSpell",
+      "name": "Spellcaster Spell",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [spellcaster] spell of %entities%",
+        "%entities%'[s] [spellcaster] spell"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "spell"
+    },
+    {
+      "id": "ExprNameEntity",
+      "name": "Name Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] component entity [custom|display] name of %entities%",
+        "%entities%'[s] component entity [custom|display] name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprTranslationKey",
+      "name": "Translation Key",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] translation key[s] of %objects%",
+        "%objects%'[s] translation key[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprClickEventOf",
+      "name": "Click Event Of",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] click event of %textcomps%",
+        "%textcomps%'[s] click event"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTickingState",
+      "name": "Ticking State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] tick[ing] state of %entities%",
+        "%entities%'[s] tick[ing] state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprFoodComponentProperties",
+      "name": "Food Component Properties",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] food (nutrition|saturation) of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] food (nutrition|saturation)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprFishHookWaitTime",
+      "name": "Fish Hook Wait Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (min|max) wait time of %entities%",
+        "%entities%'[s] (min|max) wait time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprFishHookState",
+      "name": "Fish Hook State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fish] hook[ed] state of %entities%",
+        "%entities%'[s] [fish] hook[ed] state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fish hook state"
+    },
+    {
+      "id": "ExprTeamEntries",
+      "name": "Team Entries",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(string|entity) team entries of %teams%",
+        "%teams%'[s] (string|entity) team entries",
+        "[all] team entries [as strings] of %team%",
+        "[all] team entries of %team% [as strings]",
+        "%team%'[s] team entries [as strings]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprRegistryTagKeyValues",
+      "name": "Registry Tag Key Values",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tag[ ]key values of %tagkey%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNameInventory",
+      "name": "Name Inventory",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] component inventory (name|title) of %inventories%",
+        "%inventories%'[s] component inventory (name|title)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "deprecated": true,
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprBlockStateBlockData",
+      "name": "Block State Block Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] block[ ]state block[ ]data[s] of %blockstates%",
+        "%blockstates%'[s] block[ ]state block[ ]data[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "ExprBoundFromID",
+      "name": "Bound From ID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bound[s] (of|from|with) id[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "bound"
+    },
+    {
+      "id": "ExprWorldTime",
+      "name": "World Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [full] world time of %worlds%",
+        "%worlds%'[s] [full] world time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPlayerShoulderEntity",
+      "name": "Player Shoulder Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (left|right) shoulder entity of %players%",
+        "%players%'[s] (left|right) shoulder entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprEntityBlockStorageMax",
+      "name": "Entity Block Storage Max",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] max entit(ies|y storage) of %blocks%",
+        "%blocks%'[s] max entit(ies|y storage)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprRepairableComponent",
+      "name": "Repairable Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "repairable [component] items of %item stacks/item types/slots%",
+        "repairable [component] tag of %item stacks/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityCollision",
+      "name": "Entity Collision",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (collision|collidable) status of %living entities%",
+        "%living entities%'[s] (collision|collidable) status"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprTeamName",
+      "name": "Team Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] team [display] name of %teams%",
+        "%teams%'[s] team [display] name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprItemFromNamespacedKey",
+      "name": "Item From Namespaced Key",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "item[ ]type[s] (from|of) %namespacedkeys/block datas%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprScoreboardPlayer",
+      "name": "Scoreboard Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] scoreboard of %players%",
+        "%players%'[s] scoreboard"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard"
+    },
+    {
+      "id": "ExprDamageSourceProperties",
+      "name": "Damage Source Properties",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (causing entity|direct entity|damage type|damage location|food exhaustion|source location) of %damage sources%",
+        "%damage sources%'[s] (causing entity|direct entity|damage type|damage location|food exhaustion|source location)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprExactBlockLocation",
+      "name": "Exact Block Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (exact|true) location of %blocks%",
+        "%blocks%'[s] (exact|true) location"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprSpawnerSpawnDelay",
+      "name": "Spawner Spawn Delay",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(min|max)[imum]] [spawner] spawn delay of %blocks%",
+        "%blocks%'[s] [(min|max)[imum]] [spawner] spawn delay"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprNoClip",
+      "name": "No Clip",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] no[( |-)](clip|physics) (state|mode) of %entities%",
+        "%entities%'[s] no[( |-)](clip|physics) (state|mode)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprMinecraftEntityType",
+      "name": "Minecraft Entity Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] minecraft entity type of %entities%",
+        "%entities%'[s] minecraft entity type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "minecraft entity type"
+    },
+    {
+      "id": "ExprBlockStateOffset",
+      "name": "Block State Offset",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block[ ]state offset[s] of %blockstates%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    },
+    {
+      "id": "SecExprSwitchReturn",
+      "name": "Expr Switch Return",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(switch return|return switch) %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprMinAttackChargeComponent",
+      "name": "Min Attack Charge Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] min[imum] attack charge [component] of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] min[imum] attack charge [component]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprObjName",
+      "name": "Obj Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "objective (name|id) of %objective%",
+        "objective [component] display name of %objective%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprBiomeParamValues",
+      "name": "Biome Param Values",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [min|max|fixed] biome [parameter] ((continentalness|continents)|depth|erosion|(humidity|vegetation)|(peaks and valleys|pv)|temp[erature]|(weirdness|ridges)) of %biomeparameterpoint%",
+        "%biomeparameterpoint%'[s] [min|max|fixed] biome [parameter] ((continentalness|continents)|depth|erosion|(humidity|vegetation)|(peaks and valleys|pv)|temp[erature]|(weirdness|ridges))"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprItemFromNBT",
+      "name": "Item From NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "item[s] (from|of) nbt[s] %nbtcompounds%",
+        "nbt item[s] (from|of) %nbtcompounds%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprHoverEvent",
+      "name": "Hover Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] hover event showing %texts/textcomps/item stacks/entities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNBTUuid",
+      "name": "NBT Uuid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "uuid (int array[( as string)]|most[ bits]|least[ bits]) [(from|of) %offline player/entity%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprClassInfoOf",
+      "name": "Class Info Of",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (class[ ]info|skript[ ]type) of %objects%",
+        "%objects%'[s] (class[ ]info|skript[ ]type)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprContainerComponent",
+      "name": "Container Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "container component [items] of %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprTabCompletion",
+      "name": "Tab Completion",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skbee] tab completion[s] [(of|for) (last position|position %number%)]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprIntangibleProjectileComponent",
+      "name": "Intangible Projectile Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] intangible projectile component of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] intangible projectile component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprComponentFormat",
+      "name": "Component Format",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (color|bold|italic|(obfuscate[d]|magic)|strikethrough|underline[d]|font|insert[ion]|fallback|shadow color) format of %textcomps%",
+        "%textcomps%'[s] (color|bold|italic|(obfuscate[d]|magic)|strikethrough|underline[d]|font|insert[ion]|fallback|shadow color) format"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprRecipeExperience",
+      "name": "Recipe Experience",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(experience|[e]xp) of recipe[s] [with id[s]] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprTooltipStyleComponent",
+      "name": "Tooltip Style Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] tool[ ]tip style [component] of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] tool[ ]tip style [component]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprHealthScale",
+      "name": "Health Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] health scale of %players%",
+        "%players%'[s] health scale"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprTabCompletionArgs",
+      "name": "Tab Completion Args",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tab [complete] arg[ument](s|[(-| )]%number%)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPufferFishState",
+      "name": "Puffer Fish State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] puff state of %entities%",
+        "%entities%'[s] puff state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprChunkLoadLevel",
+      "name": "Chunk Load Level",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [chunk] load level of %chunks%",
+        "%chunks%'[s] [chunk] load level"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "chunk load level"
+    },
+    {
+      "id": "ExprDamageTypeComponent",
+      "name": "Damage Type Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] damage type [component] of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] damage type [component]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Damage Type"
+    },
+    {
+      "id": "ExprStructureBlockStates",
+      "name": "Structure Block States",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "blockstates of [structure [template]] %structuretemplate%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "blockstate"
+    },
+    {
+      "id": "ExprUseRemainderComponent",
+      "name": "Use Remainder Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] use remainder [component] of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] use remainder [component]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprMerchantRecipeIngredients",
+      "name": "Merchant Recipe Ingredients",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(ingredients|result [item]) of merchant recipe %merchantrecipe%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprStructureEntities",
+      "name": "Structure Entities",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "structure template entities of %structuretemplate%",
+        "structure template entity snapshots of %structuretemplate%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprAdvancementCriteria",
+      "name": "Advancement Criteria",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "criteria of %advancements%",
+        "%advancement%'[s] criteria"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEntityBlockStorageCount",
+      "name": "Entity Block Storage Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(size|amount) of [all] (stored entities|entities stored) in %blocks%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprMobAwareness",
+      "name": "Mob Awareness",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] mob awareness of %entities%",
+        "%entities%'[s] mob awareness"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprDyedColorComponent",
+      "name": "Dyed Color Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] dyed color [component] of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] dyed color [component]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprWorldAutoSave",
+      "name": "World Auto Save",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] world auto[ ]save of %worlds%",
+        "%worlds%'[s] world auto[ ]save"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprSpawnerMaxNearbyEntities",
+      "name": "Spawner Max Nearby Entities",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] max nearby [spawner] entities of %blocks%",
+        "%blocks%'[s] max nearby [spawner] entities"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprWorldHeight",
+      "name": "World Height",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (min|max) height of %worlds%",
+        "%worlds%'[s] (min|max) height"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprChargingAttack",
+      "name": "Charging Attack",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] charging attack of %living entities%",
+        "%living entities%'[s] charging attack"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprArmorTrimMatPat",
+      "name": "Armor Trim Mat Pat",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [armor ]trim (material|pattern) of %armortrims%",
+        "%armortrims%'[s] [armor ]trim (material|pattern)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprAllRecipes",
+      "name": "All Recipes",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(all [[of] the]|the)] [((mc|minecraft)|custom)] recipe[s] [(for|of) %item types%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRayTraceHitBlockFace",
+      "name": "Ray Trace Hit Block Face",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [ray[ ]trace] hit blockface of %raytraceresults%",
+        "%raytraceresults%'[s] [ray[ ]trace] hit blockface"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "blockface"
+    },
+    {
+      "id": "ExprTeamPrefix",
+      "name": "Team Prefix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] team (prefix|suffix) of %team%",
+        "%team%'[s] team (prefix|suffix)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBlockDataAllStates",
+      "name": "Block Data All States",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] [possible] block[ ]data (states|variations) of %item types/block datas%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "ExprBoundBlocks",
+      "name": "Bound Blocks",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(all [[of] the]|the)] bound blocks within %bound%",
+        "[(all [[of] the]|the)] blocks within bound %bound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprFishHookOfPlayer",
+      "name": "Fish Hook Of Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (current|attached) fish[ing] hook[s] of %players%",
+        "%players%'[s] (current|attached) fish[ing] hook[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprMannequinDescription",
+      "name": "Mannequin Description",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] component mannequin description of %entities%",
+        "%entities%'[s] component mannequin description"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprChunkInhabitedTime",
+      "name": "Chunk Inhabited Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] inhabited time of %chunks%",
+        "%chunks%'[s] inhabited time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprPlayerListOrder",
+      "name": "Player List Order",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] player list order of %players%",
+        "%players%'[s] player list order"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprStructureObject",
+      "name": "Structure Object",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "structure[s] (named|with id[s]|with key[s]) %texts%",
+        "structure template[s] (named|with id[s]|with key[s]) %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "structure template"
+    },
+    {
+      "id": "ExprEnchantableComponent",
+      "name": "Enchantable Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] enchantable component of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] enchantable component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprChargedProjectilesComponent",
+      "name": "Charged Projectiles Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "charged projectiles [component] of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] charged projectiles [component]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTagsOfNBT",
+      "name": "Tags Of NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] nbt tags of %nbtcompound%",
+        "%nbtcompound%'[s] nbt tags"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprWorldCreatorOption",
+      "name": "World Creator Option",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (environment|world type|world seed|gen[erator] settings|generator|should gen[erate] structures|[is] hardcore|load on start|fixed spawn location) [option] of %worldcreator%",
+        "%worldcreator%'[s] (environment|world type|world seed|gen[erator] settings|generator|should gen[erate] structures|[is] hardcore|load on start|fixed spawn location) [option]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprBlockDataUpdates",
+      "name": "Block Data Updates",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block[ ](data|state) of %blocks% without update[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "ExprRecipeCookTime",
+      "name": "Recipe Cook Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "cook[ ]time of recipe[s] [with id[s]] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprBoundsAll",
+      "name": "Bounds All",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] [temporary|non[-| ]temporary] bound[s] [id[s]] [in %worlds%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPotionTypeItem",
+      "name": "Potion Type Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] potion type of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] potion type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "potion type"
+    },
+    {
+      "id": "ExprHoverEventOf",
+      "name": "Hover Event Of",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] hover event of %textcomps%",
+        "%textcomps%'[s] hover event"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprSpawnerRequiredPlayerRange",
+      "name": "Spawner Required Player Range",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] required (player|activation) range of %blocks%",
+        "%blocks%'[s] required (player|activation) range"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprGliderComponent",
+      "name": "Glider Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] glider component of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] glider component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprObjDisplaySlot",
+      "name": "Obj Display Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[objective] display[ ]slot of %objective%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "display slot"
+    },
+    {
+      "id": "ExprRepairCost",
+      "name": "Repair Cost",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] repair cost component of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] repair cost component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprEntityWaypointColor",
+      "name": "Entity Waypoint Color",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] waypoint color of %living entities%",
+        "%living entities%'[s] waypoint color"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprBundleContents",
+      "name": "Bundle Contents",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bundle contents of %item types%",
+        "%item types%'[s] bundle contents"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprItemLore",
+      "name": "Item Lore",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] component [item] lore of %item stack/item type/slot%",
+        "%item stack/item type/slot%'[s] component [item] lore"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprSpawnEggFromEntity",
+      "name": "Spawn Egg From Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] spawn egg of %entities/entity types%",
+        "%entities/entity types%'[s] spawn egg"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprTeamState",
+      "name": "Team State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (allow friendly fire|can see friendly invisibles) team state of %teams%",
+        "%teams%'[s] (allow friendly fire|can see friendly invisibles) team state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprItemModel",
+      "name": "Item Model",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] item model of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] item model"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEffectiveName",
+      "name": "Effective Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [component] effective name of %item stacks%",
+        "%item stacks%'[s] [component] effective name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprBoundsAtLocation",
+      "name": "Bounds At Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [[of] the]|the] [temporary|non[-| ]temporary] bound[s] [id[s]] at %locations%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprBlockDataTags",
+      "name": "Block Data Tags",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] block(data|state) tags of %blocks/block datas%",
+        "%blocks/block datas%'[s] block(data|state) tags"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRegenRate",
+      "name": "Regen Rate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [un]saturated regen[eration] rate of %players%",
+        "%players%'[s] [un]saturated regen[eration] rate"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprEntityPose",
+      "name": "Entity Pose",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fixed] pose of %entities%",
+        "%entities%'[s] [fixed] pose"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "pose"
+    },
+    {
+      "id": "ExprBlockStateBlock",
+      "name": "Block State Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] block[s] of %blockstates%",
+        "%blockstates%'[s] block[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprComponentToJson",
+      "name": "Component To Json",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] serialized json string of %textcomps%",
+        "%textcomps%'[s] serialized json string"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBoundCoords",
+      "name": "Bound Coords",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "lesser (x|y|z) coord[inate] of %bounds%",
+        "greater (x|y|z) coord[inate] of %bounds%",
+        "world of bound %bounds%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "deprecated": true,
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprRegistryTagKeys",
+      "name": "Registry Tag Keys",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tag keys (of|from) %registrykey%",
+        "%registrykey% tag keys"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "tag key"
+    },
+    {
+      "id": "ExprTeamCreate",
+      "name": "Team Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [a] new team [for %scoreboard%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "team"
+    },
+    {
+      "id": "ExprEntityWaypointStyle",
+      "name": "Entity Waypoint Style",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] waypoint style of %living entities%",
+        "%living entities%'[s] waypoint style"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "namespacedkey"
+    },
+    {
+      "id": "ExprRecipeType",
+      "name": "Recipe Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "recipe type of recipe[s] [with id[s]] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "recipe type"
+    },
+    {
+      "id": "ExprRecipeResult",
+      "name": "Recipe Result",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "result[s] of recipe[s] [with id[s]] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprPlayerTime",
+      "name": "Player Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [relative] (player|client) time of %players%",
+        "%players%'[s] [relative] (player|client) time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprChunkDataBiome",
+      "name": "Chunk Data Biome",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chunk[ ]data biome",
+        "chunk[ ]data biome at %vector%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Biome"
+    },
+    {
+      "id": "ExprBoundLocations",
+      "name": "Bound Locations",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] bound (center|(greater|lesser) corner) of %bounds%",
+        "%bounds%'[s] bound (center|(greater|lesser) corner)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprBoundID",
+      "name": "Bound ID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [bound] id of %bounds%",
+        "%bounds%'[s] [bound] id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprParseCondition",
+      "name": "Parse Condition",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "parse condition[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprAttributeModifierProperties",
+      "name": "Attribute Modifier Properties",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [attribute] modifier (id|amount|slot|operation) of %attributemodifiers%",
+        "%attributemodifiers%'[s] [attribute] modifier (id|amount|slot|operation)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprBoundOwnerMember",
+      "name": "Bound Owner Member",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] bound (owner[s]|member[s]) of %bound%",
+        "%bound%'[s] bound (owner[s]|member[s])"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprClientBrand",
+      "name": "Client Brand",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] client brand of %players%",
+        "%players%'[s] client brand"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBlockStateItemType",
+      "name": "Block State Item Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block[ ]state [item[ ]]type of %blockstates%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprAdvancementProgressAwarded",
+      "name": "Advancement Progress Awarded",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(awarded|remaining) criteria of %advancementpro%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprNbtCompound",
+      "name": "Nbt Compound",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[full] [vanilla] [custom] nbt [compound] [copy] (of|from) %objects%",
+        "nbt [compound] [copy] (of|from) file[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "nbt compound"
+    },
+    {
+      "id": "ExprBoundWorld",
+      "name": "Bound World",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] bound world of %bounds%",
+        "%bounds%'[s] bound world"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "World"
+    },
+    {
+      "id": "ExprEnchantmentLevel",
+      "name": "Enchantment Level",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] enchantment level of %enchantment types%",
+        "%enchantment types%'[s] enchantment level"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprStructureProperties",
+      "name": "Structure Properties",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "structure mirror of %structuretemplates%",
+        "structure rotation of %structuretemplates%",
+        "structure integrity of %structuretemplates%",
+        "structure include entities of %structuretemplates%",
+        "structure size of %structuretemplates%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprChunkCoords",
+      "name": "Chunk Coords",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chunk (x|z) of %chunk%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPlayerListName",
+      "name": "Player List Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] component (player|tab)[ ]list (name|header|footer) of %players%",
+        "%players%'[s] component (player|tab)[ ]list (name|header|footer)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprTeamColor",
+      "name": "Team Color",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] team color of %teams%",
+        "%teams%'[s] team color"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprRayTraceHitLocation",
+      "name": "Ray Trace Hit Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [ray[ ]trace] hit location of %raytraceresults%",
+        "%raytraceresults%'[s] [ray[ ]trace] hit location"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprStructureLastPlacedLocation",
+      "name": "Structure Last Placed Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] last placed location of %structuretemplates%",
+        "%structuretemplates%'[s] last placed location"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprAbsorptionAmount",
+      "name": "Absorption Amount",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] absorption amount of %entities%",
+        "%entities%'[s] absorption amount"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSuspiciousBlock",
+      "name": "Suspicious Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] suspicious item of %blocks%",
+        "%blocks%'[s] suspicious item"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprAllTeams",
+      "name": "All Teams",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all teams [(of|from) %scoreboard%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "team"
+    },
+    {
+      "id": "ExprRayTraceHitEntity",
+      "name": "Ray Trace Hit Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [ray[ ]trace] hit entity of %raytraceresults%",
+        "%raytraceresults%'[s] [ray[ ]trace] hit entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprEntityOrigin",
+      "name": "Entity Origin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] origin[ location] of %entities%",
+        "%entities%'[s] origin[ location]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprGameTick",
+      "name": "Game Tick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] game[ ]tick[s] of %worlds%",
+        "%worlds%'[s] game[ ]tick[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprMaxStackSizeComponent",
+      "name": "Max Stack Size Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] max stack size component of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] max stack size component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprEnchantment",
+      "name": "Enchantment",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] enchantment of %enchantment types%",
+        "%enchantment types%'[s] enchantment"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Enchantment"
+    },
+    {
+      "id": "ExprComponentChildren",
+      "name": "Component Children",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[text] component children of %textcomps%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprRayTraceHitBlock",
+      "name": "Ray Trace Hit Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [ray[ ]trace] hit block of %raytraceresults%",
+        "%raytraceresults%'[s] [ray[ ]trace] hit block"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprBlockStateGet",
+      "name": "Block State Get",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (captured|block)[ ]state[s] of %blocks%",
+        "%blocks%'[s] (captured|block)[ ]state[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "blockstate"
+    },
+    {
+      "id": "ExprNamespacedKeyObject",
+      "name": "Namespaced Key Object",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(minecraft|mc|namespaced|resource)[ ](key|id[entifier]|location)[s] [(from|of)] %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "namespacedkey"
+    },
+    {
+      "id": "ExprStoredEnchant",
+      "name": "Stored Enchant",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] stored enchant[ment]s of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] stored enchant[ment]s"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Enchantment Type"
+    },
+    {
+      "id": "ExprBlockDataItemTags",
+      "name": "Block Data Item Tags",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] item [block[ ]](data|state) tags of %item types%",
+        "%item types%'[s] item [block[ ]](data|state) tags"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprChatCompletions",
+      "name": "Chat Completions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [custom] chat completions of %players%",
+        "%players%'[s] [custom] chat completions"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTeamPrefixComp",
+      "name": "Team Prefix Comp",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] component team (prefix|suffix) of %teams%",
+        "%teams%'[s] component team (prefix|suffix)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprMapping",
+      "name": "Mapping",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mapped value %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEnchantmentGlintOverride",
+      "name": "Enchantment Glint Override",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [enchantment] glint [override] of %item stacks/item types/slots%",
+        "%item stacks/item types/slots%'[s] [enchantment] glint [override]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprRayTraceHitPosition",
+      "name": "Ray Trace Hit Position",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [ray[ ]trace] hit (position|vector) of %raytraceresults%",
+        "%raytraceresults%'[s] [ray[ ]trace] hit (position|vector)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    },
+    {
+      "id": "ExprNameBlock",
+      "name": "Name Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] component [custom] block name of %block%",
+        "%block%'[s] component [custom] block name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprSpawnerSpawnRange",
+      "name": "Spawner Spawn Range",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [spawner] spawn range of %blocks%",
+        "%blocks%'[s] [spawner] spawn range"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprRegistryValues",
+      "name": "Registry Values",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "registry values of %registrykey%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprMerchantRecipeValues",
+      "name": "Merchant Recipe Values",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "merchant recipe (demand|max uses|price multiplier|special price|uses|villager experience) of %merchantrecipe%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPath",
+      "name": "Path",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "path [points] of %living entities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprIngredientsOfRecipe",
+      "name": "Ingredients Of Recipe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(all [[of] the]|the)] ingredients (for|of) recipe %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprFastBoardTitle",
+      "name": "Fast Board Title",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "title of %players%'[s] [score|fast]board[s]",
+        "title of [score|fast]board of %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprSpawnerSpawnCount",
+      "name": "Spawner Spawn Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [spawner] spawn count of %blocks%",
+        "%blocks%'[s] [spawner] spawn count"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprNamespacedKeyObjectFrom",
+      "name": "Namespaced Key Object From",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%*type% from key[s] %namespacedkeys/texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprAttributeModifierOfItem",
+      "name": "Attribute Modifier Of Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[default] [transient] %attribute type% [attribute] modifier[s] of %item types/living entities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "attribute modifier"
+    },
+    {
+      "id": "ExprArmorTrim",
+      "name": "Armor Trim",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[new] armor trim (of|from|using) %trimmaterial% (and|with) %trimpattern%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "armor trim"
+    },
+    {
+      "id": "ExprSortedEntities",
+      "name": "Sorted Entities",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entities% sorted by distance from %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprMerchant",
+      "name": "Merchant",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[new ]merchant named %text% [to (copy|clone) %merchant%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "merchant"
+    },
+    {
+      "id": "ExprParseEffect",
+      "name": "Parse Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "parse effect[s] %texts% [from %command sender%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprChunksWithinCuboid",
+      "name": "Chunks Within Cuboid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all chunks within %location% and %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "ExprChestInventory",
+      "name": "Chest Inventory",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a [new]] chest inventory with component name %textcomp% [with %number% row[s]]",
+        "[a [new]] chest inventory with %number% row[s] with component name %textcomp%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Inventory"
+    },
+    {
+      "id": "ExprBeaconEntitiesInRange",
+      "name": "Beacon Entities In Range",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [[of] the]|the] %*entity types% in [beacon] effect range of %blocks%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Living Entity"
+    },
+    {
+      "id": "ExprMergeComponents",
+      "name": "Merge Components",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "merge components %textcomps/texts% [[join[ed]] (with|using) %textcomp/text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprTagTypeOfNBT",
+      "name": "Tag Type Of NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[nbt[ ]]tag[ ]type of tag %text% of %nbtcompound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "nbt type"
+    },
+    {
+      "id": "ExprObjGet",
+      "name": "Obj Get",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "objective (with id|from [id]) %text% [(from|of) %scoreboard%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "objective"
+    },
+    {
+      "id": "ExprClickEvent",
+      "name": "Click Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] click event to run command %text%",
+        "[a] [new] click event to suggest command %text%",
+        "[a] [new] click event to open (link|url) %text%",
+        "[a] [new] click event to copy %text% to clipboard",
+        "[a] [new] click event to change to page %number%",
+        "[a] [new] click event to (open|show) dialog [with key] %text/namespacedkey%",
+        "[a] [new] click event to run custom payload with key %text/namespacedkey% [and] with [custom] data %nbtcompound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprBoundValue",
+      "name": "Bound Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bound value %text% (of|from) %bound%",
+        "all [[of] the] bound (values|keys) (of|from) %bound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprObjectTextComponent",
+      "name": "Object Text Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "object text component [with atlas %text% [and]] with sprite %text%",
+        "object text component with player head (from|of) %text/player/offline player/uuid%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprMerchantRecipes",
+      "name": "Merchant Recipes",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] merchant recipes of %merchants/entities%",
+        "merchant recipe %number% of %merchants/entities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "merchant recipe"
+    },
+    {
+      "id": "ExprObjectiveScoreCustomName",
+      "name": "Objective Score Custom Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[component] custom score name of %entities/texts% for %objective%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprObjFromCriteria",
+      "name": "Obj From Criteria",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "objectives (from|by) criteria[s] %criterias% [(of|from) %scoreboards%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "objective"
+    },
+    {
+      "id": "ExprCriteriaCreate",
+      "name": "Criteria Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "criteria with id %text%",
+        "criteria from [statistic] %statistic% [(using|with) %item type/block data/entity type%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "criteria"
+    },
+    {
+      "id": "ExprBlockfaceDirection",
+      "name": "Blockface Direction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "direction of %blockface% [with distance %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Direction"
+    },
+    {
+      "id": "ExprTeamOption",
+      "name": "Team Option",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "team option %teamoption% of %teams%",
+        "%teams%'[s] team option %teamoption%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "team option status"
+    },
+    {
+      "id": "ExprRegistryValue",
+      "name": "Registry Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "value of %text/typedkey/namespacedkey% (in|from) %registrykey%",
+        "%registrykey% value [of] %text/typedkey/namespacedkey%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPrettyNBT",
+      "name": "Pretty NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pretty nbt (of|from) %nbtcompounds% [(with|using) split %text%]",
+        "%nbtcompounds%'[s] pretty nbt [(with|using) split %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAdvancementProgress",
+      "name": "Advancement Progress",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "advancement progress of %advancement% (for|of) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "advancement progress"
+    },
+    {
+      "id": "ExprProperty",
+      "name": "Property",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%*property% property of %objects%",
+        "%objects%'[s] %*property% property"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprCraftingResultFromItems",
+      "name": "Crafting Result From Items",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "crafting result [item|id] (of|from) [items] %item types% [in %world%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprSignLines",
+      "name": "Sign Lines",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [front|back] sign line %number% of %blocks%",
+        "%blocks%'[s] [front|back] sign line %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprBlockDataItemTag",
+      "name": "Block Data Item Tag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] item [block[ ]](data|state) tag %text% of %item types%",
+        "%item types%'[s] item [block[ ]](data|state) tag %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTeam",
+      "name": "Team",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "team of %entity% [(of|from) %scoreboard%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "team"
+    },
+    {
+      "id": "ExprItemWithNBT",
+      "name": "Item With NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item type% with [custom] [[item( |-)]nbt] %nbtcompound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprTeamWithId",
+      "name": "Team With Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "team (named|with id) %text% [(of|from) %scoreboard%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "team"
+    },
+    {
+      "id": "ExprBookPages",
+      "name": "Book Pages",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "page %number% of [book] %item type%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprRegistryTagKeyFrom",
+      "name": "Registry Tag Key From",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tag key %text% from %registrykey%",
+        "%registrykey% tag key %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "tag key"
+    },
+    {
+      "id": "ExprObjNumberFormat",
+      "name": "Obj Number Format",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "number format of %objective% [for %entities/texts%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMemoryValue",
+      "name": "Memory Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] %*memory% memory of %living entities%",
+        "%living entities%'[s] %*memory% memory"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprWorldSpawnLimit",
+      "name": "World Spawn Limit",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] server wide %spawncategory% spawn limit",
+        "[the] %spawncategory% spawn limit[s] [of %worlds%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBoundEntities",
+      "name": "Bound Entities",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(all [[of] the]|the)] bound %*entity types% (of|in|within) %bounds%",
+        "[(all [[of] the]|the)] %*entity types% (of|in|within) bound[s] %bounds%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprFastBoardLine",
+      "name": "Fast Board Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "line %number% of %players%'[s] [score|fast]board[s]",
+        "line %number% of [score|fast]board[s] of %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprObjFromDisplaySlot",
+      "name": "Obj From Display Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "objective[s] (from|by) [display[ ]]slot[s] %displayslots% [(of|from) %scoreboards%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "objective"
+    },
+    {
+      "id": "ExprWeightedListRandomElement",
+      "name": "Weighted List Random Element",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[%number%] random weighted element[s] (of|from) %weightedlist%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprObjScore",
+      "name": "Obj Score",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "score of %entities/texts% for %objective%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprWorldCreator",
+      "name": "World Creator",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] world creator (with name|named) %text%",
+        "[a] [new] world creator with key %namespacedkey/text%",
+        "[a] [new] world creator (with name|named) %text% to (copy|clone) %world% [without saving]",
+        "[a] [new] world creator with key %namespacedkey/text% to (copy|clone) %world% [without saving]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "world creator"
+    },
+    {
+      "id": "ExprBlockDataTag",
+      "name": "Block Data Tag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block(data|state) tag %text% of %blocks/block datas% [without updates]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPathTarget",
+      "name": "Path Target",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [final] path target[s] [with speed %number%] of %living entities%",
+        "%living entities%'[s] [final] path target[s] [with speed %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprTooltipLines",
+      "name": "Tooltip Lines",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[advanced] [[and] creative] [computed] tool[ ]tip lines of %item stack/item type/slot% [for %player%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprGiveOrReturn",
+      "name": "Give Or Return",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(give|add) or return %item types% to %inventories%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprItemLoreLine",
+      "name": "Item Lore Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "line %integer% of [the] component [item] lore of %item stack/item type/slot%",
+        "%item stack/item type/slot%'[s] line %integer% of component [item] lore"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprBlockRelative",
+      "name": "Block Relative",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block[s] relative to %block% (from|using) %blockfaces%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprMiniMessage",
+      "name": "Mini Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mini[ ]message from %text% [with [resolver[s]] %tagresolvers%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprChunkKey",
+      "name": "Chunk Key",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chunk key of %chunk%",
+        "chunk key at %location%",
+        "chunk key at %number%,[ ]%number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprTextComponent",
+      "name": "Text Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] (text|rawtext) component[s] (from|of) %texts%",
+        "[a] [new] key[ ]bind component[s] (from|of) %texts%",
+        "[a] [new] translate component[s] (from|of) %objects% [(with|using) arg[ument]s %objects%] [with fallback %text%]",
+        "[a] [new] json component (from|of) %texts%",
+        "[a] [new] empty [text] component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprChunkAt",
+      "name": "Chunk At",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chunk at [coord[inate]s] %number%,[ ]%number% [(in|of) %world%] [without (generating|loading)]",
+        "chunk from key %number% [(in|of) %world%] [without (generating|loading)]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "ExprChunkDataHighestY",
+      "name": "Chunk Data Highest Y",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chunk[ ]data highest [block] y at %vector% [for [heightmap] %heightmap%]",
+        "chunk[ ]data highest [block] y at %number%,[ ]%number% [for [heightmap] %heightmap%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPlayerStatistic",
+      "name": "Player Statistic",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%statistic% stat[istic] [using %entity type/item type%] (of|for) %offline players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBlockInChunk",
+      "name": "Block In Chunk",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block at %number%,[ ]%number%,[ ]%number% (in|of) %chunk%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprDamageSourceCreate",
+      "name": "Damage Source Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[[a] new] damage source (of|from) %damage type% [caused by %entity%] [directly (by|from) %entity%] [at %location%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Damage Source"
+    },
+    {
+      "id": "ExprNearestEntity",
+      "name": "Nearest Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[%number%] nearest %entity type% [in radius %number%] (at|of|around) %location/entity% [excluding %entities%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprRayTraceFromEntity",
+      "name": "Ray Trace From Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "ray[ ]trace from %living entities% [with max distance %number%] [with ray size %number%] [while ignoring passable blocks] [while (ignoring|only allowing) %entities/entity types%][while going through %blocks/item types%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "raytraceresult"
+    },
+    {
+      "id": "ExprObjCreate",
+      "name": "Obj Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "objective with id %text% with [criteria] %criteria/text% named %text% [(for|of|from) %scoreboard%] [with render[ ]type %rendertype%] [(with|in) [display[ ]slot] %displayslot%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "objective"
+    },
+    {
+      "id": "ExprRayTraceFromLocation",
+      "name": "Ray Trace From Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "ray[ ]trace from %location% along %vectors% [with max distance %number%] [with ray size %number%] [while ignoring passable blocks] [while (ignoring|only allowing) %entities/entity types%] [while going through %blocks/item types%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "raytraceresult"
+    },
+    {
+      "id": "ExprMerchantRecipe",
+      "name": "Merchant Recipe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[new] merchant recipe with result %item type% with max uses %number% [with uses %number%] [[(with experience reward)]] [with villager experience %number%] [with price multiplier %number%] [with demand %number%] [with special price %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "merchant recipe"
+    },
+    {
+      "id": "ExprTagOfNBT",
+      "name": "Tag Of NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%nbttype% %text% of %nbtcompound%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprChunkDataBlock",
+      "name": "Chunk Data Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chunk[ ]data block[data] at %vector%",
+        "chunk[ ]data block[data] at %number%, %number%, %number%",
+        "chunk[ ]data block[data]s (between|within) %vector% (and|to) %vector%",
+        "chunk[ ]data block[data]s (between|within) %number%, %number%, %number% (and|to) %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block Data"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecTextInput",
+      "name": "Text Input",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add text input"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecKineticWeaponCondition",
+      "name": "Kinetic Weapon Condition",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply kinetic weapon condition"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecRecipeShapeless",
+      "name": "Recipe Shapeless",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [a] [new] shapeless recipe"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecRecipeBrewing",
+      "name": "Recipe Brewing",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [a] [new] (brewing recipe|potion mix)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecPlainMessageBody",
+      "name": "Plain Message Body",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add (text|plain message) body"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecStaticActionButton",
+      "name": "Static Action Button",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add static action button"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecToolRule",
+      "name": "Tool Rule",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply tool rule"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecRecipeCooking",
+      "name": "Recipe Cooking",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [a] [new] (furnace|smoking|blasting|campfire) recipe"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSingleOptionInput",
+      "name": "Single Option Input",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add single option input"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecRecipeShaped",
+      "name": "Recipe Shaped",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [a] [new] shaped recipe"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecNumberRangeInput",
+      "name": "Number Range Input",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add number range input"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDynamicActionButton",
+      "name": "Dynamic Action Button",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add dynamic action button"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecItemBody",
+      "name": "Item Body",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add item body"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDamageReduction",
+      "name": "Damage Reduction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply damage reduction"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDynamicRunCommandActionButton",
+      "name": "Dynamic Run Command Action Button",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add dynamic run command action button"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecRecipeSmithing",
+      "name": "Recipe Smithing",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [a] [new] smithing [transform] recipe"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecBooleanInput",
+      "name": "Boolean Input",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add boolean input"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDynamicCallbackActionButton",
+      "name": "Dynamic Callback Action Button",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add [dynamic] callback action button"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSingleOptionInputOptions",
+      "name": "Single Option Input Options",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add options entry"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecTransmuteRecipe",
+      "name": "Transmute Recipe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register transmute recipe"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecConfirmationDialogRegister",
+      "name": "Confirmation Dialog Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open [new] confirmation dialog to %audiences%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecWeaponComponent",
+      "name": "Weapon Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply weapon component to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecCustomModelDataComponent",
+      "name": "Custom Model Data Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply custom model data [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecNoticeDialogRegister",
+      "name": "Notice Dialog Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open [new] notice dialog to %audiences%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecFoodComponent",
+      "name": "Food Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply food component to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecAttackRangeComponent",
+      "name": "Attack Range Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply attack range component to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecInstrumentComponent",
+      "name": "Instrument Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply instrument [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecEquippableComponent",
+      "name": "Equippable Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply equippable [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecTooltipDisplayComponent",
+      "name": "Tooltip Display Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply tooltip display [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecCase",
+      "name": "Case",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "case %objects%",
+        "(default [case]|case default)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecFireworkExplosionComponent",
+      "name": "Firework Explosion Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply firework explosion [component] [to %item stacks/item types/slots%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecUseEffectsComponent",
+      "name": "Use Effects Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply use effects component to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecJukeboxPlayableComponent",
+      "name": "Jukebox Playable Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply jukebox playable [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecToolComponent",
+      "name": "Tool Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply tool component to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecAttributeModifier",
+      "name": "Attribute Modifier",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply [transient] attribute modifier to %item types/living entities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecKineticWeaponComponent",
+      "name": "Kinetic Weapon Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply kinetic weapon [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecPiercingWeapon",
+      "name": "Piercing Weapon",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply piercing weapon component to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDialogListDialogRegister",
+      "name": "Dialog List Dialog Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open [new] dialog list dialog to %audiences%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecBlocksAttacksComponent",
+      "name": "Blocks Attacks Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply blocks attacks [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSwitch",
+      "name": "Switch",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "switch %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDeathProtectionComponent",
+      "name": "Death Protection Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply death protection [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecModifyNBT",
+      "name": "Modify NBT",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "modify [custom] nbt of %entity/block/item stack/item type/slot%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecUseCooldownComponent",
+      "name": "Use Cooldown Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply use cooldown [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecPotionContentsComponent",
+      "name": "Potion Contents Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply potion contents [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecProfileComponent",
+      "name": "Profile Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply profile [component] to %item stacks/item types/slots/blocks/entities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecFireworksComponent",
+      "name": "Fireworks Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply fireworks [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecResourcePack",
+      "name": "Resource Pack",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send [a] resource pack[s] to %audience/playerconnection%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecMultiDialogRegister",
+      "name": "Multi Dialog Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open [new] multi action dialog to %audiences%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecConsumableComponent",
+      "name": "Consumable Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply consumable [component] to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecAdventureComponent",
+      "name": "Adventure Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply (can place on|can break) [adventure] predicate to %item stacks/item types/slots%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecTransferCookieRetrieve",
+      "name": "Transfer Cookie Retrieve",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "retrieve cookie with key %namespacedkey/text% [from %player/playerconnection%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSecBoundCopy",
+      "name": "Sec Bound Copy",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [a] copy of [bound] %bound% (with|using) [the] id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecLocateBiome",
+      "name": "Locate Biome",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "locate biome %biomes/tagkeys% (within|in) radius %number% (around|of) %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecStructureLocate",
+      "name": "Structure Locate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "locate [unexplored] structure %structure/structuretype% (within|in) radius %number% (around|of) %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecClickEventCallback",
+      "name": "Click Event Callback",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [a] [new] [click event] callback for %textcomp% [with %number% use[s]] [[and] with [a] (lifetime|duration) of %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSecBoundCreate",
+      "name": "Sec Bound Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [a] [new] [temporary] [full] bound with id %text% (within|between) %block/location% and %block/location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecRunTaskLater",
+      "name": "Run Task Later",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[async] (run|execute) [task] %time span% later [repeating every %time span%] [globally] [and store [task] id in %object%]",
+        "[async] (run|execute) [task] %time span% later [repeating every %time span%] [(at|on|for) %entity/location%] [and store [task] id in %object%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecWhileRunnable",
+      "name": "While Runnable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[async] while \u003c.+\u003e repeating every %time span% [globally]",
+        "while \u003c.+\u003e repeating every %time span% [(at|on|for) %entity/location%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSpawnMinecraftEntity",
+      "name": "Spawn Minecraft Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(minecraft|mc|skbee|le) spawn [%number% of] %minecraftentitytypes/namespacedkeys/texts% [%directions% %locations%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [
+    {
+      "id": "StructTagAliases",
+      "name": "Tag Aliases",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[global|local] [(block|item)] tag aliases"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "StructChunkGen",
+      "name": "Chunk Gen",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register chunk generator with id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [],
+  "functions": [
+    {
+      "id": "timespan",
+      "name": "timespan",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "timespan(time: number, timePeriod: time period)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "vibration",
+      "name": "vibration",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "vibration(to: location, arrivalTime: time span)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "particleSpell",
+      "name": "particleSpell",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "particleSpell(color: color, power: number)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "dustTransition",
+      "name": "dustTransition",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "dustTransition(fromColor: color, toColor: color, size: number)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "remove_effects",
+      "name": "remove_effects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove_effects(potionEffectTypes: objects)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "peaksAndValleys",
+      "name": "peaksAndValleys",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "peaksAndValleys(number: number)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "play_sound",
+      "name": "play_sound",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play_sound(sound: text)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "trail",
+      "name": "trail",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "trail(target: location, color: color, duration: time span)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "bukkitColor",
+      "name": "bukkitColor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bukkitColor(alpha: number, red: number, green: number, blue: number)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "formattedTimespan",
+      "name": "formattedTimespan",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "formattedTimespan(timespan: time span, format: text)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "teleport_randomly",
+      "name": "teleport_randomly",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "teleport_randomly(diameter: number)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "apply_effects",
+      "name": "apply_effects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply_effects(potion effects: objects, probability: number)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "dustOption",
+      "name": "dustOption",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "dustOption(color: color, size: number)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "resolver",
+      "name": "resolver",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "resolver(placeholder: text, replacement: object, parsable: optional boolean (yes/no))"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "clear_all_effects",
+      "name": "clear_all_effects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear_all_effects()"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 508,
+    "ambiguous": 0,
+    "undocumented": 508
+  }
+}

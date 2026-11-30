@@ -1,0 +1,368 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "PacketEventsSK",
+    "version": "1.1.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "general_-_on_packet",
+      "name": "On General - On Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "([any] packet|%*-packettype%) [((sync|async|netty)) processed] [with packet[events] priority ((lowest|low|normal|high|highest|monitor))]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondPacketTypeIsBound",
+      "name": "Packet Type Is Bound",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%packettypes% (is|are) ((client|server))[ ]bound",
+        "%packettypes% (isn't|is not|aren't|are not) ((client|server))[ ]bound"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCancelPacket",
+      "name": "Cancel Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "cancel [the] packet"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffKillFakeEntity",
+      "name": "Kill Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "kill fake [entit(y|ies)] %fakeentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRideFakeEntity",
+      "name": "Ride Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(make|let|force) fake [entit(y|ies)] %fakeentities% [to] (ride|mount) %fakeentity/living entity%",
+        "(make|let|force) fake [entit(y|ies)] %fakeentities% [to] (dismount|(dismount|leave) as passenger[s]) (from|of) %fakeentity/living entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFetchSkin",
+      "name": "Fetch Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fetch skin (from|of) player (named|with name) %text% and store (it|the result) in %~objects%",
+        "set %~objects% to [fetch] skin (from|of) player (named|with name) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTeleportFakeEntity",
+      "name": "Teleport Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "teleport fake [entit(y|ies)] %fakeentities% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendOrReceivePacket",
+      "name": "Send Or Receive Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[((silently|default))] ((send|receive)) packet %packets% (to|from) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnFakeEntity",
+      "name": "Spawn Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn fake [entit(y|ies)] %fakeentities% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGlow",
+      "name": "Glow",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set glow[ing] [state] of %entities% [to] %boolean (yes/no)% [for %players%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisplayedSkin",
+      "name": "Displayed Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set displayed skin of %players% to %skin% [for %players%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprFakeEntitiesAll",
+      "name": "Fake Entities All",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] fake[ ]entities"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity"
+    },
+    {
+      "id": "ExprVisibleFakeEntities",
+      "name": "Visible Fake Entities",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [visible] fake[ ]entities of %player%",
+        "%player%'[s] [visible] fake[ ]entities"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity"
+    },
+    {
+      "id": "ExprFakeEntityFromUuid",
+      "name": "Fake Entity From Uuid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fake[ ]entity (from|with) uuid %uuid%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity"
+    },
+    {
+      "id": "ExprPacketPacketType",
+      "name": "Packet Packet Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] packet[ ]type of %packet%",
+        "%packet%'[s] packet[ ]type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet type"
+    },
+    {
+      "id": "ExprGlowReceivers",
+      "name": "Glow Receivers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] glow[ing] [entity][ ]viewers of %entities%",
+        "%entities%'[s] glow[ing] [entity][ ]viewers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprFakeEntityFromId",
+      "name": "Fake Entity From Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fake[ ]entity (from|with) id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity"
+    },
+    {
+      "id": "SecExprNewFakeEntity",
+      "name": "Expr New Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] fake %*entity type% entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity"
+    },
+    {
+      "id": "SecExprNewMeta",
+      "name": "Expr New Meta",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] [fake] %*entity type% [entity] meta [data]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "entity meta"
+    },
+    {
+      "id": "ExprEntityId",
+      "name": "Entity Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (protocol|packet) [entity][ ]id of %entity%",
+        "%entity%'[s] (protocol|packet) [entity][ ]id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "SecExprNewPacket",
+      "name": "Expr New Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] %*packettype%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet"
+    },
+    {
+      "id": "ExprFakeLivingEntityAttribute",
+      "name": "Fake Living Entity Attribute",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fake] fake entity [field] %attribute type% attribute [value] of %fakeentity%",
+        "%fakeentity%'[s] [fake] fake entity [field] %attribute type% attribute [value]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSkinFromValue",
+      "name": "Skin From Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[new] [player] skin from [value] %text% [(with|and) signature %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "skin"
+    },
+    {
+      "id": "ExprMetaField",
+      "name": "Meta Field",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fake] [entity] meta [field] \u003c[a-zA-Z0-9_ ]+\u003e of %entitymeta%",
+        "%entitymeta%'[s] [fake] [entity] meta [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketField",
+      "name": "Packet Field",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fake] packet [field] \u003c[a-zA-Z0-9_ ]+\u003e of %packet%",
+        "%packet%'[s] [fake] packet [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFakeEntityField",
+      "name": "Fake Entity Field",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fake] fake entity [field] \u003c[a-zA-Z0-9_ ]+\u003e of %fakeentity%",
+        "%fakeentity%'[s] [fake] fake entity [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 26,
+    "ambiguous": 0,
+    "undocumented": 26
+  }
+}

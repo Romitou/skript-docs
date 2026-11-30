@@ -1,0 +1,46 @@
+{
+  "formatVersion": 1,
+  "slug": "mythicskriptaddon-reborn",
+  "name": "MythicSkriptAddon: Reborn",
+  "repo": "Andromedov/MythicSkriptAddon",
+  "latest": "20261130-151617-v1.3.0",
+  "generations": [
+    {
+      "id": "20261130-151617-v1.3.0",
+      "release": {
+        "tag": "v1.3.0",
+        "name": "v1.3.0 – The Function Update\r",
+        "url": "https://github.com/Andromedov/MythicSkriptAddon/releases/tag/v1.3.0",
+        "publishedAt": "2026-07-29T09:36:41Z"
+      },
+      "assetId": 493861975,
+      "assetName": "MythicSkriptAddon-1.3.0.jar",
+      "jarUrl": "https://github.com/Andromedov/MythicSkriptAddon/releases/download/v1.3.0/MythicSkriptAddon-1.3.0.jar",
+      "jarSha256": "5269d06266cb453bc7cc5006f826e8282a556ef52d3dd06003df59e9ec3a98ea",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-v1.3.0.json",
+      "syntaxCount": 148,
+      "plugin": {
+        "name": "MythicSkriptAddon",
+        "version": "1.3.0",
+        "apiVersion": "1.21.4"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "MythicMobs"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 4 libraries from plugin.yml (net.kyori:adventure-api:4.16.0, net.kyori:adventure-platform-bukkit:4.3.2, net.kyori:adventure-text-minimessage:4.16.0, net.kyori:adventure-text-serializer-gson:4.16.0).",
+        "The id \"GetTrigger\" is used in categories expression and expression: the expression one is renamed \"GetTrigger_expression\".",
+        "The id \"GetCause\" is used in categories expression and expression: the expression one is renamed \"GetCause_expression\".",
+        "The id \"GetCaster\" is used in categories expression and expression: the expression one is renamed \"GetCaster_expression\"."
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

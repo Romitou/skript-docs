@@ -1,0 +1,277 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skkaemok",
+    "version": "1.9",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondHasCustomSkin",
+      "name": "Has Custom Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% has [a] custom skin",
+        "%player% does(n't| not) have [a] custom skin",
+        "%player% has [a] custom skin for %player%",
+        "%player% does(n't| not) have [a] custom skin for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasCustomTablistName",
+      "name": "Has Custom Tablist Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% has [a] custom tablist name",
+        "%player% does(n't| not) have [a] custom tablist name",
+        "%player% has [a] custom tablist name for %player%",
+        "%player% does(n't| not) have [a] custom tablist name for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasCustomChatName",
+      "name": "Has Custom Chat Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% has [a] custom chat name",
+        "%player% does(n't| not) have [a] custom chat name",
+        "%player% has [a] custom chat name for %player%",
+        "%player% does(n't| not) have [a] custom chat name for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasCustomNametag",
+      "name": "Has Custom Nametag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% has [a] custom nametag",
+        "%player% does(n't| not) have [a] custom nametag",
+        "%player% has [a] custom nametag for %player%",
+        "%player% does(n't| not) have [a] custom nametag for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "ResetNametagEffect",
+      "name": "Reset Nametag Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset nametag of %player%",
+        "reset nametag of %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ResetChatNameEffect",
+      "name": "Reset Chat Name Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset chat name of %player%",
+        "reset chat name of %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ResetTablistNameEffect",
+      "name": "Reset Tablist Name Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset tablist name of %player%",
+        "reset tablist name of %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetNametagEffect",
+      "name": "Set Nametag Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set nametag of %player% to %text%",
+        "set nametag of %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ResetSkinEffect",
+      "name": "Reset Skin Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset skin of %player%",
+        "reset skin of %text%",
+        "reset skin of %player% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetTablistNameEffect",
+      "name": "Set Tablist Name Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set tablist name of %player% to %text%",
+        "set tablist name of %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetChatNameEffect",
+      "name": "Set Chat Name Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set chat name of %player% to %text%",
+        "set chat name of %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetSkinEffect",
+      "name": "Set Skin Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set skin of %player% to %player%",
+        "set skin of %text% to %player%",
+        "set skin of %player% to %text%",
+        "set skin of %text% to %text%",
+        "set skin of %player% to url %text%",
+        "set skin of %text% to url %text%",
+        "set skin of %player% for %player% to %player%",
+        "set skin of %player% for %player% to %text%",
+        "set skin of %player% for %player% to url %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprPlayerByDisplayName",
+      "name": "Player By Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player with nametag %text%",
+        "player with nametag %text% for %player%",
+        "player with tablist name %text%",
+        "player with tablist name %text% for %player%",
+        "player with chat name %text%",
+        "player with chat name %text% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprRealName",
+      "name": "Real Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "real name of %player%",
+        "original name of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprNametag",
+      "name": "Nametag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "nametag of %player%",
+        "nametag of %player% for %player%",
+        "nametag of %player% for all players"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprChatName",
+      "name": "Chat Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chat name of %player%",
+        "chat name of %player% for %player%",
+        "chat name of %player% for all players"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTablistName",
+      "name": "Tablist Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tablist name of %player%",
+        "tablist name of %player% for %player%",
+        "tablist name of %player% for all players"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 17,
+    "ambiguous": 0,
+    "undocumented": 17
+  }
+}

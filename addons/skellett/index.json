@@ -5,6 +5,42 @@
   "repo": "TheLimeGlass/Skellett",
   "generations": [
     {
+      "id": "20261130-151617-2.0.10",
+      "release": {
+        "tag": "2.0.10",
+        "name": "2.0.10",
+        "url": "https://github.com/TheLimeGlass/Skellett/releases/tag/2.0.10",
+        "publishedAt": "2024-02-21T18:10:51Z"
+      },
+      "assetId": 152826011,
+      "assetName": "Skellett-2.0.10.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Skellett/releases/download/2.0.10/Skellett-2.0.10.jar",
+      "jarSha256": "7df881b00cbc5d48cea7049974929fddac231efa3fea72ed7c809d213c2335fb",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Skellett did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-151617-2.0.10.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Skellett",
+        "version": "2.0.10",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: Citizens, Holograms, LibsDisguises. The syntaxes Skellett only registers when they are installed are missing.",
+        "Skellett did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Skellett did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
+    {
       "id": "20261129-203342-2.0.10",
       "release": {
         "tag": "2.0.10",

@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "skleaderboards",
+  "name": "SkLeaderboards",
+  "repo": "skTanky/SkLeaderboards",
+  "latest": "20261130-151617-1.1.0",
+  "generations": [
+    {
+      "id": "20261130-151617-1.1.0",
+      "release": {
+        "tag": "1.1.0",
+        "name": "SkLeaderboards 1.1.0",
+        "url": "https://modrinth.com/plugin/skleaderboards/version/IAEJ9mHy",
+        "publishedAt": "2026-11-30T14:08:13.089806Z"
+      },
+      "assetId": 0,
+      "assetName": "SkLeaderboards-1.1.0.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/b4QrWkhf/versions/IAEJ9mHy/SkLeaderboards-1.1.0.jar",
+      "jarSha256": "64296504577ff2c434787c0fc7e93c2336e08ba19f0c4376b7325edab16182f8",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-1.1.0.json",
+      "syntaxCount": 2,
+      "plugin": {
+        "name": "SkLeaderboards",
+        "version": "1.1.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "Essentials",
+        "FancyHolograms"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: DecentHolograms. The syntaxes SkLeaderboards only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

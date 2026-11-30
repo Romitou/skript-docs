@@ -1,0 +1,46 @@
+{
+  "formatVersion": 1,
+  "slug": "disky",
+  "name": "DiSky",
+  "repo": "DiSkyOrg/DiSky",
+  "latest": "20261130-151617-4.29.0",
+  "generations": [
+    {
+      "id": "20261130-151617-4.29.0",
+      "release": {
+        "tag": "4.29.0",
+        "name": "DiSky 4.29.0",
+        "url": "https://modrinth.com/plugin/disky/version/cgggJgFD",
+        "publishedAt": "2026-05-24T19:44:20.508892Z"
+      },
+      "assetId": 0,
+      "assetName": "DiSky 4.29.0.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/4KA72Zn8/versions/cgggJgFD/DiSky%204.29.0.jar",
+      "jarSha256": "6799ee343f5eecd3bdb7e68ecd5eb255ed14f43cec1170182b0e19bf06d170b1",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-4.29.0.json",
+      "syntaxCount": 622,
+      "plugin": {
+        "name": "DiSky",
+        "version": "4.29.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "The id \"RetrieveWebhooks\" is used in categories effect and effect: the effect one is renamed \"RetrieveWebhooks_effect\".",
+        "The id \"MessageAttachments\" is used in categories expression and expression: the expression one is renamed \"MessageAttachments_expression\".",
+        "The id \"MessageEmbeds\" is used in categories expression and expression: the expression one is renamed \"MessageEmbeds_expression\".",
+        "The id \"MessageContent\" is used in categories expression and expression: the expression one is renamed \"MessageContent_expression\".",
+        "The id \"row\" is used in categories expression and type: the type one is renamed \"row_type\".",
+        "The id \"message\" is used in categories expression and type: the type one is renamed \"message_type\"."
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

@@ -98,6 +98,25 @@
       }
     },
     {
+      "slug": "disky",
+      "name": "DiSky",
+      "repo": "DiSkyOrg/DiSky",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-4.29.0",
+        "release": "4.29.0",
+        "file": "addons/disky/20261130-151617-4.29.0.json",
+        "syntaxCount": 622,
+        "jarSha256": "6799ee343f5eecd3bdb7e68ecd5eb255ed14f43cec1170182b0e19bf06d170b1",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-4.29.0",
+        "release": "4.29.0",
+        "status": "succeeded"
+      }
+    },
+    {
       "slug": "ellipsisk",
       "name": "ellipsiSk",
       "repo": "PTOM76/ellipsiSk",
@@ -269,8 +288,8 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-mcv_1.21",
-        "release": "mcv_1.21",
+        "generation": "20261130-151617-2.6.3",
+        "release": "2.6.3",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
       }
@@ -310,6 +329,25 @@
       "last": {
         "generation": "20261129-165022-1.0.0",
         "release": "1.0.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "lusk",
+      "name": "Lusk",
+      "repo": "JakeGBLP/Lusk",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-1.3.14",
+        "release": "1.3.14",
+        "file": "addons/lusk/20261130-151617-1.3.14.json",
+        "syntaxCount": 392,
+        "jarSha256": "50e0ab6509ae0966cd1465e6ecc11a1f2b7f8ef16af0e06014eb1674999a06db",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-1.3.14",
+        "release": "1.3.14",
         "status": "succeeded"
       }
     },
@@ -356,6 +394,25 @@
         "release": "1.0.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "mythicskriptaddon-reborn",
+      "name": "MythicSkriptAddon: Reborn",
+      "repo": "Andromedov/MythicSkriptAddon",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-v1.3.0",
+        "release": "v1.3.0",
+        "file": "addons/mythicskriptaddon-reborn/20261130-151617-v1.3.0.json",
+        "syntaxCount": 148,
+        "jarSha256": "5269d06266cb453bc7cc5006f826e8282a556ef52d3dd06003df59e9ec3a98ea",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-v1.3.0",
+        "release": "v1.3.0",
+        "status": "succeeded"
       }
     },
     {
@@ -427,6 +484,44 @@
         "release": "1.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "oopsk",
+      "name": "oopsk",
+      "repo": "sovdeeth/oopsk",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-1.0-beta2",
+        "release": "1.0-beta2",
+        "file": "addons/oopsk/20261130-151617-1.0-beta2.json",
+        "syntaxCount": 8,
+        "jarSha256": "1951d99a826a425f69414ef51237ae2e17d20bdace16553ac859d9202dcdf62f",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-1.0-beta2",
+        "release": "1.0-beta2",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "packeteventssk",
+      "name": "PacketEventsSK",
+      "repo": "3add/PacketEventsSK",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-1.1.3",
+        "release": "1.1.3",
+        "file": "addons/packeteventssk/20261130-151617-1.1.3.json",
+        "syntaxCount": 26,
+        "jarSha256": "5dbd48955442157a4fc918278b3c7436d3ea29e49606c7262d7af80eb493d557",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-1.1.3",
+        "release": "1.1.3",
+        "status": "succeeded"
       }
     },
     {
@@ -514,6 +609,25 @@
       }
     },
     {
+      "slug": "rotatesk",
+      "name": "RotateSk",
+      "repo": "nlaocs/RotateSk",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-1.0.0",
+        "release": "1.0.0",
+        "file": "addons/rotatesk/20261130-151617-1.0.0.json",
+        "syntaxCount": 1,
+        "jarSha256": "079faa13684d536af08d3868dcc82fd606010c5455aa8cd20b2e8ff3ffcb6c53",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-1.0.0",
+        "release": "1.0.0",
+        "status": "succeeded"
+      }
+    },
+    {
       "slug": "settickrateaddon",
       "name": "SetTickRateAddon",
       "repo": "GodModed/SetTickRateAddon",
@@ -597,6 +711,25 @@
       }
     },
     {
+      "slug": "skbee",
+      "name": "SkBee",
+      "repo": "ShaneBeee/SkBee",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-3.26.0",
+        "release": "3.26.0",
+        "file": "addons/skbee/20261130-151617-3.26.0.json",
+        "syntaxCount": 508,
+        "jarSha256": "68c0bc5a98478ffe16ad08e179bdf3825bbb4efcc4c68bfe81345e28b79ed4a2",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-3.26.0",
+        "release": "3.26.0",
+        "status": "succeeded"
+      }
+    },
+    {
       "slug": "skbettermodel",
       "name": "skBetterModel",
       "repo": "Adawasda/skBetterModel",
@@ -620,6 +753,25 @@
         "release": "v1.0_revision",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skbriggy",
+      "name": "SkBriggy",
+      "repo": "ShaneBeee/SkBriggy",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-1.8.0",
+        "release": "1.8.0",
+        "file": "addons/skbriggy/20261130-151617-1.8.0.json",
+        "syntaxCount": 17,
+        "jarSha256": "39ec972ad97fee4fe0a39b2ef682ad851f5df40c23041ceb213d07191d4d879d",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-1.8.0",
+        "release": "1.8.0",
+        "status": "succeeded"
       }
     },
     {
@@ -648,7 +800,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-203342-1.3",
+        "generation": "20261130-151617-1.3",
         "release": "1.3",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -699,7 +851,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-203342-v0.17-alex-MC1.18-hack-4",
+        "generation": "20261130-151617-v0.17-alex-MC1.18-hack-4",
         "release": "v0.17-alex-MC1.18-hack-4",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -731,7 +883,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-203342-2.0.10",
+        "generation": "20261130-151617-2.0.10",
         "release": "2.0.10",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -763,7 +915,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-203342-2.0",
+        "generation": "20261130-151617-2.0",
         "release": "2.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -871,7 +1023,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-203342-v2.0.1",
+        "generation": "20261130-151617-v2.0.1",
         "release": "v2.0.1",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -903,7 +1055,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-203342-v1.6.1",
+        "generation": "20261130-151617-v1.6.1",
         "release": "v1.6.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -935,7 +1087,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261129-203342-1.4.3",
+        "generation": "20261130-151617-1.4.3",
         "release": "1.4.3",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -966,17 +1118,68 @@
       "repo": "kkaemok/Skkaemok",
       "tracked": true,
       "latest": {
-        "generation": "20261129-193350-1.9",
+        "generation": "20261130-151617-1.9",
         "release": "1.9",
-        "file": "addons/skkaemok/20261129-193350-1.9.json",
+        "file": "addons/skkaemok/20261130-151617-1.9.json",
         "syntaxCount": 17,
         "jarSha256": "5dab20829fba62f18dbf2be84d18523b2a0a5d2a1ba4f6593e0aa770d9d02c64",
-        "generatedAt": "2026-11-29T19:33:50Z"
+        "generatedAt": "2026-11-30T15:16:17Z"
       },
       "last": {
-        "generation": "20261129-193350-1.9",
+        "generation": "20261130-151617-1.9",
         "release": "1.9",
         "status": "succeeded"
+      }
+    },
+    {
+      "slug": "sklambda",
+      "name": "skLambda",
+      "repo": "ahmadmsaleem/skLambda",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-1.6.0",
+        "release": "1.6.0",
+        "file": "addons/sklambda/20261130-151617-1.6.0.json",
+        "syntaxCount": 58,
+        "jarSha256": "c3e5cba57f3c74b01ddcca9fcfdab5043499f246f527213836a468e234dea956",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-1.6.0",
+        "release": "1.6.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skleaderboards",
+      "name": "SkLeaderboards",
+      "repo": "skTanky/SkLeaderboards",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-151617-1.1.0",
+        "release": "1.1.0",
+        "file": "addons/skleaderboards/20261130-151617-1.1.0.json",
+        "syntaxCount": 2,
+        "jarSha256": "64296504577ff2c434787c0fc7e93c2336e08ba19f0c4376b7325edab16182f8",
+        "generatedAt": "2026-11-30T15:16:17Z"
+      },
+      "last": {
+        "generation": "20261130-151617-1.1.0",
+        "release": "1.1.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "sklib",
+      "name": "skLib",
+      "repo": "lmaoskript/skLib",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-151617-0.1.0",
+        "release": "0.1.0",
+        "status": "failed",
+        "errorCode": "NOT_A_SKRIPT_ADDON"
       }
     },
     {

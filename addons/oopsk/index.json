@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "slug": "oopsk",
+  "name": "oopsk",
+  "repo": "sovdeeth/oopsk",
+  "latest": "20261130-151617-1.0-beta2",
+  "generations": [
+    {
+      "id": "20261130-151617-1.0-beta2",
+      "release": {
+        "tag": "1.0-beta2",
+        "name": "oopsk 1.0-beta2",
+        "url": "https://modrinth.com/plugin/oopsk/version/uge7wDfR",
+        "prerelease": true,
+        "publishedAt": "2025-11-23T05:13:00.578442Z"
+      },
+      "assetId": 0,
+      "assetName": "oopsk-1.0-beta2.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/M1vFyaZL/versions/uge7wDfR/oopsk-1.0-beta2.jar",
+      "jarSha256": "1951d99a826a425f69414ef51237ae2e17d20bdace16553ac859d9202dcdf62f",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-1.0-beta2.json",
+      "syntaxCount": 8,
+      "plugin": {
+        "name": "oopsk",
+        "version": "1.0-beta2",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

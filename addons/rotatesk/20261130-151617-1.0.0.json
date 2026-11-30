@@ -1,0 +1,46 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "RotateSk",
+    "version": "1.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprPacketYawPitch",
+      "name": "Packet Based Yaw/Pitch",
+      "documented": true,
+      "description": [
+        "Allows you to change pitch and yaw without rolling back the player's view. It is possible to get Pitch/Yaw, but there is no advantage to using this Expression."
+      ],
+      "patterns": [
+        "[the] packet [based] (yaw|pitch) of %players%",
+        "%players%'[s] packet [based] (yaw|pitch)"
+      ],
+      "examples": [
+        "set player's packet based pitch to 45",
+        "add 5 to player's packet based yaw",
+        "subtract 3 from player's packet based pitch"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 1,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

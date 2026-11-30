@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "sklambda",
+  "name": "skLambda",
+  "repo": "ahmadmsaleem/skLambda",
+  "latest": "20261130-151617-1.6.0",
+  "generations": [
+    {
+      "id": "20261130-151617-1.6.0",
+      "release": {
+        "tag": "1.6.0",
+        "name": "skLambda 1.6.0",
+        "url": "https://modrinth.com/plugin/sklambda/version/YFJUWZM3",
+        "publishedAt": "2026-09-17T11:43:41.162383Z"
+      },
+      "assetId": 0,
+      "assetName": "skLambda-1.6.0.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/TmcZveKm/versions/YFJUWZM3/skLambda-1.6.0.jar",
+      "jarSha256": "c3e5cba57f3c74b01ddcca9fcfdab5043499f246f527213836a468e234dea956",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-1.6.0.json",
+      "syntaxCount": 58,
+      "plugin": {
+        "name": "skLambda",
+        "version": "1.6.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: skript-gui. The syntaxes skLambda only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

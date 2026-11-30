@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "slug": "lusk",
+  "name": "Lusk",
+  "repo": "JakeGBLP/Lusk",
+  "latest": "20261130-151617-1.3.14",
+  "generations": [
+    {
+      "id": "20261130-151617-1.3.14",
+      "release": {
+        "tag": "1.3.14",
+        "name": "1.3.14 - Skript 2.16 Support, Cleanup \u0026 Versioning",
+        "url": "https://modrinth.com/plugin/lusk/version/ofui29Kj",
+        "publishedAt": "2026-07-13T20:24:36.129062Z"
+      },
+      "assetId": 0,
+      "assetName": "Lusk-1.3.14.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/mn8WEUWe/versions/ofui29Kj/Lusk-1.3.14.jar",
+      "jarSha256": "50e0ab6509ae0966cd1465e6ecc11a1f2b7f8ef16af0e06014eb1674999a06db",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-1.3.14.json",
+      "syntaxCount": 392,
+      "plugin": {
+        "name": "Lusk",
+        "version": "1.3.14",
+        "apiVersion": "1.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: ViaVersion. The syntaxes Lusk only registers when they are installed are missing.",
+        "Dropped an element of category type without id or pattern (\"Version\")."
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

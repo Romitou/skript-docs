@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "rotatesk",
+  "name": "RotateSk",
+  "repo": "nlaocs/RotateSk",
+  "latest": "20261130-151617-1.0.0",
+  "generations": [
+    {
+      "id": "20261130-151617-1.0.0",
+      "release": {
+        "tag": "1.0.0",
+        "name": "RotateSk 1.0.0",
+        "url": "https://modrinth.com/plugin/rotatesk/version/ueyPSdTg",
+        "publishedAt": "2025-10-11T03:19:13.665422Z"
+      },
+      "assetId": 0,
+      "assetName": "RotateSk-1.0.0.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/gKW3GWG9/versions/ueyPSdTg/RotateSk-1.0.0.jar",
+      "jarSha256": "079faa13684d536af08d3868dcc82fd606010c5455aa8cd20b2e8ff3ffcb6c53",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-151617-1.0.0.json",
+      "syntaxCount": 1,
+      "plugin": {
+        "name": "RotateSk",
+        "version": "1.0.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

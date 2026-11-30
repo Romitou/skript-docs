@@ -5,6 +5,42 @@
   "repo": "pqtriick/LabySK",
   "generations": [
     {
+      "id": "20261130-151617-2.6.3",
+      "release": {
+        "tag": "2.6.3",
+        "name": "LabySK 2.6.3",
+        "url": "https://modrinth.com/plugin/labysk/version/Lm3HxfIT",
+        "publishedAt": "2025-11-26T19:13:12.577062Z"
+      },
+      "assetId": 0,
+      "assetName": "LabySK-2.6.3.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/tcSCOaFf/versions/Lm3HxfIT/LabySK-2.6.3.jar",
+      "jarSha256": "9bedabaa6dca88cc122a24ee59d42efa3454eaf5292938efa80f0e5dacbdc029",
+      "reason": "new release",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin LabySK did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-151617-2.6.3.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "LabySK",
+        "version": "2.6.3",
+        "apiVersion": "1.20"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: Citizens. The syntaxes LabySK only registers when they are installed are missing.",
+        "LabySK did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "LabySK did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T15:16:17Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
+    {
       "id": "20261130-145832-mcv_1.21",
       "release": {
         "tag": "mcv_1.21",
