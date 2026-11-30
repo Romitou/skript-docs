@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-fantasies",
+  "name": "skript-fantasies",
+  "repo": "mzcydev/skript-fantasies",
+  "generations": [
+    {
+      "id": "20261130-182628-1.0-SNAPSHOT",
+      "release": {
+        "tag": "1.0-SNAPSHOT",
+        "name": "1.0-SNAPSHOT",
+        "url": "https://github.com/mzcydev/skript-fantasies/releases/tag/1.0-SNAPSHOT",
+        "prerelease": true,
+        "publishedAt": "2024-06-08T07:24:38Z"
+      },
+      "assetId": 172623371,
+      "assetName": "skript-fantasies-1.0-SNAPSHOT.jar",
+      "jarUrl": "https://github.com/mzcydev/skript-fantasies/releases/download/1.0-SNAPSHOT/skript-fantasies-1.0-SNAPSHOT.jar",
+      "jarSha256": "2c404245e30c0f4abf6f41667589c4d44bd9bfc9a3e9a48adac5b7baf480d66c",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "NO_SYNTAX",
+      "errorMessage": "The add-on registered no syntax on this server.",
+      "log": "20261130-182628-1.0-SNAPSHOT.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "skript-fantasies",
+        "version": "1.0.0",
+        "apiVersion": "1.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

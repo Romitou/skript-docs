@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-time",
+  "name": "skript-time",
+  "repo": "TheLimeGlass/skript-time",
+  "latest": "20261130-182628-1.0.0-SNAPSHOT",
+  "generations": [
+    {
+      "id": "20261130-182628-1.0.0-SNAPSHOT",
+      "release": {
+        "tag": "1.0.0-SNAPSHOT",
+        "name": "First beta release, not official",
+        "url": "https://github.com/TheLimeGlass/skript-time/releases/tag/1.0.0-SNAPSHOT",
+        "prerelease": true,
+        "publishedAt": "2018-06-28T14:00:02Z"
+      },
+      "assetId": 7697092,
+      "assetName": "skript-time.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/skript-time/releases/download/1.0.0-SNAPSHOT/skript-time.jar",
+      "jarSha256": "034380270838166e341db421b8404d21edb22253b73efa9aea99c2bfe9586e68",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-182628-1.0.0-SNAPSHOT.json",
+      "syntaxCount": 1,
+      "plugin": {
+        "name": "skript-time",
+        "version": "1.0.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

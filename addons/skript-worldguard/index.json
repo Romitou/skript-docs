@@ -3,7 +3,41 @@
   "slug": "skript-worldguard",
   "name": "skript-worldguard",
   "repo": "SkriptLang/skript-worldguard",
+  "latest": "20261130-182628-v1.0.1",
   "generations": [
+    {
+      "id": "20261130-182628-v1.0.1",
+      "release": {
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "url": "https://github.com/SkriptLang/skript-worldguard/releases/tag/v1.0.1",
+        "publishedAt": "2026-01-02T03:58:51Z"
+      },
+      "assetId": 335393240,
+      "assetName": "skript-worldguard-1.0.1.jar",
+      "jarUrl": "https://github.com/SkriptLang/skript-worldguard/releases/download/v1.0.1/skript-worldguard-1.0.1.jar",
+      "jarSha256": "3704908b5a7d831d6d51528d4b7a20edf831bb88d84cf22be4761dc9db998b02",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261130-182628-v1.0.1.json",
+      "syntaxCount": 19,
+      "plugin": {
+        "name": "skript-worldguard",
+        "version": "1.0.1",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "WorldGuard",
+        "FastAsyncWorldEdit"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
     {
       "id": "20261130-081437-v1.0.1",
       "release": {

@@ -5,6 +5,45 @@
   "repo": "Anarchick/skript-packet",
   "generations": [
     {
+      "id": "20261130-182628-3.0.0",
+      "release": {
+        "tag": "3.0.0",
+        "name": "Support Skript 2.10.0",
+        "url": "https://github.com/Anarchick/skript-packet/releases/tag/3.0.0",
+        "publishedAt": "2025-01-26T11:16:14Z"
+      },
+      "assetId": 223610177,
+      "assetName": "Skript-Packet-3.0.0.jar",
+      "jarUrl": "https://github.com/Anarchick/skript-packet/releases/download/3.0.0/Skript-Packet-3.0.0.jar",
+      "jarSha256": "2c76f1d094680b3b7cd7ea5a63f8663a9cd44acbb9a0d815e1d44bcab245eb94",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Skript-Packet did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-182628-3.0.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Skript-Packet",
+        "version": "3.0.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib",
+        "skript-reflect"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 1 library from plugin.yml (org.json:json:20210307).",
+        "Skript-Packet did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Skript-Packet did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
+    {
       "id": "20261130-152429-3.0.0",
       "release": {
         "tag": "3.0.0",

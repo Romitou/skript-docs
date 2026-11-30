@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-variables",
+  "name": "skript-variables",
+  "repo": "CJH3139/skript-variables",
+  "latest": "20261130-182628-1.2.4-beta",
+  "generations": [
+    {
+      "id": "20261130-182628-1.2.4-beta",
+      "release": {
+        "tag": "1.2.4-beta",
+        "name": "skript-variables 1.2.4-beta",
+        "url": "https://modrinth.com/plugin/skript-variables/version/FyzHi2w3",
+        "prerelease": true,
+        "publishedAt": "2026-10-27T06:37:23.680384Z"
+      },
+      "assetId": 0,
+      "assetName": "skript-variables-1.2.4-beta.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/B9YXojvn/versions/FyzHi2w3/skript-variables-1.2.4-beta.jar",
+      "jarSha256": "dda4871d4bacee4cb513ef6149101645dc54f4e34c3b10583a98747d562349e8",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-182628-1.2.4-beta.json",
+      "syntaxCount": 7,
+      "plugin": {
+        "name": "skript-variables",
+        "version": "1.2.4-beta",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: oopsk. The syntaxes skript-variables only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

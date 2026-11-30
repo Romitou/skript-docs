@@ -1,0 +1,168 @@
+[…]
+dea-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/1.9.22/kotlin-gradle-plugin-idea-proto-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-util-klib/1.9.22/kotlin-util-klib-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-util-io/1.9.22/kotlin-util-io-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-klib-commonizer-api/1.9.22/kotlin-klib-commonizer-api-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-build-tools-api/1.9.22/kotlin-build-tools-api-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-compiler-embeddable/1.9.22/kotlin-compiler-embeddable-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-daemon-embeddable/1.9.22/kotlin-daemon-embeddable-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/intellij/deps/trove4j/1.0.20200330/trove4j-1.0.20200330.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-android-extensions/1.9.22/kotlin-android-extensions-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-compiler-runner/1.9.22/kotlin-compiler-runner-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-daemon-client/1.9.22/kotlin-daemon-client-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/1.9.22/kotlin-scripting-compiler-embeddable-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/1.9.22/kotlin-scripting-compiler-impl-embeddable-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-scripting-common/1.9.22/kotlin-scripting-common-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-scripting-jvm/1.9.22/kotlin-scripting-jvm-1.9.22.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.8.0/kotlinx-coroutines-core-1.8.0.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.0/kotlinx-coroutines-core-jvm-1.8.0.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/annotations/23.0.0/annotations-23.0.0.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/jetbrains/kotlin/kotlin-stdlib/1.9.21/kotlin-stdlib-1.9.21.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/com/sun/activation/jakarta.activation/2.0.1/jakarta.activation-2.0.1.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/com/sun/mail/jakarta.mail/2.0.1/jakarta.mail-2.0.1.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/jakarta/xml/bind/jakarta.xml.bind-api/4.0.1/jakarta.xml.bind-api-4.0.1.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/jakarta/activation/jakarta.activation-api/2.1.2/jakarta.activation-api-2.1.2.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/com/sanctionco/jmail/jmail/1.6.2/jmail-1.6.2.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/com/pivovarit/throwing-function/1.5.1/throwing-function-1.5.1.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/simplejavamail/simple-java-mail/8.6.3/simple-java-mail-8.6.3.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/com/github/bbottema/jetbrains-runtime-annotations/1.0.1/jetbrains-runtime-annotations-1.0.1.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/simplejavamail/core-module/8.6.3/core-module-8.6.3.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/jakarta/mail/jakarta.mail-api/2.1.2/jakarta.mail-api-2.1.2.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/eclipse/angus/angus-mail/2.0.2/angus-mail-2.0.2.jar
+[18:25:58 INFO]: [SpigotLibraryLoader] [skript-mail] Loaded library /work/libraries/org/eclipse/angus/angus-activation/2.0.1/angus-activation-2.0.1.jar
+[18:25:58 INFO]: [Skript] Loading server plugin Skript v2.17.1
+[18:25:58 INFO]: [SkmcSyntaxExporter] Loading server plugin SkmcSyntaxExporter v1.0.0
+[18:25:58 INFO]: [skript-mail] Loading server plugin SkriptMail v1.2
+[18:25:58 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:25:58 WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:25:58 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:25:58 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:25:58 INFO]: Preparing level "world"
+[18:25:59 INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[18:26:00 INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[18:26:00 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[18:26:00 INFO]: Preparing spawn area: 100%
+[18:26:00 INFO]: Prepared spawn area in 1570 ms
+[18:26:00 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[18:26:00 INFO]: Preparing spawn area: 100%
+[18:26:00 INFO]: Prepared spawn area in 542 ms
+[18:26:00 INFO]: Done preparing level "world" (1.754s)
+[18:26:00 INFO]: [Skript] Enabling Skript v2.17.1
+[18:26:00 INFO]: [Skript] You're currently running a custom Skript version. No updates will be automatically installed.
+[18:26:03 INFO]: [Skript] Loaded 5998 aliases in 983ms
+[18:26:03 INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[18:26:03 INFO]: [SkmcSyntaxExporter] Enabling SkmcSyntaxExporter v1.0.0
+[18:26:03 INFO]: [skript-mail] Enabling SkriptMail v1.2
+[18:26:03 INFO]: [ skript-mail info ] Skript was found and hooked.
+[18:26:03 INFO]: [ skript-mail info ] Metrics was hooked successfully
+[18:26:03 ERROR]: Error occurred while enabling SkriptMail v1.2 (Is it up to date?)
+java.lang.NoSuchMethodError: 'void ch.njol.skript.registrations.EventValues.registerEventValue(java.lang.Class, java.lang.Class, ch.njol.skript.util.Getter, int)'
+	at addon.jar//cz.coffeerequired.skriptmail.skript.events.EvtEmailReceived.<clinit>(EvtEmailReceived.kt:31) ~[?:?]
+	at java.base/java.lang.Class.forName0(Native Method) ~[?:?]
+	at java.base/java.lang.Class.forName(Unknown Source) ~[?:?]
+	at Skript.jar//org.skriptlang.skript.util.ClassLoader.loadClasses(ClassLoader.java:191) ~[?:?]
+	at Skript.jar//org.skriptlang.skript.util.ClassLoader.loadClasses(ClassLoader.java:113) ~[?:?]
+	at Skript.jar//ch.njol.skript.util.Utils.getClasses(Utils.java:213) ~[?:?]
+	at Skript.jar//ch.njol.skript.SkriptAddon.loadClasses(SkriptAddon.java:77) ~[?:?]
+	at addon.jar//cz.coffeerequired.skriptmail.api.Config.classRegistration(Config.kt:103) ~[?:?]
+	at addon.jar//cz.coffeerequired.skriptmail.SkriptMail.onEnable(SkriptMail.kt:29) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-26.3.build.270-stable.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:201) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519) ~[paper-api-26.3.build.270-stable.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:616) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:573) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:643) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:343) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1251) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:26:03 INFO]: [skript-mail] Disabling SkriptMail v1.2
+[18:26:03 INFO]: [ skript-mail ] Plugin was disabled successfully.
+[18:26:03 INFO]: [spark] Starting background profiler...
+[18:26:03 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:26:03 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:26:03 INFO]: Running delayed init tasks
+[18:26:03 INFO]: [Skript] Loading variables...
+[18:26:03 INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[18:26:03 INFO]: [Skript] All scripts loaded without errors.
+[18:26:03 INFO]: [Skript]     No scripts were found, maybe you should write some ;)
+[18:26:03 INFO]: [Skript] Finished loading.
+[18:26:03 INFO]: [SkmcSyntaxExporter] Wrote /output/export.json
+[18:26:03 INFO]: Done (13.112s)! For help, type "help"
+[18:26:03 INFO]: Stopping server
+[18:26:03 ERROR]: [PaperVersionFetcher] Error while parsing version list
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchMinecraftVersionList(PaperVersionFetcher.java:150) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:74) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:26:03 ERROR]: [PaperVersionFetcher] Error while parsing version
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchDistanceFromSiteApi(PaperVersionFetcher.java:209) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:76) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:26:03 ERROR]: *** Error obtaining version information! Cannot fetch version info ***
+[18:26:03 INFO]: [SkmcSyntaxExporter] Disabling SkmcSyntaxExporter v1.0.0
+[18:26:03 INFO]: [Skript] Disabling Skript v2.17.1
+[18:26:03 INFO]: Saving players
+[18:26:03 INFO]: Saving worlds
+[18:26:03 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:26:03 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[18:26:03 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[18:26:03 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[18:26:04 INFO]: [ChunkHolderManager] Saved 968 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.32s
+[18:26:04 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[18:26:04 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[18:26:04 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:26:04 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[18:26:04 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[18:26:04 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[18:26:04 INFO]: [ChunkHolderManager] Saved 528 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.10s
+[18:26:04 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[18:26:04 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[18:26:04 INFO]: Waiting for all RegionFile I/O tasks to complete...
+[18:26:04 INFO]: All RegionFile I/O tasks to complete
+[18:26:04 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[18:26:04 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

@@ -1502,7 +1502,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-1.4",
+        "generation": "20261130-182628-1.4",
         "release": "1.4",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1515,7 +1515,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-1.0.0",
+        "generation": "20261130-182628-1.0.0",
         "release": "1.0.0",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -1528,7 +1528,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-v1.0.0",
+        "generation": "20261130-182628-v1.0.0",
         "release": "v1.0.0",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -1570,6 +1570,32 @@
         "generation": "20261129-194541-v0.2.1",
         "release": "v0.2.1",
         "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skript-economy",
+      "name": "skript-economy",
+      "repo": "MrScopes/skript-economy",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-182628-v0.3.0-alpha",
+        "release": "v0.3.0-alpha",
+        "status": "failed",
+        "errorCode": "NO_SYNTAX"
+      }
+    },
+    {
+      "slug": "skript-fantasies",
+      "name": "skript-fantasies",
+      "repo": "mzcydev/skript-fantasies",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-182628-1.0-SNAPSHOT",
+        "release": "1.0-SNAPSHOT",
+        "status": "failed",
+        "errorCode": "NO_SYNTAX"
       }
     },
     {
@@ -1636,10 +1662,23 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-1.6.1",
+        "generation": "20261130-182628-1.6.1",
         "release": "1.6.1",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skript-maps",
+      "name": "skript-maps",
+      "repo": "sovdeeth/skript-maps",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-182628-v1.0.0-alpha2",
+        "release": "v1.0.0-alpha2",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
       }
     },
     {
@@ -1649,7 +1688,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-1.0-PROD",
+        "generation": "20261130-182628-1.0-PROD",
         "release": "1.0-PROD",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -1662,7 +1701,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-2.2.4",
+        "generation": "20261130-182628-2.2.4",
         "release": "2.2.4",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -1675,7 +1714,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-3.0.0",
+        "generation": "20261130-182628-3.0.0",
         "release": "3.0.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1745,7 +1784,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-v0.1.1",
+        "generation": "20261130-182628-v0.1.1",
         "release": "v0.1.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1828,13 +1867,32 @@
       }
     },
     {
+      "slug": "skript-time",
+      "name": "skript-time",
+      "repo": "TheLimeGlass/skript-time",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-182628-1.0.0-SNAPSHOT",
+        "release": "1.0.0-SNAPSHOT",
+        "file": "addons/skript-time/20261130-182628-1.0.0-SNAPSHOT.json",
+        "syntaxCount": 1,
+        "jarSha256": "034380270838166e341db421b8404d21edb22253b73efa9aea99c2bfe9586e68",
+        "generatedAt": "2026-11-30T18:26:28Z"
+      },
+      "last": {
+        "generation": "20261130-182628-1.0.0-SNAPSHOT",
+        "release": "1.0.0-SNAPSHOT",
+        "status": "succeeded"
+      }
+    },
+    {
       "slug": "skript-towny",
       "name": "skript-towny",
       "repo": "TheLimeGlass/skript-towny",
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-1.0.2",
+        "generation": "20261130-182628-1.0.2",
         "release": "1.0.2",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1847,7 +1905,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-v1.1.0",
+        "generation": "20261130-182628-v1.1.0",
         "release": "v1.1.0",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -1859,16 +1917,54 @@
       "repo": "NagasonicDev/Skript-Translate",
       "tracked": true,
       "latest": {
-        "generation": "20261130-081437-1.1",
-        "release": "1.1",
-        "file": "addons/skript-translate/20261130-081437-1.1.json",
-        "syntaxCount": 4,
-        "jarSha256": "87a23f6073a0efb3c86afe092301f5c201a93db57aa47b1b5762d2b11479bc64",
-        "generatedAt": "2026-11-30T08:14:37Z"
+        "generation": "20261130-182628-1.3",
+        "release": "1.3",
+        "file": "addons/skript-translate/20261130-182628-1.3.json",
+        "syntaxCount": 6,
+        "jarSha256": "5ff3b98dec35c4b294a7b7ff7887ea86479b2579135a5fb0ebbc3a5c028eac1d",
+        "generatedAt": "2026-11-30T18:26:28Z"
       },
       "last": {
-        "generation": "20261130-081437-1.1",
-        "release": "1.1",
+        "generation": "20261130-182628-1.3",
+        "release": "1.3",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skript-variables",
+      "name": "skript-variables",
+      "repo": "CJH3139/skript-variables",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-182628-1.2.4-beta",
+        "release": "1.2.4-beta",
+        "file": "addons/skript-variables/20261130-182628-1.2.4-beta.json",
+        "syntaxCount": 7,
+        "jarSha256": "dda4871d4bacee4cb513ef6149101645dc54f4e34c3b10583a98747d562349e8",
+        "generatedAt": "2026-11-30T18:26:28Z"
+      },
+      "last": {
+        "generation": "20261130-182628-1.2.4-beta",
+        "release": "1.2.4-beta",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skript-worldedit",
+      "name": "skript-worldedit",
+      "repo": "cheeezburga/SkWE",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-182628-1.1.6",
+        "release": "1.1.6",
+        "file": "addons/skript-worldedit/20261130-182628-1.1.6.json",
+        "syntaxCount": 46,
+        "jarSha256": "77075a7a7856db568aac8afed18151ee620b84824e5b9b7ae65bd7527dbf36bd",
+        "generatedAt": "2026-11-30T18:26:28Z"
+      },
+      "last": {
+        "generation": "20261130-182628-1.1.6",
+        "release": "1.1.6",
         "status": "succeeded"
       }
     },
@@ -1877,12 +1973,18 @@
       "name": "skript-worldguard",
       "repo": "SkriptLang/skript-worldguard",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261130-081437-v1.0.1",
+      "latest": {
+        "generation": "20261130-182628-v1.0.1",
         "release": "v1.0.1",
-        "status": "failed",
-        "errorCode": "TARGET_NOT_FOUND"
+        "file": "addons/skript-worldguard/20261130-182628-v1.0.1.json",
+        "syntaxCount": 19,
+        "jarSha256": "3704908b5a7d831d6d51528d4b7a20edf831bb88d84cf22be4761dc9db998b02",
+        "generatedAt": "2026-11-30T18:26:28Z"
+      },
+      "last": {
+        "generation": "20261130-182628-v1.0.1",
+        "release": "v1.0.1",
+        "status": "succeeded"
       }
     },
     {
@@ -1930,7 +2032,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-143943-1.2.0",
+        "generation": "20261130-182628-1.2.0",
         "release": "1.2.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1943,10 +2045,10 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-143943-1.3",
+        "generation": "20261130-182628-1.3",
         "release": "1.3",
         "status": "failed",
-        "errorCode": "TARGET_NOT_FOUND"
+        "errorCode": "TARGET_NOT_ENABLED"
       }
     },
     {

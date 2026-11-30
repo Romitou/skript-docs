@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-maps",
+  "name": "skript-maps",
+  "repo": "sovdeeth/skript-maps",
+  "generations": [
+    {
+      "id": "20261130-182628-v1.0.0-alpha2",
+      "release": {
+        "tag": "v1.0.0-alpha2",
+        "name": "v1.0.0 - alpha 2",
+        "url": "https://github.com/sovdeeth/skript-maps/releases/tag/v1.0.0-alpha2",
+        "prerelease": true,
+        "publishedAt": "2024-01-07T03:39:10Z"
+      },
+      "assetId": 144183142,
+      "assetName": "skript-maps-1.0.0-alpha2.jar",
+      "jarUrl": "https://github.com/sovdeeth/skript-maps/releases/download/v1.0.0-alpha2/skript-maps-1.0.0-alpha2.jar",
+      "jarSha256": "a24f4c5f242841e3c132468270f793f73281d04fc64717b6810db550a13f15f7",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin skript-maps did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-182628-v1.0.0-alpha2.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "skript-maps",
+        "version": "1.0.0-alpha2",
+        "apiVersion": "1.18"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "skript-maps did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "skript-maps did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

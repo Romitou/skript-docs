@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-economy",
+  "name": "skript-economy",
+  "repo": "MrScopes/skript-economy",
+  "generations": [
+    {
+      "id": "20261130-182628-v0.3.0-alpha",
+      "release": {
+        "tag": "v0.3.0-alpha",
+        "name": "v0.3.0-alpha",
+        "url": "https://github.com/MrScopes/skript-economy/releases/tag/v0.3.0-alpha",
+        "prerelease": true,
+        "publishedAt": "2022-01-16T02:19:11Z"
+      },
+      "assetId": 54087067,
+      "assetName": "skript-economy.jar",
+      "jarUrl": "https://github.com/MrScopes/skript-economy/releases/download/v0.3.0-alpha/skript-economy.jar",
+      "jarSha256": "9fad6046bd39e4684be40811cd3aacf8e524c16aad550f19bc90460f40329ecf",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "NO_SYNTAX",
+      "errorMessage": "The add-on registered no syntax on this server.",
+      "log": "20261130-182628-v0.3.0-alpha.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "skript-economy",
+        "version": "0.3-alpha",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "Vault"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

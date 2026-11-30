@@ -3,8 +3,38 @@
   "slug": "skript-translate",
   "name": "Skript-Translate",
   "repo": "NagasonicDev/Skript-Translate",
-  "latest": "20261130-081437-1.1",
+  "latest": "20261130-182628-1.3",
   "generations": [
+    {
+      "id": "20261130-182628-1.3",
+      "release": {
+        "tag": "1.3",
+        "name": "Skript-Translate 1.3",
+        "url": "https://modrinth.com/plugin/skript-translate/version/zAGLk81q",
+        "publishedAt": "2026-05-13T07:22:24.023632Z"
+      },
+      "assetId": 0,
+      "assetName": "Skript-Translate-1.3.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/MRwiW8AG/versions/zAGLk81q/Skript-Translate-1.3.jar",
+      "jarSha256": "5ff3b98dec35c4b294a7b7ff7887ea86479b2579135a5fb0ebbc3a5c028eac1d",
+      "reason": "new release",
+      "status": "succeeded",
+      "file": "20261130-182628-1.3.json",
+      "syntaxCount": 6,
+      "plugin": {
+        "name": "Skript-Translate",
+        "version": "1.3",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
     {
       "id": "20261130-081437-1.1",
       "release": {

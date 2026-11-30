@@ -5,6 +5,41 @@
   "repo": "ThebigTijn/Skript-Redis",
   "generations": [
     {
+      "id": "20261130-182628-v0.1.1",
+      "release": {
+        "tag": "v0.1.1",
+        "name": "Version 0.1.1",
+        "url": "https://github.com/ThebigTijn/Skript-Redis/releases/tag/v0.1.1",
+        "publishedAt": "2024-07-24T14:42:37Z"
+      },
+      "assetId": 181573189,
+      "assetName": "Skript-Redis-0.1.1.jar",
+      "jarUrl": "https://github.com/ThebigTijn/Skript-Redis/releases/download/v0.1.1/Skript-Redis-0.1.1.jar",
+      "jarSha256": "68ad26a9f1cb5e858a850544bd2d0ca31c640d21710b9517dcc68a4da8c64aa5",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Skript-Redis did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-182628-v0.1.1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Skript-Redis",
+        "version": "0.1.1",
+        "apiVersion": "1.20"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Skript-Redis did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Skript-Redis did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
+    {
       "id": "20261130-152429-v0.1.1",
       "release": {
         "tag": "v0.1.1",

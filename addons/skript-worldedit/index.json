@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-worldedit",
+  "name": "skript-worldedit",
+  "repo": "cheeezburga/SkWE",
+  "latest": "20261130-182628-1.1.6",
+  "generations": [
+    {
+      "id": "20261130-182628-1.1.6",
+      "release": {
+        "tag": "1.1.6",
+        "name": "Skript 2.16+ Support and Bug Fixes",
+        "url": "https://modrinth.com/plugin/skript-worldedit/version/o1I5dyqb",
+        "publishedAt": "2026-10-26T13:47:49.883092Z"
+      },
+      "assetId": 0,
+      "assetName": "skript-worldedit-1.1.6.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/ziNxY6ep/versions/o1I5dyqb/skript-worldedit-1.1.6.jar",
+      "jarSha256": "77075a7a7856db568aac8afed18151ee620b84824e5b9b7ae65bd7527dbf36bd",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-182628-1.1.6.json",
+      "syntaxCount": 46,
+      "plugin": {
+        "name": "skript-worldedit",
+        "version": "1.1.6",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "FastAsyncWorldEdit"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

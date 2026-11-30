@@ -1,0 +1,146 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-Translate",
+    "version": "1.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffRomanize",
+      "name": "Romanize/Transliterate",
+      "documented": true,
+      "description": [
+        "Transliterates the given Cyrillic text into english."
+      ],
+      "patterns": [
+        "(romanize|transliterate) %texts%"
+      ],
+      "examples": [
+        "set {text::*} to \"こんにちは\" and \"さようなら\"",
+        "transliterate {text::*}",
+        "broadcast {text::*}"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTranslate",
+      "name": "Translate",
+      "documented": true,
+      "description": [
+        "Translates a given text into a different language."
+      ],
+      "patterns": [
+        "translate %texts% to %language%"
+      ],
+      "examples": [
+        "set {_hi} to \"Hello!\"",
+        "translate {_hi} to french"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTranslateSpecific",
+      "name": "Translate Specific",
+      "documented": true,
+      "description": [
+        "Different from the Translate effect in that it specifies the current language of the string",
+        "This can help to reduce misunderstandings caused by the auto-detect language."
+      ],
+      "patterns": [
+        "translate %texts% to %language% from %language%",
+        "translate %texts% from %language% to %language%"
+      ],
+      "examples": [
+        "set {_msg::*} to \"servidor\", \"Bienvenido\" and \"Hola\"",
+        "translate {_msg::*} to english from spanish"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLanguageFromCode",
+      "name": "Language From Code",
+      "documented": true,
+      "description": [
+        "Returns the language from a language code. Language codes can be viewed here: https://cloud.google.com/translate/docs/languages"
+      ],
+      "patterns": [
+        "language from [code] %text%"
+      ],
+      "examples": [
+        "//Spanish",
+        "set {_lang} to language from \"es\""
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Language"
+    },
+    {
+      "id": "ExprTranslated",
+      "name": "Translated Text",
+      "documented": true,
+      "description": [
+        "Returns the translated text of a string as a language."
+      ],
+      "patterns": [
+        "translated %texts% as %language%"
+      ],
+      "examples": [
+        "broadcast translated \"Hello\" as french"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "language",
+      "name": "Language",
+      "documented": true,
+      "description": [
+        "Represents a Language for Translation"
+      ],
+      "patterns": [
+        "german, dzongkha, luo, guarani, kinyarwanda, dutch, chinese simplified, english, nepali, czech, hawaiian, alur, canadian french, dinka, rundi, persian, bhojpuri, javanese, belarusian, zulu, swahili, kapampangan, icelandic, lombard, gujarati, slovak, hebrew, kituba, sango, occitan, pangasinan, sundanese, tamil, bengali, azerbaijani, seychellois creole, afrikaans, meiteilon, portugese, bambara, lithuanian, vietnamese, maltese, assamese, fulfulde, latgalian, bikol, polish, galician, ukrainian, tswana, nuer, tatar, english uk, kiga, sepedi, welsh, japanese, filipino, aymara, romanian, limburgan, armenian, breton, hmong, dombe, sindhi, haitian creole, bulgarian, xhosa, acholi, marathi, sinhalese, portugese portugal, sicilian, ga, romani, burjat, greek, sanskript, somali, spanish, punjabi, fijian, abkhaz, basque, cantonese, finnish, yucatec maya, croatian, quechua, krio, maori, meadow mari, corsican, malay jawi, kyrgys, punjabi sharmukhi, none, scots gaelic, norwegian, crimean tatar, yoruba, latin, french, georgian, russian, serbian, kurdish sorani, hunsrik, hindi, esperanto, haisa, makassar, kazakh, swati, yiddish, brazilian portugese, irish, khmer, kannada, nepalbhasa, hungarian, batak karo, arabic, divehi, samoan, indonesian, danish, uyghur, shona, tetum, uzbek, lingala, turkmen, catalan, cebuano, shan, silesian, latvian, tsonga, ganda, papiamento, chichew nyanja, ligurian, batak toba, lao, mongolian, telugu, odia, swedish, maithili, slovenian, ndebele, malagasy, pashto, thai, bashkir, acehnese, minang, luxembourgish, kurdish, turkish, macedonian, tigrinya, malay, betawi, sesotho, dogri, estonian, malayalam, batak simalungun, chuvash, urdu, awadhi, chinese traditional, igbo, bemba, hakha chin, oromo, frisian, mizo, amharic, albanian, iloko, italian, hiligaynon, korean, tajik, ewe, balinese, akan, bosnian, konkani, myanmar burmese"
+      ],
+      "examples": [
+        "english",
+        "vietnamese"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 6,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

@@ -5,6 +5,43 @@
   "repo": "TheLimeGlass/skript-towny",
   "generations": [
     {
+      "id": "20261130-182628-1.0.2",
+      "release": {
+        "tag": "1.0.2",
+        "name": "1.0.2",
+        "url": "https://github.com/TheLimeGlass/skript-towny/releases/tag/1.0.2",
+        "publishedAt": "2022-06-18T07:33:27Z"
+      },
+      "assetId": 68846577,
+      "assetName": "skript-towny-1.0.2.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/skript-towny/releases/download/1.0.2/skript-towny-1.0.2.jar",
+      "jarSha256": "73795a85ce4c09120aebb83a09163463a1a9459a05720d0653b43e9f7f360a1c",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin skript-towny did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-182628-1.0.2.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "skript-towny",
+        "version": "1.0.2",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "Towny"
+      ],
+      "warnings": [
+        "skript-towny did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "skript-towny did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T18:26:28Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
+    {
       "id": "20261130-152429-1.0.2",
       "release": {
         "tag": "1.0.2",
