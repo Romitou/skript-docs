@@ -1,0 +1,156 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-placeholders",
+    "version": "1.7.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprPlaceholderResult",
+      "name": "Placeholder Result",
+      "documented": true,
+      "description": [
+        "The value of a placeholder in a placeholder event. Can be set, reset, or deleted."
+      ],
+      "patterns": [
+        "[the] [placeholder] result"
+      ],
+      "examples": [
+        "placeholderapi placeholder with the prefix \"skriptplaceholders\":",
+        "\tif the identifier is \"author\": # Placeholder is \"%skriptplaceholders_author%\"",
+        "\t\tset the result to \"APickledWalrus\"",
+        "mvdw placeholder named \"skriptplaceholders_author\":",
+        "\t# Placeholder is \"{skriptplaceholders_author}\"",
+        "\tset the result to \"APickledWalrus\""
+      ],
+      "since": [
+        "1.0.0, 1.3.0 (MVdWPlaceholderAPI support), 1.6.0 (using any type support)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlaceholder",
+      "name": "Placeholder",
+      "documented": true,
+      "description": [
+        "An expression to obtain the placeholder (or part of it) in a placeholder request event."
+      ],
+      "patterns": [
+        "[the] placeholder",
+        "[the] [placeholder] (prefix|identifier)"
+      ],
+      "examples": [
+        "placeholderapi placeholder with the prefix \"skriptplaceholders\":",
+        "\tbroadcast \"Placeholder: %the placeholder%\"",
+        "\tbroadcast \"Prefix: %the placeholder prefix%\"",
+        "\tbroadcast \"Identifier: %the placeholder identifier%\"",
+        "mvdw placeholder named \"skriptplaceholders_test\":",
+        "\tbroadcast \"Placeholder: %the placeholder%\""
+      ],
+      "since": [
+        "1.0.0, 1.3.0 (MVdWPlaceholderAPI support)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRelationalPlaceholderPlayers",
+      "name": "Relational Placeholder Players",
+      "documented": true,
+      "description": [
+        "The two players involved in a relational placeholder request."
+      ],
+      "patterns": [
+        "[the] first player",
+        "[the] second player"
+      ],
+      "examples": [
+        "placeholderapi relational placeholder with the prefix \"skriptplaceholders\":",
+        "\tif the identifier is \"longer_name\": # Placeholder is \"%rel_skriptplaceholders_longer_name%\"",
+        "\t\tif the length of the name of the first player \u003e the length of the name of the second player:",
+        "\t\t\tset the result to the name of the first player",
+        "\t\telse:",
+        "\t\t\tset the result to the name of the second player"
+      ],
+      "since": [
+        "1.7.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprPlaceholderValue",
+      "name": "Placeholder Value",
+      "documented": true,
+      "description": [
+        "An expression to obtain the value of a placeholder from a supported plugin."
+      ],
+      "patterns": [
+        "[the] [value[s] of [the]] [relational] placeholder[s] [in] %texts% [(for|from|of) %players/offline players%]",
+        "[relational] placeholder[s] %texts%'[s] value[s] [(for|from|of) %players/offline players%]"
+      ],
+      "examples": [
+        "command /ping \u003cplayer\u003e:",
+        "\ttrigger:",
+        "\t\tset {_ping} to the placeholder \"player_ping\" from arg-1 # PlaceholderAPI",
+        "\t\tset {_ping} to the placeholder \"{ping}\" from arg-1 # MVdWPlaceholderAPI",
+        "\t\tsend \"Ping of %arg-1%: %{_ping}%\" to the player",
+        "command /friend status \u003cplayer\u003e \u003cplayer\u003e:",
+        "\ttrigger:",
+        "\tset {_status} to the relational placeholder \"rel_friendship_status\" from arg-1 and arg-2",
+        "\tsend \"Status: %{_status}%\" to the player"
+      ],
+      "since": [
+        "1.0.0, 1.2.0 (MVdWPlaceholderAPI support), 1.7.0 (relational placeholder support)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [
+    {
+      "id": "StructCustomPlaceholder",
+      "name": "Custom Placeholder",
+      "documented": true,
+      "description": [
+        "A structure for creating custom placeholders.",
+        "The code will be executed every time the placeholder plugin requests a value for the placeholder."
+      ],
+      "patterns": [
+        "(placeholder[ ]api|papi) [relational] placeholder (with|for) [the] prefix %*text%"
+      ],
+      "examples": [
+        "placeholderapi placeholder with the prefix \"skriptplaceholders\":",
+        "\tif the identifier is \"author\": # Placeholder is \"%skriptplaceholders_author%\"",
+        "\t\tset the result to \"APickledWalrus\"",
+        "placeholderapi relational placeholder with the prefix \"skriptplaceholders\":",
+        "\tif the identifier is \"longer_name\": # Placeholder is \"%rel_skriptplaceholders_longer_name%\"",
+        "\t\tif the length of the name of the first player \u003e the length of the name of the second player:",
+        "\t\t\tset the result to the name of the first player",
+        "\t\telse:",
+        "\t\t\tset the result to the name of the second player"
+      ],
+      "since": [
+        "1.0.0, 1.3.0 (MVdWPlaceholderAPI support), 1.7.0 (relational placeholder support)"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 5,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-placeholders-fork",
+  "name": "skript-placeholders-fork",
+  "repo": "der3kyy/skript-placeholders-fork",
+  "latest": "20261130-152429-1.7.2",
+  "generations": [
+    {
+      "id": "20261130-152429-1.7.2",
+      "release": {
+        "tag": "1.7.2",
+        "name": "1.7.2",
+        "url": "https://github.com/der3kyy/skript-placeholders-fork/releases/tag/1.7.2",
+        "publishedAt": "2026-06-02T07:57:12Z"
+      },
+      "assetId": 436008391,
+      "assetName": "skript-placeholders-fork.1.7.2.jar",
+      "jarUrl": "https://github.com/der3kyy/skript-placeholders-fork/releases/download/1.7.2/skript-placeholders-fork.1.7.2.jar",
+      "jarSha256": "1bec6e5f436656f97307c9995e9e2dbe7b9b6b83f913b64a20fd9c1cba0b1082",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-152429-1.7.2.json",
+      "syntaxCount": 5,
+      "plugin": {
+        "name": "skript-placeholders",
+        "version": "1.7.2",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "PlaceholderAPI"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: MVdWPlaceholderAPI. The syntaxes skript-placeholders only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-11-30T15:24:29Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

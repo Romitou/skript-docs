@@ -3,8 +3,47 @@
   "slug": "skrayfall",
   "name": "skRayFall",
   "repo": "eyesniper2/skRayFall",
-  "latest": "20261129-194541-1.3",
+  "latest": "20261130-152429-1.9.30",
   "generations": [
+    {
+      "id": "20261130-152429-1.9.30",
+      "release": {
+        "tag": "1.9.30",
+        "name": "SkRayFall 1.9.30",
+        "url": "https://modrinth.com/plugin/skrayfall/version/i324Zww3",
+        "publishedAt": "2026-06-05T11:35:21.19324Z"
+      },
+      "assetId": 0,
+      "assetName": "skRayFall v1.9.30.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/nj61MB1w/versions/i324Zww3/skRayFall%20v1.9.30.jar",
+      "jarSha256": "71539de9b151de4fef918c42fbb78f7b8fa224bacbf6d281b6383f68453dd6cf",
+      "reason": "new release",
+      "status": "succeeded",
+      "file": "20261130-152429-1.9.30.json",
+      "syntaxCount": 77,
+      "plugin": {
+        "name": "skRayFall",
+        "version": "1.9.30",
+        "apiVersion": "1.16"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "CoreProtect",
+        "ProtocolLib"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: Builder, Citizens, CrackShot, EffectLib, HolographicDisplays, Sentry, Votifier. The syntaxes skRayFall only registers when they are installed are missing.",
+        "The id \"CondCoreProtectIsNaturalUnnatural\" is used in categories condition and condition: the condition one is renamed \"CondCoreProtectIsNaturalUnnatural_condition\".",
+        "The id \"AddRemovePlayerFromGroupScore\" is used in categories effect and effect: the effect one is renamed \"AddRemovePlayerFromGroupScore_effect\".",
+        "The id \"SingleIDScoreValue\" is used in categories expression and expression: the expression one is renamed \"SingleIDScoreValue_expression\".",
+        "The id \"GroupScoreValue\" is used in categories expression and expression: the expression one is renamed \"GroupScoreValue_expression\"."
+      ],
+      "generatedAt": "2026-11-30T15:24:29Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
     {
       "id": "20261129-194541-1.3",
       "release": {

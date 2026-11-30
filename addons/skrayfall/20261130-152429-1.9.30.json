@@ -1,0 +1,1241 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skRayFall",
+    "version": "1.9.30",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "on_unstore",
+      "name": "On On Unstore",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(unstore|chest remove)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "armorstand_damage",
+      "name": "On armorstand damage",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "armo[u]r stand damage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "on_store",
+      "name": "On On Store",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(store|chest add)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "crafting_click",
+      "name": "On Crafting Click",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "crafting click in slot %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsGlowing",
+      "name": "Is Glowing",
+      "documented": true,
+      "description": [
+        "Check to see if a player is currently glowing"
+      ],
+      "patterns": [
+        "%player% glowing"
+      ],
+      "examples": [],
+      "since": [
+        "1.9.13"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsScoreboardSet",
+      "name": "Sidebar Is Set",
+      "documented": true,
+      "description": [
+        "Check if sidebar:",
+        "* Is set",
+        "* For player",
+        "This will check if a sidebar is being displayed to a player"
+      ],
+      "patterns": [
+        "side bar is set for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCoreProtectIsNaturalUnnatural",
+      "name": "Is Natural/Unnatural",
+      "documented": true,
+      "description": [
+        "Using Core Protect, check to see if a block is natural or if it has been modified."
+      ],
+      "patterns": [
+        "%block% is natural"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "CondCoreProtectIsNaturalUnnatural_condition",
+      "name": "Is Natural/Unnatural",
+      "documented": true,
+      "description": [
+        "Using Core Protect, check to see if a block is natural or if it has been modified."
+      ],
+      "patterns": [
+        "%block% is not natural"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffMakePlayerGlow",
+      "name": "Make Player Glow",
+      "documented": true,
+      "description": [
+        "Make a player glow. This is based on team color, will be white by default."
+      ],
+      "patterns": [
+        "make %player% glow"
+      ],
+      "examples": [
+        "command /playerglow:",
+        "\ttrigger:",
+        "\t\tmake player glow",
+        "\t\twait 5 seconds",
+        "\t\tmake player stop glowing"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "RemoveGroupIdScore",
+      "name": "Delete Group Score",
+      "documented": true,
+      "description": [
+        "Deletes a group score."
+      ],
+      "patterns": [
+        "(delete|remove) score[s] [with] group id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFakeFakeLightning",
+      "name": "Fake Lightning (No Sound)",
+      "documented": true,
+      "description": [
+        "Creates a silent fake lightning strike at a location."
+      ],
+      "patterns": [
+        "(create|strike) (fake|ultra|no sound) fake lightning at %location%"
+      ],
+      "examples": [
+        "command /fakelightningtest:",
+        "\ttrigger:",
+        "\t\tcreate fake fake lightning at location of player"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteIdScore",
+      "name": "Delete Group Score",
+      "documented": true,
+      "description": [
+        "Deletes a group score."
+      ],
+      "patterns": [
+        "(delete|remove) score [with] id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteModernBossBar",
+      "name": "Delete ID based Bossbar",
+      "documented": true,
+      "description": [
+        "Delete/destroy an ID based Bossbar."
+      ],
+      "patterns": [
+        "(remove|destroy) bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBossBarHide",
+      "name": "Hide BossBar",
+      "documented": true,
+      "description": [
+        "Hide a ID based Bossbar."
+      ],
+      "patterns": [
+        "hide bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveScoreBelowName",
+      "name": "Wipe Below Name",
+      "documented": true,
+      "description": [
+        "Wipe score below player by:",
+        "* Scoreboard",
+        "* Player",
+        "This will wipe the score below the player"
+      ],
+      "patterns": [
+        "(wipe|erase) below score[s] for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBossBarShow",
+      "name": "Show/Unhide Bossbar",
+      "documented": true,
+      "description": [
+        "Show a hidden ID based Bossbar."
+      ],
+      "patterns": [
+        "(show|display|unhide) bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveScoreTab",
+      "name": "Wipe Tablist Score",
+      "documented": true,
+      "description": [
+        "Wipe tablist score by:",
+        "* Scoreboard",
+        "* Player",
+        "This will remove the score from a player in the tablist"
+      ],
+      "patterns": [
+        "(wipe|erase|delete) %player%['s] tab[list]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnglowPlayer",
+      "name": "Unglow/Stop Glowing",
+      "documented": true,
+      "description": [
+        "Remove the glowing effect from the player."
+      ],
+      "patterns": [
+        "make %player% (unglow|stop glowing)"
+      ],
+      "examples": [
+        "command /playerglow:",
+        "\ttrigger:",
+        "\t\tmake player glow",
+        "\t\twait 5 seconds",
+        "\t\tmake player stop glowing"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteEffect",
+      "name": "Delete/Stop Effect",
+      "documented": true,
+      "description": [
+        "Stops a EffectLib effect that matches the id value."
+      ],
+      "patterns": [
+        "(delete|stop) (effect|formation) %text%"
+      ],
+      "examples": [
+        "command /bleedtest:",
+        "\ttrigger:",
+        "\t\tcreate a bleed effect to player with id \"bleedtest\"",
+        "\t\twait 10 seconds",
+        "\t\tmessage \"\u0026cDelete\"",
+        "\t\tdelete effect \"bleedtest\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveScoreboard",
+      "name": "Wipe/Delete/Remove Sidebar",
+      "documented": true,
+      "description": [
+        "Delete a sidebar by:",
+        "* Scoreboard",
+        "* Player",
+        "This will completely wipe a specified player's sidebar deleting all scores and the name of the sidebar."
+      ],
+      "patterns": [
+        "(wipe|erase|delete) %player%['s] sidebar"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChangeBossBarValue",
+      "name": "Set Bossbar Progress/Value",
+      "documented": true,
+      "description": [
+        "Set the progress of an ID based bossbar."
+      ],
+      "patterns": [
+        "(set|edit) bossbar %text% (value|progress) to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetPlayerListName",
+      "name": "Players Tab Name",
+      "documented": true,
+      "description": [
+        "Lets you customize a players name within the tab menu. Please note the ['s] was added as of 1.9.18."
+      ],
+      "patterns": [
+        "set %player%['s] tab name to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBossBarAddFlag",
+      "name": "Add/Set Bossbar Flag",
+      "documented": true,
+      "description": [
+        "Add a flag to a ID based Bossbar."
+      ],
+      "patterns": [
+        "(add|set) [a] [the] flag %types.skrayfallbossbarflag% to [the] bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "AddRemovePlayerFromGroupScore",
+      "name": "Add/Remove Players from Group Scores",
+      "documented": true,
+      "description": [
+        "Add or removed a players group based score."
+      ],
+      "patterns": [
+        "add %player% to group score [with id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBossBarRemoveFlag",
+      "name": "Remove/Delete Bossbar Flag",
+      "documented": true,
+      "description": [
+        "Remove a flag from a ID based Bossbar."
+      ],
+      "patterns": [
+        "(remove|delete) [a] [the] flag %types.skrayfallbossbarflag% [to] [from] [the] bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "AddRemovePlayerFromGroupScore_effect",
+      "name": "Add/Remove Players from Group Scores",
+      "documented": true,
+      "description": [
+        "Add or removed a players group based score."
+      ],
+      "patterns": [
+        "(delete|remove) %player% from group [id based] score %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMaxHealth",
+      "name": "Max Health",
+      "documented": true,
+      "description": [
+        "Set max health by:",
+        "* Entity",
+        "* Value",
+        "This will change the maximum health of an entity"
+      ],
+      "patterns": [
+        "set rf max[imum] h(p|ealth) of %living entities% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetBossBar",
+      "name": "Add Player to ID Based Bossbar",
+      "documented": true,
+      "description": [
+        "Add a player to an ID based Bossbar."
+      ],
+      "patterns": [
+        "(add|set) bossbar %text% for %player%",
+        "(add|give) %players% [to] bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemovePlayerFromBossBar",
+      "name": "Remove Player from BossBar",
+      "documented": true,
+      "description": [
+        "Remove a player from a ID based Bossbar."
+      ],
+      "patterns": [
+        "remove %players% [from] bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteScore",
+      "name": "Delete Sidebar Score",
+      "documented": true,
+      "description": [
+        "Delete a sidebar score by:",
+        "* Name",
+        "* Player",
+        "This will delete a specified score from a specified player"
+      ],
+      "patterns": [
+        "delete score %text% in sidebar of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffNameOfScore",
+      "name": "Set Sidebar Name",
+      "documented": true,
+      "description": [
+        "Change the sidebar name by:",
+        "* Scoreboard",
+        "* Name",
+        "* Players",
+        "This will change the name of a player's sidebar. The sidebar of the player must have at least one score in order for it to show on the sidebar"
+      ],
+      "patterns": [
+        "set name of sidebar (of|for) %players% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChangeBossBarColor",
+      "name": "Set Bossbar Color",
+      "documented": true,
+      "description": [
+        "Set the color of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(set|edit) bossbar %text% colo[u]r to %types.skrayfallbossbarcolor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffActionBar",
+      "name": "Set Action Bar",
+      "documented": true,
+      "description": [
+        "Display Action Bar by:",
+        "* Player",
+        "* Text",
+        "This will display text above the player's hotbar for a few seconds. This is like the text you receive when changing the item in your hand"
+      ],
+      "patterns": [
+        "set action bar of %players% to %text%",
+        "set %player%['s] action bar to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChangeBossBarTitle",
+      "name": "Set Bossbar Title/Name",
+      "documented": true,
+      "description": [
+        "Set the name of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(set|edit) bossbar %text% (title|name) to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibBleed",
+      "name": "Bleed Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib bleed effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) bleed (effect|formation) (at|on|for|to) %entity/location% with id %text%"
+      ],
+      "examples": [
+        "command /bleedtest:",
+        "\ttrigger:",
+        "\t\tcreate a bleed effect to player with id \"test\"",
+        "\t\twait 10 seconds",
+        "\t\tmessage \"\u0026cDelete\"",
+        "\t\tdelete effect \"test\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibAtom",
+      "name": "Atom Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib atom effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) atom (effect|formation) (at|on|for|to) %entity/location% with id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChangeBossBarStyle",
+      "name": "Set Bossbar Style",
+      "documented": true,
+      "description": [
+        "Set the style of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(set|edit) bossbar %text% style to %types.skrayfallbossbarstyle%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEditGroupIdScore",
+      "name": "Update Group Score",
+      "documented": true,
+      "description": [
+        "Updates a group based score."
+      ],
+      "patterns": [
+        "(edit|update) score [with][in] group [id] %text% to %text% and %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibWave",
+      "name": "Wave Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib wave effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) wave (effect|formation) at %entity/location% with id %text% [with particle[s] %particles%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetMetaData",
+      "name": "Set Meta Data",
+      "documented": true,
+      "description": [
+        "Set a meta data on an entity to a value"
+      ],
+      "patterns": [
+        "set meta %text% for %entity% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEditIdScore",
+      "name": "Edit ID based score",
+      "documented": true,
+      "description": [
+        "Edit an ID based score."
+      ],
+      "patterns": [
+        "(edit|update) score [with] id %text% to %text% and %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTabTitles",
+      "name": "Set Tab Header \u0026 Footer",
+      "documented": true,
+      "description": [
+        "Modify Tab by:",
+        "* Header",
+        "* Footer",
+        "* Player",
+        "This will display a client side header and footer for a player"
+      ],
+      "patterns": [
+        "set tab header to %text% and footer to %text% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScoreTab",
+      "name": "Set Tablist Score",
+      "documented": true,
+      "description": [
+        "Set the tablist score by:",
+        "* Scoreboard",
+        "* Value",
+        "* Player",
+        "* Target",
+        "This will change the score for a player in the tablist"
+      ],
+      "patterns": [
+        "set tab[list] score of %player% to %number% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlaySoundPacket",
+      "name": "Play Sound",
+      "documented": true,
+      "description": [
+        "Play sound by:",
+        "* Player",
+        "* Client",
+        "* Volume",
+        "* This will play a sound to a player and nobody else",
+        "If you want a list of skRayFall sounds go https://hub.spigotmc.org/javadocs/spigot/ click ctrl + f and type 'sound' then press the down arrow once and then click the sound that is shown in green text and that will list all the sounds for you"
+      ],
+      "patterns": [
+        "play %text% to %players% [at volume %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScore",
+      "name": "Set Sidebar Score",
+      "documented": true,
+      "description": [
+        "Set score of a sidebar by:",
+        "* Scoreboard",
+        "* Name",
+        "* Value",
+        "* Player",
+        "This will change the score of a score in a player's sidebar or create a new score if it does not exist"
+      ],
+      "patterns": [
+        "set score %text% in sidebar of %player% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateGroupIdScore",
+      "name": "Create Group Based Score",
+      "documented": true,
+      "description": [
+        "Create a group ID based score and assign it to a player or multiple players."
+      ],
+      "patterns": [
+        "(set|create) group id [based] score %text% in sidebar for %players% to %number% with id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetIdBasedScore",
+      "name": "Set ID based Score",
+      "documented": true,
+      "description": [
+        "Make an ID based score in a players scoreboard. This method is ideal for creating complex text based scoreboards."
+      ],
+      "patterns": [
+        "(set|create) id [based] score %text% in sidebar of %player% to %number% with id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScoreBelowName",
+      "name": "Set Below Name Score",
+      "documented": true,
+      "description": [
+        "Set score of a sidebar by:",
+        "* Name",
+        "* Value",
+        "* Player",
+        "* Target",
+        "This will change the name and score below a player's name"
+      ],
+      "patterns": [
+        "set score %text% below %player% to %number% for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibCircle",
+      "name": "Circle Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib circle effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) circle (effect|formation) (at|on|for) %entity/location% with id %text% [with particle[s] %particles%] [(and|with) radius %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibLine",
+      "name": "Line Effect",
+      "documented": true,
+      "description": [
+        "Creates a EffectLib line effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) line (effect|formation) from %entity/location% to %entity/location% with id %text% [with particle[s] %particles%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibText",
+      "name": "Text Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib text effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) text (effect|formation) with text %text% as %particles% (at|on|for|to) %entities/location% with id %text%[(,| and) %number% large]"
+      ],
+      "examples": [
+        "command /texteffect:",
+        "\ttrigger:",
+        "\t\tapply the text effect with text \"Text Effect\" as Redstone to player with id \"texteffecttest\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlayResourcePackSound",
+      "name": "Play Resource Pack Sound",
+      "documented": true,
+      "description": [
+        "Play a sound from a resource pack."
+      ],
+      "patterns": [
+        "play (resource|[custom ]sound) [sound] pack %text% to %player% [at %location%] [(and|with) volume %number%] [(and|with) pitch %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibArc",
+      "name": "Arc Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib arc effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) arc (effect|formation) from %entity/location% to %entity/location% with id %text% [with particle[s] %particles%] [%number% high] [and %number% particles]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectTornado",
+      "name": "Tornado Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib tornado effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) tornado (effect|formation) at %entity/location% with id %text% [with tornado particle[s] %particles% and cloud particle[s] %particles%] [(set|and) radius %number%] [(set|and) max height %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTitle",
+      "name": "Send Title",
+      "documented": true,
+      "description": [
+        "Set title by:",
+        "* Name",
+        "* Subtitle",
+        "* Player",
+        "* Time",
+        "* Fadein",
+        "* Fadeout",
+        "This will send a title to a player with an optional subtitle and display time"
+      ],
+      "patterns": [
+        "send %players% title %text% [with subtitle %text%] [for %time span%] [with %time span% fade in and %time span% fade out]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateModernBossBar",
+      "name": "Create ID based Bossbar",
+      "documented": true,
+      "description": [
+        "Create a ID based Bossbar for a group of people."
+      ],
+      "patterns": [
+        "create (bossbar|boss bar) title[d] %text% and id %text% for %players% [with (value|progress) %number%] [with colors %types.skrayfallbossbarcolor%] [with style %types.skrayfallbossbarstyle%] [with flags %types.skrayfallbossbarflag%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibAnimatedBallEffect",
+      "name": "Animated Ball Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib animated ball effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) animated ball (effect|formation) (at|on|for|to) %entity/location% with id %text% [with particle %particles%] [offset by %number%, %number%(,| and) %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffParticles",
+      "name": "Show Particle",
+      "documented": true,
+      "description": [
+        "Show particle by:",
+        "* Player",
+        "* Location",
+        "* Amount",
+        "* Particle Type",
+        "This will display a particle at a given location for a player. This is client side!",
+        "[List of particles](https://gist.github.com/eyesniper2/935315532ef05fc56656)"
+      ],
+      "patterns": [
+        "show %number% %text% particle[s] at %location% for %player% [offset by %number%, %number%( and|,) %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "SingleIDScoreValue",
+      "name": "Single ID Score Value",
+      "documented": true,
+      "description": [
+        "These expressions will get either the name or value of a ID based score."
+      ],
+      "patterns": [
+        "score (value|number) (of|from) id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "GroupScoreValue",
+      "name": "Group Score Value",
+      "documented": true,
+      "description": [
+        "These expressions will get either the name or value of a group based score."
+      ],
+      "patterns": [
+        "group score (name|title) (of|from) id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRayfallOffhand",
+      "name": "skRayFall Offhand",
+      "documented": true,
+      "description": [
+        "Manipulate items in the players offhand/secondary hand."
+      ],
+      "patterns": [
+        "%player%['s] offhand",
+        "item in %player%['s] offhand"
+      ],
+      "examples": [
+        "command /offhand:",
+        "\ttrigger:",
+        "\t\tbroadcast \"%player's offhand%\"",
+        "\t\tset player's offhand to 1 diamond block"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprScoreBoardTitle",
+      "name": "Name/Title of Sidebar",
+      "documented": true,
+      "description": [
+        "Get the name/title of a players side bar."
+      ],
+      "patterns": [
+        "sidebar (title|name) for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "SingleIDScoreValue_expression",
+      "name": "Single ID Score Value",
+      "documented": true,
+      "description": [
+        "These expressions will get either the name or value of a ID based score."
+      ],
+      "patterns": [
+        "score (name|title) (of|from) id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTextToLocation",
+      "name": "Convert Text to Location",
+      "documented": true,
+      "description": [
+        "Convert a comma separated string of x, y and z cords into a location. eg. \"1.3,4.5,1.5\" to a location"
+      ],
+      "patterns": [
+        "%text% converted to location"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprBossBarTitle",
+      "name": "Title/Name of BossBar",
+      "documented": true,
+      "description": [
+        "Get the name of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(title|name) of bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "GroupScoreValue_expression",
+      "name": "Group Score Value",
+      "documented": true,
+      "description": [
+        "These expressions will get either the name or value of a group based score."
+      ],
+      "patterns": [
+        "group score (value|number) (of|from) id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBossBarValue",
+      "name": "Value/Progress of Bossbar",
+      "documented": true,
+      "description": [
+        "Get the value of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(value|progress) of bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprNumberOfEnchants",
+      "name": "Number of Enchantments",
+      "documented": true,
+      "description": [
+        "Get the number of enchantments on an item."
+      ],
+      "patterns": [
+        "number of enchant[ment]s on %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMetaData",
+      "name": "Meta Data",
+      "documented": true,
+      "description": [
+        "Get the meta data value for an entity"
+      ],
+      "patterns": [
+        "meta %text% for %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSpecificEnchantIndex",
+      "name": "Info of Enchantment",
+      "documented": true,
+      "description": [
+        "Get the presentable info of a specific enchantment number of an item."
+      ],
+      "patterns": [
+        "info of enchant[ment] %number% (of|on) %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAbsoluteInventoryCount",
+      "name": "Absolute Amount of Items",
+      "documented": true,
+      "description": [
+        "Get the number of items in a player’s inventory that are an absolute match to a sample item. To match they must have the same enchants, name and lore."
+      ],
+      "patterns": [
+        "(absolute|complex|abs) number of %item stack% in %player%['s] (inventory|inv)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprNoNbt",
+      "name": "No NBT",
+      "documented": true,
+      "description": [
+        "Removes all NBT tags by:",
+        "Item Stack",
+        "Using this expression will remove all vanilla minecraft lore from an item. For example a diamond sword would not show the vanilla +7 damage in the lore anymore"
+      ],
+      "patterns": [
+        "%item stacks% with no nbt"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprArmorValue",
+      "name": "Armor Value",
+      "documented": true,
+      "description": [
+        "Get a players armor value."
+      ],
+      "patterns": [
+        "%player%['s] armo[u]r value"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprShinyItem",
+      "name": "Shiny Item",
+      "documented": true,
+      "description": [
+        "Show Items by:",
+        "* Glow",
+        "Makes an item glow as an enchanted item but without the lore"
+      ],
+      "patterns": [
+        "shiny %item stacks%"
+      ],
+      "examples": [
+        "give player shiny diamond"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "skrayfallbossbarcolor",
+      "name": "Bossbar Color",
+      "documented": true,
+      "description": [
+        "A data type to call the colors for the new 1.9 bossbars."
+      ],
+      "patterns": [
+        "blue, green, pink, purple, red, white or yellow"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "skrayfallbossbarflag",
+      "name": "Bossbar Flag",
+      "documented": true,
+      "description": [
+        "Bar Flags to support the new 1.9 bossbars."
+      ],
+      "patterns": [
+        "create fog, darken sky or play boss music"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "skrayfallbossbarstyle",
+      "name": "Bossbar Style",
+      "documented": true,
+      "description": [
+        "Bossbar styles to support the new 1.9 BossBar."
+      ],
+      "patterns": [
+        "segmented 10, segmented 12, segmented 20, segmented 6 and solid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [
+    "The id \"CondCoreProtectIsNaturalUnnatural\" is used in categories condition and condition: the condition one is renamed \"CondCoreProtectIsNaturalUnnatural_condition\".",
+    "The id \"AddRemovePlayerFromGroupScore\" is used in categories effect and effect: the effect one is renamed \"AddRemovePlayerFromGroupScore_effect\".",
+    "The id \"SingleIDScoreValue\" is used in categories expression and expression: the expression one is renamed \"SingleIDScoreValue_expression\".",
+    "The id \"GroupScoreValue\" is used in categories expression and expression: the expression one is renamed \"GroupScoreValue_expression\"."
+  ],
+  "stats": {
+    "total": 77,
+    "ambiguous": 0,
+    "undocumented": 4
+  }
+}

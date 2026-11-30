@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "sknms",
+  "name": "SkNMS",
+  "repo": "ShaneBeee/SkNMS",
+  "latest": "20261130-152429-1.7.0-26.3",
+  "generations": [
+    {
+      "id": "20261130-152429-1.7.0-26.3",
+      "release": {
+        "tag": "1.7.0-26.3",
+        "name": "Version Support",
+        "url": "https://modrinth.com/plugin/sknms/version/zQpsNy8f",
+        "publishedAt": "2026-10-31T16:49:47.47804Z"
+      },
+      "assetId": 0,
+      "assetName": "SkNMS-1.7.0-26.3.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/GcWbK3W3/versions/zQpsNy8f/SkNMS-1.7.0-26.3.jar",
+      "jarSha256": "1584cd17db38e23db2e73979df4307e4f095cf59a0284b7da413d4bd7a46118f",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-152429-1.7.0-26.3.json",
+      "syntaxCount": 22,
+      "plugin": {
+        "name": "SkNMS",
+        "version": "1.7.0-26.3",
+        "apiVersion": "26.3"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "SkBee"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T15:24:29Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    }
+  ]
+}

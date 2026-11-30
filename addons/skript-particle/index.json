@@ -3,8 +3,40 @@
   "slug": "skript-particle",
   "name": "skript-particle",
   "repo": "sovdeeth/skript-particle",
-  "latest": "20261129-194541-v1.4.1",
+  "latest": "20261130-152429-v1.4.1",
   "generations": [
+    {
+      "id": "20261130-152429-v1.4.1",
+      "release": {
+        "tag": "v1.4.1",
+        "name": "v1.4.1",
+        "url": "https://github.com/sovdeeth/skript-particle/releases/tag/v1.4.1",
+        "publishedAt": "2026-04-15T20:44:42Z"
+      },
+      "assetId": 397267407,
+      "assetName": "skript-particle-1.4.1.jar",
+      "jarUrl": "https://github.com/sovdeeth/skript-particle/releases/download/v1.4.1/skript-particle-1.4.1.jar",
+      "jarSha256": "61a82d608c496601c31ddd4874d0d97cf08487d5f26fee5b52b585789da6114d",
+      "reason": "optional dependency added to deps.json",
+      "status": "succeeded",
+      "file": "20261130-152429-v1.4.1.json",
+      "syntaxCount": 54,
+      "plugin": {
+        "name": "skript-particle",
+        "version": "1.4.1",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "SkBee"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T15:24:29Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
     {
       "id": "20261129-194541-v1.4.1",
       "release": {

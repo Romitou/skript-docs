@@ -1,0 +1,322 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkNMS",
+    "version": "1.7.0-26.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "packet_receivedsent",
+      "name": "On Packet Received/Sent",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "packet received",
+        "packet sent"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffRegistrySerialization",
+      "name": "Registry Serialization",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(dump|serialize) %enchantments/biomes% to [json|data[ ]pack] file"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffApplyBiomeCarver",
+      "name": "Apply Biome Carver",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply [biome] carver[s] %texts%",
+        "apply default [biome] carvers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffApplyBiomeTag",
+      "name": "Apply Biome Tag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply to [biome] tag[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffApplyBiomeFeature",
+      "name": "Apply Biome Feature",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply [biome] feature[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffApplyTag",
+      "name": "Apply Tag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply %objects% to tag"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffApplyEnvironmentalAttribute",
+      "name": "Apply Environmental Attribute",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set environment[al] attribute %text/environmentattribute% to %boolean (yes/no)/number/color%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffApplyBiomeSpawner",
+      "name": "Apply Biome Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply spawner (of|for) %minecraftentitytypes% with weight [of] %integer% [[and] with min count %integer% [[and] max count %integer%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBlockFill",
+      "name": "Block Fill",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fill blocks within %location% and %location% with %block data% [to replace %block data%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBiomeFill",
+      "name": "Biome Fill",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fill biome within %location% and %location% with %namespacedkey/biome% [to replace %namespacedkey/biome%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlaceFeature",
+      "name": "Place Feature",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "place (configured|placed) feature %text/namespacedkey% %direction% %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAvailableKeys",
+      "name": "Available Keys",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] available configured feature keys",
+        "[all] available placed feature keys",
+        "[all] available structure keys",
+        "[all] available structure template keys"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "namespacedkey"
+    },
+    {
+      "id": "ExprLocalDifficulty",
+      "name": "Local Difficulty",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (local|regional) difficulty of %locations%",
+        "%locations%'[s] (local|regional) difficulty"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBlockDataForPlacement",
+      "name": "Block Data For Placement",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block[ ]data for placement (of|from) %players% [using %item type%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "ExprParticleOption",
+      "name": "Particle Option",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "particle option of %particle/minecraftparticle% [(with data|using) %object%] [and] with probability %float%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "particle option"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecBiomeSpecialEffects",
+      "name": "Biome Special Effects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "effects"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecBiomeFeatures",
+      "name": "Biome Features",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "raw_generation",
+        "lakes",
+        "local_modifications",
+        "underground_structures",
+        "surface_structures",
+        "strongholds",
+        "underground_ores",
+        "underground_decoration",
+        "fluid_springs",
+        "vegetal_decoration",
+        "top_layer_modification"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecBiomeSpawners",
+      "name": "Biome Spawners",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "monster",
+        "creature",
+        "ambient",
+        "axolotls",
+        "underground_water_creature",
+        "water_creature",
+        "water_ambient",
+        "misc"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecBiomeRegister",
+      "name": "Biome Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [new] [custom] biome"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecEnchantmentRegister",
+      "name": "Enchantment Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [new] [custom] enchantment"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecTagRegister",
+      "name": "Tag Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register tag %text/tagkey/namespacedkey% to %registrykey%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [
+    {
+      "id": "StructRegistryRegistration",
+      "name": "Registry Registration",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "registry registration"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 22,
+    "ambiguous": 0,
+    "undocumented": 22
+  }
+}

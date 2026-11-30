@@ -3,7 +3,40 @@
   "slug": "skript-simple-voice-chat",
   "name": "skript-simple-voice-chat",
   "repo": "TheLimeGlass/skript-simple-voice-chat",
+  "latest": "20261130-152429-1.0.5",
   "generations": [
+    {
+      "id": "20261130-152429-1.0.5",
+      "release": {
+        "tag": "1.0.5",
+        "name": "1.0.5",
+        "url": "https://github.com/TheLimeGlass/skript-simple-voice-chat/releases/tag/1.0.5",
+        "publishedAt": "2026-04-18T01:15:50Z"
+      },
+      "assetId": 399043674,
+      "assetName": "skript-simple-voice-chat-1.0.5.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/skript-simple-voice-chat/releases/download/1.0.5/skript-simple-voice-chat-1.0.5.jar",
+      "jarSha256": "57aa48d7e6183d372325e7fd86a6c50c2500b02114dcbaabf9d6d80cd73bcd0e",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261130-152429-1.0.5.json",
+      "syntaxCount": 36,
+      "plugin": {
+        "name": "skript-simple-voice-chat",
+        "version": "1.0.3",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "voicechat"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T15:24:29Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
     {
       "id": "20261130-081437-1.0.5",
       "release": {
