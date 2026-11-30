@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "skscraft",
+  "name": "skScraft",
+  "repo": "scraft-official/skScraft",
+  "generations": [
+    {
+      "id": "20261130-143943-1.5",
+      "release": {
+        "tag": "1.5",
+        "name": "skScraft 1.5 - Titles, ActionBars and more...",
+        "url": "https://github.com/scraft-official/skScraft/releases/tag/1.5",
+        "publishedAt": "2021-04-28T16:30:01Z"
+      },
+      "assetId": 35981928,
+      "assetName": "skScraft.-.Version.1.5.jar",
+      "jarUrl": "https://github.com/scraft-official/skScraft/releases/download/1.5/skScraft.-.Version.1.5.jar",
+      "jarSha256": "6e8e4b2d1466c12364d1ec1ba62da9bedd35c5696b5060a64d7f3d3802dcb929",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin skScraft did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-143943-1.5.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "skScraft",
+        "version": "1.5",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: BungeeBridgeC. The syntaxes skScraft only registers when they are installed are missing.",
+        "skScraft did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "skScraft did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T14:39:43Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

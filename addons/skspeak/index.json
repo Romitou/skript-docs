@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skspeak",
+  "name": "SkSpeak",
+  "repo": "CoderCreep/SkSpeak",
+  "latest": "20261130-143943-1.3",
+  "generations": [
+    {
+      "id": "20261130-143943-1.3",
+      "release": {
+        "tag": "1.3",
+        "name": "SkSpeak - Client is online Expression and Edit Client Channel Group Effect",
+        "url": "https://github.com/CoderCreep/SkSpeak/releases/tag/1.3",
+        "publishedAt": "2021-05-05T18:16:01Z"
+      },
+      "assetId": 36461217,
+      "assetName": "SkSpeak.jar",
+      "jarUrl": "https://github.com/CoderCreep/SkSpeak/releases/download/1.3/SkSpeak.jar",
+      "jarSha256": "09f99f85335bbad74dac9354b8798159fb0de2ead9e47c86af31344fdbb493d3",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-143943-1.3.json",
+      "syntaxCount": 28,
+      "plugin": {
+        "name": "SkSpeak",
+        "version": "1.3",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T14:39:43Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

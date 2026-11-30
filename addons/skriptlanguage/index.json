@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "slug": "skriptlanguage",
+  "name": "SkriptLanguage",
+  "repo": "JakeGBLP/SkriptLanguage-Addon",
+  "generations": [
+    {
+      "id": "20261130-143943-1.2.0",
+      "release": {
+        "tag": "1.2.0",
+        "name": "SkriptLanguage-Addon v1.2.0",
+        "url": "https://github.com/JakeGBLP/SkriptLanguage-Addon/releases/tag/1.2.0",
+        "publishedAt": "2023-01-29T23:54:41Z"
+      },
+      "assetId": 93526248,
+      "assetName": "SkriptLanguage-1.2.0.jar",
+      "jarUrl": "https://github.com/JakeGBLP/SkriptLanguage-Addon/releases/download/1.2.0/SkriptLanguage-1.2.0.jar",
+      "jarSha256": "869e05340854d3013b42435eef7dbcda1cfc5a55c4a50932ec5f67fc00fc359f",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin SkriptLanguage did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-143943-1.2.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkriptLanguage",
+        "version": "1.2.0",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "SkriptLanguage did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "SkriptLanguage did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T14:39:43Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

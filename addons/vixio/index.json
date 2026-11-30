@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "slug": "vixio",
+  "name": "Vixio",
+  "repo": "iBlitzkriegi/Vixio",
+  "generations": [
+    {
+      "id": "20261130-143943-v2.0.7",
+      "release": {
+        "tag": "v2.0.7",
+        "name": "Update to new Discord bot changes",
+        "url": "https://github.com/iBlitzkriegi/Vixio/releases/tag/v2.0.7",
+        "publishedAt": "2020-10-02T01:03:45Z"
+      },
+      "assetId": 26450136,
+      "assetName": "Vixio-2.0.7.jar",
+      "jarUrl": "https://github.com/iBlitzkriegi/Vixio/releases/download/v2.0.7/Vixio-2.0.7.jar",
+      "jarSha256": "677f2e3eac0debf3aa86f8baf8bf0c2c728576ce89caa00bcfe5d4e9ed79dc8d",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Vixio did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-143943-v2.0.7.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Vixio",
+        "version": "2.0.7",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Vixio did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Vixio did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T14:39:43Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

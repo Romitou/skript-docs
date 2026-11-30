@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skungee",
+  "name": "Skungee",
+  "repo": "Skungee/Skungee-2.0.0",
+  "latest": "20261130-143943-2.0.0-BETA-5",
+  "generations": [
+    {
+      "id": "20261130-143943-2.0.0-BETA-5",
+      "release": {
+        "tag": "2.0.0-BETA-5",
+        "name": "Update libraries",
+        "url": "https://github.com/Skungee/Skungee-2.0.0/releases/tag/2.0.0-BETA-5",
+        "publishedAt": "2023-04-17T22:14:25Z"
+      },
+      "assetId": 104130415,
+      "assetName": "Skungee-2.0.0-BETA-5.jar",
+      "jarUrl": "https://github.com/Skungee/Skungee-2.0.0/releases/download/2.0.0-BETA-5/Skungee-2.0.0-BETA-5.jar",
+      "jarSha256": "c5b4a2405a0c040336acc811c8dd3cae54c85377ebb3bc9b48101abc266829e4",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-143943-2.0.0-BETA-5.json",
+      "syntaxCount": 20,
+      "plugin": {
+        "name": "Skungee",
+        "version": "2.0.0-BETA-5",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T14:39:43Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

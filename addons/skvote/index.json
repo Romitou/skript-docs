@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skvote",
+  "name": "SkVote",
+  "repo": "Ashalinux/SkVote",
+  "latest": "20261130-143943-v1.0",
+  "generations": [
+    {
+      "id": "20261130-143943-v1.0",
+      "release": {
+        "tag": "v1.0",
+        "name": "SkVote v1.0",
+        "url": "https://github.com/Ashalinux/SkVote/releases/tag/v1.0",
+        "publishedAt": "2026-04-13T03:46:49Z"
+      },
+      "assetId": 395113604,
+      "assetName": "SkVote-1.0.jar",
+      "jarUrl": "https://github.com/Ashalinux/SkVote/releases/download/v1.0/SkVote-1.0.jar",
+      "jarSha256": "ccc1d79c2f6dc630ee9a1512dec2c1a233655a4aa9eeffef82a86d029ba7a182",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-143943-v1.0.json",
+      "syntaxCount": 1,
+      "plugin": {
+        "name": "SkVote",
+        "version": "1.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T14:39:43Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

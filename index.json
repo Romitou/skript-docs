@@ -1547,6 +1547,269 @@
         "release": "v1.7.2",
         "status": "succeeded"
       }
+    },
+    {
+      "slug": "skriptdisplays",
+      "name": "SkriptDisplays",
+      "repo": "DjDisaster/SkriptDisplays",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-143943-Update3",
+        "release": "Update3",
+        "file": "addons/skriptdisplays/20261130-143943-Update3.json",
+        "syntaxCount": 19,
+        "jarSha256": "8d14c7fae918ae92fc45393ec1827386e991d79047a19d2ddab9042c19dcdbef",
+        "generatedAt": "2026-11-30T14:39:43Z"
+      },
+      "last": {
+        "generation": "20261130-143943-Update3",
+        "release": "Update3",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skriptlanguage",
+      "name": "SkriptLanguage",
+      "repo": "JakeGBLP/SkriptLanguage-Addon",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-1.2.0",
+        "release": "1.2.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skriptmail",
+      "name": "SkriptMail",
+      "repo": "cooffeeRequired/SkriptMail",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-1.3",
+        "release": "1.3",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_FOUND"
+      }
+    },
+    {
+      "slug": "skriptsa",
+      "name": "SkriptSA",
+      "repo": "Jannick05/SkriptSA",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-v1.0.4",
+        "release": "v1.0.4",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skscraft",
+      "name": "skScraft",
+      "repo": "scraft-official/skScraft",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-1.5",
+        "release": "1.5",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skspeak",
+      "name": "SkSpeak",
+      "repo": "CoderCreep/SkSpeak",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-143943-1.3",
+        "release": "1.3",
+        "file": "addons/skspeak/20261130-143943-1.3.json",
+        "syntaxCount": 28,
+        "jarSha256": "09f99f85335bbad74dac9354b8798159fb0de2ead9e47c86af31344fdbb493d3",
+        "generatedAt": "2026-11-30T14:39:43Z"
+      },
+      "last": {
+        "generation": "20261130-143943-1.3",
+        "release": "1.3",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skstorage",
+      "name": "SkStorage",
+      "repo": "Losin6450/SkStorage",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-1.0",
+        "release": "1.0",
+        "status": "failed",
+        "errorCode": "NO_SYNTAX"
+      }
+    },
+    {
+      "slug": "sktabcompleter",
+      "name": "SkTabCompleter",
+      "repo": "xoxRyze/SkTabCompleter",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-v1.2",
+        "release": "v1.2",
+        "status": "failed",
+        "errorCode": "NO_SYNTAX"
+      }
+    },
+    {
+      "slug": "sktrace",
+      "name": "Sktrace",
+      "repo": "KalpeGames/skTrace",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-v0.1.5",
+        "release": "v0.1.5",
+        "status": "failed",
+        "errorCode": "NO_SYNTAX"
+      }
+    },
+    {
+      "slug": "skungee",
+      "name": "Skungee",
+      "repo": "Skungee/Skungee-2.0.0",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-143943-2.0.0-BETA-5",
+        "release": "2.0.0-BETA-5",
+        "file": "addons/skungee/20261130-143943-2.0.0-BETA-5.json",
+        "syntaxCount": 20,
+        "jarSha256": "c5b4a2405a0c040336acc811c8dd3cae54c85377ebb3bc9b48101abc266829e4",
+        "generatedAt": "2026-11-30T14:39:43Z"
+      },
+      "last": {
+        "generation": "20261130-143943-2.0.0-BETA-5",
+        "release": "2.0.0-BETA-5",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skvelo",
+      "name": "SkVelo",
+      "repo": "EindreistigerMcM/skript-velocity",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-143943-1.0.6",
+        "release": "1.0.6",
+        "file": "addons/skvelo/20261130-143943-1.0.6.json",
+        "syntaxCount": 4,
+        "jarSha256": "09c7a64fe0954d7bcbc7497573d8c37f30904f8fff1300bd0bc2d783a1bba634",
+        "generatedAt": "2026-11-30T14:39:43Z"
+      },
+      "last": {
+        "generation": "20261130-143943-1.0.6",
+        "release": "1.0.6",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skvote",
+      "name": "SkVote",
+      "repo": "Ashalinux/SkVote",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-143943-v1.0",
+        "release": "v1.0",
+        "file": "addons/skvote/20261130-143943-v1.0.json",
+        "syntaxCount": 1,
+        "jarSha256": "ccc1d79c2f6dc630ee9a1512dec2c1a233655a4aa9eeffef82a86d029ba7a182",
+        "generatedAt": "2026-11-30T14:39:43Z"
+      },
+      "last": {
+        "generation": "20261130-143943-v1.0",
+        "release": "v1.0",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "sky",
+      "name": "Sky",
+      "repo": "TheLimeGlass/Sky",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-1.1.0",
+        "release": "1.1.0",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "tabsk",
+      "name": "TABsk",
+      "repo": "Strokkur424/TABsk",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-143943-v0.0.2",
+        "release": "v0.0.2",
+        "file": "addons/tabsk/20261130-143943-v0.0.2.json",
+        "syntaxCount": 5,
+        "jarSha256": "e8d68367c7441d2687fb8bc963a4a04879aa42d6acef8445cbc37a1a64f06800",
+        "generatedAt": "2026-11-30T14:39:43Z"
+      },
+      "last": {
+        "generation": "20261130-143943-v0.0.2",
+        "release": "v0.0.2",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "viaskript",
+      "name": "ViaSkript",
+      "repo": "LightningReflex/ViaSkript",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-1.0",
+        "release": "1.0",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "vixio",
+      "name": "Vixio",
+      "repo": "iBlitzkriegi/Vixio",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-143943-v2.0.7",
+        "release": "v2.0.7",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "xiaojie-gui",
+      "name": "xiaojie-gui",
+      "repo": "heyhey123-git/xiaojie-gui",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-143943-v2.0.1",
+        "release": "v2.0.1",
+        "file": "addons/xiaojie-gui/20261130-143943-v2.0.1.json",
+        "syntaxCount": 64,
+        "jarSha256": "90235f1794db55947fc9986fc179dcbd76d22ce8ba0ff9726a23f95d9efde78b",
+        "generatedAt": "2026-11-30T14:39:43Z"
+      },
+      "last": {
+        "generation": "20261130-143943-v2.0.1",
+        "release": "v2.0.1",
+        "status": "succeeded"
+      }
     }
   ]
 }

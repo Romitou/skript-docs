@@ -1,0 +1,375 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skungee",
+    "version": "2.0.0-BETA-5",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "signal",
+      "name": "On signal",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "signal[s] receive"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsOnline",
+      "name": "Server is Online",
+      "documented": true,
+      "description": [
+        "Check if a server is online."
+      ],
+      "patterns": [
+        "%types.skungeeserver% (is|are) online",
+        "%types.skungeeserver% (isn't|is not|aren't|are not) online"
+      ],
+      "examples": [
+        "if server \"hub\" is online:",
+        "\tmessage \"The hub is correctly online\""
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffSignal",
+      "name": "Signal",
+      "documented": true,
+      "description": [
+        "Send a signal to another server. Signals act like a messaging system to talk between servers. Use the signal event to listen to the signal for the other servers."
+      ],
+      "patterns": [
+        "[send] signal[s] [message[s]] %texts% [to %types.skungeeserver%]"
+      ],
+      "examples": [
+        "send signal message \"START Skywars\" to server \"Skyblock\""
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffServerCommand",
+      "name": "Server Command",
+      "documented": true,
+      "description": [
+        "Execute a command on another server."
+      ],
+      "patterns": [
+        "execute command %texts% on %types.skungeeserver%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBungeePlayerCommand",
+      "name": "Bungee Player Command",
+      "documented": true,
+      "description": [
+        "Force a player to chat or execute a command, add a slash / to make it a command."
+      ],
+      "patterns": [
+        "execute [[prox(ied|y)] players] %types.skungeeplayer% command %texts%",
+        "make [[prox(ied|y)] players] %types.skungeeplayer% (say|chat) %texts%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMessage",
+      "name": "Proxy Message",
+      "documented": true,
+      "description": [
+        "Send a message to any players on the proxy."
+      ],
+      "patterns": [
+        "(message|send) %texts% to [(all [[of] the]|the)] prox(ied|y) [players] [%types.skungeeplayer%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffActionbar",
+      "name": "Proxy Actionbar",
+      "documented": true,
+      "description": [
+        "Send an actionbar to any player on the proxy."
+      ],
+      "patterns": [
+        "(send|display|show) [an] action[ ]bar [with [(text|message)]] %text% to [prox(ied|y)] [(player|uuid)[s]] %types.skungeeplayer%"
+      ],
+      "examples": [
+        "send actionbar \"example\" to all proxied players",
+        "send actionbar \"example\" to proxied player uuid of {somevariable}"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffConnect",
+      "name": "Connect Player To Server",
+      "documented": true,
+      "description": [
+        "Send a player to another server on the proxy."
+      ],
+      "patterns": [
+        "(connect|send) [[prox(ied|y)] players] %types.skungeeplayer% to [proxy] %types.skungeeserver%"
+      ],
+      "examples": [
+        "connect all proxied players on server \"Hub\" to server \"Skyblock\"",
+        "connect player to server \"Hub\""
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprSignals",
+      "name": "Signals Event Expression",
+      "documented": true,
+      "description": [
+        "An expression that contains a list of the signal messages used in the on signal receive event."
+      ],
+      "patterns": [
+        "[event-]signal[s] [messages]"
+      ],
+      "examples": [
+        "on signal receive:",
+        "\tmessage signals to all players",
+        "\tif signals contains \"START\":",
+        "\t\tstartSkywarsGame()"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprProxyServers",
+      "name": "Proxy Servers",
+      "documented": true,
+      "description": [
+        "Grab all the proxy servers."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] [prox(ied|y)] servers"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skungee Server"
+    },
+    {
+      "id": "ExprProxyPlayers",
+      "name": "Proxied Players",
+      "documented": true,
+      "description": [
+        "Grab a SkungeePlayer instance of players from the network."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] prox(ied|y) players [o(f|n) %types.skungeeserver%]"
+      ],
+      "examples": [
+        "set {_networkPlayers::*} to all proxied players"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skungee Player"
+    },
+    {
+      "id": "ExprServer",
+      "name": "Server",
+      "documented": true,
+      "description": [
+        "Grab a server by name or none if not present."
+      ],
+      "patterns": [
+        "[proxy] server[s] %texts%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skungee Server"
+    },
+    {
+      "id": "ExprNetworkVariable",
+      "name": "Network Variable",
+      "documented": true,
+      "description": [
+        "A variable that is shared between all proxy servers on the network, can be set, added, removed etc. Acts just like a normal variable."
+      ],
+      "patterns": [
+        "(network|proxy) variable %objects%"
+      ],
+      "examples": [
+        "message network variable {example::here} to player"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprServerVersion",
+      "name": "Server Version",
+      "documented": true,
+      "description": [
+        "Grabs the version of servers on the proxy."
+      ],
+      "patterns": [
+        "[the] version of %types.skungeeserver%",
+        "%types.skungeeserver%'[s] version"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerServer",
+      "name": "Player Server",
+      "documented": true,
+      "description": [
+        "Grabs the name of the server the defined players are on."
+      ],
+      "patterns": [
+        "[the] [(current|connected)] server[s] of %types.skungeeplayer%",
+        "%types.skungeeplayer%'[s] [(current|connected)] server[s]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skungee Server"
+    },
+    {
+      "id": "ExprServerMaxPlayers",
+      "name": "Server Max Players",
+      "documented": true,
+      "description": [
+        "Grabs the max players of servers on the proxy."
+      ],
+      "patterns": [
+        "[the] (max[imum] player count|[max[imum]] player limit) of %types.skungeeserver%",
+        "%types.skungeeserver%'[s] (max[imum] player count|[max[imum]] player limit)"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprServerMotd",
+      "name": "Server MOTD",
+      "documented": true,
+      "description": [
+        "Grabs the motd of servers on the proxy."
+      ],
+      "patterns": [
+        "[the] (message of the day|motd) of %types.skungeeserver%",
+        "%types.skungeeserver%'[s] (message of the day|motd)"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprServerWhitelisted",
+      "name": "Server Whitelisted",
+      "documented": true,
+      "description": [
+        "Grabs the whitelisted players of servers on the proxy."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] whitelisted players of [server[s]] %types.skungeeserver%",
+        "[(all [[of] the]|the)] [server[s]] %types.skungeeserver%'[s] whitelisted players"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "skungeeserver",
+      "name": "Skungee Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skungeeserver"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "skungeeplayer",
+      "name": "Skungee Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skungeeplayer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 20,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

@@ -1,0 +1,1425 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "xiaojie-gui",
+    "version": "2.0.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "page_turn",
+      "name": "On Page Turn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "page turn"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "menu_close",
+      "name": "On Menu Close",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "menu close"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "menu_open",
+      "name": "On Menu Open",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "menu open"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "menu_interact",
+      "name": "On Menu Interact",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "menu interact"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondMenuDestroyed",
+      "name": "Menu is Destroyed",
+      "documented": true,
+      "description": [
+        "Checks whether the given menu is destroyed.",
+        "A destroyed menu cannot be opened or interacted with.",
+        "Menus are usually destroyed when a new menu with the same ID is created, or when the server shuts down."
+      ],
+      "patterns": [
+        "[the] [menu] %menu% (is|was) destroyed",
+        "[the] [menu] %menu% (isn't|is not|wasn't|was not) destroyed"
+      ],
+      "examples": [
+        "if the menu with id \"main_menu\" is destroyed:",
+        "    send \"The main menu has been destroyed and can no longer be used.\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondPlayerInvHidden",
+      "name": "Player Inventory Hidden",
+      "documented": true,
+      "description": [
+        "Checks whether the player inventory section in a menu is hidden or visible."
+      ],
+      "patterns": [
+        "player inventory of %menu% is hidden",
+        "player inventory of %menu% (isn't|is not) hidden"
+      ],
+      "examples": [
+        "if player inventory of {_menu} is hidden:",
+        "    send \"The player inventory is hidden in this menu.\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIconsLocked",
+      "name": "Icons Locked",
+      "documented": true,
+      "description": [
+        "Checks whether the slots a menu's pages give an icon to are the menu's own, which is what `with locked",
+        "icons` sets and what `lock the icons of %menu%` can turn on and off."
+      ],
+      "patterns": [
+        "[the] icons of %menu% (is|are) locked",
+        "[the] icons of %menu% (isn't|is not|aren't|are not) locked"
+      ],
+      "examples": [
+        "if the icons of {_menu} are locked:",
+        "    send \"You cannot take anything out of this menu.\" to player"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffHidePlayerInv",
+      "name": "Hide Player Inventory",
+      "documented": true,
+      "description": [
+        "Hide or show the player inventory section in a menu.",
+        "Showing it is refused for a menu whose page lays the rows below the container out (a `player layout`): those rows are the menu's own space there, and a window cannot be half the page's and half the player's. Build the menu without a player layout to give the player that half back."
+      ],
+      "patterns": [
+        "hide player inventory of %menu%",
+        "show player inventory of %menu%"
+      ],
+      "examples": [
+        "hide player inventory of {_menu}",
+        "show player inventory of {_menu}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLockIcons",
+      "name": "Lock Icons",
+      "documented": true,
+      "description": [
+        "Lock or unlock the slots a menu's pages give an icon to, which is the same switch `with locked icons`",
+        "sets when the menu is created.",
+        "Locked slots cannot be taken from, put into, swapped, dropped or collected from, and a drag that",
+        "touches one is refused as a whole; the slots a layout leaves empty stay the player's.",
+        "This changes what happens to the *next* interaction, so nothing on screen changes now."
+      ],
+      "patterns": [
+        "lock [the] icons of %menu%",
+        "unlock [the] icons of %menu%"
+      ],
+      "examples": [
+        "edit menu with id \"main_menu\":",
+        "    lock the icons of the menu with id \"main_menu\""
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDestroyMenu",
+      "name": "Destroy Menu",
+      "documented": true,
+      "description": [
+        "Destroy the given menu.",
+        "A destroyed menu cannot be opened or interacted with.",
+        "If a menu is destroyed while players have it open, their menus will be forcibly closed.",
+        "If the menu has been destroyed already, this effect does nothing."
+      ],
+      "patterns": [
+        "destroy [the] menu %menu%",
+        "destroy [the] menu with id %text%"
+      ],
+      "examples": [
+        "destroy the menu {_menu}",
+        "destroy the menu with id \"main_menu\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCloseMenu",
+      "name": "Close Menu",
+      "documented": true,
+      "description": [
+        "Close the menu for a player (if opened)."
+      ],
+      "patterns": [
+        "(close|close down|shut) [the] (menu|gui) (for|to) %player%"
+      ],
+      "examples": [
+        "close the menu for player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCloseSession",
+      "name": "Close Menu Session",
+      "documented": true,
+      "description": [
+        "Closes a menu session, effectively closing the menu for the player."
+      ],
+      "patterns": [
+        "close [the] (menu [(session|window)]|session|window) %menu window%",
+        "close [the] menu (session|window) of %player%"
+      ],
+      "examples": [
+        "close the menu session of player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffClearSession",
+      "name": "Clear Session",
+      "documented": true,
+      "description": [
+        "Clears the menu session of the given player(s).",
+        "This will remove the content of the gui they have open, but will not close the gui itself.",
+        "If 'refresh' is specified, the player's gui will be refreshed to reflect the cleared session.",
+        "A menu, session or window keyword is required; bare 'clear' keeps Skript's variable deletion behavior."
+      ],
+      "patterns": [
+        "clear [the] (menu [(session|window)]|session|window) %menu window% [and refresh]",
+        "clear [the] menu (session|window) of %player% [and refresh]"
+      ],
+      "examples": [
+        "clear the menu session player's menu session and refresh"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUpdateSessionTitle",
+      "name": "Update Menu Session Title",
+      "documented": true,
+      "description": [
+        "Update the title of a menu session.",
+        "The title is quoted text, or a value that already is a text component.",
+        "If 'and refresh' is included, the inventory view will be refreshed to reflect the new title immediately."
+      ],
+      "patterns": [
+        "update title of [the] [menu] [(session|window)] %menu window% to %text% [and refresh]",
+        "update title of [the] [menu] [(session|window)] %menu window% to %object% [and refresh]"
+      ],
+      "examples": [
+        "update title of menu session {_session} to \"New Title\" and refresh"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRefreshSession",
+      "name": "Refresh Menu Session",
+      "documented": true,
+      "description": [
+        "Refresh the menu session, updating the inventory view.",
+        "If a slot number is provided, only that slot will be refreshed.",
+        "If no slot number is provided, the entire inventory will be refreshed.",
+        "Does nothing if the menu receptacle mode is static or the session is not active."
+      ],
+      "patterns": [
+        "refresh [the slot %number% in] [the] (menu [(session|window)]|session|window) %menu window%",
+        "refresh [the slot %number% in] [the] menu (session|window) of %player%"
+      ],
+      "examples": [
+        "refresh the slot 5 in menu session {_session}",
+        "refresh menu session {_session}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetMenuList",
+      "name": "Set Menu List",
+      "documented": true,
+      "description": [
+        "Fill the list slots of a menu session's page with items, in order.",
+        "The list slots are the slots of the key the page mapped a *list* of items to -- the key of",
+        "`map key \"L\" to icon {_results::*}`, whose slots are in layout order. Extra items are dropped and",
+        "slots with no item left are cleared, so one page can show a result of any length.",
+        "The whole window is refreshed once, which is what makes this cheaper than writing the slots one by one:",
+        "a browser filling 45 slots is one call and one update instead of 45 of each."
+      ],
+      "patterns": [
+        "set [the] menu list of %menu window% to %item stacks%"
+      ],
+      "examples": [
+        "on menu interact:",
+        "    set the menu list of the menu session of player to {results::*}"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOpenMenu",
+      "name": "Open Menu",
+      "documented": true,
+      "description": [
+        "Open a menu for a player.",
+        "You can optionally specify a page number to open a specific page of the menu."
+      ],
+      "patterns": [
+        "(open|show) [the] (menu|gui) [%menu%] (for|to) %player% [and (turn to|go to|on) page %number%]"
+      ],
+      "examples": [
+        "on menu interact:",
+        "    open menu {_menu} for player and go to page 2",
+        "    open menu for player # the menu of the current event, when it is left out"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUpdatePageTitle",
+      "name": "Update Page Title",
+      "documented": true,
+      "description": [
+        "Update the title of a specific page in a menu.",
+        "The title is quoted text, or a value that already is a text component.",
+        "You can optionally refresh the menu so that the players looking at that page see the new title",
+        "immediately; players on other pages are left alone."
+      ],
+      "patterns": [
+        "update title [of page %number%] [in %menu%] to %text% [and refresh]",
+        "update title [of page %number%] [in %menu%] to %object% [and refresh]"
+      ],
+      "examples": [
+        "update title of page 1 in {_menu} to \"New Page Title\" and refresh"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTurnPage",
+      "name": "Turn Page",
+      "documented": true,
+      "description": [
+        "Turn the page of the currently open menu for a player.",
+        "You can optionally specify a new title for the menu: quoted text, or a value that already is a text component."
+      ],
+      "patterns": [
+        "turn to page %number% for %player%",
+        "turn to page %number% for %player% [with [new] title %text%]",
+        "turn to page %number% for %player% [with [new] title %object%]"
+      ],
+      "examples": [
+        "turn to page 2 for player with new title \"New Page Title\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffInsertPage",
+      "name": "Insert Page",
+      "documented": true,
+      "description": [
+        "Insert a new page into a menu.",
+        "You can optionally specify the page index, layout, player layout, and title for the new page.",
+        "A player layout describes the rows below the container, which are the menu's own space, so giving one hides the player's inventory in that menu.",
+        "The title is quoted text, or a value that already is a text component.",
+        "If the page index is not provided, the new page will be added at the end of the menu."
+      ],
+      "patterns": [
+        "insert page [%numbers%] [to %menu%] [with layout %texts%] [with player layout %texts%] [with [new] title %text%]",
+        "insert page [%numbers%] [to %menu%] [with layout %texts%] [with player layout %texts%] [with [new] title %object%]"
+      ],
+      "examples": [
+        "insert page 1 to {_menu} with layout \"xxxxxxxxx\" and \"xooooooxx\" and \"xxxxxxxox\" with player layout \"ooooooooo\" and \"oooooooox\" and \"xxxxxxxxx\" with title \"New Page\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllMenus",
+      "name": "Get All Menus",
+      "documented": true,
+      "description": [
+        "Get all menus.",
+        "This expression returns a list of all menus that have been created.",
+        "Tips: This expression only returns the menus have ids."
+      ],
+      "patterns": [
+        "all [the] (menu|gui)[s]"
+      ],
+      "examples": [
+        "set {_menus::*} to all menus",
+        "loop {_menus::*}:",
+        "    send \"Menu ID: %loop-value's id%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Menu"
+    },
+    {
+      "id": "ExprAllMenuIds",
+      "name": "Get All Menu IDs",
+      "documented": true,
+      "description": [
+        "Get all menu IDs.",
+        "This expression returns a list of all menu IDs that have been created.",
+        "Tips: This expression only returns the ids of menus have ids."
+      ],
+      "patterns": [
+        "all [the] (menu|gui) id[s]"
+      ],
+      "examples": [
+        "set {_menuIds::*} to all menu ids",
+        "send \"Available menus: %{_menuIds::*}%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEventCursorItem",
+      "name": "Cursor Item",
+      "documented": true,
+      "description": [
+        "The item the player was holding, in `on menu interact`.",
+        "For a drag this is the stack it carried, which is what makes a drag easy to reason about: a drag only",
+        "ever puts this item into slots, it never takes anything out.",
+        "It is empty in phantom mode, where the window is the server's own and there is no real cursor."
+      ],
+      "patterns": [
+        "[the] cursor item"
+      ],
+      "examples": [
+        "on menu interact:",
+        "    send \"You are holding %the cursor item%.\" to player"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprMenuClickType",
+      "name": "Menu Click Type",
+      "documented": true,
+      "description": [
+        "The click that was made in `on menu interact`.",
+        "It is Skript's click type, so it is written and compared with the words `on inventory click` uses:",
+        "`left mouse button`, `left mouse button with shift`, `number key`, ...",
+        "`the event-clicktype` is the same value through Skript's event-value form."
+      ],
+      "patterns": [
+        "[the] click type"
+      ],
+      "examples": [
+        "on menu interact:",
+        "    if the click type is left mouse button:",
+        "        send \"Left click!\" to player"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Click Type"
+    },
+    {
+      "id": "ExprEventNumberKey",
+      "name": "Pressed Number Key",
+      "documented": true,
+      "description": [
+        "The number key the player pressed in `on menu interact`, 1 to 9.",
+        "It is nothing for every other click. Skript's click type reports a single `number key` for all",
+        "nine keys, so this is how a menu tells 1 apart from 9 -- for example to use the keys as shortcuts."
+      ],
+      "patterns": [
+        "[the] pressed number key"
+      ],
+      "examples": [
+        "on menu interact:",
+        "    if the pressed number key is 1:",
+        "        send \"You pressed 1!\" to player"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprEventSlot",
+      "name": "Clicked Slot",
+      "documented": true,
+      "description": [
+        "The slot the player clicked, in `on menu interact`."
+      ],
+      "patterns": [
+        "[the] [event-]clicked slot"
+      ],
+      "examples": [
+        "on menu interact:",
+        "    send \"You clicked slot %the clicked slot%.\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMenuListIndex",
+      "name": "Menu List Index",
+      "documented": true,
+      "description": [
+        "The 1-based position of the clicked slot in the page's list, in `on menu interact`.",
+        "It is empty when the clicked slot is not one of the list slots, which is how a click on a button or on",
+        "another key is told apart from a click on a result.",
+        "1-based like every other number a script sees here, so it indexes a Skript list directly:",
+        "`{results::%the menu list index%}`."
+      ],
+      "patterns": [
+        "[the] menu list index"
+      ],
+      "examples": [
+        "on menu interact:",
+        "    set {_picked} to {results::%the menu list index%}"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprEventDraggedSlots",
+      "name": "Dragged Slots",
+      "documented": true,
+      "description": [
+        "The slots a drag touched, in `on menu interact`: ascending in a static menu, and in the order the drag",
+        "reached them in a phantom one. It is empty for a click, and it is also empty for a drag that only",
+        "touched one slot: the game hands that one over as an ordinary click, so a script is never asked to tell",
+        "the two apart. One interaction is one event however many slots it touched, so this is what says which",
+        "slots that one event was about; per-slot callbacks run once per slot."
+      ],
+      "patterns": [
+        "[the] drag[ged] slots"
+      ],
+      "examples": [
+        "on menu interact:",
+        "    loop the dragged slots:",
+        "        send \"The drag reached slot %loop-value%.\" to player"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprEventPage",
+      "name": "Event Page",
+      "documented": true,
+      "description": [
+        "The page a menu event happened on.",
+        "`the future page` is the page a page turn is turning to; in `on menu open` and `on menu interact`",
+        "there is no future page, so it returns nothing."
+      ],
+      "patterns": [
+        "[the] [event-]page",
+        "[the] future [event-]page"
+      ],
+      "examples": [
+        "on page turn:",
+        "    send \"Turning from page %the page% to page %the future page%.\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprEventTitle",
+      "name": "Event Title",
+      "documented": true,
+      "description": [
+        "The title the page a player is turning to will have, in `on page turn`.",
+        "It can also be set there, which retitles that page for the turn."
+      ],
+      "patterns": [
+        "[the] [event-]title"
+      ],
+      "examples": [
+        "on page turn:",
+        "    set the title to \"Chapter %the future page%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprAllButtons",
+      "name": "Get All Buttons",
+      "documented": true,
+      "description": [
+        "Get all button IDs.",
+        "This expression returns a list of all button IDs that have been created."
+      ],
+      "patterns": [
+        "all buttons"
+      ],
+      "examples": [
+        "set {_buttons::*} to all buttons",
+        "loop {_buttons::*}:",
+        "    send \"Button ID: %loop-value%\" to player"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEventIcon",
+      "name": "Clicked Icon",
+      "documented": true,
+      "description": [
+        "The icon in the slot the player clicked, in `on menu interact`."
+      ],
+      "patterns": [
+        "[the] clicked icon",
+        "[the] [event-]icon"
+      ],
+      "examples": [
+        "on menu interact:",
+        "    send \"You clicked %the clicked icon%.\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprSessionOccupiedSlots",
+      "name": "Occupied Slots",
+      "documented": true,
+      "description": [
+        "The slots of a menu session's container that hold something, in ascending order.",
+        "This is the slot-aware half of reading a window: together with `icon in slot %number% of %menusession%`",
+        "it is how a menu that keeps things in its free slots is saved and loaded, without needing to know which",
+        "slots the player used.",
+        "Only the container is read -- the slots the layout describes. A static menu's player half belongs to the",
+        "player, not to the menu."
+      ],
+      "patterns": [
+        "[the] occupied slots of %menu window%"
+      ],
+      "examples": [
+        "on menu close:",
+        "    loop the occupied slots of the menu session of player:",
+        "        set {backpack::%loop-value%} to icon in slot loop-value of the menu session of player"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSessionContents",
+      "name": "Menu Contents",
+      "documented": true,
+      "description": [
+        "Everything a menu session's container holds, in slot order, with the empty slots left out.",
+        "The slots are `the occupied slots of %menusession%`, so the two together are a snapshot that can be",
+        "put back slot by slot. Only the container is read: a static menu's player half belongs to the player.",
+        "The name carries `menu` because Skript's own `contents of %inventory%` is registered before this addon",
+        "and would answer a shorter form for any variable, which is the same trap `menu viewers` exists for."
+      ],
+      "patterns": [
+        "[the] menu contents of %menu window%"
+      ],
+      "examples": [
+        "on menu close:",
+        "    set {_contents::*} to the menu contents of the menu session of player",
+        "    send \"You left %size of {_contents::*}% item(s) behind.\" to player"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprCurrentPage",
+      "name": "Menu Current Page",
+      "documented": true,
+      "description": [
+        "Get the current page index of a player's menu session.",
+        "This expression returns the current page index of the specified player's menu session."
+      ],
+      "patterns": [
+        "%player%'s current [(menu|gui)] page",
+        "[the] current [(menu|gui)] page of %player%"
+      ],
+      "examples": [
+        "set {_page} to player's current menu page",
+        "send \"You are currently on page %{_page}% of the menu.\" to player"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMenuById",
+      "name": "Get Menu by ID",
+      "documented": true,
+      "description": [
+        "Get a menu by its ID.",
+        "The ID is the one defined when creating the menu.",
+        "The 'with id' keywords are required so menu properties are not parsed as ID lookups."
+      ],
+      "patterns": [
+        "[the] (menu|gui) with [the] id %text%"
+      ],
+      "examples": [
+        "set {_menu} to menu with id \"main_menu\"",
+        "if {_menu} is not set:",
+        "    send \"Menu with ID 'main_menu' does not exist.\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Menu"
+    },
+    {
+      "id": "ExprSessionIcon",
+      "name": "Menu Session Icon",
+      "documented": true,
+      "description": [
+        "Get or set the icon(s) in specific slot(s) of a menu session.",
+        "Returns null if the session is invalid or the slot is empty.",
+        "When setting icons, all existing icons in the specified slots will be replaced.",
+        "When deleting icons, all existing icons in the specified slots will be removed."
+      ],
+      "patterns": [
+        "icon of %menu window% in slot %numbers%",
+        "icon in slot %numbers% of %menu window%"
+      ],
+      "examples": [
+        "set {_icon} to icon in slot 10 of {_session}",
+        "set {_icons::*} to icon in slot 5 and 10 of {_session}",
+        "set icon in slot 5 of {_session} to dirt",
+        "delete icon in slot 3 of {_session}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprPageTitle",
+      "name": "Page Title",
+      "documented": true,
+      "description": [
+        "Get or set the title of a specific page in a menu."
+      ],
+      "patterns": [
+        "[the] title of page [(number|index)] %number% in [(menu|gui)] %menu%"
+      ],
+      "examples": [
+        "set the title of page 2 in menu {_menu} to \"New Title\"",
+        "send \"The title of page 1 is %the title of page 1 in menu {_menu}%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprSlot2Key",
+      "name": "Key of Slot",
+      "documented": true,
+      "description": [
+        "The key of a specific slot in a specific page of a menu.",
+        "This expression returns the key associated with the specified slot in the specified page of the given menu.",
+        "If the slot does not have an associated key, it returns nothing."
+      ],
+      "patterns": [
+        "[the] key of [the] slot %number% in [the] page %number% [of [the] [(menu|gui)] %menu%]"
+      ],
+      "examples": [
+        "set {_key} to the key of slot 5 in page 1 of {_menu}",
+        "send \"The key of slot 5 in page 1 is %{_key}%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprKey2Slot",
+      "name": "Slots of Key",
+      "documented": true,
+      "description": [
+        "The slot(s) of a specific key in a specific page of a menu.",
+        "This expression returns the slot(s) associated with the specified key in the specified page of the given menu.",
+        "If the key does not have any associated slots, it returns nothing."
+      ],
+      "patterns": [
+        "[the] slot[s] of [the] key %text% in [the] page %number% [of [the] [(menu|gui)] %menu%]"
+      ],
+      "examples": [
+        "set {_slots::*} to the slot of key \"example_key\" in page 1 of {_menu}",
+        "send \"The slots of key 'example_key' in page 1 are %{_slots::*}%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprGetPlayerSession",
+      "name": "Player's Menu Window",
+      "documented": true,
+      "description": [
+        "Get the menu window a player has open -- the page they are on, the icons they see, their title.",
+        "Returns nothing if the player has no menu open.",
+        "`window` is the word to reach for; `session` is this addon's own name for the same thing and works too."
+      ],
+      "patterns": [
+        "[the] menu (session|window) of %player%",
+        "%player%'[s] menu (session|window)"
+      ],
+      "examples": [
+        "set {_window} to the menu window of player",
+        "if {_window} is not set:",
+        "\tsend \"You do not have a menu open!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Menu Window"
+    },
+    {
+      "id": "ExprMinClickDelay",
+      "name": "Minimum Click Delay",
+      "documented": true,
+      "description": [
+        "The minimum click delay (in ms) between two clicks in a menu."
+      ],
+      "patterns": [
+        "[the] min(imum) click delay of %menu%",
+        "%menu%'[s] min(imum) click delay"
+      ],
+      "examples": [
+        "set {_delay} to the minimum click delay of {_menu}",
+        "send \"The minimum click delay is %{_delay}% ms\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMenuId",
+      "name": "Menu ID",
+      "documented": true,
+      "description": [
+        "Gets the ID of a menu. Use 'menu id' to avoid SkBee's bound ID property."
+      ],
+      "patterns": [
+        "[the] menu id of %menu%",
+        "%menu%'[s] menu id"
+      ],
+      "examples": [
+        "set {_id} to the menu id of {_menu}",
+        "send \"The menu id is %{_id}%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprDefaultPage",
+      "name": "Default Page",
+      "documented": true,
+      "description": [
+        "The default page to show a menu when opened."
+      ],
+      "patterns": [
+        "[the] default page of %menu%",
+        "%menu%'[s] default page"
+      ],
+      "examples": [
+        "set {_page} to the default page of {_menu}",
+        "set the default page of {_menu} to 2"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSessionTitle",
+      "name": "Menu Session Title",
+      "documented": true,
+      "description": [
+        "Get or set the title of a menu session.",
+        "Returns null if the session is invalid.",
+        "Use 'menu window title' to avoid Skript's generic title property."
+      ],
+      "patterns": [
+        "[the] menu window title of %menu window%",
+        "%menu window%'[s] menu window title"
+      ],
+      "examples": [
+        "set {_title} to the menu window title of {_session}",
+        "set the menu window title of {_session} to \"\u0026aNew Title\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprMenuMode",
+      "name": "Menu Mode",
+      "documented": true,
+      "description": [
+        "The mode of a menu as text, either `phantom` or `static`.",
+        "These are the same two words the `mode:` entry of `build a menu` takes, so a menu can be checked",
+        "with a plain text comparison."
+      ],
+      "patterns": [
+        "[the] mode of %menu%",
+        "%menu%'[s] mode"
+      ],
+      "examples": [
+        "set {_mode} to the mode of {_menu}",
+        "if the mode of {_menu} is \"phantom\":",
+        "\tsend \"This menu is in phantom mode!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSessionViewer",
+      "name": "Menu Session's Viewer",
+      "documented": true,
+      "description": [
+        "Get the viewer (player) of a menu session.",
+        "Returns null if the session is invalid.",
+        "Use 'menu viewer' to avoid Skript's generic viewer property."
+      ],
+      "patterns": [
+        "[the] menu viewer of %menu window%",
+        "%menu window%'[s] menu viewer"
+      ],
+      "examples": [
+        "set {_viewer} to the menu viewer of {_session}",
+        "send \"You are viewing a menu\" to {_viewer}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprMenuViewers",
+      "name": "Menu Viewers",
+      "documented": true,
+      "description": [
+        "All players currently viewing a menu.",
+        "The property is called `menu viewers` rather than `viewers` because Skript 2.16 registers a `viewer[s]`",
+        "property of its own over *any* object, and it is registered before this addon's syntax, so",
+        "`the viewers of {_menu}` is answered by Skript and returns nothing. `all players viewing {_menu}` is the",
+        "same value under a name Skript does not claim."
+      ],
+      "patterns": [
+        "[the] menu viewers of %menu%",
+        "%menu%'[s] menu viewers",
+        "[all] [(players|viewers)] viewing [the] [(menu|gui)] %menu%"
+      ],
+      "examples": [
+        "broadcast \"There are currently %size of the menu viewers of {_menu}% players viewing the menu.\"",
+        "loop the menu viewers of {_menu}:",
+        "    send \"You are not alone! There are other players viewing this menu.\" to loop-player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprDefaultTitle",
+      "name": "Default Title",
+      "documented": true,
+      "description": [
+        "The default title of a menu (when add a new page).",
+        "It can be a string or a text component in skbee(if exists)."
+      ],
+      "patterns": [
+        "[the] default title of %menu%",
+        "%menu%'[s] default title"
+      ],
+      "examples": [
+        "set {_title} to the default title of {_menu}",
+        "set the default title of {_menu} to \"\u0026aMy Menu\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "text comp"
+    },
+    {
+      "id": "ExprDefaultLayout",
+      "name": "Default Layout",
+      "documented": true,
+      "description": [
+        "The default layout of a menu."
+      ],
+      "patterns": [
+        "[the] default layout of [the] [(menu|gui)] %menu%",
+        "%menu%'[s] default layout"
+      ],
+      "examples": [
+        "set {_layout::*} to the default layout of menu {_menu}",
+        "set the default layout of menu {_menu} to \"#########\" and \"#.......#\" and \"#..###..#\" and \"#..###..#\" and \"#.......#\" and \"#########\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPageNumber",
+      "name": "Page Number",
+      "documented": true,
+      "description": [
+        "The total number of pages in a menu."
+      ],
+      "patterns": [
+        "[the] page number of %menu%",
+        "%menu%'[s] page number"
+      ],
+      "examples": [
+        "set {_pages} to the page number of {_menu}",
+        "send \"This menu has %{_pages}% pages!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSessionPage",
+      "name": "Menu Session Page",
+      "documented": true,
+      "description": [
+        "Get the current page index of a menu session.",
+        "This expression returns the current page index of the specified menu session."
+      ],
+      "patterns": [
+        "[the] page of %menu window%",
+        "%menu window%'[s] page"
+      ],
+      "examples": [
+        "set {_page} to page of player's menu session",
+        "send \"You are currently on page %{_page}% of the menu.\" to player"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSessionMenu",
+      "name": "Session's Menu",
+      "documented": true,
+      "description": [
+        "Get the menu of a menu session.",
+        "Returns null if the session is invalid."
+      ],
+      "patterns": [
+        "[the] menu of %menu window%",
+        "%menu window%'[s] menu"
+      ],
+      "examples": [
+        "set {_menu} to the menu of menu session of player",
+        "if {_menu} is not set:",
+        "\tsend \"You have no menu open!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Menu"
+    },
+    {
+      "id": "ExprInventoryType",
+      "name": "Menu Inventory Type",
+      "documented": true,
+      "description": [
+        "The inventory type of a menu."
+      ],
+      "patterns": [
+        "[the] inventory type of %menu%",
+        "%menu%'[s] inventory type"
+      ],
+      "examples": [
+        "set {_type} to the inventory type of {_menu}",
+        "send \"The inventory type is %{_type}%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Inventory Type"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecBuildMenu",
+      "name": "Build Menu",
+      "documented": true,
+      "description": [
+        "Build a menu with specified properties.",
+        "You can specify the menu type (phantom or static), inventory type, title, layout, id, default page, click delay, whether to hide the player inventory, and whether the slots the layout gives an icon to are the menu's rather than the player's.",
+        "A player layout describes the rows below the container, which are the menu's own space, so giving one hides the player's inventory.",
+        "You can also provide an edit section to define additional properties or behaviors for the menu.",
+        "The created menu is stored in the specified variable."
+      ],
+      "patterns": [
+        "build [a] menu [%object%]"
+      ],
+      "examples": [
+        "build a menu {_menu}:",
+        "    mode: phantom",
+        "    inventory type: chest inventory",
+        "    title: \"Main Menu\"",
+        "    layout: \"AAA\", \"ABA\", \"AAA\"",
+        "    player layout: \"B        \", \"         \", \"         \", \"         \"",
+        "    id: \"main_menu\"",
+        "    click delay: 100",
+        "    hide player inventory: true",
+        "    locked icons: true",
+        "    edit:",
+        "        override slot 4 in page 1 to diamond named \"Special Item\" for {_menu}"
+      ],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDefineButton",
+      "name": "Define Button",
+      "documented": true,
+      "description": [
+        "Defines a button with the specified ID and icon.",
+        "You must provide a 'when clicked' section to handle button click events.",
+        "If a button with the same ID already exists, the new definition will overwrite the previous one."
+      ],
+      "patterns": [
+        "define [a] button %text%"
+      ],
+      "examples": [
+        "define button \"my_button\":",
+        "    icon: stone",
+        "    when clicked:",
+        "        send \"You clicked the button!\" to player"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSecEditMenu",
+      "name": "Edit Menu",
+      "documented": true,
+      "description": [
+        "Edit an existing menu.",
+        "You can define the menu's contents and behavior in the section below this effect."
+      ],
+      "patterns": [
+        "(edit|change) [the] [(menu|gui)] %menu%"
+      ],
+      "examples": [
+        "edit menu with id \"main_menu\":",
+        "    override slot 0 in page 1 to diamond named \"New Item\" for menu with id \"main_menu\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecInsertPage",
+      "name": "Build and Insert Page",
+      "documented": true,
+      "description": [
+        "Insert a new page into a menu.",
+        "You can optionally specify the page index, layout, player layout, and title for the new page.",
+        "A player layout describes the rows below the container, which are the menu's own space, so giving one hides the player's inventory in that menu.",
+        "If the page index is not provided, the new page will be added at the end of the menu."
+      ],
+      "patterns": [
+        "insert page [%number%] into menu [%menu%]"
+      ],
+      "examples": [
+        "insert page 1 into menu {_menu}:",
+        "    layout: \"xxxxxxxxx\", \"xooooooxx\", \"xxxxxxxox\"",
+        "    player layout: \"ooooooooo\", \"oooooooox\", \"xxxxxxxxx\"",
+        "    title: \"New Page\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSecSlotCallback",
+      "name": "Set Slot Callback",
+      "documented": true,
+      "description": [
+        "Set a callback for a specific slot in a specific page of a menu.",
+        "You must provide a section to handle click events on the specified slot."
+      ],
+      "patterns": [
+        "(when|on) slot %numbers% [in page [(number|index)] %numbers%] [of [the] [(menu|gui)] %menu%] [is] (clicked|interacted|pressed)"
+      ],
+      "examples": [
+        "when slot 4 in page 1 of menu with id \"main_menu\" is clicked:",
+        "    send \"You clicked slot 4!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSecOverrideSlot",
+      "name": "Override Slot",
+      "documented": true,
+      "description": [
+        "Override a specific slot in a specific page of a menu with a new item.",
+        "You can optionally provide a section to handle click events on the overridden slot.",
+        "Tips: If you didn't provide a section, the slot will simply be overridden without changing previous click behavior."
+      ],
+      "patterns": [
+        "(override|set) slot %numbers% [in page %numbers%] to (%item stack%|button %text%) for [the] [(menu|gui)] %menu% [((and|with) (refresh|update))] [(and when (clicked|interacted|pressed))]"
+      ],
+      "examples": [
+        "override slot 10 in page 1 to diamond named \"Clicked Item\" for menu with id \"main_menu\" and refresh and when clicked:",
+        "    send \"You clicked the overridden slot!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSecMapKey2Icon",
+      "name": "Map Key to Icon",
+      "documented": true,
+      "description": [
+        "Map a string key to an icon (item) in a menu.",
+        "You can optionally provide a section to handle click events on the icon.",
+        "Tips: If you didn't provide a section, the slot will simply be overridden without changing previous click behavior."
+      ],
+      "patterns": [
+        "map key %text% to ((icon|item)[s] %item stacks%|button %text%) [for [(menu|gui)] %menu%] [on page[s] %numbers%][(and (refresh|update))] [and when clicked]"
+      ],
+      "examples": [
+        "map key \"special_item\" to item diamond named \"Special Item\" for menu {_menu} and refresh and when clicked:",
+        "    send \"You clicked the special item!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSecCreateMenu",
+      "name": "Create Menu",
+      "documented": true,
+      "description": [
+        "Create a menu.",
+        "You can define the menu's properties, such as its inventory type, title, id, layout, page, click delay, whether to hide the player's inventory, and whether the slots the layout gives an icon to are the menu's rather than the player's.",
+        "A player layout describes the rows below the container, which are the menu's own space, so giving one hides the player's inventory.",
+        "You can also define the menu's contents and behavior in the section below this effect.",
+        "Tips: The layout always becomes the first page. `with page N` only decides which page `open menu` shows.",
+        "If you create a menu with a id that already exists, the old one will be destroyed."
+      ],
+      "patterns": [
+        "create [a] [phantom|static] menu with %inventory type% titled %text% with layout %texts% [with player layout %texts%] [with id %text%] [with page %number%] [with %number% ms click delay] [(with|without) hide player inventory] [(with|without) locked icons]",
+        "create [a] [phantom|static] menu with %inventory type% titled %object% with layout %texts% [with player layout %texts%] [with id %text%] [with page %number%] [with %number% ms click delay] [(with|without) hide player inventory] [(with|without) locked icons]"
+      ],
+      "examples": [
+        "create a static menu with chest inventory titled \"Main Menu\" with id \"main_menu\" with layout \"AAA\" and \"ABA\" and \"AAA\" with 100 ms click delay",
+        "create a static menu with chest inventory titled \"Shop\" with layout \"SSS      \" and \"PPP      \" with locked icons:",
+        "    override slot 4 in page 1 to diamond named \"Special Item\" for menu with id \"main_menu\"",
+        "create a phantom menu with chest inventory titled \"Backpack\" with layout \"BBB\" and \"B B\" and \"BBB\" with player layout \"B        \" and \"         \" and \"         \" and \"         \" with id \"backpack\":",
+        "    map key \"B\" to icon chest named \"Your bag\" for menu with id \"backpack\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "menu",
+      "name": "Menu",
+      "documented": true,
+      "description": [
+        "Represents a GUI menu."
+      ],
+      "patterns": [
+        "menu"
+      ],
+      "examples": [],
+      "since": [
+        "1.0-SNAPSHOT"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "menusession",
+      "name": "Menu Window",
+      "documented": true,
+      "description": [
+        "One player's view of a menu: which page they are on, what icons they have, what their",
+        "title says. A menu is the definition everybody shares -- its pages and layouts -- and a",
+        "window is a single player's use of it; changing a window changes nothing for anyone else.",
+        "Most scripts never name one: clicking, dragging, turning a page and opening a menu all",
+        "work without it, and inside a menu event `the window` is the one the event is about.",
+        "Naming it is for changing what one player sees -- their icons, their title, their list."
+      ],
+      "patterns": [
+        "menusession"
+      ],
+      "examples": [],
+      "since": [
+        "1.0-SNAPSHOT"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 64,
+    "ambiguous": 0,
+    "undocumented": 4
+  }
+}

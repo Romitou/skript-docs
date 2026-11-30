@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skriptdisplays",
+  "name": "SkriptDisplays",
+  "repo": "DjDisaster/SkriptDisplays",
+  "latest": "20261130-143943-Update3",
+  "generations": [
+    {
+      "id": "20261130-143943-Update3",
+      "release": {
+        "tag": "Update3",
+        "name": "Version 1.2",
+        "url": "https://github.com/DjDisaster/SkriptDisplays/releases/tag/Update3",
+        "publishedAt": "2023-04-09T17:32:04Z"
+      },
+      "assetId": 102940918,
+      "assetName": "SkriptDisplays-1.2.jar",
+      "jarUrl": "https://github.com/DjDisaster/SkriptDisplays/releases/download/Update3/SkriptDisplays-1.2.jar",
+      "jarSha256": "8d14c7fae918ae92fc45393ec1827386e991d79047a19d2ddab9042c19dcdbef",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-143943-Update3.json",
+      "syntaxCount": 19,
+      "plugin": {
+        "name": "SkriptDisplays",
+        "version": "1.2 (Hello)",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T14:39:43Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

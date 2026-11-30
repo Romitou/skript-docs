@@ -1,0 +1,141 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "TABsk",
+    "version": "0.0.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "TabTagPrefixProperty",
+      "name": "TAB - Tag Prefix",
+      "documented": true,
+      "description": [
+        "Get/set the TAB tag prefix of a player."
+      ],
+      "patterns": [
+        "[the] TAB tag suffix of %player%",
+        "%player%'[s] TAB tag suffix"
+      ],
+      "examples": [
+        "set {_tagprefix} to TAB tag prefix of player",
+        "set {_tagprefix} to player's TAB tag prefix",
+        "set TAB tag prefix of player to \"\u0026a%{_tagprefix}%\"",
+        "set player's TAB tag prefix to \"\u003cgradient:red:gold:%{_tagprefix}%\""
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "TabNameProperty",
+      "name": "TAB - Name",
+      "documented": true,
+      "description": [
+        "Get/set the TAB name of a player."
+      ],
+      "patterns": [
+        "[the] TAB name of %player%",
+        "%player%'[s] TAB name"
+      ],
+      "examples": [
+        "set {_name} to TAB name of player",
+        "set {_name} to player's TAB name",
+        "set TAB name of player to \"\u0026a%{_pname}%\"",
+        "set player's TAB name to \"\u003cgradient:red:gold:%{_pname}%\""
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "TabSuffixProperty",
+      "name": "TAB - Suffix",
+      "documented": true,
+      "description": [
+        "Get/set the TAB suffix of a player."
+      ],
+      "patterns": [
+        "[the] TAB suffix of %player%",
+        "%player%'[s] TAB suffix"
+      ],
+      "examples": [
+        "set {_suffix} to TAB suffix of player",
+        "set {_suffix} to player's TAB suffix",
+        "set TAB suffix of player to \"\u0026a%{_psuffix}%\"",
+        "set player's TAB suffix to \"\u003cgradient:red:gold:%{_psuffix}%\""
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "TabPrefixProperty",
+      "name": "TAB - Prefix",
+      "documented": true,
+      "description": [
+        "Get/set the TAB prefix of a player."
+      ],
+      "patterns": [
+        "[the] TAB prefix of %player%",
+        "%player%'[s] TAB prefix"
+      ],
+      "examples": [
+        "set {_prefix} to TAB prefix of player",
+        "set {_prefix} to player's TAB prefix",
+        "set TAB prefix of player to \"\u0026a%{_pname}%\"",
+        "set player's TAB prefix to \"\u003cgradient:red:gold:%{_pname}%\""
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "TabTagPrefixProperty-2",
+      "name": "TAB - Tag Prefix",
+      "documented": true,
+      "description": [
+        "Get/set the TAB tag prefix of a player."
+      ],
+      "patterns": [
+        "[the] TAB tag prefix of %player%",
+        "%player%'[s] TAB tag prefix"
+      ],
+      "examples": [
+        "set {_tagprefix} to TAB tag prefix of player",
+        "set {_tagprefix} to player's TAB tag prefix",
+        "set TAB tag prefix of player to \"\u0026a%{_tagprefix}%\"",
+        "set player's TAB tag prefix to \"\u003cgradient:red:gold:%{_tagprefix}%\""
+      ],
+      "since": [
+        "0.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 5,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

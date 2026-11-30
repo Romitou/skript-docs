@@ -1,0 +1,275 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkriptDisplays",
+    "version": "1.2 (Hello)",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffRemoveStructure",
+      "name": "Remove Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove [placed [display]] structure %types.placedstructure%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFixPositions",
+      "name": "Fix Positions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "update [placed [display]] [structure] %types.placedstructure%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetStructureSize",
+      "name": "Set Structure Size",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [structure] size of %types.placedstructure% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetViewDistance",
+      "name": "Set View Distance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set view distance of %entity% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetBlockDisplay",
+      "name": "Set Block Display",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set block display of %entity% to %item type%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetStructureBrightness",
+      "name": "Set Structure Brightness",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set display brightness of %types.placedstructure% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetDimentions",
+      "name": "Set Dimentions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set (width|height) of %entity% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRotateStructure",
+      "name": "Rotate Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "rotate [display] structure %types.placedstructure% around (x|y) by %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetBrightness",
+      "name": "Set Brightness",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set display brightness of %types.placedstructure% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnDisplay",
+      "name": "Spawn Display",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SD|SkriptDisplay[s]] spawn (block|item|text) display at %location% [and [store [it]] in %object%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlaceStructure",
+      "name": "Place Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "place [the] structure %types.displaystructure% at %location% [and [store [it]] in %object%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMoveStructure",
+      "name": "Move Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "move [placed [display]] structure %types.placedstructure% to %location% over %number% tick[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateStructure",
+      "name": "Create Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [a [new]] structure from %location% to %location% [with [midpoint] %location%] [and [store [it]] in %object%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStartInterpolation",
+      "name": "Start Interpolation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [structure] (interpolation|size) of %object% to %number%[,] [[ ]%number%,[ ]%number%] over %number% ticks"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "displaystructure",
+      "name": "TestStructure",
+      "documented": true,
+      "description": [
+        "Represents a structure created from two locations."
+      ],
+      "patterns": [
+        "displaystructure"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "placedstructure",
+      "name": "PlacedStructure",
+      "documented": true,
+      "description": [
+        "Represents a placed structure, will not save through reloads/restarts."
+      ],
+      "patterns": [
+        "placedstructure"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "blockdisplay",
+      "name": "BlockDisplay",
+      "documented": true,
+      "description": [
+        "Represents an entity."
+      ],
+      "patterns": [
+        "blockdisplay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "itemdisplay",
+      "name": "ItemDisplay",
+      "documented": true,
+      "description": [
+        "Represents an entity."
+      ],
+      "patterns": [
+        "itemdisplay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "textdisplay",
+      "name": "TextDisplay",
+      "documented": true,
+      "description": [
+        "Represents an entity."
+      ],
+      "patterns": [
+        "textdisplay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 19,
+    "ambiguous": 0,
+    "undocumented": 14
+  }
+}
