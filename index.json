@@ -27,7 +27,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.1.0",
+        "generation": "20261130-180749-1.1.0",
         "release": "1.1.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -78,7 +78,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.0.1",
+        "generation": "20261130-180749-1.0.1",
         "release": "1.0.1",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -91,7 +91,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-v0.3.4",
+        "generation": "20261130-180749-v0.3.4",
         "release": "v0.3.4",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -212,6 +212,19 @@
       }
     },
     {
+      "slug": "graphisk",
+      "name": "Graphisk",
+      "repo": "TheLimeGlass/Graphisk",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-180749-2.0.0-ALPHA",
+        "release": "2.0.0-ALPHA",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
       "slug": "hexvg-datacomponents",
       "name": "HexVG-DataComponents",
       "repo": "VenomGrave/HexVG-DataComponents",
@@ -256,7 +269,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.0.2",
+        "generation": "20261130-180749-1.0.2",
         "release": "1.0.2",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -288,7 +301,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-151617-2.6.3",
+        "generation": "20261130-180749-2.6.3",
         "release": "2.6.3",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -333,20 +346,33 @@
       }
     },
     {
+      "slug": "lunachat-skript",
+      "name": "LunaChat-Skript",
+      "repo": "nennneko5787/LunaChat-Skript",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-180749-0.0.1",
+        "release": "0.0.1",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
       "slug": "lusk",
       "name": "Lusk",
       "repo": "JakeGBLP/Lusk",
       "tracked": true,
       "latest": {
-        "generation": "20261130-151617-1.3.14",
+        "generation": "20261130-180749-1.3.14",
         "release": "1.3.14",
-        "file": "addons/lusk/20261130-151617-1.3.14.json",
+        "file": "addons/lusk/20261130-180749-1.3.14.json",
         "syntaxCount": 392,
         "jarSha256": "50e0ab6509ae0966cd1465e6ecc11a1f2b7f8ef16af0e06014eb1674999a06db",
-        "generatedAt": "2026-11-30T15:16:17Z"
+        "generatedAt": "2026-11-30T18:07:49Z"
       },
       "last": {
-        "generation": "20261130-151617-1.3.14",
+        "generation": "20261130-180749-1.3.14",
         "release": "1.3.14",
         "status": "succeeded"
       }
@@ -377,7 +403,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.4",
+        "generation": "20261130-180749-1.4",
         "release": "1.4",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -390,7 +416,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.0.0",
+        "generation": "20261130-180749-1.0.0",
         "release": "1.0.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -422,7 +448,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-0.99.7",
+        "generation": "20261130-180749-0.99.7",
         "release": "0.99.7",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -435,7 +461,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-ver1.2.1-2",
+        "generation": "20261130-180749-ver1.2.1-2",
         "release": "ver1.2.1-2",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -467,7 +493,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-0.10.0",
+        "generation": "20261130-180749-0.10.0",
         "release": "0.10.0",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
@@ -480,7 +506,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.1",
+        "generation": "20261130-180749-1.1",
         "release": "1.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -492,15 +518,15 @@
       "repo": "sovdeeth/oopsk",
       "tracked": true,
       "latest": {
-        "generation": "20261130-151617-1.0-beta2",
+        "generation": "20261130-180749-1.0-beta2",
         "release": "1.0-beta2",
-        "file": "addons/oopsk/20261130-151617-1.0-beta2.json",
+        "file": "addons/oopsk/20261130-180749-1.0-beta2.json",
         "syntaxCount": 8,
         "jarSha256": "1951d99a826a425f69414ef51237ae2e17d20bdace16553ac859d9202dcdf62f",
-        "generatedAt": "2026-11-30T15:16:17Z"
+        "generatedAt": "2026-11-30T18:07:49Z"
       },
       "last": {
-        "generation": "20261130-151617-1.0-beta2",
+        "generation": "20261130-180749-1.0-beta2",
         "release": "1.0-beta2",
         "status": "succeeded"
       }
@@ -531,7 +557,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-2.0.0",
+        "generation": "20261130-180749-2.0.0",
         "release": "2.0.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -544,7 +570,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-v1.5.0",
+        "generation": "20261130-180749-v1.5.0",
         "release": "v1.5.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -557,7 +583,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.1.1",
+        "generation": "20261130-180749-1.1.1",
         "release": "1.1.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -570,7 +596,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.2.0",
+        "generation": "20261130-180749-1.2.0",
         "release": "1.2.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -583,7 +609,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-dev",
+        "generation": "20261130-180749-dev",
         "release": "dev",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"

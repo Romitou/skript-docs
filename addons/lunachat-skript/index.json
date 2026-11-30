@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "slug": "lunachat-skript",
+  "name": "LunaChat-Skript",
+  "repo": "nennneko5787/LunaChat-Skript",
+  "generations": [
+    {
+      "id": "20261130-180749-0.0.1",
+      "release": {
+        "tag": "0.0.1",
+        "name": "0.0.1",
+        "url": "https://github.com/nennneko5787/LunaChat-Skript/releases/tag/0.0.1",
+        "prerelease": true,
+        "publishedAt": "2023-04-21T22:48:58Z"
+      },
+      "assetId": 104745946,
+      "assetName": "LunaChat-Skript-0.0.1.jar",
+      "jarUrl": "https://github.com/nennneko5787/LunaChat-Skript/releases/download/0.0.1/LunaChat-Skript-0.0.1.jar",
+      "jarSha256": "996e2b858591f09db88cce1841082a8a136ec9baf722e8da2bff1e6ca786d815",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "MISSING_DEPENDENCY",
+      "errorMessage": "LunaChat-Skript requires LunaChat, absent from deps.json",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "LunaChat-Skript",
+        "version": "0.0.1",
+        "apiVersion": ""
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:07:49Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

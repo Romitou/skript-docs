@@ -5,6 +5,43 @@
   "repo": "TheLimeGlass/Beamer",
   "generations": [
     {
+      "id": "20261130-180749-1.1.0",
+      "release": {
+        "tag": "1.1.0",
+        "name": "1.1.0",
+        "url": "https://github.com/TheLimeGlass/Beamer/releases/tag/1.1.0",
+        "publishedAt": "2023-04-17T10:48:30Z"
+      },
+      "assetId": 104051055,
+      "assetName": "Beamer-1.1.0.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Beamer/releases/download/1.1.0/Beamer-1.1.0.jar",
+      "jarSha256": "87a515e27535cef8def062ca89f0607cf40a29de9b186ecc281b337c8801d7e8",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Beamer did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-180749-1.1.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Beamer",
+        "version": "1.1.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [
+        "Beamer did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Beamer did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T18:07:49Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
+    {
       "id": "20261130-145832-1.1.0",
       "release": {
         "tag": "1.1.0",

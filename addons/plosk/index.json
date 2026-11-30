@@ -5,6 +5,42 @@
   "repo": "ReportCardsMC/Plosk",
   "generations": [
     {
+      "id": "20261130-180749-1.1.1",
+      "release": {
+        "tag": "1.1.1",
+        "name": "1.1.1 | Fix \"owners of plot\" expressions.",
+        "url": "https://github.com/ReportCardsMC/Plosk/releases/tag/1.1.1",
+        "publishedAt": "2023-07-16T08:15:25Z"
+      },
+      "assetId": 117407747,
+      "assetName": "Plosk-1.1.1.jar",
+      "jarUrl": "https://github.com/ReportCardsMC/Plosk/releases/download/1.1.1/Plosk-1.1.1.jar",
+      "jarSha256": "dd9c1668e188b39bef5d17566d684e1452596408490b6b9f9c2088343f150a33",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin Plosk did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-180749-1.1.1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "Plosk",
+        "version": "1.1.1",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: PlotSquared. The syntaxes Plosk only registers when they are installed are missing.",
+        "Plosk did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "Plosk did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T18:07:49Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
+    {
       "id": "20261130-145832-1.1.1",
       "release": {
         "tag": "1.1.1",

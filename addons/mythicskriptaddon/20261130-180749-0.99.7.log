@@ -1,0 +1,186 @@
+[…]
+ [MythicMobs] Loaded library /work/libraries/org/jetbrains/annotations/24.1.0/annotations-24.1.0.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-platform-bukkit/4.3.2/adventure-platform-bukkit-4.3.2.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-platform-api/4.3.2/adventure-platform-api-4.3.2.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-text-serializer-bungeecord/4.3.2/adventure-text-serializer-bungeecord-4.3.2.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-text-serializer-legacy/4.13.1/adventure-text-serializer-legacy-4.13.1.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-nbt/4.13.1/adventure-nbt-4.13.1.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-text-serializer-gson-legacy-impl/4.13.1/adventure-text-serializer-gson-legacy-impl-4.13.1.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-platform-facet/4.3.2/adventure-platform-facet-4.3.2.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-platform-viaversion/4.3.2/adventure-platform-viaversion-4.3.2.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-text-minimessage/4.16.0/adventure-text-minimessage-4.16.0.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-text-serializer-gson/4.16.0/adventure-text-serializer-gson-4.16.0.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/adventure-text-serializer-json/4.16.0/adventure-text-serializer-json-4.16.0.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/net/kyori/option/1.0.0/option-1.0.0.jar
+[18:05:21 INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library /work/libraries/com/google/code/gson/gson/2.8.0/gson-2.8.0.jar
+[18:05:21 INFO]: [Skript] Loading server plugin Skript v2.17.1
+[18:05:21 INFO]: [MythicMobs] Loading server plugin MythicMobs v5.14.0-SNAPSHOT-local
+[18:05:21 INFO]: [LumineUtils] (io.lumine.mythic.bukkit.utils.) is bound to plugin MythicMobs - io.lumine.mythic.bukkit.MythicBukkit
+[18:05:21 INFO]: [MythicMobs] §x§f§f§0§0§0§0M§x§f§f§6§d§0§0y§x§f§f§d§a§0§0t§x§b§6§f§f§0§0h§x§4§8§f§f§0§0i§x§0§0§f§f§2§4c§x§0§0§f§f§9§1 §x§0§0§f§f§f§fL§x§0§0§9§1§f§fo§x§0§0§2§4§f§fa§x§4§8§0§0§f§fd§x§b§6§0§0§f§fe§x§f§f§0§0§d§ad§x§f§f§0§0§6§d![0m
+[18:05:21 INFO]: [SkmcSyntaxExporter] Loading server plugin SkmcSyntaxExporter v1.0.0
+[18:05:21 INFO]: [MythicSkriptAddon] Loading server plugin MythicSkriptAddon v0.99.7
+[18:05:21 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:05:21 WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:05:21 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:05:21 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:05:21 INFO]: Preparing level "world"
+[18:05:21 INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[18:05:22 INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[18:05:23 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[18:05:23 INFO]: Preparing spawn area: 100%
+[18:05:23 INFO]: Prepared spawn area in 2002 ms
+[18:05:23 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[18:05:23 INFO]: Preparing spawn area: 100%
+[18:05:23 INFO]: Prepared spawn area in 792 ms
+[18:05:23 INFO]: Done preparing level "world" (2.284s)
+[18:05:23 INFO]: [Skript] Enabling Skript v2.17.1
+[18:05:23 INFO]: [Skript] You're currently running a custom Skript version. No updates will be automatically installed.
+[18:05:26 INFO]: [Skript] Loaded 5998 aliases in 1009ms
+[18:05:26 INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[18:05:26 INFO]: [MythicMobs] Enabling MythicMobs v5.14.0-SNAPSHOT-local
+[18:05:26 INFO]: [MythicMobs] Loading MythicMobs for Paper (MC: 26.3.0)...[0m
+[18:05:26 INFO]: [MythicMobs] The server is running Paper; enabled Paper exclusive functionality[0m
+[18:05:27 INFO]: [MythicMobs] Loading Packs...[0m
+[18:05:27 INFO]: [MythicMobs] Spawners folder not found in base pack! Creating...[0m
+[18:05:27 INFO]: [MythicMobs] Menus folder not found in base pack! Creating...[0m
+[18:05:27 INFO]: [MythicMobs] placeholders.yml file not found in base pack! Creating...[0m
+[18:05:27 INFO]: [MythicMobs] Loading Items...[0m
+[18:05:27 INFO]: [MythicMobs] Loading Item Groups...[0m
+[18:05:27 INFO]: [MythicMobs] All items loaded after 51ms![0m
+[18:05:27 INFO]: [MythicMobs] Loading Skills...[0m
+[18:05:28 INFO]: [MythicMobs] Loading Drop Tables...[0m
+[18:05:28 INFO]: [MythicMobs] Loading Random Spawns...[0m
+[18:05:28 INFO]: [MythicMobs] Loading Spawn Blocks...[0m
+[18:05:28 INFO]: [MythicMobs] Second passes loaded after 10ms![0m
+[18:05:28 INFO]: [MythicMobs] [32m✓[37m Loaded 8 mobs.[0m
+[18:05:28 INFO]: [MythicMobs] [32m✓[37m Loaded 3 vanilla mob overrides.[0m
+[18:05:28 INFO]: [MythicMobs] [32m✓[37m Loaded 0 mob stacks.[0m
+[18:05:28 INFO]: [MythicMobs] [32m✓[37m Loaded 3 skills.[0m
+[18:05:28 INFO]: [MythicMobs] [32m✓[37m Loaded 0 random spawns.[0m
+[18:05:28 INFO]: [MythicMobs] [32m✓[37m Loaded 3 mythic items.[0m
+[18:05:28 INFO]: [MythicMobs] [32m✓[37m Loaded 2 drop tables.[0m
+[18:05:28 INFO]: [MythicMobs] [32m✓[37m Loaded 0 mob spawners.[0m
+[18:05:28 INFO]: [MythicMobs] MythicMobs configuration file loaded successfully.[0m
+[18:05:28 INFO]: [MythicMobs] Loaded 0 camera path(s).[0m
+[18:05:28 INFO]: [MythicMobs] Started up bStats Metrics[0m
+[18:05:28 INFO]: [MythicMobs] [32m✓ MythicMobs v5.14.0 ( build local ) has been successfully loaded![0m[0m
+[18:05:28 INFO]: [SkmcSyntaxExporter] Enabling SkmcSyntaxExporter v1.0.0
+[18:05:28 INFO]: [MythicSkriptAddon] Enabling MythicSkriptAddon v0.99.7
+[18:05:28 ERROR]: Error occurred while enabling MythicSkriptAddon v0.99.7 (Is it up to date?)
+java.lang.NoSuchMethodError: 'void ch.njol.skript.registrations.EventValues.registerEventValue(java.lang.Class, java.lang.Class, ch.njol.skript.util.Getter, int)'
+	at addon.jar//com.gmail.berndivader.mythicskript.events.Events.register(Events.java:36) ~[?:?]
+	at addon.jar//com.gmail.berndivader.mythicskript.MythicSkript.onEnable(MythicSkript.java:28) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-26.3.build.270-stable.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:201) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519) ~[paper-api-26.3.build.270-stable.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:616) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:573) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:643) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:343) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1251) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:05:28 INFO]: [MythicSkriptAddon] Disabling MythicSkriptAddon v0.99.7
+[18:05:28 INFO]: MythicSk disabled!
+[18:05:28 INFO]: [spark] Starting background profiler...
+[18:05:29 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:05:29 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:05:29 INFO]: Running delayed init tasks
+[18:05:29 INFO]: [Skript] Loading variables...
+[18:05:29 INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[18:05:29 INFO]: [Skript] All scripts loaded without errors.
+[18:05:29 INFO]: [Skript]     No scripts were found, maybe you should write some ;)
+[18:05:29 INFO]: [Skript] Finished loading.
+[18:05:29 INFO]: [SkmcSyntaxExporter] Wrote /output/export.json
+[18:05:29 INFO]: Done (18.409s)! For help, type "help"
+[18:05:29 INFO]: Stopping server
+[18:05:29 ERROR]: [PaperVersionFetcher] Error while parsing version list
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchMinecraftVersionList(PaperVersionFetcher.java:150) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:74) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:05:29 ERROR]: [PaperVersionFetcher] Error while parsing version
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchDistanceFromSiteApi(PaperVersionFetcher.java:209) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:76) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:05:29 ERROR]: *** Error obtaining version information! Cannot fetch version info ***
+[18:05:29 INFO]: [SkmcSyntaxExporter] Disabling SkmcSyntaxExporter v1.0.0
+[18:05:29 INFO]: [MythicMobs] Disabling MythicMobs v5.14.0-SNAPSHOT-local
+[18:05:29 INFO]: [MythicMobs] [35m[1m------------------------------------------------------------[0m[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m- [0m[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m- [33mUnloading Mythic...[0m[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m- [0m[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m------------------------------------------------------------[0m[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m- [0mSpawners saved and unloaded...[0m[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m- [0mMobs saved and unloaded...[0m[0m
+[18:05:29 INFO]: [MythicMobs] Saving plugin data...[0m
+[18:05:29 INFO]: [MythicMobs] [32m✓[37mSaving Finished[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m- [0mVariables saved...[0m[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m- [0mAll active settings have been saved![0m[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m- [0mMythic has been unloaded![0m[0m
+[18:05:29 INFO]: [MythicMobs] [35m[1m------------------------------------------------------------[0m[0m
+[18:05:29 INFO]: [MythicMobs] Saving plugin data...[0m
+[18:05:29 INFO]: [MythicMobs] [32m✓[37mSaving Finished[0m
+[18:05:29 INFO]: [Skript] Disabling Skript v2.17.1
+[18:05:29 INFO]: Saving players
+[18:05:29 INFO]: Saving worlds
+[18:05:29 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:05:29 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[18:05:29 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[18:05:29 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[18:05:29 INFO]: [ChunkHolderManager] Saved 968 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.41s
+[18:05:29 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[18:05:29 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[18:05:29 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:05:29 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[18:05:29 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[18:05:29 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[18:05:29 INFO]: [ChunkHolderManager] Saved 528 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.19s
+[18:05:29 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[18:05:29 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[18:05:29 INFO]: Waiting for all RegionFile I/O tasks to complete...
+[18:05:29 INFO]: All RegionFile I/O tasks to complete
+[18:05:29 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[18:05:29 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

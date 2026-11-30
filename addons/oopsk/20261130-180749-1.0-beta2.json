@@ -1,0 +1,193 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "oopsk",
+    "version": "1.0-beta2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondIsOfTemplate",
+      "name": "Struct Is From Template",
+      "documented": true,
+      "description": [
+        "Checks if a struct is from a specific template. The template name is case insensitive.",
+        "The template name can be a string or a literal."
+      ],
+      "patterns": [
+        "[the] %structs% (is|are)[n't| not] [a] %text% struct[s]",
+        "[the] %structs% (were|was)[n't| not] made from [the] %text% template"
+      ],
+      "examples": [
+        "if {_message} is a \"message\" struct:",
+        "broadcast whether {_message} or {_response} is a \"message\" struct"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprThisStruct",
+      "name": "This Struct",
+      "documented": true,
+      "description": [
+        "Usable only in dynamic field expressions, this refers to whatever struct is evaluating this field."
+      ],
+      "patterns": [
+        "this [struct]"
+      ],
+      "examples": [
+        "struct Vector2:\n    x: number\n    y: number\n    dynamic length: number = sqrt(this-\u003ex^2 + this-y^2)"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Struct"
+    },
+    {
+      "id": "ExprSecStructInstance",
+      "name": "Struct Creation",
+      "documented": true,
+      "description": [
+        "Creates an instance of a struct based off a template. The template name is case insensitive. Initial field values can be set by adding entries with the format 'fieldname: value'."
+      ],
+      "patterns": [
+        "[a[n]] \u003c([\\w ]+)\u003e struct instance [with [the] [initial] values [of]]"
+      ],
+      "examples": [
+        "set {a} to a message struct",
+        "return a result struct instance",
+        "return a result struct instance with the initial values of:\n    valid: true\n    error: \"No error\"\n    data: {_data::*}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Struct"
+    },
+    {
+      "id": "ExprStructCopy",
+      "name": "Struct Copy",
+      "documented": true,
+      "description": [
+        "Makes a copy of a struct. The field contents may or may not be copies, depending on their types. Entities, for example, cannot be copied."
+      ],
+      "patterns": [
+        "[the] [a] struct copy of %structs%",
+        "%structs%'[s] [a] struct copy"
+      ],
+      "examples": [
+        "set {_a} to a struct copy of {_b}-\u003eplayerdata"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Struct"
+    },
+    {
+      "id": "ExprFieldAccess",
+      "name": "Struct Field Access",
+      "documented": true,
+      "description": [
+        "Access a field of a struct. The field name is case insensitive. Non-constant fields can be set, reset, or deleted."
+      ],
+      "patterns": [
+        "[the] field \u003c[\\w ]+\u003e [of] %struct%",
+        "%struct%'[s] \u003c[\\w ]+\u003e field",
+        "%struct%[ ]-\u003e[ ]\u003c[\\w ]+\u003e"
+      ],
+      "examples": [
+        "set the field name of {_struct} to \"test\"",
+        "set {_struct}'s name field to \"test\"",
+        "reset {_struct}-\u003ename"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprStructTemplate",
+      "name": "Template of Struct",
+      "documented": true,
+      "description": [
+        "Returns the name of the template used to create a struct."
+      ],
+      "patterns": [
+        "[the] [struct] template of %structs%",
+        "%structs%'[s] [struct] template"
+      ],
+      "examples": [
+        "set {_struct} to a message struct\nset {_template} to template of {_struct}\n# {_template} is now \"message\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [
+    {
+      "id": "StructStructTemplate",
+      "name": "Struct Template",
+      "documented": true,
+      "description": [
+        "Creates a struct template. The template name is case insensitive and has the same restrictions as function names.",
+        "Fields are defined in the format '[const[ant]] \u003cfieldname\u003e: \u003cfieldtype\u003e [= %object%]'. Their names are case insensitive and consist of letters, underscores, and spaces. No two fields in the same template can have the same name.",
+        "The field type can be a single type or a plural type. The default value can be set by adding an optional '= value' at the end of the line.The default value will be evaluated when the struct is created.",
+        "Fields can be marked as constant by adding 'const' or 'constant' at the beginning of the line. Constant fields cannot be changed after the struct is created.",
+        "Dynamic fields can be made by adding 'dynamic' to the beginning of the line. Dynamic fields require a default value and will always re-evaluate their value each time they are called. This means they cannot be changed directly, but can rely on the values of other fields or even functions.",
+        "Converters can be defined in a 'converts to:' section. Each converter is defined in the format '\u003ctarget type\u003e via %expression%'. Note that oopsk cannot generate chained converters reliably, so you should expressly define converters for all target types you wish to convert to.",
+        "Be careful when using converters, as they can cause unexpected behavior in all of your scripts if not used properly.Best practice is to ensure you reload all scripts after defining or modifying struct templates to ensure all converters are registered correctly."
+      ],
+      "patterns": [
+        "struct \u003c([\\p{IsAlphabetic}_][\\p{IsAlphabetic}\\p{IsDigit}_]*)\u003e"
+      ],
+      "examples": [
+        "struct message:\n    sender: player\n    message: string\n    const timestamp: date = now\n    attachments: objects\n    converts to:\n        string via this-\u003emessage",
+        "struct Vector2:\n    x: number\n    y: number\n    dynamic length: number = sqrt(this-\u003ex^2 + this-\u003ey^2)",
+        "struct CustomPlayer\n    const player: player\n    rank: string = \"Member\"\n    dynamic isAdmin: boolean = whether this-\u003erank is \"Admin\"\n    converts to:\n        player via this-\u003eplayer\n        location via this-\u003eplayer's location"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [
+    {
+      "id": "struct",
+      "name": "Struct",
+      "documented": true,
+      "description": [
+        "A struct is a collection of typed fields."
+      ],
+      "patterns": [
+        "struct"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 8,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

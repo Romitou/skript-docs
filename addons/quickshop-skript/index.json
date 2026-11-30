@@ -5,6 +5,34 @@
   "repo": "lRENyaaa/quickshop-skript",
   "generations": [
     {
+      "id": "20261130-180749-dev",
+      "release": {
+        "tag": "dev",
+        "name": "QuickShop-Skript 自动构建版本",
+        "url": "https://github.com/lRENyaaa/quickshop-skript/releases/tag/dev",
+        "publishedAt": "2022-06-21T09:43:06Z"
+      },
+      "assetId": 69109673,
+      "assetName": "QuickShop-Skript.jar",
+      "jarUrl": "https://github.com/lRENyaaa/quickshop-skript/releases/download/dev/QuickShop-Skript.jar",
+      "jarSha256": "4c17cb6a49c2aaf8cce20ecc653c2c471f5d05c94119e003b15603b24e19676d",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "MISSING_DEPENDENCY",
+      "errorMessage": "QuickShop-Skript requires QuickShop, absent from deps.json",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "QuickShop-Skript",
+        "version": "1.7",
+        "apiVersion": "1.16"
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:07:49Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
+    {
       "id": "20261130-145832-dev",
       "release": {
         "tag": "dev",

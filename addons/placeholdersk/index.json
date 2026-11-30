@@ -5,6 +5,43 @@
   "repo": "szumielxd/PlaceholderSK",
   "generations": [
     {
+      "id": "20261130-180749-v1.5.0",
+      "release": {
+        "tag": "v1.5.0",
+        "name": "Knowledge is power",
+        "url": "https://github.com/szumielxd/PlaceholderSK/releases/tag/v1.5.0",
+        "publishedAt": "2025-04-17T21:51:43Z"
+      },
+      "assetId": 247332247,
+      "assetName": "PlaceholderSK-1.5.0.jar",
+      "jarUrl": "https://github.com/szumielxd/PlaceholderSK/releases/download/v1.5.0/PlaceholderSK-1.5.0.jar",
+      "jarSha256": "78e2baace7cbe1fd10ec49e15c0e14563ec14a0305af20293255530d38e770db",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin PlaceholderSK did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-180749-v1.5.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "PlaceholderSK",
+        "version": "1.5.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "PlaceholderAPI"
+      ],
+      "warnings": [
+        "PlaceholderSK did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "PlaceholderSK did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T18:07:49Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
+    {
       "id": "20261130-145832-v1.5.0",
       "release": {
         "tag": "v1.5.0",
