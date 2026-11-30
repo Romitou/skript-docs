@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"os"
 	"os/exec"
+	"path/filepath"
 	"regexp"
 	"strings"
 	"time"
@@ -16,6 +17,9 @@ import (
 // run. Paper then finds them in the server's libraries folder (its local Maven repository) and
 // downloads nothing. The repository is recorded as "central", the id Paper uses, so that Paper
 // accepts the files as already downloaded from it.
+//
+// All libraries are resolved together, as Paper does: resolving them one by one gives other
+// dependency graphs, whose versions (and descriptors) Paper may then miss offline.
 
 // MavenImage runs the download (SCANNER_MAVEN_IMAGE).
 const defaultMavenImage = "maven:3.9-eclipse-temurin-21"
@@ -43,27 +47,62 @@ func FetchLibraries(ctx context.Context, cfg Config, libraries []string, repo st
 	if err := os.Chmod(repo, 0o777); err != nil {
 		return err
 	}
+	project, err := os.MkdirTemp("", "skript-docs-libraries-")
+	if err != nil {
+		return err
+	}
+	defer os.RemoveAll(project)
+	if err := os.WriteFile(filepath.Join(project, "pom.xml"), []byte(LibrariesPOM(libraries)), 0o644); err != nil {
+		return err
+	}
+	if err := os.Chmod(project, 0o755); err != nil {
+		return err
+	}
 	runCtx, cancel := context.WithTimeout(ctx, 5*time.Minute)
 	defer cancel()
-	for _, lib := range libraries {
-		args := MavenArgs(cfg, repo, lib)
-		out, err := exec.CommandContext(runCtx, cfg.Docker, args...).CombinedOutput()
-		if err != nil {
-			return fail("LIBRARY_DOWNLOAD_FAILED", "%s: %v: %s", lib, err, tail(string(out), 1500))
-		}
+	out, err := exec.CommandContext(runCtx, cfg.Docker, MavenArgs(cfg, repo, project)...).CombinedOutput()
+	if err != nil {
+		return fail("LIBRARY_DOWNLOAD_FAILED", "%s: %v: %s", strings.Join(libraries, ", "), err, tail(string(out), 1500))
 	}
 	return nil
 }
 
-// MavenArgs is the docker command line downloading one library, kept apart to be tested.
-func MavenArgs(cfg Config, repo, library string) []string {
+// LibrariesPOM is a project depending on the libraries (group:artifact[:extension[:classifier]]:version,
+// already checked against libraryPattern), the way Paper asks for them.
+func LibrariesPOM(libraries []string) string {
+	var deps strings.Builder
+	for _, lib := range libraries {
+		parts := strings.Split(lib, ":")
+		group, artifact, version := parts[0], parts[1], parts[len(parts)-1]
+		fmt.Fprintf(&deps, "    <dependency><groupId>%s</groupId><artifactId>%s</artifactId><version>%s</version>", group, artifact, version)
+		if len(parts) >= 4 {
+			fmt.Fprintf(&deps, "<type>%s</type>", parts[2])
+		}
+		if len(parts) == 5 {
+			fmt.Fprintf(&deps, "<classifier>%s</classifier>", parts[3])
+		}
+		deps.WriteString("<scope>runtime</scope></dependency>\n")
+	}
+	return `<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>skript-docs</groupId>
+  <artifactId>libraries</artifactId>
+  <version>0</version>
+  <dependencies>
+` + deps.String() + `  </dependencies>
+</project>
+`
+}
+
+// MavenArgs is the docker command line resolving the libraries project (its pom.xml) in project.
+func MavenArgs(cfg Config, repo, project string) []string {
 	args := []string{"run", "--rm", "--cap-drop", "ALL", "--security-opt", "no-new-privileges",
-		"--memory", "1g", "--pids-limit", "256", "-v", repo + ":/repo"}
+		"--memory", "1g", "--pids-limit", "256", "-v", repo + ":/repo", "-v", project + ":/project:ro", "-w", "/project"}
 	args = append(args, cfg.MavenDockerArgs...)
 	return append(args, cfg.MavenImage,
 		"mvn", "-B", "-q", "-Dmaven.repo.local=/repo",
-		"org.apache.maven.plugins:maven-dependency-plugin:3.8.1:get",
-		"-Dartifact="+library, "-Dtransitive=true")
+		"org.apache.maven.plugins:maven-dependency-plugin:3.8.1:resolve", "-DincludeScope=runtime")
 }
 
 func describeLibraries(libraries []string) string {

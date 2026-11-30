@@ -199,10 +199,19 @@ func TestLibraries(t *testing.T) {
 			t.Errorf("%q: expected accepted=%v", lib, ok)
 		}
 	}
-	args := strings.Join(MavenArgs(Config{MavenImage: "maven:x"}, "/tmp/repo", "com.mysql:mysql-connector-j:9.2.0"), " ")
-	for _, want := range []string{"-v /tmp/repo:/repo", "--cap-drop ALL", "maven:x mvn", "-Dmaven.repo.local=/repo", "-Dartifact=com.mysql:mysql-connector-j:9.2.0"} {
+	args := strings.Join(MavenArgs(Config{MavenImage: "maven:x"}, "/tmp/repo", "/tmp/project"), " ")
+	for _, want := range []string{"-v /tmp/repo:/repo", "-v /tmp/project:/project:ro", "--cap-drop ALL", "maven:x mvn", "-Dmaven.repo.local=/repo", ":resolve"} {
 		if !strings.Contains(args, want) {
 			t.Errorf("maven args lack %q: %s", want, args)
+		}
+	}
+	pom := LibrariesPOM([]string{"com.mysql:mysql-connector-j:9.2.0", "a:b:zip:natives:1.0"})
+	for _, want := range []string{
+		"<groupId>com.mysql</groupId><artifactId>mysql-connector-j</artifactId><version>9.2.0</version><scope>runtime</scope>",
+		"<groupId>a</groupId><artifactId>b</artifactId><version>1.0</version><type>zip</type><classifier>natives</classifier>",
+	} {
+		if !strings.Contains(pom, want) {
+			t.Errorf("pom lacks %q:\n%s", want, pom)
 		}
 	}
 	if err := FetchLibraries(context.Background(), Config{}, []string{"a:b:[1,2)"}, t.TempDir()); !isFailure(err, "LIBRARY_DOWNLOAD_FAILED") {

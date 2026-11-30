@@ -25,7 +25,7 @@ Une ligne dans [`addons.json`](addons.json), par pull request :
 | `repo` | Dépôt GitHub public, `owner/name`, qui publie le jar dans ses releases. |
 | `modrinth` | Facultatif : slug du projet sur [Modrinth](https://modrinth.com), quand l'add-on y est publié (voir [Modrinth](#modrinth)). |
 | `asset` | Facultatif : expression régulière choisissant le jar quand une release en contient plusieurs. Par défaut, tous les `.jar` sauf `-sources`/`-javadoc`, et le plus gros (souvent la version « shaded ») s'il en reste plusieurs ; sur Modrinth, le fichier principal de la version. |
-| `prereleases` | Facultatif, `false` par défaut : documenter aussi les pré-versions (bêtas et alphas sur Modrinth). |
+| `prereleases` | Facultatif, `false` par défaut : documenter aussi les pré-versions (bêtas et alphas sur Modrinth). Sans release stable, la dernière pré-version est documentée de toute façon. |
 
 La CI vérifie le fichier et l'existence des dépôts. Si l'add-on dépend d'autres plugins, les ajouter
 à [`deps.json`](#dépendances-depsjson). Retirer une ligne arrête les générations ; l'historique reste
@@ -228,7 +228,8 @@ limité à son propre hôte.
 Paper télécharge au démarrage les bibliothèques Maven qu'un plugin déclare dans `libraries:`
 (`com.mysql:mysql-connector-j:9.2.0`…), ce que le conteneur sans réseau ne peut pas. La tâche
 `extract` les télécharge donc **avant**, avec leurs dépendances, par Maven dans un conteneur à part
-(image `maven`, sans capability) : le code de l'add-on ne tourne pas. Le serveur les trouve ensuite
+(image `maven`, sans capability) : le code de l'add-on ne tourne pas. Elles sont résolues toutes
+ensemble, comme Paper le fait (une par une, les versions retenues diffèrent). Le serveur les trouve ensuite
 dans son dossier `libraries`, enregistrées comme venant de `central`, et ne télécharge rien. 20
 bibliothèques au plus, sans intervalle de versions ; un échec donne `LIBRARY_DOWNLOAD_FAILED`.
 

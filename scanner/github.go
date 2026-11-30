@@ -136,20 +136,27 @@ func (g *GitHub) RepoExists(ctx context.Context, repo string) error {
 var excludedJar = regexp.MustCompile(`(?i)-(sources|javadoc)\.jar$`)
 
 // LatestRelease is the release to document: the newest published one (drafts never, pre-releases
-// only when the entry asks for them) that has a usable jar.
+// only when the entry asks for them, or when the repository has nothing else) that has a usable
+// jar.
 func LatestRelease(addon TrackedAddon, releases []Release) (Release, Asset, error) {
-	for _, rel := range releases {
-		if rel.Draft || (rel.Prerelease && !addon.Prereleases) {
-			continue
+	pick := func(prereleases bool) (Release, bool) {
+		for _, rel := range releases {
+			if !rel.Draft && (prereleases || !rel.Prerelease) {
+				return rel, true
+			}
 		}
-		asset, err := PickAsset(addon, rel)
-		if err != nil {
-			// The newest release decides: an older one is not "the latest".
-			return rel, Asset{}, err
-		}
-		return rel, asset, nil
+		return Release{}, false
 	}
-	return Release{}, Asset{}, errors.New("no published release")
+	rel, ok := pick(addon.Prereleases)
+	if !ok {
+		rel, ok = pick(true)
+	}
+	if !ok {
+		return Release{}, Asset{}, errors.New("no published release")
+	}
+	// The newest release decides: an older one is not "the latest".
+	asset, err := PickAsset(addon, rel)
+	return rel, asset, err
 }
 
 // PickAsset chooses the plugin jar of a release: the assets matching the entry's asset pattern,

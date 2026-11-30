@@ -71,6 +71,13 @@ func TestLatestReleaseAndPickAsset(t *testing.T) {
 	if _, _, err := LatestRelease(addon, nil); err == nil {
 		t.Error("no release must be an error")
 	}
+	// Only pre-releases (and drafts): the newest pre-release.
+	if rel, a, err := LatestRelease(TrackedAddon{Repo: "o/r"}, releases[:2]); err != nil || rel.TagName != "v3.1-beta" || a.ID != 2 {
+		t.Errorf("only pre-releases: got %s %+v %v", rel.TagName, a, err)
+	}
+	if _, _, err := LatestRelease(TrackedAddon{Repo: "o/r"}, releases[:1]); err == nil {
+		t.Error("only drafts must be an error")
+	}
 }
 
 func TestDecide(t *testing.T) {
