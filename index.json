@@ -1120,19 +1120,6 @@
       }
     },
     {
-      "slug": "skreloader",
-      "name": "SkReloader",
-      "repo": "erenkarakal/SkReloader",
-      "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261129-203342-1.0.2",
-        "release": "1.0.2",
-        "status": "failed",
-        "errorCode": "NO_SYNTAX"
-      }
-    },
-    {
       "slug": "skript-advancements",
       "name": "skript-advancements",
       "repo": "hotpoc/skript-advancements",
@@ -1341,19 +1328,6 @@
         "generation": "20261129-194541-v1.4.1",
         "release": "v1.4.1",
         "status": "succeeded"
-      }
-    },
-    {
-      "slug": "skript-paynow",
-      "name": "skript-paynow",
-      "repo": "CJH3139/skript-paynow",
-      "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261130-081437-1.0.0",
-        "release": "1.0.0",
-        "status": "failed",
-        "errorCode": "TARGET_NOT_FOUND"
       }
     },
     {
