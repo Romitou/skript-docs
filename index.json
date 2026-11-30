@@ -1170,19 +1170,6 @@
       }
     },
     {
-      "slug": "sklib",
-      "name": "skLib",
-      "repo": "lmaoskript/skLib",
-      "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261130-151617-0.1.0",
-        "release": "0.1.0",
-        "status": "failed",
-        "errorCode": "NOT_A_SKRIPT_ADDON"
-      }
-    },
-    {
       "slug": "sklunar",
       "name": "SkLunar",
       "repo": "tarna/SkLunar",
@@ -1783,19 +1770,6 @@
       }
     },
     {
-      "slug": "skript-variable-dump",
-      "name": "skript-variable-dump",
-      "repo": "GoingOffSkript/skript-variable-dump",
-      "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261130-081437-0.0.3",
-        "release": "0.0.3",
-        "status": "failed",
-        "errorCode": "NO_SYNTAX"
-      }
-    },
-    {
       "slug": "skript-worldguard",
       "name": "skript-worldguard",
       "repo": "SkriptLang/skript-worldguard",
@@ -1926,32 +1900,6 @@
       "last": {
         "generation": "20261130-143943-1.0",
         "release": "1.0",
-        "status": "failed",
-        "errorCode": "NO_SYNTAX"
-      }
-    },
-    {
-      "slug": "sktabcompleter",
-      "name": "SkTabCompleter",
-      "repo": "xoxRyze/SkTabCompleter",
-      "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261130-143943-v1.2",
-        "release": "v1.2",
-        "status": "failed",
-        "errorCode": "NO_SYNTAX"
-      }
-    },
-    {
-      "slug": "sktrace",
-      "name": "Sktrace",
-      "repo": "KalpeGames/skTrace",
-      "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261130-143943-v0.1.5",
-        "release": "v0.1.5",
         "status": "failed",
         "errorCode": "NO_SYNTAX"
       }
