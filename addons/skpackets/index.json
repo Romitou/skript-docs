@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261129-203342-1.0.4.json",
+      "changes": "20261129-203342-1.0.4.changes.json",
+      "changeSummary": {
+        "added": 143,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 143,
       "plugin": {
         "name": "skPackets",

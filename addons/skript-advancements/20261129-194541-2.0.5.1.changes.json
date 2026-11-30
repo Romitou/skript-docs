@@ -1,0 +1,300 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-advancements",
+  "generation": "20261129-194541-2.0.5.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "advancement_progression_update",
+      "name": "On Advancement Progression Update"
+    },
+    {
+      "category": "event",
+      "id": "advancement_complete",
+      "name": "On Advancement Complete"
+    },
+    {
+      "category": "event",
+      "id": "custom_advancement_complete",
+      "name": "On Custom Advancement Complete"
+    },
+    {
+      "category": "condition",
+      "id": "CondCustomAnnouncesToChat",
+      "name": "Does Custom Advancement Announce to Chat"
+    },
+    {
+      "category": "condition",
+      "id": "CondCustomAnnouncesToChat-2",
+      "name": "Does Custom Advancement Announce to Chat"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsHidden",
+      "name": "Is Advancement Hidden"
+    },
+    {
+      "category": "condition",
+      "id": "CondShowsToast",
+      "name": "Does Advancement Show Toast"
+    },
+    {
+      "category": "condition",
+      "id": "CondAnnouncesToChat",
+      "name": "Does Advancement Announce to Chat"
+    },
+    {
+      "category": "condition",
+      "id": "CondCustomIsHidden",
+      "name": "Is Custom Advancement Hidden"
+    },
+    {
+      "category": "effect",
+      "id": "EffBuildAdvancement",
+      "name": "Creation - Build Advancement"
+    },
+    {
+      "category": "effect",
+      "id": "EffBuildTab",
+      "name": "Creation - Build Advancement Tab"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisableVanillaAdvancements",
+      "name": "Disable Vanilla Advancement"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisposeTab",
+      "name": "Dispose Tab"
+    },
+    {
+      "category": "effect",
+      "id": "EffAdvancementToast",
+      "name": "Display Advancement's Toast"
+    },
+    {
+      "category": "effect",
+      "id": "EffCustomAdvancementToast",
+      "name": "Display Custom Advancement's Toast"
+    },
+    {
+      "category": "effect",
+      "id": "EffCustomToast",
+      "name": "Display Custom Toast"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllVanillaAdvancements",
+      "name": "All Vanilla Advancements"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementVisibility",
+      "name": "Creation - Advancement Visibility"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementTitle",
+      "name": "Creation - Advancement Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementIcon",
+      "name": "Creation - Advancement Icon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementBackgroundString",
+      "name": "Creation - Advancement Background Texture"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllCustomAdvancements",
+      "name": "All Custom Advancements"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementMaxProgression",
+      "name": "Creation - Advancement Max Progression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementMessage",
+      "name": "Advancement Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementColumn",
+      "name": "Creation - Advancement Column"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementAnnouncement",
+      "name": "Creation - Advancement Announcement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementBackground",
+      "name": "Creation - Advancement Background"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementDescription",
+      "name": "Creation - Advancement Description"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementToast",
+      "name": "Creation - Advancement Toast"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementRoot",
+      "name": "Creation - Advancement Root"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementParent",
+      "name": "Creation - Advancement Parent"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementFrame",
+      "name": "Creation - Advancement Frame"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementRow",
+      "name": "Creation - Advancement Row"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomDisplayedTitle",
+      "name": "Display - Custom Advancement Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomDisplayedIcon",
+      "name": "Display - Custom Advancement Icon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayedFrame",
+      "name": "Display - Advancement Frame"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomAdvancementsFromTab",
+      "name": "Custom Advancements From Tab"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayedTitle",
+      "name": "Display - Advancement Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayedIcon",
+      "name": "Display - Advancement Icon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayedDescription",
+      "name": "Displayed Description"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayersVanillaAdvancements",
+      "name": "Vanilla Advancements of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomAdvancement",
+      "name": "Custom Advancement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomDisplayedFrame",
+      "name": "Display - Custom Advancement Frame"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxProgression",
+      "name": "Max Progression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayersCustomAdvancements",
+      "name": "Custom Advancements of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomDisplayedDescription",
+      "name": "Display - Custom Advancement Description"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancement",
+      "name": "Advancement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementProgression",
+      "name": "Advancement Progression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomAdvancementProgression",
+      "name": "Custom Advancement Progression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDateAwarded",
+      "name": "Date Awarded"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBackgroundFrom",
+      "name": "Background From"
+    },
+    {
+      "category": "section",
+      "id": "SecAdvancementTab",
+      "name": "Advancement Tab Section"
+    },
+    {
+      "category": "section",
+      "id": "SecAdvancement",
+      "name": "Advancement Section"
+    },
+    {
+      "category": "section",
+      "id": "SecComplete",
+      "name": "Complete"
+    },
+    {
+      "category": "type",
+      "id": "frame",
+      "name": "Advancement Frame"
+    },
+    {
+      "category": "type",
+      "id": "customadvancement",
+      "name": "Custom Advancement"
+    },
+    {
+      "category": "type",
+      "id": "visibility",
+      "name": "Advancement Visibility"
+    },
+    {
+      "category": "type",
+      "id": "advancement",
+      "name": "Advancement"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

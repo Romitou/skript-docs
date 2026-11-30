@@ -21,6 +21,14 @@
       "reason": "new jar for the release",
       "status": "succeeded",
       "file": "20261130-180749-1.0-beta2.json",
+      "changes": "20261130-180749-1.0-beta2.changes.json",
+      "changeSummary": {
+        "previous": "20261130-151617-1.0-beta2",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 8
+      },
       "syntaxCount": 8,
       "plugin": {
         "name": "oopsk",
@@ -52,6 +60,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-151617-1.0-beta2.json",
+      "changes": "20261130-151617-1.0-beta2.changes.json",
+      "changeSummary": {
+        "added": 8,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 8,
       "plugin": {
         "name": "oopsk",

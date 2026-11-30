@@ -1,0 +1,90 @@
+{
+  "formatVersion": 1,
+  "addon": "skmaps",
+  "generation": "20261129-193350-v1.2.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffLoadMap",
+      "name": "Load Map"
+    },
+    {
+      "category": "effect",
+      "id": "EffSaveMap",
+      "name": "Save Map"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawImage",
+      "name": "Draw Image"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateMap",
+      "name": "Create Map"
+    },
+    {
+      "category": "effect",
+      "id": "EffRenderMap",
+      "name": "Render Map"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawPixel",
+      "name": "Draw Pixel"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawLine",
+      "name": "Draw Line"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawPixels",
+      "name": "Draw Pixels"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawCircle",
+      "name": "Draw Circle"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawText",
+      "name": "Draw Text"
+    },
+    {
+      "category": "effect",
+      "id": "EffBezierCurve",
+      "name": "Bezier Curve"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveMap",
+      "name": "Remove Map"
+    },
+    {
+      "category": "effect",
+      "id": "EffBackgroundColor",
+      "name": "Background Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapByName",
+      "name": "Map By Name"
+    },
+    {
+      "category": "type",
+      "id": "colorrgba",
+      "name": "Color"
+    },
+    {
+      "category": "type",
+      "id": "pixelloc",
+      "name": "PixelLoc"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

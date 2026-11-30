@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-081437-v1.0.2.json",
+      "changes": "20261130-081437-v1.0.2.changes.json",
+      "changeSummary": {
+        "added": 8,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 8,
       "plugin": {
         "name": "skript-scoreboards",

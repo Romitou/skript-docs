@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-193350-3.4.0.json",
+      "changes": "20261129-193350-3.4.0.changes.json",
+      "changeSummary": {
+        "added": 62,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 62,
       "plugin": {
         "name": "Skent",

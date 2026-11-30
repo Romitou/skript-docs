@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-translate",
+  "generation": "20261130-081437-1.1",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffRomanize",
+      "name": "Romanize/Transliterate"
+    },
+    {
+      "category": "effect",
+      "id": "EffTranslate",
+      "name": "Translate"
+    },
+    {
+      "category": "effect",
+      "id": "EffTranslateSpecific",
+      "name": "Translate Specific"
+    },
+    {
+      "category": "type",
+      "id": "language",
+      "name": "Language"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

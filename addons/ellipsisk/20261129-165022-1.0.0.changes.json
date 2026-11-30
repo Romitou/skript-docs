@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "addon": "ellipsisk",
+  "generation": "20261129-165022-1.0.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EllipsisAdd",
+      "name": "Ellipsis Add"
+    },
+    {
+      "category": "effect",
+      "id": "EllipsisRemove",
+      "name": "Ellipsis Remove"
+    },
+    {
+      "category": "effect",
+      "id": "EllipsisSet",
+      "name": "Ellipsis Set"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

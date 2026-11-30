@@ -1,0 +1,320 @@
+{
+  "formatVersion": 1,
+  "addon": "skent",
+  "generation": "20261129-193350-3.4.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "file_executed",
+      "name": "On File Executed"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_renamed",
+      "name": "On File/Directory Renamed"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_copied",
+      "name": "On File/Directory Copied"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_unziped",
+      "name": "On File/Directory Unziped"
+    },
+    {
+      "category": "event",
+      "id": "file_execution_completed",
+      "name": "On File Execution Completed"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_changed",
+      "name": "On File/Directory Changed"
+    },
+    {
+      "category": "event",
+      "id": "file_downloaded",
+      "name": "On File Downloaded"
+    },
+    {
+      "category": "event",
+      "id": "file_fetched",
+      "name": "On File Fetched"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_created",
+      "name": "On File/Directory Created"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_moved",
+      "name": "On File/Directory Moved"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_deleted",
+      "name": "On File/Directory Deleted"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_ziped",
+      "name": "On File/Directory Ziped"
+    },
+    {
+      "category": "event",
+      "id": "cron_task",
+      "name": "On Cron task"
+    },
+    {
+      "category": "event",
+      "id": "watch_filedirectory",
+      "name": "On Watch File/Directory"
+    },
+    {
+      "category": "condition",
+      "id": "CondZipIsEncrypted",
+      "name": "File Is Encrypted?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileExists",
+      "name": "File or directory exists?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsFile",
+      "name": "File is a file?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsSystem",
+      "name": "File is System?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsReadable",
+      "name": "File is readable?"
+    },
+    {
+      "category": "condition",
+      "id": "CondProcessIsAlive",
+      "name": "Process is alive?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsWritable",
+      "name": "File is writable?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsWritable-2",
+      "name": "File is writable?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsExecutable",
+      "name": "File is executable?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsDir",
+      "name": "File is a directory?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsHidden",
+      "name": "File is hidden?"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsArchive",
+      "name": "File is archive?"
+    },
+    {
+      "category": "effect",
+      "id": "EffFetch",
+      "name": "Fetch Url"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteFileDir",
+      "name": "Delete File or directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffProcessDestroy",
+      "name": "Destroy/Kill process"
+    },
+    {
+      "category": "effect",
+      "id": "EffRenameFileDir",
+      "name": "Rename File or directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffAppendFile",
+      "name": "Appends Text File"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateFileDir",
+      "name": "Create File or directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffDownloadFile",
+      "name": "Download File"
+    },
+    {
+      "category": "effect",
+      "id": "EffMoveFileDir",
+      "name": "Move File or directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffCopyFileDir",
+      "name": "Copy File or directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteFile",
+      "name": "Run/Execute File"
+    },
+    {
+      "category": "effect",
+      "id": "EffZipFileDir",
+      "name": "Zip File or Directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffInsertLine",
+      "name": "Insert Line"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnzipFileDir",
+      "name": "Unzip File or Directory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFetchedUrlContent",
+      "name": "Fetched Url Content"
+    },
+    {
+      "category": "expression",
+      "id": "ExprContent",
+      "name": "Content from file"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFileDirectory",
+      "name": "File/Directory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessWithPid",
+      "name": "Process"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLine",
+      "name": "Line of file"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllFileDirectory",
+      "name": "All File/Directory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSize",
+      "name": "Size of File/Directory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessPid",
+      "name": "Process PID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParent",
+      "name": "Parent of File"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCreatedAt",
+      "name": "Creation date of File/Directory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFileName",
+      "name": "File/Directory name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExtension",
+      "name": "Extension of File"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastAccess",
+      "name": "Last Access date of File/Directory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnallocatedSpace",
+      "name": "Unallocated Space"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastModified",
+      "name": "Last modified of File/Directory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAbsolutePath",
+      "name": "Absolute path"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessOutput",
+      "name": "Process Output"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTotalSpace",
+      "name": "Total Space"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNormalizePath",
+      "name": "Normalize Path"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUsableSpace",
+      "name": "Usable Space"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOwner",
+      "name": "Owner of File/Directory"
+    },
+    {
+      "category": "type",
+      "id": "path",
+      "name": "Path"
+    },
+    {
+      "category": "type",
+      "id": "processe",
+      "name": "Process"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

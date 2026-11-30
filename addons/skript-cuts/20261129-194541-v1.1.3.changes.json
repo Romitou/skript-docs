@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-cuts",
+  "generation": "20261129-194541-v1.1.3",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffArithmetic",
+      "name": "Arithmetic"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionFactorials",
+      "name": "Factorials"
+    },
+    {
+      "category": "function",
+      "id": "loggamma",
+      "name": "loggamma"
+    },
+    {
+      "category": "function",
+      "id": "gamma",
+      "name": "gamma"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

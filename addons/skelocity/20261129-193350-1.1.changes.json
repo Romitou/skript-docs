@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "addon": "skelocity",
+  "generation": "20261129-193350-1.1",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffectBroadcastGlobalMessage",
+      "name": "Broadcast Global Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffectKickPlayer",
+      "name": "Kick Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionProxyCount",
+      "name": "Proxy Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionFindPlayer",
+      "name": "Find Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionServerCount",
+      "name": "Server Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionProxyPlayers",
+      "name": "Proxy Players"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

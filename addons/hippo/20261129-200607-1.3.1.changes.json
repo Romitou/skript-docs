@@ -1,0 +1,110 @@
+{
+  "formatVersion": 1,
+  "addon": "hippo",
+  "generation": "20261129-200607-1.3.1",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffAnnotations",
+      "name": "Annotations"
+    },
+    {
+      "category": "effect",
+      "id": "EffEnum",
+      "name": "Enum"
+    },
+    {
+      "category": "effect",
+      "id": "EffThrow",
+      "name": "Throw an Exception"
+    },
+    {
+      "category": "effect",
+      "id": "EffField",
+      "name": "Field"
+    },
+    {
+      "category": "effect",
+      "id": "EffMethod",
+      "name": "Abstract Method"
+    },
+    {
+      "category": "effect",
+      "id": "EffSuperConstructorCall",
+      "name": "Superclass Constructor Call"
+    },
+    {
+      "category": "effect",
+      "id": "EffSuperMethodCall",
+      "name": "Superclass Method Call"
+    },
+    {
+      "category": "expression",
+      "id": "ExprThis",
+      "name": "This Instance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSuperMethodCall",
+      "name": "Result of Superclass Method Call"
+    },
+    {
+      "category": "section",
+      "id": "SecStatic",
+      "name": "Static Block"
+    },
+    {
+      "category": "section",
+      "id": "SecMethod",
+      "name": "Method"
+    },
+    {
+      "category": "section",
+      "id": "SecConstructor",
+      "name": "Constructor"
+    },
+    {
+      "category": "structure",
+      "id": "StructPreImport",
+      "name": "Pre-Import"
+    },
+    {
+      "category": "structure",
+      "id": "StructClassAnnotations",
+      "name": "Class Annotations"
+    },
+    {
+      "category": "structure",
+      "id": "StructNewClass",
+      "name": "New Class"
+    },
+    {
+      "category": "type",
+      "id": "modifier",
+      "name": "Modifier"
+    },
+    {
+      "category": "type",
+      "id": "annotation",
+      "name": "Annotation"
+    },
+    {
+      "category": "type",
+      "id": "parameter",
+      "name": "Named Parameter"
+    },
+    {
+      "category": "type",
+      "id": "preimport",
+      "name": "Pre-Import"
+    },
+    {
+      "category": "type",
+      "id": "character",
+      "name": "Character"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

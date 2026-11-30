@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "addon": "skester",
+  "generation": "20261129-203342-1.2.0",
+  "added": [
+    {
+      "category": "condition",
+      "id": "ScopeTest",
+      "name": "Scope Test"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssertNull",
+      "name": "Assert Null"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssertEquals",
+      "name": "Assert Equals"
+    },
+    {
+      "category": "effect",
+      "id": "EffFailTest",
+      "name": "Fail Test"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssert",
+      "name": "Assert Condition"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssertTrueFalse",
+      "name": "Assert True/False"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

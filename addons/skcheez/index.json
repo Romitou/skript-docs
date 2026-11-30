@@ -21,6 +21,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-181713-0.1.0-beta.json",
+      "changes": "20261130-181713-0.1.0-beta.changes.json",
+      "changeSummary": {
+        "added": 10,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 10,
       "plugin": {
         "name": "SkCheez",

@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-165022-HexVG.json",
+      "changes": "20261129-165022-HexVG.changes.json",
+      "changeSummary": {
+        "added": 20,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 20,
       "plugin": {
         "name": "HexVG-DataComponents",

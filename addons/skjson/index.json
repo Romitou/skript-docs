@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-193350-6.0.0.json",
+      "changes": "20261129-193350-6.0.0.changes.json",
+      "changeSummary": {
+        "added": 50,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 50,
       "plugin": {
         "name": "SkJson",

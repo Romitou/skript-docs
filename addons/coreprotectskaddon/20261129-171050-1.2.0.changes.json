@@ -1,0 +1,150 @@
+{
+  "formatVersion": 1,
+  "addon": "coreprotectskaddon",
+  "generation": "20261129-171050-1.2.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffCOPerformPurge",
+      "name": "CO Perform Purge"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultBlockData",
+      "name": "CO Result Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultPlayer",
+      "name": "CO Result Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultTimestamp",
+      "name": "CO Result Timestamp"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultZ",
+      "name": "CO Result Z"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultType",
+      "name": "CO Result Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultActionId",
+      "name": "CO Result Action Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultY",
+      "name": "CO Result Y"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultWorldName",
+      "name": "CO Result World Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOQueueLookup",
+      "name": "CO Queue Lookup"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultActionString",
+      "name": "CO Result Action String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultData",
+      "name": "CO Result Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultX",
+      "name": "CO Result X"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOResultRolledBack",
+      "name": "CO Result Rolled Back"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOLogInteraction",
+      "name": "CO Log Interaction"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOBlockLookup",
+      "name": "CO Block Lookup"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOLogChat",
+      "name": "CO Log Chat"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOLogCommand",
+      "name": "CO Log Command"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOLogContainerTransaction",
+      "name": "CO Log Container Transaction"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOSessionLookup",
+      "name": "CO Session Lookup"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOLogPlacement",
+      "name": "CO Log Placement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOHasRemoved",
+      "name": "CO Has Removed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOHasPlaced",
+      "name": "CO Has Placed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOLogRemoval",
+      "name": "CO Log Removal"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOPerformRollback",
+      "name": "CO Perform Rollback"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOPerformLookup",
+      "name": "CO Perform Lookup"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCOPerformRestore",
+      "name": "CO Perform Restore"
+    },
+    {
+      "category": "type",
+      "id": "coresult",
+      "name": "COResult"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

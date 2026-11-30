@@ -1,0 +1,120 @@
+{
+  "formatVersion": 1,
+  "addon": "sknms",
+  "generation": "20261130-152429-1.7.0-26.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "packet_receivedsent",
+      "name": "On Packet Received/Sent"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegistrySerialization",
+      "name": "Registry Serialization"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyBiomeCarver",
+      "name": "Apply Biome Carver"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyBiomeTag",
+      "name": "Apply Biome Tag"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyBiomeFeature",
+      "name": "Apply Biome Feature"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyTag",
+      "name": "Apply Tag"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyEnvironmentalAttribute",
+      "name": "Apply Environmental Attribute"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyBiomeSpawner",
+      "name": "Apply Biome Spawner"
+    },
+    {
+      "category": "effect",
+      "id": "EffBlockFill",
+      "name": "Block Fill"
+    },
+    {
+      "category": "effect",
+      "id": "EffBiomeFill",
+      "name": "Biome Fill"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaceFeature",
+      "name": "Place Feature"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAvailableKeys",
+      "name": "Available Keys"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocalDifficulty",
+      "name": "Local Difficulty"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockDataForPlacement",
+      "name": "Block Data For Placement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleOption",
+      "name": "Particle Option"
+    },
+    {
+      "category": "section",
+      "id": "SecBiomeSpecialEffects",
+      "name": "Biome Special Effects"
+    },
+    {
+      "category": "section",
+      "id": "SecBiomeFeatures",
+      "name": "Biome Features"
+    },
+    {
+      "category": "section",
+      "id": "SecBiomeSpawners",
+      "name": "Biome Spawners"
+    },
+    {
+      "category": "section",
+      "id": "SecBiomeRegister",
+      "name": "Biome Register"
+    },
+    {
+      "category": "section",
+      "id": "SecEnchantmentRegister",
+      "name": "Enchantment Register"
+    },
+    {
+      "category": "section",
+      "id": "SecTagRegister",
+      "name": "Tag Register"
+    },
+    {
+      "category": "structure",
+      "id": "StructRegistryRegistration",
+      "name": "Registry Registration"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

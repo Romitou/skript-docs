@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-194541-v0.2.1.json",
+      "changes": "20261129-194541-v0.2.1.changes.json",
+      "changeSummary": {
+        "added": 4,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 4,
       "plugin": {
         "name": "skript-db",

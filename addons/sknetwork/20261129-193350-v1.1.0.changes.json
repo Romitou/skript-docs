@@ -1,0 +1,180 @@
+{
+  "formatVersion": 1,
+  "addon": "sknetwork",
+  "generation": "20261129-193350-v1.1.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "network_server_switch",
+      "name": "On Network Server Switch"
+    },
+    {
+      "category": "event",
+      "id": "network_sync",
+      "name": "On Network Sync"
+    },
+    {
+      "category": "event",
+      "id": "network_player_quit",
+      "name": "On Network Player Quit"
+    },
+    {
+      "category": "event",
+      "id": "network_disconnect",
+      "name": "On Network Disconnect"
+    },
+    {
+      "category": "event",
+      "id": "network_player_join",
+      "name": "On Network Player Join"
+    },
+    {
+      "category": "event",
+      "id": "network_variable_change",
+      "name": "On Network Variable Change"
+    },
+    {
+      "category": "condition",
+      "id": "CondAtomicChange",
+      "name": "Atomic Change Outcome"
+    },
+    {
+      "category": "condition",
+      "id": "CondNetworkSynced",
+      "name": "Network Is Synced"
+    },
+    {
+      "category": "condition",
+      "id": "CondNetworkPlayerOnline",
+      "name": "Network Player Is Online"
+    },
+    {
+      "category": "condition",
+      "id": "CondServerOnline",
+      "name": "Network Server Is Online"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkActionBar",
+      "name": "Network Action Bar"
+    },
+    {
+      "category": "effect",
+      "id": "EffConnectPlayer",
+      "name": "Connect Network Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkMessage",
+      "name": "Network Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffServerCommand",
+      "name": "Network Console Command"
+    },
+    {
+      "category": "effect",
+      "id": "EffAtomic",
+      "name": "Atomically Change A Network Variable"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkTabList",
+      "name": "Network Tab List Header And Footer"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkSound",
+      "name": "Network Sound"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkTitle",
+      "name": "Network Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventNetworkServer",
+      "name": "Previous / New Network Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPing",
+      "name": "Network Ping Motd, Max Players And Player Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerName",
+      "name": "Network Server Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAtomicResult",
+      "name": "Atomic Result"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChangedVariable",
+      "name": "Changed Network Variable"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkServers",
+      "name": "Network Servers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAtomicError",
+      "name": "Atomic Error"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPlayer",
+      "name": "Network Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPlayers",
+      "name": "Network Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerServer",
+      "name": "Network Server Of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPlayerProperty",
+      "name": "Network Player Details"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPlayerDetail",
+      "name": "Network Player Name / UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerWhitelist",
+      "name": "Network Server Whitelist"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerDetail",
+      "name": "Network Server Details"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerMaxPlayers",
+      "name": "Network Server Max Players"
+    },
+    {
+      "category": "type",
+      "id": "networkplayer",
+      "name": "Network Player"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

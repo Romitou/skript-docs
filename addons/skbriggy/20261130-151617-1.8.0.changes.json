@@ -1,0 +1,95 @@
+{
+  "formatVersion": 1,
+  "addon": "skbriggy",
+  "generation": "20261130-151617-1.8.0",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondPredicateMatch",
+      "name": "Predicate Match"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplySuggestion",
+      "name": "Apply Suggestion"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleDataDataType",
+      "name": "Particle Data Data Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIntegerRange",
+      "name": "Integer Range"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArgSuggestions",
+      "name": "Arg Suggestions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleDataParticle",
+      "name": "Particle Data Particle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrigArg",
+      "name": "Brig Arg"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRunCommand",
+      "name": "Run Command"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPredicateFilter",
+      "name": "Predicate Filter"
+    },
+    {
+      "category": "section",
+      "id": "SecSubCommand",
+      "name": "Sub Command"
+    },
+    {
+      "category": "section",
+      "id": "SecRegisterArg",
+      "name": "Register Arg"
+    },
+    {
+      "category": "structure",
+      "id": "StructBrigCommand",
+      "name": "Brig Command"
+    },
+    {
+      "category": "structure",
+      "id": "StructBrigCommandTree",
+      "name": "Brig Command Tree"
+    },
+    {
+      "category": "type",
+      "id": "intrange",
+      "name": "Integer Range"
+    },
+    {
+      "category": "type",
+      "id": "executortype",
+      "name": "Executor Type"
+    },
+    {
+      "category": "type",
+      "id": "particledata",
+      "name": "Particle Data"
+    },
+    {
+      "category": "type",
+      "id": "brigarg",
+      "name": "Brig Argument Type"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,390 @@
+{
+  "formatVersion": 1,
+  "addon": "animated-skript",
+  "generation": "20261129-200607-1.4.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "animation_frame_set",
+      "name": "On Animation Frame Set"
+    },
+    {
+      "category": "event",
+      "id": "animation_resumed",
+      "name": "On Animation Resumed"
+    },
+    {
+      "category": "event",
+      "id": "hitbox_attacked",
+      "name": "On Hitbox Attacked"
+    },
+    {
+      "category": "event",
+      "id": "model_spawned",
+      "name": "On Model Spawned"
+    },
+    {
+      "category": "event",
+      "id": "animation_started",
+      "name": "On Animation Started"
+    },
+    {
+      "category": "event",
+      "id": "animation_paused",
+      "name": "On Animation Paused"
+    },
+    {
+      "category": "event",
+      "id": "model_removed",
+      "name": "On Model Removed"
+    },
+    {
+      "category": "event",
+      "id": "hitbox_interact",
+      "name": "On Hitbox Interact"
+    },
+    {
+      "category": "event",
+      "id": "animation_ended",
+      "name": "On Animation Ended"
+    },
+    {
+      "category": "event",
+      "id": "reload",
+      "name": "On Reload"
+    },
+    {
+      "category": "effect",
+      "id": "EffReloadModels",
+      "name": "Reload Models"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetActiveVariant",
+      "name": "Reset Active Variant"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetScale",
+      "name": "Reset Scale"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetTint",
+      "name": "Reset Tint"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetRotation",
+      "name": "Reset Rotation"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopAllAnimations",
+      "name": "Stop All Animations"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveActiveModel",
+      "name": "Remove Active Model"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnimationControl",
+      "name": "Animation Control"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetRotation",
+      "name": "Set Rotation"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetPersistence",
+      "name": "Set Persistence"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeleportActiveModel",
+      "name": "Teleport Active Model"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetScale",
+      "name": "Set Scale"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopAnimation",
+      "name": "Stop Animation"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetTint",
+      "name": "Set Tint"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetActiveVariant",
+      "name": "Set Active Variant"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetTeleportDuration",
+      "name": "Set Teleport Duration"
+    },
+    {
+      "category": "effect",
+      "id": "EffPauseAnimation",
+      "name": "Pause Animation"
+    },
+    {
+      "category": "effect",
+      "id": "EffDefaultVisibility",
+      "name": "Default Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnLoadedModel",
+      "name": "Spawn Loaded Model"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetVisibility",
+      "name": "Set Visibility"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAllActiveModels",
+      "name": "Get All Active Models"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventGetEventNewFrame",
+      "name": "Event Get Event New Frame"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventGetEventCritical",
+      "name": "Event Get Event Critical"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventGetEventFinalDamage",
+      "name": "Event Get Event Final Damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventGetEventDamager",
+      "name": "Event Get Event Damager"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventGetEventDamage",
+      "name": "Event Get Event Damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAllLoadedModels",
+      "name": "Get All Loaded Models"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventGetEventCurrentFrame",
+      "name": "Event Get Event Current Frame"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventGetEventDamageCause",
+      "name": "Event Get Event Damage Cause"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastSpawnedActiveModel",
+      "name": "Last Spawned Active Model"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventGetEventUuid",
+      "name": "Event Get Event Uuid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAnimationUuid",
+      "name": "Get Animation Uuid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetVariantsDisplayName",
+      "name": "Get Variants Display Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsAnimations",
+      "name": "Get Active Models Animations"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAnimationLoopMode",
+      "name": "Get Animation Loop Mode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetNodeUuid",
+      "name": "Get Node Uuid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsNodes",
+      "name": "Get Active Models Nodes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetCurrentAnimationsIsPaused",
+      "name": "Get Current Animations Is Paused"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsType",
+      "name": "Get Active Models Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsActiveVariant",
+      "name": "Get Active Models Active Variant"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsLocation",
+      "name": "Get Active Models Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAnimationLoopDelay",
+      "name": "Get Animation Loop Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAnimationMaxFrameTime",
+      "name": "Get Animation Max Frame Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModel",
+      "name": "Get Active Model"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIsPersistent",
+      "name": "Is Persistent"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetVariantsUuid",
+      "name": "Get Variants Uuid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetCurrentAnimationsCurrentFrameTime",
+      "name": "Get Current Animations Current Frame Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsDisplayNodes",
+      "name": "Get Active Models Display Nodes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetNodeTransformation",
+      "name": "Get Node Transformation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetNodeType",
+      "name": "Get Node Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetVariantsName",
+      "name": "Get Variants Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsVariants",
+      "name": "Get Active Models Variants"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsScale",
+      "name": "Get Active Models Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsActiveAnimations",
+      "name": "Get Active Models Active Animations"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsRotation",
+      "name": "Get Active Models Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetNodeName",
+      "name": "Get Node Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetOrigin",
+      "name": "Get Origin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAnimationDuration",
+      "name": "Get Animation Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsNode",
+      "name": "Get Active Models Node"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAnimationFrame",
+      "name": "Get Animation Frame"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetActiveModelsDisplayNode",
+      "name": "Get Active Models Display Node"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAnimationFromActiveModel",
+      "name": "Get Animation From Active Model"
+    },
+    {
+      "category": "type",
+      "id": "activemodel",
+      "name": "activemodel"
+    },
+    {
+      "category": "type",
+      "id": "activemodelanimation",
+      "name": "animation"
+    },
+    {
+      "category": "type",
+      "id": "activemodelnode",
+      "name": "node"
+    },
+    {
+      "category": "type",
+      "id": "activemodelvariant",
+      "name": "variant"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

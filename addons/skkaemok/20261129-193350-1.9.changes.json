@@ -1,0 +1,95 @@
+{
+  "formatVersion": 1,
+  "addon": "skkaemok",
+  "generation": "20261129-193350-1.9",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondHasCustomTablistName",
+      "name": "Has Custom Tablist Name"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasCustomSkin",
+      "name": "Has Custom Skin"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasCustomNametag",
+      "name": "Has Custom Nametag"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasCustomChatName",
+      "name": "Has Custom Chat Name"
+    },
+    {
+      "category": "effect",
+      "id": "ResetTablistNameEffect",
+      "name": "Reset Tablist Name Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ResetNametagEffect",
+      "name": "Reset Nametag Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ResetChatNameEffect",
+      "name": "Reset Chat Name Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetChatNameEffect",
+      "name": "Set Chat Name Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetNametagEffect",
+      "name": "Set Nametag Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetTablistNameEffect",
+      "name": "Set Tablist Name Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ResetSkinEffect",
+      "name": "Reset Skin Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetSkinEffect",
+      "name": "Set Skin Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerByDisplayName",
+      "name": "Player By Display Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRealName",
+      "name": "Real Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNametag",
+      "name": "Nametag"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChatName",
+      "name": "Chat Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTablistName",
+      "name": "Tablist Name"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

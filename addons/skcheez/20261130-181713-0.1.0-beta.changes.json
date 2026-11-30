@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "addon": "skcheez",
+  "generation": "20261130-181713-0.1.0-beta",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondHasAttributeModifiers",
+      "name": "Has Attribute Modifiers"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasPlaceableKeys",
+      "name": "Has Placeable Keys"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasDestroyableKeys",
+      "name": "Has Destroyable Keys"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttrModifierProperties",
+      "name": "Attribute Modifier - Properties"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttrModifierCreate",
+      "name": "Attr Modifier Create"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaceableKeys",
+      "name": "Destroyable Keys - Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttrModifiersItem",
+      "name": "Attribute Modifiers - Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDestroyableKeys",
+      "name": "Destroyable Keys - Item"
+    },
+    {
+      "category": "type",
+      "id": "attributemodifier",
+      "name": "Attribute Modifier"
+    },
+    {
+      "category": "type",
+      "id": "attributemodifieroperation",
+      "name": "Attribute Modifier Operation"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

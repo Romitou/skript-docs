@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-194541-2.0.6.json",
+      "changes": "20261129-194541-2.0.6.changes.json",
+      "changeSummary": {
+        "added": 5,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 5,
       "plugin": {
         "name": "Skore",

@@ -1,0 +1,3120 @@
+{
+  "formatVersion": 1,
+  "addon": "disky",
+  "generation": "20261130-151617-4.29.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "member_ban_event",
+      "name": "On Member Ban Event"
+    },
+    {
+      "category": "event",
+      "id": "member_kick_event",
+      "name": "On Member Kick Event"
+    },
+    {
+      "category": "event",
+      "id": "disky_error_exception",
+      "name": "On DiSky Error / Exception"
+    },
+    {
+      "category": "event",
+      "id": "discord_command",
+      "name": "On Discord Command"
+    },
+    {
+      "category": "event",
+      "id": "disky_command",
+      "name": "On Disky Command"
+    },
+    {
+      "category": "condition",
+      "id": "MessageOrigin",
+      "name": "Message is From Guild"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSpoiler",
+      "name": "Is Attachment Spoiler"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsImage",
+      "name": "Is Attachment Image"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsVideo",
+      "name": "Is Attachment Video"
+    },
+    {
+      "category": "condition",
+      "id": "HasRole",
+      "name": "Member Has Role"
+    },
+    {
+      "category": "condition",
+      "id": "BotMemberIsInThread",
+      "name": "Member / Bot is in Thread"
+    },
+    {
+      "category": "condition",
+      "id": "HasPermissions",
+      "name": "Member Has Permissions"
+    },
+    {
+      "category": "condition",
+      "id": "IsDeafen",
+      "name": "Member is Deafened"
+    },
+    {
+      "category": "condition",
+      "id": "HasBanner",
+      "name": "Profile Has Banner"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsForwarded",
+      "name": "Is Message Forwarded"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsPosted",
+      "name": "Is Posted"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsVoiceMessage",
+      "name": "Is Voice Message"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsPinned",
+      "name": "Is Pinned"
+    },
+    {
+      "category": "condition",
+      "id": "ReactionIsSuper",
+      "name": "Reaction Is Super"
+    },
+    {
+      "category": "condition",
+      "id": "MessageHasPoll",
+      "name": "Message Has Poll"
+    },
+    {
+      "category": "condition",
+      "id": "CondTagRequired",
+      "name": "Tag Required"
+    },
+    {
+      "category": "condition",
+      "id": "BotIsLoaded",
+      "name": "BotIsLoaded"
+    },
+    {
+      "category": "condition",
+      "id": "UserIsIdentityEnabled",
+      "name": "User is Showing Server Tag"
+    },
+    {
+      "category": "condition",
+      "id": "PollIsExpired",
+      "name": "Poll Is Expired"
+    },
+    {
+      "category": "condition",
+      "id": "IsMuted",
+      "name": "Member is muted"
+    },
+    {
+      "category": "condition",
+      "id": "CondState_7",
+      "name": "Thread Channel Invitable"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsTTS",
+      "name": "Is TTS"
+    },
+    {
+      "category": "condition",
+      "id": "CondState_3",
+      "name": "Thread Channel Archived"
+    },
+    {
+      "category": "condition",
+      "id": "IsBot",
+      "name": "User is Bot"
+    },
+    {
+      "category": "condition",
+      "id": "EmoteIsAnimated",
+      "name": "EmoteIsAnimated"
+    },
+    {
+      "category": "condition",
+      "id": "CondState_5",
+      "name": "Thread Channel Pinned"
+    },
+    {
+      "category": "condition",
+      "id": "isInline",
+      "name": "Field is inline"
+    },
+    {
+      "category": "condition",
+      "id": "EmoteIsEmote",
+      "name": "EmoteIsEmote"
+    },
+    {
+      "category": "condition",
+      "id": "ReactionIsSelf",
+      "name": "Reaction Is Self"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsEdited",
+      "name": "Is Edited"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAudio",
+      "name": "Is Attachment Audio"
+    },
+    {
+      "category": "condition",
+      "id": "ThreadIsPublic",
+      "name": "Thread Is Public"
+    },
+    {
+      "category": "condition",
+      "id": "PollIsFinalized",
+      "name": "Poll Is Finalized"
+    },
+    {
+      "category": "condition",
+      "id": "IsTimeout",
+      "name": "Member is Timed Out"
+    },
+    {
+      "category": "condition",
+      "id": "CondState_1",
+      "name": "Thread Channel Locked"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsEphemeral",
+      "name": "Is Ephemeral"
+    },
+    {
+      "category": "condition",
+      "id": "MemberCanInteract",
+      "name": "Member Can Interact With Member(s)/Role(s)"
+    },
+    {
+      "category": "effect",
+      "id": "DeferInteraction",
+      "name": "Defer Interaction"
+    },
+    {
+      "category": "effect",
+      "id": "PublishMessage",
+      "name": "Publish/Crosspost Message"
+    },
+    {
+      "category": "effect",
+      "id": "SendTyping",
+      "name": "Send typing"
+    },
+    {
+      "category": "effect",
+      "id": "ScreenDescription",
+      "name": "Welcome Screen Description"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyEntity",
+      "name": "Destroy Discord Entity"
+    },
+    {
+      "category": "effect",
+      "id": "StopBot",
+      "name": "Shutdown Bot"
+    },
+    {
+      "category": "effect",
+      "id": "EditComponent",
+      "name": "Edit Component"
+    },
+    {
+      "category": "effect",
+      "id": "ArchiveUnarchiveThread",
+      "name": "Archive / Unarchive Thread"
+    },
+    {
+      "category": "effect",
+      "id": "PinMessage",
+      "name": "Pin / Unpin Message"
+    },
+    {
+      "category": "effect",
+      "id": "MuteMember",
+      "name": "Mute Member"
+    },
+    {
+      "category": "effect",
+      "id": "UnregisterClient",
+      "name": "Unregister Webhook Client"
+    },
+    {
+      "category": "effect",
+      "id": "LockUnlockThread",
+      "name": "Lock / Unlock Thread"
+    },
+    {
+      "category": "effect",
+      "id": "ReturnCompletions",
+      "name": "Return Completions"
+    },
+    {
+      "category": "effect",
+      "id": "PurgeMessages",
+      "name": "Purge Messages"
+    },
+    {
+      "category": "effect",
+      "id": "EffReplaceComponent",
+      "name": "Replace Component"
+    },
+    {
+      "category": "effect",
+      "id": "EndPoll",
+      "name": "End Poll"
+    },
+    {
+      "category": "effect",
+      "id": "OpenModal",
+      "name": "Open Modal"
+    },
+    {
+      "category": "effect",
+      "id": "SuppressEmbed",
+      "name": "Suppress Embeds"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveApplicationInfo",
+      "name": "Retrieve Application Info"
+    },
+    {
+      "category": "effect",
+      "id": "LoadMembers",
+      "name": "Load Members"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveThreadMessage",
+      "name": "Retrieve Thread Message"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveEventValue",
+      "name": "Retrieve Event Value"
+    },
+    {
+      "category": "effect",
+      "id": "OpenPrivateChannel",
+      "name": "Open Private Channel"
+    },
+    {
+      "category": "effect",
+      "id": "MakeBotLeave",
+      "name": "Make Bot Leave Guild"
+    },
+    {
+      "category": "effect",
+      "id": "ConnectBot",
+      "name": "Connect / Disconnect Bot"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveRoleMemberCount",
+      "name": "Retrieve Role Member Count"
+    },
+    {
+      "category": "effect",
+      "id": "UnregisterCommand",
+      "name": "Unregister Command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveStartMessage",
+      "name": "Retrieve Thread Start Message"
+    },
+    {
+      "category": "effect",
+      "id": "MoveRole",
+      "name": "Move Role Above/Under Role"
+    },
+    {
+      "category": "effect",
+      "id": "KickMember",
+      "name": "Kick Member"
+    },
+    {
+      "category": "effect",
+      "id": "UnbanMember",
+      "name": "Unban User"
+    },
+    {
+      "category": "effect",
+      "id": "MoveMember",
+      "name": "Move/Disconnect Member"
+    },
+    {
+      "category": "effect",
+      "id": "EditMessage",
+      "name": "Edit Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffAttDownload",
+      "name": "Download Attachment"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveWebhooks",
+      "name": "Retrieve Webhooks"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterEmbedTemplate",
+      "name": "Register Embed Template"
+    },
+    {
+      "category": "effect",
+      "id": "EffEnableDisableCommand",
+      "name": "Manage Command Permissions"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveOwner",
+      "name": "Retrieve Owner"
+    },
+    {
+      "category": "effect",
+      "id": "CreateAction",
+      "name": "Create Action Channel/Role"
+    },
+    {
+      "category": "effect",
+      "id": "CreateRule",
+      "name": "Create Rule"
+    },
+    {
+      "category": "effect",
+      "id": "EffUpdateCommand",
+      "name": "Update Command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveWebhooks_effect",
+      "name": "Retrieve Webhooks"
+    },
+    {
+      "category": "effect",
+      "id": "AddScreenChannel",
+      "name": "Add Welcome Screen Channel"
+    },
+    {
+      "category": "effect",
+      "id": "RetrievePinnedMessages",
+      "name": "Retrieve Pinned Messages"
+    },
+    {
+      "category": "effect",
+      "id": "RegisterClient",
+      "name": "Register Webhook Client"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveThreads",
+      "name": "Retrieve Threads"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveBans",
+      "name": "Retrieve Bans"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveMessages",
+      "name": "Retrieve Messages"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddField",
+      "name": "Add Field"
+    },
+    {
+      "category": "effect",
+      "id": "EditMessageComponent",
+      "name": "Edit Message Component"
+    },
+    {
+      "category": "effect",
+      "id": "BanMember",
+      "name": "Ban User"
+    },
+    {
+      "category": "effect",
+      "id": "FindMembersWithNickname",
+      "name": "Find Members With Nickname"
+    },
+    {
+      "category": "effect",
+      "id": "TimeOutMember",
+      "name": "TimeOut Member"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveInterestedMembers",
+      "name": "Retrieve Interested Members"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveInvites",
+      "name": "Retrieve Invites"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveEmotes",
+      "name": "Retrieve Emotes"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveProfile",
+      "name": "Retrieve Profile"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveThreadMembers",
+      "name": "Retrieve Thread Members"
+    },
+    {
+      "category": "effect",
+      "id": "SuppressReaction",
+      "name": "Suppress Reaction"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveUser",
+      "name": "Retrieve User"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveStickers",
+      "name": "Retrieve Stickers"
+    },
+    {
+      "category": "effect",
+      "id": "ForwardMessage",
+      "name": "Forward Message"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveLogs",
+      "name": "Retrieve Logs"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveInvite",
+      "name": "Retrieve Invite"
+    },
+    {
+      "category": "effect",
+      "id": "CreateEmote",
+      "name": "Create Emote"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveSticker",
+      "name": "Retrieve Sticker"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveMember",
+      "name": "Retrieve Member"
+    },
+    {
+      "category": "effect",
+      "id": "CreateInvite",
+      "name": "Create Invite"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveMessage",
+      "name": "Retrieve Message by ID"
+    },
+    {
+      "category": "effect",
+      "id": "RetrievePollVoters",
+      "name": "Retrieve Poll Voters"
+    },
+    {
+      "category": "effect",
+      "id": "PostMessage",
+      "name": "Post Message"
+    },
+    {
+      "category": "effect",
+      "id": "MakeClientSpeak",
+      "name": "Post Webhook Message"
+    },
+    {
+      "category": "effect",
+      "id": "CreatePost",
+      "name": "Create Post"
+    },
+    {
+      "category": "effect",
+      "id": "CreateThread",
+      "name": "Create Thread"
+    },
+    {
+      "category": "effect",
+      "id": "CreateScheduledEvent",
+      "name": "Create Scheduled Event"
+    },
+    {
+      "category": "effect",
+      "id": "AwaitEffect",
+      "name": "Await Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffOuterExecution",
+      "name": "Outer Execution"
+    },
+    {
+      "category": "effect",
+      "id": "BaseBotEffect",
+      "name": "Execute X Using Bot"
+    },
+    {
+      "category": "effect",
+      "id": "Change",
+      "name": "Change"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_101",
+      "name": "Reflect Getter Expression_101"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_47",
+      "name": "Reflect Getter Expression_47"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_127",
+      "name": "Reflect Getter Expression_127"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_56",
+      "name": "Reflect Getter Expression_56"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_126",
+      "name": "Reflect Getter Expression_126"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_75",
+      "name": "Reflect Getter Expression_75"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_7",
+      "name": "Reflect Getter Expression_7"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_125",
+      "name": "Reflect Getter Expression_125"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_78",
+      "name": "Reflect Getter Expression_78"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_30",
+      "name": "Reflect Getter Expression_30"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_124",
+      "name": "Reflect Getter Expression_124"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_93",
+      "name": "Reflect Getter Expression_93"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_138",
+      "name": "Reflect Getter Expression_138"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_99",
+      "name": "Reflect Getter Expression_99"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_86",
+      "name": "Reflect Getter Expression_86"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_139",
+      "name": "Reflect Getter Expression_139"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_134",
+      "name": "Multiple Reflect Getter Expression_134"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_106",
+      "name": "Reflect Getter Expression_106"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_105",
+      "name": "Reflect Getter Expression_105"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_147",
+      "name": "Reflect Getter Expression_147"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_113",
+      "name": "Reflect Getter Expression_113"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_43",
+      "name": "Multiple Reflect Getter Expression_43"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_57",
+      "name": "Multiple Reflect Getter Expression_57"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_109",
+      "name": "Reflect Getter Expression_109"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_19",
+      "name": "Reflect Getter Expression_19"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_65",
+      "name": "Reflect Getter Expression_65"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_5",
+      "name": "Reflect Getter Expression_5"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_88",
+      "name": "Reflect Getter Expression_88"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_29",
+      "name": "Reflect Getter Expression_29"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_118",
+      "name": "Reflect Getter Expression_118"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_68",
+      "name": "Reflect Getter Expression_68"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_72",
+      "name": "Reflect Getter Expression_72"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_115",
+      "name": "Reflect Getter Expression_115"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_87",
+      "name": "Reflect Getter Expression_87"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_161",
+      "name": "Reflect Getter Expression_161"
+    },
+    {
+      "category": "expression",
+      "id": "LastDiSkyException",
+      "name": "Last DiSky Exception"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_12",
+      "name": "Reflect Getter Expression_12"
+    },
+    {
+      "category": "expression",
+      "id": "UsedPrefix",
+      "name": "Used Prefix"
+    },
+    {
+      "category": "expression",
+      "id": "row",
+      "name": "Last Row Builder"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_100",
+      "name": "Reflect Getter Expression_100"
+    },
+    {
+      "category": "expression",
+      "id": "UsedAlias",
+      "name": "Used Alias"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_39",
+      "name": "Reflect Getter Expression_39"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_132",
+      "name": "Reflect Getter Expression_132"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_89",
+      "name": "Reflect Getter Expression_89"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_131",
+      "name": "Reflect Getter Expression_131"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_154",
+      "name": "Reflect Getter Expression_154"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_114",
+      "name": "Reflect Getter Expression_114"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_80",
+      "name": "Reflect Getter Expression_80"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_149",
+      "name": "Reflect Getter Expression_149"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_38",
+      "name": "Reflect Getter Expression_38"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_53",
+      "name": "Reflect Getter Expression_53"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_137",
+      "name": "Reflect Getter Expression_137"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_152",
+      "name": "Reflect Getter Expression_152"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_148",
+      "name": "Reflect Getter Expression_148"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_84",
+      "name": "Reflect Getter Expression_84"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_23",
+      "name": "Reflect Getter Expression_23"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_146",
+      "name": "Reflect Getter Expression_146"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_136",
+      "name": "Reflect Getter Expression_136"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_18",
+      "name": "Reflect Getter Expression_18"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_31",
+      "name": "Reflect Getter Expression_31"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_143",
+      "name": "Reflect Getter Expression_143"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_104",
+      "name": "Reflect Getter Expression_104"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_26",
+      "name": "Multiple Reflect Getter Expression_26"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_157",
+      "name": "Reflect Getter Expression_157"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_96",
+      "name": "Multiple Reflect Getter Expression_96"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_2",
+      "name": "Reflect Getter Expression_2"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_51",
+      "name": "Reflect Getter Expression_51"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_155",
+      "name": "Reflect Getter Expression_155"
+    },
+    {
+      "category": "expression",
+      "id": "UsedArgument",
+      "name": "Used Argument"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_52",
+      "name": "Reflect Getter Expression_52"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_11",
+      "name": "Reflect Getter Expression_11"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_69",
+      "name": "Reflect Getter Expression_69"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_22",
+      "name": "Reflect Getter Expression_22"
+    },
+    {
+      "category": "expression",
+      "id": "rule",
+      "name": "rule"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_4",
+      "name": "Reflect Getter Expression_4"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_49",
+      "name": "Reflect Getter Expression_49"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_128",
+      "name": "Reflect Getter Expression_128"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_116",
+      "name": "Reflect Getter Expression_116"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_36",
+      "name": "Reflect Getter Expression_36"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_3",
+      "name": "Reflect Getter Expression_3"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_17",
+      "name": "Reflect Getter Expression_17"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_28",
+      "name": "Reflect Getter Expression_28"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_160",
+      "name": "Reflect Getter Expression_160"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_92",
+      "name": "Reflect Getter Expression_92"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_21",
+      "name": "Reflect Getter Expression_21"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_91",
+      "name": "Reflect Getter Expression_91"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_55",
+      "name": "Reflect Getter Expression_55"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_59",
+      "name": "Reflect Getter Expression_59"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_81",
+      "name": "Reflect Getter Expression_81"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_16",
+      "name": "Reflect Getter Expression_16"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_120",
+      "name": "Reflect Getter Expression_120"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_71",
+      "name": "Reflect Getter Expression_71"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_141",
+      "name": "Reflect Getter Expression_141"
+    },
+    {
+      "category": "expression",
+      "id": "message",
+      "name": "Last Message Builder"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_95",
+      "name": "Multiple Reflect Getter Expression_95"
+    },
+    {
+      "category": "expression",
+      "id": "embed",
+      "name": "embed"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_60",
+      "name": "Reflect Getter Expression_60"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_67",
+      "name": "Reflect Getter Expression_67"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_164",
+      "name": "Reflect Getter Expression_164"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_117",
+      "name": "Reflect Getter Expression_117"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_66",
+      "name": "Reflect Getter Expression_66"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_130",
+      "name": "Reflect Getter Expression_130"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_79",
+      "name": "Reflect Getter Expression_79"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_98",
+      "name": "Reflect Getter Expression_98"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectDataStructureElement_2",
+      "name": "Reflect Data Structure Element_2"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_129",
+      "name": "Reflect Getter Expression_129"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_94",
+      "name": "Reflect Getter Expression_94"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_122",
+      "name": "Reflect Getter Expression_122"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_119",
+      "name": "Reflect Getter Expression_119"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_73",
+      "name": "Multiple Reflect Getter Expression_73"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_41",
+      "name": "Reflect Getter Expression_41"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_48",
+      "name": "Reflect Getter Expression_48"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_64",
+      "name": "Reflect Getter Expression_64"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_46",
+      "name": "Reflect Getter Expression_46"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_6",
+      "name": "Reflect Getter Expression_6"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_82",
+      "name": "Reflect Getter Expression_82"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_44",
+      "name": "Reflect Getter Expression_44"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_90",
+      "name": "Reflect Getter Expression_90"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_8",
+      "name": "Reflect Getter Expression_8"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_162",
+      "name": "Reflect Getter Expression_162"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_15",
+      "name": "Reflect Getter Expression_15"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_25",
+      "name": "Reflect Getter Expression_25"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_151",
+      "name": "Multiple Reflect Getter Expression_151"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_40",
+      "name": "Reflect Getter Expression_40"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_103",
+      "name": "Reflect Getter Expression_103"
+    },
+    {
+      "category": "expression",
+      "id": "container",
+      "name": "container"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_107",
+      "name": "Reflect Getter Expression_107"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_150",
+      "name": "Reflect Getter Expression_150"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_9",
+      "name": "Reflect Getter Expression_9"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_133",
+      "name": "Multiple Reflect Getter Expression_133"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_54",
+      "name": "Reflect Getter Expression_54"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_102",
+      "name": "Reflect Getter Expression_102"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_37",
+      "name": "Reflect Getter Expression_37"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_85",
+      "name": "Reflect Getter Expression_85"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_140",
+      "name": "Reflect Getter Expression_140"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_159",
+      "name": "Reflect Getter Expression_159"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_112",
+      "name": "Reflect Getter Expression_112"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_20",
+      "name": "Reflect Getter Expression_20"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_142",
+      "name": "Reflect Getter Expression_142"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_33",
+      "name": "Reflect Getter Expression_33"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_156",
+      "name": "Reflect Getter Expression_156"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_153",
+      "name": "Reflect Getter Expression_153"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_32",
+      "name": "Reflect Getter Expression_32"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_144",
+      "name": "Reflect Getter Expression_144"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_108",
+      "name": "Reflect Getter Expression_108"
+    },
+    {
+      "category": "expression",
+      "id": "section",
+      "name": "section"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_14",
+      "name": "Reflect Getter Expression_14"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_165",
+      "name": "Reflect Getter Expression_165"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastEmbed",
+      "name": "Last Embed"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_97",
+      "name": "Reflect Getter Expression_97"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_121",
+      "name": "Reflect Getter Expression_121"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_70",
+      "name": "Reflect Getter Expression_70"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_27",
+      "name": "Multiple Reflect Getter Expression_27"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_158",
+      "name": "Reflect Getter Expression_158"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_123",
+      "name": "Reflect Getter Expression_123"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_35",
+      "name": "Reflect Getter Expression_35"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_10",
+      "name": "Reflect Getter Expression_10"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_83",
+      "name": "Reflect Getter Expression_83"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_58",
+      "name": "Multiple Reflect Getter Expression_58"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_45",
+      "name": "Reflect Getter Expression_45"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_62",
+      "name": "Multiple Reflect Getter Expression_62"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_135",
+      "name": "Reflect Getter Expression_135"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_111",
+      "name": "Reflect Getter Expression_111"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_163",
+      "name": "Reflect Getter Expression_163"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_76",
+      "name": "Reflect Getter Expression_76"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_61",
+      "name": "Multiple Reflect Getter Expression_61"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_13",
+      "name": "Reflect Getter Expression_13"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_24",
+      "name": "Reflect Getter Expression_24"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_42",
+      "name": "Multiple Reflect Getter Expression_42"
+    },
+    {
+      "category": "expression",
+      "id": "MultipleReflectGetterExpression_74",
+      "name": "Multiple Reflect Getter Expression_74"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectDataStructureElement_1",
+      "name": "Reflect Data Structure Element_1"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_50",
+      "name": "Reflect Getter Expression_50"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_63",
+      "name": "Reflect Getter Expression_63"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_145",
+      "name": "Reflect Getter Expression_145"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_34",
+      "name": "Reflect Getter Expression_34"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_77",
+      "name": "Reflect Getter Expression_77"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectGetterExpression_110",
+      "name": "Reflect Getter Expression_110"
+    },
+    {
+      "category": "expression",
+      "id": "PropDefaultValues",
+      "name": "Prop Default Values"
+    },
+    {
+      "category": "expression",
+      "id": "PropOptions",
+      "name": "Prop Options"
+    },
+    {
+      "category": "expression",
+      "id": "MessageAttachments",
+      "name": "Message Attachment"
+    },
+    {
+      "category": "expression",
+      "id": "PropContainerContent",
+      "name": "Prop Container Content"
+    },
+    {
+      "category": "expression",
+      "id": "PropLocalization",
+      "name": "Command Localization"
+    },
+    {
+      "category": "expression",
+      "id": "PropEmbedFields",
+      "name": "Prop Embed Fields"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandGroup",
+      "name": "Sub-command Groups"
+    },
+    {
+      "category": "expression",
+      "id": "MessageAttachments_expression",
+      "name": "Message Builder Attachments"
+    },
+    {
+      "category": "expression",
+      "id": "NewPoll",
+      "name": "New Poll"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedMembers",
+      "name": "Message Mentioned Members"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedVoiceChannels",
+      "name": "Message Voice Channels"
+    },
+    {
+      "category": "expression",
+      "id": "AutomodResponse",
+      "name": "AutoMod Rule Responses"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArgument",
+      "name": "Discord Command Argument"
+    },
+    {
+      "category": "expression",
+      "id": "GuildVoiceChannels",
+      "name": "Guild Voice Channels"
+    },
+    {
+      "category": "expression",
+      "id": "MessageModalRows",
+      "name": "Message Builder Component Rows"
+    },
+    {
+      "category": "expression",
+      "id": "RowComponents",
+      "name": "Row Builder Components"
+    },
+    {
+      "category": "expression",
+      "id": "MessageEmbeds",
+      "name": "Message Builder Embeds"
+    },
+    {
+      "category": "expression",
+      "id": "ThreadTags",
+      "name": "Post / Forum Tags"
+    },
+    {
+      "category": "expression",
+      "id": "MemberActivities",
+      "name": "Member Activities"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedFields",
+      "name": "Embed fields"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSlashArgument",
+      "name": "Slash Argument"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedUsers",
+      "name": "Message Mentioned Users"
+    },
+    {
+      "category": "expression",
+      "id": "MessageReactions",
+      "name": "Message Reactions"
+    },
+    {
+      "category": "expression",
+      "id": "GuildNewsChannels",
+      "name": "Guild News Channels"
+    },
+    {
+      "category": "expression",
+      "id": "PropContainerAccentColor",
+      "name": "Prop Container Accent Color"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedEmotes",
+      "name": "Message Emotes"
+    },
+    {
+      "category": "expression",
+      "id": "MemberFlags",
+      "name": "Member Flags"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewSeparator",
+      "name": "New Separator"
+    },
+    {
+      "category": "expression",
+      "id": "GuildStageChannels",
+      "name": "All Guild Stage Channels"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelThreads",
+      "name": "Threads of Channel / Guild"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupCommands",
+      "name": "Group / Command Sub-Commands"
+    },
+    {
+      "category": "expression",
+      "id": "GuildBoosters",
+      "name": "Guild Boosters"
+    },
+    {
+      "category": "expression",
+      "id": "MessageEmbeds_expression",
+      "name": "Message Embeds"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelMembers",
+      "name": "Voice Channel Members"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelChannels",
+      "name": "Channel Channels"
+    },
+    {
+      "category": "expression",
+      "id": "UserBadges",
+      "name": "User Badges"
+    },
+    {
+      "category": "expression",
+      "id": "PollAnswers",
+      "name": "Poll Answers"
+    },
+    {
+      "category": "expression",
+      "id": "GuildGuildChannels",
+      "name": "All Guild Guild Channels"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedRoles",
+      "name": "Message Mentioned Roles"
+    },
+    {
+      "category": "expression",
+      "id": "DiscordRoles",
+      "name": "Guild / Member Roles"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedChannels",
+      "name": "Message Text Channels"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArgumentChoices",
+      "name": "Argument Choices"
+    },
+    {
+      "category": "expression",
+      "id": "GuildTextChannels",
+      "name": "All Guild Text Channels"
+    },
+    {
+      "category": "expression",
+      "id": "BotGuilds",
+      "name": "Bot Guilds"
+    },
+    {
+      "category": "expression",
+      "id": "UserMutualGuilds",
+      "name": "User Mutual Guilds"
+    },
+    {
+      "category": "expression",
+      "id": "PropSectionContent",
+      "name": "Prop Section Content"
+    },
+    {
+      "category": "expression",
+      "id": "DiscordMembersOf",
+      "name": "Discord Members of Guild / Channel"
+    },
+    {
+      "category": "expression",
+      "id": "GuildScheduledEvents",
+      "name": "All Guild Scheduled Events"
+    },
+    {
+      "category": "expression",
+      "id": "RoleDS",
+      "name": "Role DS"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmoji",
+      "name": "Emoji / Emote"
+    },
+    {
+      "category": "expression",
+      "id": "NewRoleAction",
+      "name": "New Role Action"
+    },
+    {
+      "category": "expression",
+      "id": "GetTag",
+      "name": "Get Tag"
+    },
+    {
+      "category": "expression",
+      "id": "NewStageChannel",
+      "name": "New Stage Channel"
+    },
+    {
+      "category": "expression",
+      "id": "NewTag",
+      "name": "New Forum Tag"
+    },
+    {
+      "category": "expression",
+      "id": "NewForumChannel",
+      "name": "New Forum Channel"
+    },
+    {
+      "category": "expression",
+      "id": "NewMediaChannel",
+      "name": "New Media Channel"
+    },
+    {
+      "category": "expression",
+      "id": "NewVoiceAction",
+      "name": "New Voice Action"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewTextDisplay",
+      "name": "New Text Display"
+    },
+    {
+      "category": "expression",
+      "id": "NewNewsChannel",
+      "name": "New News Channel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPresence",
+      "name": "Presence"
+    },
+    {
+      "category": "expression",
+      "id": "GetAutoModRule",
+      "name": "Get AutoMod Rule"
+    },
+    {
+      "category": "expression",
+      "id": "NewCategoryAction",
+      "name": "New Category Action"
+    },
+    {
+      "category": "expression",
+      "id": "NewTextAction",
+      "name": "New Text Action"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewButton",
+      "name": "New Button"
+    },
+    {
+      "category": "expression",
+      "id": "UserLocal",
+      "name": "User Locale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRemainingTime",
+      "name": "Remaining Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewUserCommand",
+      "name": "New User Command"
+    },
+    {
+      "category": "expression",
+      "id": "GetBot",
+      "name": "Get Bot / Bot Named X"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMessageCommand",
+      "name": "New Message Command"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewButtonsRow",
+      "name": "New Components Row"
+    },
+    {
+      "category": "expression",
+      "id": "NewRuleResponse",
+      "name": "New Rule Response"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedFromJSON",
+      "name": "Embed From JSON"
+    },
+    {
+      "category": "expression",
+      "id": "ComponentValue",
+      "name": "Modal Component Value / Values"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedToJSON",
+      "name": "Embed To JSON"
+    },
+    {
+      "category": "expression",
+      "id": "GetCategory",
+      "name": "Get Category"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewFileDisplay",
+      "name": "New File Display"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewModal",
+      "name": "New Modal"
+    },
+    {
+      "category": "expression",
+      "id": "GetAudioChannel",
+      "name": "Get Audio Channel"
+    },
+    {
+      "category": "expression",
+      "id": "GetMessageChannel",
+      "name": "Get Message Channel"
+    },
+    {
+      "category": "expression",
+      "id": "GetUserInGuild",
+      "name": "User in Guild"
+    },
+    {
+      "category": "expression",
+      "id": "GetMember",
+      "name": "Get Member"
+    },
+    {
+      "category": "expression",
+      "id": "GetGuildChannel",
+      "name": "Get Guild Channel"
+    },
+    {
+      "category": "expression",
+      "id": "GetThread",
+      "name": "Get Thread Channel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewRadioGroup",
+      "name": "New Radio Group"
+    },
+    {
+      "category": "expression",
+      "id": "GetStageChannel",
+      "name": "Get Stage Channel"
+    },
+    {
+      "category": "expression",
+      "id": "GetRole",
+      "name": "Get Role"
+    },
+    {
+      "category": "expression",
+      "id": "GetNewsChannel",
+      "name": "Get News Channel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewDropdown",
+      "name": "New Dropdown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewField",
+      "name": "New Field"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewThumbnail",
+      "name": "New Thumbnail"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMediaGallery",
+      "name": "New Media Gallery"
+    },
+    {
+      "category": "expression",
+      "id": "GetForumChannel",
+      "name": "Get Forum Channel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewLocaleData",
+      "name": "New Locale Data"
+    },
+    {
+      "category": "expression",
+      "id": "GetVoiceChannel",
+      "name": "Get Voice Channel"
+    },
+    {
+      "category": "expression",
+      "id": "ArgValue",
+      "name": "Slash Command Argument"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewSlashCommand",
+      "name": "New Slash Command"
+    },
+    {
+      "category": "expression",
+      "id": "MembersWithRoles",
+      "name": "Members with roles"
+    },
+    {
+      "category": "expression",
+      "id": "GetScheduledEvent",
+      "name": "Get Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewOptionChoice",
+      "name": "New Option Choice"
+    },
+    {
+      "category": "expression",
+      "id": "GetSticker",
+      "name": "Get Sticker"
+    },
+    {
+      "category": "expression",
+      "id": "GetUser",
+      "name": "Get User"
+    },
+    {
+      "category": "expression",
+      "id": "GetGuild",
+      "name": "Get Guild"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewInput",
+      "name": "New Input"
+    },
+    {
+      "category": "expression",
+      "id": "NewPollAnswer",
+      "name": "New Poll Answer"
+    },
+    {
+      "category": "expression",
+      "id": "GetChannel",
+      "name": "Get Channel"
+    },
+    {
+      "category": "expression",
+      "id": "GetTextChannel",
+      "name": "Get Text Channel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewLabel",
+      "name": "New Model Label"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewSlashOption",
+      "name": "New Slash Option"
+    },
+    {
+      "category": "expression",
+      "id": "NewFileUpload",
+      "name": "New File Upload"
+    },
+    {
+      "category": "expression",
+      "id": "NewRuleType",
+      "name": "New Rule Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewComponentOption",
+      "name": "New Component (Dropdown / Checkbox / Radio) Option"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewAttachmentUpload",
+      "name": "New Attachment Upload Builder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewCheckboxGroup",
+      "name": "New Checkbox Group"
+    },
+    {
+      "category": "expression",
+      "id": "InlineMessageBuilder",
+      "name": "Inline Rich Message Builder"
+    },
+    {
+      "category": "expression",
+      "id": "GuildAFKChannel",
+      "name": "Guild AFK Channel"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedFooterIcon",
+      "name": "Embed Footer Icon"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityPartyMax",
+      "name": "Activity Party Max Size"
+    },
+    {
+      "category": "expression",
+      "id": "BotToken",
+      "name": "Bot Token"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxRange",
+      "name": "Max Range"
+    },
+    {
+      "category": "expression",
+      "id": "ExprValue",
+      "name": "Value"
+    },
+    {
+      "category": "expression",
+      "id": "ReactionEmote",
+      "name": "Emote of Reaction"
+    },
+    {
+      "category": "expression",
+      "id": "MessagePoll",
+      "name": "Message Poll"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttURL",
+      "name": "Attachments URL"
+    },
+    {
+      "category": "expression",
+      "id": "ThreadParent",
+      "name": "Thread Channel Parent"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedAuthorIcon",
+      "name": "Embed Author Icon"
+    },
+    {
+      "category": "expression",
+      "id": "EventLocation",
+      "name": "Location of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "GuildBotRole",
+      "name": "Guild Bot Role"
+    },
+    {
+      "category": "expression",
+      "id": "InviteURL",
+      "name": "Invite URL"
+    },
+    {
+      "category": "expression",
+      "id": "ApplicationOwner",
+      "name": "Application Owner"
+    },
+    {
+      "category": "expression",
+      "id": "PropState_2",
+      "name": "Thread Channel Locked State"
+    },
+    {
+      "category": "expression",
+      "id": "GuildAFKTimeout",
+      "name": "Guild AFK Timeout"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityTimestampStart",
+      "name": "Activity Start Timestamp"
+    },
+    {
+      "category": "expression",
+      "id": "ApplicationDescription",
+      "name": "Application Description"
+    },
+    {
+      "category": "expression",
+      "id": "AutomodType",
+      "name": "Automod Type"
+    },
+    {
+      "category": "expression",
+      "id": "PollQuestion",
+      "name": "Poll Question"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_16",
+      "name": "Date of Pinned Message"
+    },
+    {
+      "category": "expression",
+      "id": "InviteMaxAge",
+      "name": "Invite Max Age"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_10",
+      "name": "Matched Content"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_14",
+      "name": "AutoMod action"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityState",
+      "name": "Activity State"
+    },
+    {
+      "category": "expression",
+      "id": "ActivitySmallImage",
+      "name": "Activity Small Image URL"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelNSFW",
+      "name": "Channel NSFW"
+    },
+    {
+      "category": "expression",
+      "id": "PollDuration",
+      "name": "Poll Duration"
+    },
+    {
+      "category": "expression",
+      "id": "MessageContent",
+      "name": "Message Content"
+    },
+    {
+      "category": "expression",
+      "id": "InviteCode",
+      "name": "Invite Code"
+    },
+    {
+      "category": "expression",
+      "id": "EventCover",
+      "name": "Cover of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "EventCreator",
+      "name": "Creator of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "GuildBoostCount",
+      "name": "Guild Boost Count"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedAuthor",
+      "name": "Embed Author"
+    },
+    {
+      "category": "expression",
+      "id": "EventEndDate",
+      "name": "End date of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttDuration",
+      "name": "Att Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_4",
+      "name": "Logged User"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMember",
+      "name": "Message Member Author"
+    },
+    {
+      "category": "expression",
+      "id": "EventChannel",
+      "name": "Channel of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "UserTagIconUrl",
+      "name": "User Tag Icon/Badge URL"
+    },
+    {
+      "category": "expression",
+      "id": "DiscordName",
+      "name": "Name of Discord Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityTimestampEnd",
+      "name": "Activity End Timestamp"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_3",
+      "name": "Reflect Property_3"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectChangeableProperty_2",
+      "name": "Reflect Changeable Property_2"
+    },
+    {
+      "category": "expression",
+      "id": "MemberVoiceChannel",
+      "name": "Member Voice Channel"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedThumbnail",
+      "name": "Embed Thumbnail"
+    },
+    {
+      "category": "expression",
+      "id": "PropRoleName",
+      "name": "Prop Role Name"
+    },
+    {
+      "category": "expression",
+      "id": "MemberNickname",
+      "name": "Member Nickname"
+    },
+    {
+      "category": "expression",
+      "id": "MessageJumpURL",
+      "name": "Message/Event Jump URL"
+    },
+    {
+      "category": "expression",
+      "id": "GuildEveryone",
+      "name": "Everyone Role"
+    },
+    {
+      "category": "expression",
+      "id": "CreationDate",
+      "name": "Creation Date"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelOf",
+      "name": "Channel Of"
+    },
+    {
+      "category": "expression",
+      "id": "UserDiscriminator",
+      "name": "User Discriminator"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTagRequired",
+      "name": "Tag Required"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedFooter",
+      "name": "Embed Footer"
+    },
+    {
+      "category": "expression",
+      "id": "ColorFromHex",
+      "name": "Color from Hex"
+    },
+    {
+      "category": "expression",
+      "id": "ThreadMessageCount",
+      "name": "Thread Message Count"
+    },
+    {
+      "category": "expression",
+      "id": "EventDescription",
+      "name": "Description of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "PropState_4",
+      "name": "Thread Channel Archived State"
+    },
+    {
+      "category": "expression",
+      "id": "InviteMaxUses",
+      "name": "Invite Max Uses"
+    },
+    {
+      "category": "expression",
+      "id": "SecondaryRoleColor",
+      "name": "Secondary Role Color"
+    },
+    {
+      "category": "expression",
+      "id": "PropRoleColors",
+      "name": "Role Colors"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedImage",
+      "name": "Embed Image"
+    },
+    {
+      "category": "expression",
+      "id": "GuildBoostTier",
+      "name": "Guild Boost Tier"
+    },
+    {
+      "category": "expression",
+      "id": "EventStartDate",
+      "name": "Start date of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "ApplicationTOS",
+      "name": "Application TOS"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityURL",
+      "name": "Activity URL"
+    },
+    {
+      "category": "expression",
+      "id": "EmoteURL",
+      "name": "Emote Image URL"
+    },
+    {
+      "category": "expression",
+      "id": "PropSectionAccessory",
+      "name": "Prop Section Accessory"
+    },
+    {
+      "category": "expression",
+      "id": "MessageAuthor",
+      "name": "Message User Author"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityLargeImage",
+      "name": "Activity Large Image URL"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_15",
+      "name": "Alert Message ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttFileExt",
+      "name": "Attachments File Extension"
+    },
+    {
+      "category": "expression",
+      "id": "TertiaryRoleColor",
+      "name": "Tertiary Role Color"
+    },
+    {
+      "category": "expression",
+      "id": "UserTag",
+      "name": "User Tag"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_13",
+      "name": "Rule ID"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelBitrate",
+      "name": "Channel Bitrate"
+    },
+    {
+      "category": "expression",
+      "id": "EnumBotStatus",
+      "name": "Enum Bot Status"
+    },
+    {
+      "category": "expression",
+      "id": "PollAnswerVotes",
+      "name": "Poll Answer Votes"
+    },
+    {
+      "category": "expression",
+      "id": "BotPing",
+      "name": "Bot Ping"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_5",
+      "name": "Logged Guild"
+    },
+    {
+      "category": "expression",
+      "id": "BanReason",
+      "name": "Ban Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ApplicationPolicy",
+      "name": "Application Policy"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectChangeableProperty_1",
+      "name": "Reflect Changeable Property_1"
+    },
+    {
+      "category": "expression",
+      "id": "ColorOf",
+      "name": "Embed Color"
+    },
+    {
+      "category": "expression",
+      "id": "GuildBoostRole",
+      "name": "Guild Booster Role"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityPartySize",
+      "name": "Activity Party Size"
+    },
+    {
+      "category": "expression",
+      "id": "MentionTag",
+      "name": "Mention Tag"
+    },
+    {
+      "category": "expression",
+      "id": "ThreadOwner",
+      "name": "Thread Owner"
+    },
+    {
+      "category": "expression",
+      "id": "GuildVerificationLevel",
+      "name": "Guild Verification Level"
+    },
+    {
+      "category": "expression",
+      "id": "GetTimeBoosted",
+      "name": "Member Boost Date"
+    },
+    {
+      "category": "expression",
+      "id": "PropState_6",
+      "name": "Thread Channel Pinned State"
+    },
+    {
+      "category": "expression",
+      "id": "PollAnswerEmote",
+      "name": "Poll Answer Emote"
+    },
+    {
+      "category": "expression",
+      "id": "ForumLayout",
+      "name": "Forum Layout"
+    },
+    {
+      "category": "expression",
+      "id": "DefaultEmoji",
+      "name": "Default Forum Emoji"
+    },
+    {
+      "category": "expression",
+      "id": "EventJumpUrl",
+      "name": "Jump URL of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "TagEmoji",
+      "name": "Tag Emoji"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedURL",
+      "name": "Embed URL"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttFileName",
+      "name": "Attachments File Name"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedTitle",
+      "name": "Embed Title"
+    },
+    {
+      "category": "expression",
+      "id": "GuildMemberCount",
+      "name": "Guild Member Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequireState",
+      "name": "Require State"
+    },
+    {
+      "category": "expression",
+      "id": "MemberJoinDate",
+      "name": "Member Join Date"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelMaxUser",
+      "name": "Channel Max User"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedDescription",
+      "name": "Embed Description"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelTopic",
+      "name": "Channel Topic"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelSlowmode",
+      "name": "Channel Slowmode"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedTimeStamp",
+      "name": "Embed Time Stamp"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityText",
+      "name": "Activity Text"
+    },
+    {
+      "category": "expression",
+      "id": "ProfileColor",
+      "name": "Profile Color"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_11",
+      "name": "Matched Keyword"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityType",
+      "name": "Activity Type"
+    },
+    {
+      "category": "expression",
+      "id": "ProfileBanner",
+      "name": "Profile Banner"
+    },
+    {
+      "category": "expression",
+      "id": "BotPresence",
+      "name": "Bot Presence"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityLargeText",
+      "name": "Activity Large Image Text"
+    },
+    {
+      "category": "expression",
+      "id": "MemberEffectiveName",
+      "name": "Member Effective Name"
+    },
+    {
+      "category": "expression",
+      "id": "EventStatus",
+      "name": "Status of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "EventType",
+      "name": "Type of Scheduled Event"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityDetails",
+      "name": "Activity Details"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaceholder",
+      "name": "Placeholder"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_8",
+      "name": "Logged Reason"
+    },
+    {
+      "category": "expression",
+      "id": "MessageReferenced",
+      "name": "Message Referenced"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReceivedAttachments",
+      "name": "Received Attachments"
+    },
+    {
+      "category": "expression",
+      "id": "MessageContent_expression",
+      "name": "Message Builder Content"
+    },
+    {
+      "category": "expression",
+      "id": "DiscordId",
+      "name": "Discord ID"
+    },
+    {
+      "category": "expression",
+      "id": "MessageGuild",
+      "name": "Message Guild"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelName",
+      "name": "Channel Name"
+    },
+    {
+      "category": "expression",
+      "id": "PrimaryRoleColor",
+      "name": "Primary Role Color"
+    },
+    {
+      "category": "expression",
+      "id": "PropState_8",
+      "name": "Thread Channel Invitable State"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_1",
+      "name": "Reflect Property_1"
+    },
+    {
+      "category": "expression",
+      "id": "GuildBanner",
+      "name": "Guild Banner"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_12",
+      "name": "AutoMod Response"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedAuthorURL",
+      "name": "Embed Author URL"
+    },
+    {
+      "category": "expression",
+      "id": "MemberColors",
+      "name": "Member Colors"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedTitleURL",
+      "name": "Embed Title URL"
+    },
+    {
+      "category": "expression",
+      "id": "GuildOf",
+      "name": "Guild Of"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectChangeableProperty_3",
+      "name": "Reflect Changeable Property_3"
+    },
+    {
+      "category": "expression",
+      "id": "BanUser",
+      "name": "Ban User"
+    },
+    {
+      "category": "expression",
+      "id": "InviteCreationDate",
+      "name": "Invite Creation Date"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_2",
+      "name": "Reflect Property_2"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelJumpURL",
+      "name": "Channel Jump URL"
+    },
+    {
+      "category": "expression",
+      "id": "ActivitySmallText",
+      "name": "Activity Small Image Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinRange",
+      "name": "Min Range"
+    },
+    {
+      "category": "expression",
+      "id": "ForumSortOrder",
+      "name": "Forum Sort Order"
+    },
+    {
+      "category": "expression",
+      "id": "PropRoleColor",
+      "name": "Role Color"
+    },
+    {
+      "category": "expression",
+      "id": "RoleChannelPosition",
+      "name": "Role Channel Position"
+    },
+    {
+      "category": "expression",
+      "id": "EmoteName",
+      "name": "Emote Name"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelRegion",
+      "name": "Channel Region"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelStatus",
+      "name": "Channel Status"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_6",
+      "name": "Logged ID"
+    },
+    {
+      "category": "expression",
+      "id": "PollAnswerText",
+      "name": "Poll Answer Text"
+    },
+    {
+      "category": "expression",
+      "id": "InviteInviter",
+      "name": "Invite Inviter"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_7",
+      "name": "Logged Action"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_9",
+      "name": "Message Content"
+    },
+    {
+      "category": "expression",
+      "id": "BotUptime",
+      "name": "Bot Uptime"
+    },
+    {
+      "category": "expression",
+      "id": "InviteUses",
+      "name": "Invite Uses"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelParent",
+      "name": "Channel Parent"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityEmote",
+      "name": "Activity Emote"
+    },
+    {
+      "category": "expression",
+      "id": "AvatarURL",
+      "name": "User / Bot / Guild Avatar"
+    },
+    {
+      "category": "expression",
+      "id": "PermissionsOf",
+      "name": "Discord Permissions Of"
+    },
+    {
+      "category": "expression",
+      "id": "SelfMember",
+      "name": "Bot Self Member"
+    },
+    {
+      "category": "section",
+      "id": "ModifySection",
+      "name": "Modify Welcome Screen"
+    },
+    {
+      "category": "section",
+      "id": "SecNewSection",
+      "name": "New Section"
+    },
+    {
+      "category": "section",
+      "id": "SecApplyReplacement",
+      "name": "Apply Replacement"
+    },
+    {
+      "category": "section",
+      "id": "SecTry",
+      "name": "Try/Catch Section"
+    },
+    {
+      "category": "section",
+      "id": "CreateRow",
+      "name": "Creator Components Row"
+    },
+    {
+      "category": "section",
+      "id": "CreateAutoMod",
+      "name": "Create Auto Mod"
+    },
+    {
+      "category": "section",
+      "id": "CreateMessage",
+      "name": "Create (rich) Message"
+    },
+    {
+      "category": "section",
+      "id": "EmbedSection",
+      "name": "Embed Builder"
+    },
+    {
+      "category": "section",
+      "id": "SecNewContainer",
+      "name": "New Container"
+    },
+    {
+      "category": "section",
+      "id": "FindMemberSection",
+      "name": "Find Members"
+    },
+    {
+      "category": "section",
+      "id": "SecListenOnce",
+      "name": "Listen Once"
+    },
+    {
+      "category": "section",
+      "id": "ReplyWith",
+      "name": "Reply With"
+    },
+    {
+      "category": "section",
+      "id": "ReactSection",
+      "name": "ReactSection"
+    },
+    {
+      "category": "structure",
+      "id": "StructBot",
+      "name": "Bot"
+    },
+    {
+      "category": "structure",
+      "id": "StructSlashCommand",
+      "name": "Slash Command"
+    },
+    {
+      "category": "structure",
+      "id": "StructContextCommand",
+      "name": "Context Command"
+    },
+    {
+      "category": "type",
+      "id": "textchannel",
+      "name": "Text Channel"
+    },
+    {
+      "category": "type",
+      "id": "voicechannel",
+      "name": "Voice Channel"
+    },
+    {
+      "category": "type",
+      "id": "threadchannel",
+      "name": "Thread Channel"
+    },
+    {
+      "category": "type",
+      "id": "category",
+      "name": "Category"
+    },
+    {
+      "category": "type",
+      "id": "newschannel",
+      "name": "News Channel"
+    },
+    {
+      "category": "type",
+      "id": "stagechannel",
+      "name": "Stage Channel"
+    },
+    {
+      "category": "type",
+      "id": "privatechannel",
+      "name": "Private Channel"
+    },
+    {
+      "category": "type",
+      "id": "forumchannel",
+      "name": "Forum Channel"
+    },
+    {
+      "category": "type",
+      "id": "mediachannel",
+      "name": "Media Channel"
+    },
+    {
+      "category": "type",
+      "id": "channelaction",
+      "name": "Channel Action"
+    },
+    {
+      "category": "type",
+      "id": "messagechannel",
+      "name": "Message Channel"
+    },
+    {
+      "category": "type",
+      "id": "channeltype",
+      "name": "Channel Type"
+    },
+    {
+      "category": "type",
+      "id": "row_type",
+      "name": "ComponentRow"
+    },
+    {
+      "category": "type",
+      "id": "modal",
+      "name": "Modal"
+    },
+    {
+      "category": "type",
+      "id": "modalcomponent",
+      "name": "Modal Component"
+    },
+    {
+      "category": "type",
+      "id": "button",
+      "name": "Button"
+    },
+    {
+      "category": "type",
+      "id": "dropdown",
+      "name": "Dropdown"
+    },
+    {
+      "category": "type",
+      "id": "selectoption",
+      "name": "Select Option"
+    },
+    {
+      "category": "type",
+      "id": "radiogroup",
+      "name": "Radio Group"
+    },
+    {
+      "category": "type",
+      "id": "radiogroupoption",
+      "name": "Radio Group Option"
+    },
+    {
+      "category": "type",
+      "id": "checkboxgroup",
+      "name": "Checkbox Group"
+    },
+    {
+      "category": "type",
+      "id": "checkboxgroupoption",
+      "name": "Checkbox Group Option"
+    },
+    {
+      "category": "type",
+      "id": "textinput",
+      "name": "Text Input"
+    },
+    {
+      "category": "type",
+      "id": "buttonstyle",
+      "name": "Button Style"
+    },
+    {
+      "category": "type",
+      "id": "message_type",
+      "name": "Message"
+    },
+    {
+      "category": "type",
+      "id": "attachment",
+      "name": "Attachment"
+    },
+    {
+      "category": "type",
+      "id": "messagecreatebuilder",
+      "name": "Message Create Builder"
+    },
+    {
+      "category": "type",
+      "id": "emote",
+      "name": "Emote"
+    },
+    {
+      "category": "type",
+      "id": "embedbuilder",
+      "name": "Embed Builder"
+    },
+    {
+      "category": "type",
+      "id": "audiochannel",
+      "name": "Audio Channel"
+    },
+    {
+      "category": "type",
+      "id": "guildchannel",
+      "name": "Guild Channel"
+    },
+    {
+      "category": "type",
+      "id": "channel",
+      "name": "Channel"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

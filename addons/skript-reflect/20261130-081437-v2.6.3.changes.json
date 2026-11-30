@@ -1,0 +1,270 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-reflect",
+  "generation": "20261130-081437-v2.6.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "custom_event",
+      "name": "On custom event"
+    },
+    {
+      "category": "event",
+      "id": "reflection",
+      "name": "reflection"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInstanceOf",
+      "name": "Is Instance Of"
+    },
+    {
+      "category": "condition",
+      "id": "CustomCondition",
+      "name": "Custom Condition"
+    },
+    {
+      "category": "condition",
+      "id": "CondEventCancelled",
+      "name": "Event Cancelled"
+    },
+    {
+      "category": "condition",
+      "id": "CondExpressionStatement",
+      "name": "Expression Statement"
+    },
+    {
+      "category": "effect",
+      "id": "EffNegateCondition",
+      "name": "Negate Condition"
+    },
+    {
+      "category": "effect",
+      "id": "EffDelayEffect",
+      "name": "Delay Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffContinue",
+      "name": "Continue"
+    },
+    {
+      "category": "effect",
+      "id": "EffCallEvent",
+      "name": "Call Event"
+    },
+    {
+      "category": "effect",
+      "id": "EffReturn",
+      "name": "Return"
+    },
+    {
+      "category": "effect",
+      "id": "EffRunSection",
+      "name": "Run Section"
+    },
+    {
+      "category": "effect",
+      "id": "EffExpressionStatement",
+      "name": "Expression Statement"
+    },
+    {
+      "category": "effect",
+      "id": "CustomEffect",
+      "name": "Custom Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffImport",
+      "name": "Import"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParseTags",
+      "name": "Parse Tags"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventClasses",
+      "name": "Event Classes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParseMark",
+      "name": "Parse Mark"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParseRegex",
+      "name": "Parse Regex"
+    },
+    {
+      "category": "expression",
+      "id": "LitNullObject",
+      "name": "Lit Null Object"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChangeValue",
+      "name": "Change Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEvent",
+      "name": "Event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJavaError",
+      "name": "Java Error"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExpression",
+      "name": "Expression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClassReference",
+      "name": "Class Reference"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpread",
+      "name": "Spread"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJavaType",
+      "name": "Java Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventData",
+      "name": "Event Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxy",
+      "name": "Proxy"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewArray",
+      "name": "New Array"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCollect",
+      "name": "Collect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrayAccess",
+      "name": "Array Access"
+    },
+    {
+      "category": "expression",
+      "id": "CustomExpression",
+      "name": "Custom Expression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMatchedPattern",
+      "name": "Matched Pattern"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMemberNames",
+      "name": "Member Names"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlugin",
+      "name": "Plugin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMembers",
+      "name": "Members"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJavaTypeOf",
+      "name": "Java Type Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFunction",
+      "name": "Function"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBits",
+      "name": "Bits"
+    },
+    {
+      "category": "expression",
+      "id": "CustomExpression_expression",
+      "name": "Custom Expression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRawExpression",
+      "name": "Raw Expression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomEvent",
+      "name": "Custom Event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomEventValue",
+      "name": "Custom Event Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJavaCall",
+      "name": "Java Call"
+    },
+    {
+      "category": "section",
+      "id": "SecSection",
+      "name": "Section"
+    },
+    {
+      "category": "structure",
+      "id": "StructImport",
+      "name": "Import"
+    },
+    {
+      "category": "structure",
+      "id": "StructCustomEvent",
+      "name": "Custom Event"
+    },
+    {
+      "category": "structure",
+      "id": "StructCustomEffect",
+      "name": "Custom Effect"
+    },
+    {
+      "category": "structure",
+      "id": "StructCustomConstant",
+      "name": "Custom Constant"
+    },
+    {
+      "category": "structure",
+      "id": "StructCustomCondition",
+      "name": "Custom Condition"
+    },
+    {
+      "category": "structure",
+      "id": "StructCustomExpression",
+      "name": "Custom Expression"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

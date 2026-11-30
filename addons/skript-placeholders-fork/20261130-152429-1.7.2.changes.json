@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-placeholders-fork",
+  "generation": "20261130-152429-1.7.2",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ExprPlaceholderResult",
+      "name": "Placeholder Result"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaceholder",
+      "name": "Placeholder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRelationalPlaceholderPlayers",
+      "name": "Relational Placeholder Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaceholderValue",
+      "name": "Placeholder Value"
+    },
+    {
+      "category": "structure",
+      "id": "StructCustomPlaceholder",
+      "name": "Custom Placeholder"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

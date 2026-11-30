@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "addon": "skleaderboards",
+  "generation": "20261130-151617-1.1.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffRefreshLeaderboard",
+      "name": "Refresh Leaderboard"
+    },
+    {
+      "category": "structure",
+      "id": "StructLeaderboard",
+      "name": "Leaderboard"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

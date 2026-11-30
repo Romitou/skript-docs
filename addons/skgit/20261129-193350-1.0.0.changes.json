@@ -1,0 +1,160 @@
+{
+  "formatVersion": 1,
+  "addon": "skgit",
+  "generation": "20261129-193350-1.0.0",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondGitIsClean",
+      "name": "Git Is Clean"
+    },
+    {
+      "category": "effect",
+      "id": "EffGitInit",
+      "name": "Git Init"
+    },
+    {
+      "category": "effect",
+      "id": "EffGitAdd",
+      "name": "Git Add"
+    },
+    {
+      "category": "effect",
+      "id": "EffGitReset",
+      "name": "Git Reset"
+    },
+    {
+      "category": "effect",
+      "id": "EffGitRemove",
+      "name": "Git Remove"
+    },
+    {
+      "category": "effect",
+      "id": "EffGitFetch",
+      "name": "Git Fetch"
+    },
+    {
+      "category": "effect",
+      "id": "EffGitCommit",
+      "name": "Git Commit"
+    },
+    {
+      "category": "effect",
+      "id": "EffGitPull",
+      "name": "Git Pull"
+    },
+    {
+      "category": "effect",
+      "id": "EffGitPush",
+      "name": "Git Push"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastInitializedGitRepository",
+      "name": "Last Initialized Git Repository"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitStatusAdded",
+      "name": "Git Status Added"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitRemotes",
+      "name": "Git Remotes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitRepo",
+      "name": "Git Repo"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPersonIdentTimeZoneOffset",
+      "name": "Person Ident Time Zone Offset"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitRepositoryAt",
+      "name": "Git Repository At"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRepoGitInstance",
+      "name": "Repo Git Instance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPersonIdentEmail",
+      "name": "Person Ident Email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitCommitAuthor",
+      "name": "Git Commit Author"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitStatusChanged",
+      "name": "Git Status Changed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitStatusIgnored",
+      "name": "Git Status Ignored"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitBranches",
+      "name": "Git Branches"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitCommits",
+      "name": "Git Commits"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitStatusUntracked",
+      "name": "Git Status Untracked"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRepoHead",
+      "name": "Repo Head"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitCommitTime",
+      "name": "Git Commit Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitStatusRemoved",
+      "name": "Git Status Removed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitCommitMessage",
+      "name": "Git Commit Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitStatusMissing",
+      "name": "Git Status Missing"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGitStatusConflicting",
+      "name": "Git Status Conflicting"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTypeGitRemote",
+      "name": "Type Git Remote"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

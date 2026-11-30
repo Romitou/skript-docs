@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "addon": "tabsk",
+  "generation": "20261130-143943-v0.0.2",
+  "added": [
+    {
+      "category": "expression",
+      "id": "TabTagPrefixProperty",
+      "name": "TAB - Tag Prefix"
+    },
+    {
+      "category": "expression",
+      "id": "TabNameProperty",
+      "name": "TAB - Name"
+    },
+    {
+      "category": "expression",
+      "id": "TabSuffixProperty",
+      "name": "TAB - Suffix"
+    },
+    {
+      "category": "expression",
+      "id": "TabPrefixProperty",
+      "name": "TAB - Prefix"
+    },
+    {
+      "category": "expression",
+      "id": "TabTagPrefixProperty-2",
+      "name": "TAB - Tag Prefix"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

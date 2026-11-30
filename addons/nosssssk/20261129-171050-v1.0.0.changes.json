@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "addon": "nosssssk",
+  "generation": "20261129-171050-v1.0.0",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ExprCalcMultinomial",
+      "name": "Calc Multinomial"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

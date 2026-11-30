@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261129-203342-v1.2.0.json",
+      "changes": "20261129-203342-v1.2.0.changes.json",
+      "changeSummary": {
+        "added": 31,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 31,
       "plugin": {
         "name": "SkEssentials",

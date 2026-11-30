@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-gpt",
+  "generation": "20261130-081437-1.1",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffCompletionRequest",
+      "name": "ChatGPT Completion Request"
+    },
+    {
+      "category": "effect",
+      "id": "EffChatCompletionRequest",
+      "name": "ChatGPT Chat Completion Request"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGeneratedText",
+      "name": "Generated Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewConversationMessage",
+      "name": "New Conversation Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRoleConversationMessage",
+      "name": "Role Conversation Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprContentConversationMessage",
+      "name": "Content Conversation Message"
+    },
+    {
+      "category": "type",
+      "id": "conversationmessage",
+      "name": "conversation message"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

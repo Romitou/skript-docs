@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261129-171050-1.2.0.json",
+      "changes": "20261129-171050-1.2.0.changes.json",
+      "changeSummary": {
+        "added": 28,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 28,
       "plugin": {
         "name": "CoreProtectSkAddon",

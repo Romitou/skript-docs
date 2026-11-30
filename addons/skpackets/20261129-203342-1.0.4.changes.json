@@ -1,0 +1,725 @@
+{
+  "formatVersion": 1,
+  "addon": "skpackets",
+  "generation": "20261129-203342-1.0.4",
+  "added": [
+    {
+      "category": "event",
+      "id": "on_netty_packet",
+      "name": "On On Netty Packet"
+    },
+    {
+      "category": "event",
+      "id": "general_-_on_packet",
+      "name": "On General - On Packet"
+    },
+    {
+      "category": "condition",
+      "id": "CondPacketTypeIsBound",
+      "name": "Packet Type Is Bound"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelPacket",
+      "name": "Cancel Packet"
+    },
+    {
+      "category": "effect",
+      "id": "EffKillPacketEntity",
+      "name": "Kill Packet Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffRideFakeEntity",
+      "name": "Ride Fake Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnFakeEntity",
+      "name": "Spawn Fake Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeamMembers",
+      "name": "Team Members"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeleportPacketEntity",
+      "name": "Teleport Packet Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffFetchSkin",
+      "name": "Fetch Skin"
+    },
+    {
+      "category": "effect",
+      "id": "EffPacketEntityViewers",
+      "name": "Packet Entity Viewers"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendOrReceivePacket",
+      "name": "Send Or Receive Packet"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisplayedSkin",
+      "name": "Displayed Skin"
+    },
+    {
+      "category": "effect",
+      "id": "EffGlow",
+      "name": "Glow"
+    },
+    {
+      "category": "effect",
+      "id": "EffFakeInventorySlot",
+      "name": "Fake Inventory Slot"
+    },
+    {
+      "category": "effect",
+      "id": "EffFakeBlock",
+      "name": "Fake Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffFakeEquipment",
+      "name": "Fake Equipment"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntitiesAll",
+      "name": "Fake Entities All"
+    },
+    {
+      "category": "expression",
+      "id": "SecNewPacketTeam",
+      "name": "New Packet Team"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityElytraFlyingState",
+      "name": "Packet Entity Elytra Flying State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayItem",
+      "name": "Entity Meta Display Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaItem",
+      "name": "Entity Meta Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaGlowingState",
+      "name": "Entity Meta Glowing State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplaySeeThroughState",
+      "name": "Packet Entity Display See Through State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayWidth",
+      "name": "Entity Meta Display Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaSprintingState",
+      "name": "Entity Meta Sprinting State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayText",
+      "name": "Entity Meta Display Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityCustomName",
+      "name": "Packet Entity Custom Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaOnFireState",
+      "name": "Entity Meta On Fire State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntitySneakingState",
+      "name": "Packet Entity Sneaking State"
+    },
+    {
+      "category": "expression",
+      "id": "SecExprNewMeta",
+      "name": "Expr New Meta"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayBackgroundColor",
+      "name": "Packet Entity Display Background Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayTextShadowedState",
+      "name": "Packet Entity Display Text Shadowed State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayTextShadowedState",
+      "name": "Entity Meta Display Text Shadowed State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityGlowingState",
+      "name": "Packet Entity Glowing State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityItem",
+      "name": "Packet Entity Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayLineWidth",
+      "name": "Packet Entity Display Line Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayUseDefaultBackgroundState",
+      "name": "Packet Entity Display Use Default Background State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityEntityUuid",
+      "name": "Fake Entity Entity Uuid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityInteractionResponsiveState",
+      "name": "Packet Entity Interaction Responsive State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayRightRotation",
+      "name": "Packet Entity Display Right Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamNameTagVisibility",
+      "name": "Team Name Tag Visibility"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayTeleportInterpolationDuration",
+      "name": "Packet Entity Display Teleport Interpolation Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityId",
+      "name": "Entity Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaSneakingState",
+      "name": "Entity Meta Sneaking State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamColor",
+      "name": "Team Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamName",
+      "name": "Team Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityFromUuid",
+      "name": "Fake Entity From Uuid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamCollisionRule",
+      "name": "Team Collision Rule"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamDisplayName",
+      "name": "Team Display Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntitySilentState",
+      "name": "Packet Entity Silent State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaInteractionWidth",
+      "name": "Entity Meta Interaction Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayGlowColorOverride",
+      "name": "Packet Entity Display Glow Color Override"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamSuffix",
+      "name": "Team Suffix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayShadowStrength",
+      "name": "Packet Entity Display Shadow Strength"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayRightRotation",
+      "name": "Entity Meta Display Right Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayItem",
+      "name": "Packet Entity Display Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayGlowColorOverride",
+      "name": "Entity Meta Display Glow Color Override"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaElytraFlyingState",
+      "name": "Entity Meta Elytra Flying State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamFriendlyFire",
+      "name": "Team Friendly Fire"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayBillboardConstraints",
+      "name": "Entity Meta Display Billboard Constraints"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayTranslation",
+      "name": "Entity Meta Display Translation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityInteractionHeight",
+      "name": "Packet Entity Interaction Height"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityEntityType",
+      "name": "Fake Entity Entity Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayShadowStrength",
+      "name": "Entity Meta Display Shadow Strength"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayBlockData",
+      "name": "Packet Entity Display Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayBlockData",
+      "name": "Entity Meta Display Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayHeight",
+      "name": "Entity Meta Display Height"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayLeftRotation",
+      "name": "Entity Meta Display Left Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayTextAlignment",
+      "name": "Packet Entity Display Text Alignment"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamSeeInvisible",
+      "name": "Team See Invisible"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayShadowRadius",
+      "name": "Packet Entity Display Shadow Radius"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayUseDefaultBackgroundState",
+      "name": "Entity Meta Display Use Default Background State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayBillboardConstraints",
+      "name": "Packet Entity Display Billboard Constraints"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketPacketType",
+      "name": "Packet Packet Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayViewRange",
+      "name": "Packet Entity Display View Range"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayBrightnessOverride",
+      "name": "Entity Meta Display Brightness Override"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityFromId",
+      "name": "Fake Entity From Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamEntries",
+      "name": "Team Entries"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityId_expression",
+      "name": "Entity Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayBrightnessOverride",
+      "name": "Packet Entity Display Brightness Override"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntitySprintingState",
+      "name": "Packet Entity Sprinting State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplaySeeThroughState",
+      "name": "Entity Meta Display See Through State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityEntityMetaData",
+      "name": "Fake Entity Entity Meta Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayLeftRotation",
+      "name": "Packet Entity Display Left Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayScale",
+      "name": "Packet Entity Display Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayItemTransform",
+      "name": "Packet Entity Display Item Transform"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaFrozenTime",
+      "name": "Entity Meta Frozen Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayTeleportInterpolationDuration",
+      "name": "Entity Meta Display Teleport Interpolation Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayInterpolationDelay",
+      "name": "Packet Entity Display Interpolation Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayBackgroundColor",
+      "name": "Entity Meta Display Background Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamPrefix",
+      "name": "Team Prefix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayText",
+      "name": "Packet Entity Display Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaSilentState",
+      "name": "Entity Meta Silent State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityPose",
+      "name": "Packet Entity Pose"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityOnFireState",
+      "name": "Packet Entity On Fire State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayScale",
+      "name": "Entity Meta Display Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVisibleFakeEntities",
+      "name": "Visible Fake Entities"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayTranslation",
+      "name": "Packet Entity Display Translation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityEntityViewers",
+      "name": "Fake Entity Entity Viewers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityEntityId",
+      "name": "Fake Entity Entity Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaSwimmingState",
+      "name": "Entity Meta Swimming State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayViewRange",
+      "name": "Entity Meta Display View Range"
+    },
+    {
+      "category": "expression",
+      "id": "SecExprNewFakeEntity",
+      "name": "Expr New Fake Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayTransformInterpolationDuration",
+      "name": "Packet Entity Display Transform Interpolation Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityEntityLocation",
+      "name": "Fake Entity Entity Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlowReceivers",
+      "name": "Glow Receivers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityEntityId",
+      "name": "Packet Entity Entity Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaInteractionHeight",
+      "name": "Entity Meta Interaction Height"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayTextAlignment",
+      "name": "Entity Meta Display Text Alignment"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityInteractionWidth",
+      "name": "Packet Entity Interaction Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityPlayerUsername",
+      "name": "Fake Entity Player Username"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayInterpolationDelay",
+      "name": "Entity Meta Display Interpolation Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityFrozenTime",
+      "name": "Packet Entity Frozen Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayShadowRadius",
+      "name": "Entity Meta Display Shadow Radius"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntitySwimmingState",
+      "name": "Packet Entity Swimming State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityGravityState",
+      "name": "Packet Entity Gravity State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaCustomNameVisibleState",
+      "name": "Entity Meta Custom Name Visible State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityPlayerSkin",
+      "name": "Fake Entity Player Skin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaGravityState",
+      "name": "Entity Meta Gravity State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaInvisibleState",
+      "name": "Entity Meta Invisible State"
+    },
+    {
+      "category": "expression",
+      "id": "SecExprNewPacket",
+      "name": "Expr New Packet"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayItemTransform",
+      "name": "Entity Meta Display Item Transform"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityCustomNameVisibleState",
+      "name": "Packet Entity Custom Name Visible State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaInteractionResponsiveState",
+      "name": "Entity Meta Interaction Responsive State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketTeam",
+      "name": "Packet Team"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayWidth",
+      "name": "Packet Entity Display Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityHealth",
+      "name": "Packet Entity Health"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaCustomName",
+      "name": "Entity Meta Custom Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaHealth",
+      "name": "Entity Meta Health"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaEntityId",
+      "name": "Entity Meta Entity Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayTransformInterpolationDuration",
+      "name": "Entity Meta Display Transform Interpolation Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaPose",
+      "name": "Entity Meta Pose"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityDisplayHeight",
+      "name": "Packet Entity Display Height"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketEntityInvisibleState",
+      "name": "Packet Entity Invisible State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityMetaDisplayLineWidth",
+      "name": "Entity Meta Display Line Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVector2Coordinate",
+      "name": "Vector2 Coordinate"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEquipment",
+      "name": "Fake Equipment"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVector2",
+      "name": "Vector2"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinFromValue",
+      "name": "Skin From Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeLivingEntityAttribute",
+      "name": "Fake Living Entity Attribute"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketField",
+      "name": "Packet Field"
+    },
+    {
+      "category": "function",
+      "id": "vec2",
+      "name": "vec2"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-143943-v2.0.1.json",
+      "changes": "20261130-143943-v2.0.1.changes.json",
+      "changeSummary": {
+        "added": 64,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 64,
       "plugin": {
         "name": "xiaojie-gui",

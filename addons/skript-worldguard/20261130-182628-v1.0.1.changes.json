@@ -1,0 +1,105 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-worldguard",
+  "generation": "20261130-182628-v1.0.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "region_enterleave",
+      "name": "On Region Enter/Leave"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRegionMemberOwner",
+      "name": "Is Region Member/Owner"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRegionType",
+      "name": "Is Region Type"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsValidRegionId",
+      "name": "Is Valid Region ID"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRegionTemporary",
+      "name": "Is Region Temporary"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsParentRegion",
+      "name": "Is Parent Region"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanBuildInRegions",
+      "name": "Can Build In Regions"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateRegion",
+      "name": "Create Region"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMoveType",
+      "name": "WorldGuard Move Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegion",
+      "name": "Region"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegions",
+      "name": "Regions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionPoints",
+      "name": "Region Points"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionPriority",
+      "name": "Region Priority"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlocksInRegion",
+      "name": "Blocks of Region"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionParent",
+      "name": "Region Parent"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionMembersOwners",
+      "name": "Region Members/Owners"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionFlag",
+      "name": "Region Flag"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionsAt",
+      "name": "Regions At"
+    },
+    {
+      "category": "type",
+      "id": "worldguardregion",
+      "name": "Region"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

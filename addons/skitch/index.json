@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-193350-1.4.4.json",
+      "changes": "20261129-193350-1.4.4.changes.json",
+      "changeSummary": {
+        "added": 71,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 71,
       "plugin": {
         "name": "Skitch",

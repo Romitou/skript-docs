@@ -1,0 +1,70 @@
+{
+  "formatVersion": 1,
+  "addon": "classysk",
+  "generation": "20261129-165022-1.4.1",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondInstanceOf",
+      "name": "Instance Of"
+    },
+    {
+      "category": "effect",
+      "id": "EffMethodCall",
+      "name": "Method Call"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSelf",
+      "name": "Self"
+    },
+    {
+      "category": "expression",
+      "id": "SecExprNewInstance",
+      "name": "New Instance"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprClass",
+      "name": "Class of instance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClass",
+      "name": "Class Reference"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMethodCall",
+      "name": "Method Call"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCast",
+      "name": "Cast"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFieldAccess",
+      "name": "Field Access"
+    },
+    {
+      "category": "structure",
+      "id": "StructClass",
+      "name": "Class"
+    },
+    {
+      "category": "type",
+      "id": "classreference",
+      "name": "Class Reference"
+    },
+    {
+      "category": "type",
+      "id": "classinstance",
+      "name": "Class Instance"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

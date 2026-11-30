@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "addon": "floodgate-skript",
+  "generation": "20261129-171050-v1.2",
+  "added": [
+    {
+      "category": "condition",
+      "id": "IsFloodgatePlayer",
+      "name": "Is from Floodgate"
+    },
+    {
+      "category": "expression",
+      "id": "GetBedrockVersion",
+      "name": "get Bedrock version"
+    },
+    {
+      "category": "expression",
+      "id": "GetBedrockPlatform",
+      "name": "get Bedrock platform"
+    },
+    {
+      "category": "expression",
+      "id": "GetBedrockLocale",
+      "name": "get Bedrock locale"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -19,6 +19,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261119-172740-2.5.0.json",
+      "changes": "20261119-172740-2.5.0.changes.json",
+      "changeSummary": {
+        "added": 52,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 52,
       "plugin": {
         "name": "MongoSK",

@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "addon": "skvelo",
+  "generation": "20261130-143943-1.0.6",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondVelocity",
+      "name": "Velocity"
+    },
+    {
+      "category": "effect",
+      "id": "EffVelocity",
+      "name": "Velocity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVelocityDirection",
+      "name": "Velocity Direction"
+    },
+    {
+      "category": "type",
+      "id": "velocitydirection",
+      "name": "Velocity Direction"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -20,6 +20,14 @@
       "reason": "new release",
       "status": "succeeded",
       "file": "20261130-182628-1.3.json",
+      "changes": "20261130-182628-1.3.changes.json",
+      "changeSummary": {
+        "previous": "20261130-081437-1.1",
+        "added": 2,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 4
+      },
       "syntaxCount": 6,
       "plugin": {
         "name": "Skript-Translate",
@@ -50,6 +58,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-081437-1.1.json",
+      "changes": "20261130-081437-1.1.changes.json",
+      "changeSummary": {
+        "added": 4,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 4,
       "plugin": {
         "name": "Skript-Translate",

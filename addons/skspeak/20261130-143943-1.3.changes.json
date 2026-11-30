@@ -1,0 +1,150 @@
+{
+  "formatVersion": 1,
+  "addon": "skspeak",
+  "generation": "20261130-143943-1.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "client_moved",
+      "name": "On Client Moved"
+    },
+    {
+      "category": "event",
+      "id": "privilege_key_used",
+      "name": "On Privilege Key Used"
+    },
+    {
+      "category": "event",
+      "id": "channel_moved",
+      "name": "On Channel Moved"
+    },
+    {
+      "category": "event",
+      "id": "channel_create",
+      "name": "On Channel Create"
+    },
+    {
+      "category": "event",
+      "id": "client_join",
+      "name": "On Client Join"
+    },
+    {
+      "category": "event",
+      "id": "server_edited",
+      "name": "On Server Edited"
+    },
+    {
+      "category": "event",
+      "id": "channel_description_edited",
+      "name": "On Channel Description Edited"
+    },
+    {
+      "category": "event",
+      "id": "channel_edited",
+      "name": "On Channel Edited"
+    },
+    {
+      "category": "event",
+      "id": "channel_password_changed",
+      "name": "On Channel Password Changed"
+    },
+    {
+      "category": "event",
+      "id": "text_message",
+      "name": "On Text Message"
+    },
+    {
+      "category": "event",
+      "id": "channel_deleted",
+      "name": "On Channel Deleted"
+    },
+    {
+      "category": "event",
+      "id": "client_leave",
+      "name": "On Client Leave"
+    },
+    {
+      "category": "effect",
+      "id": "DisconnectEffect",
+      "name": "Disconnect Effect"
+    },
+    {
+      "category": "effect",
+      "id": "BroadcastEffect",
+      "name": "Broadcast Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EditNickNameEffect",
+      "name": "Edit Nick Name Effect"
+    },
+    {
+      "category": "effect",
+      "id": "MoveClientEffect",
+      "name": "Move Client Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EditDescriptionEffect",
+      "name": "Edit Description Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SendPrivateMessageEffect",
+      "name": "Send Private Message Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EditPasswordEffect",
+      "name": "Edit Password Effect"
+    },
+    {
+      "category": "effect",
+      "id": "AddClientToServerGroupEffect",
+      "name": "Add Client To Server Group Effect"
+    },
+    {
+      "category": "effect",
+      "id": "PokeClientEffect",
+      "name": "Poke Client Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SendChannelMessageEffect",
+      "name": "Send Channel Message Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EditClientChannelGroup",
+      "name": "Edit Client Channel Group"
+    },
+    {
+      "category": "effect",
+      "id": "ConnectEffect",
+      "name": "Connect Effect"
+    },
+    {
+      "category": "effect",
+      "id": "AddChannelClientPermissionEffect",
+      "name": "Add Channel Client Permission Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ConnectedExpression",
+      "name": "Connected Expression"
+    },
+    {
+      "category": "expression",
+      "id": "IdExpression",
+      "name": "Id Expression"
+    },
+    {
+      "category": "expression",
+      "id": "ClientIsOnlineExpression",
+      "name": "Client Is Online Expression"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

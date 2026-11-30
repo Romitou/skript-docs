@@ -1,0 +1,705 @@
+{
+  "formatVersion": 1,
+  "addon": "funnyskaddon",
+  "generation": "20261129-171050-2.5.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "guild_member_join",
+      "name": "On Guild Member Join"
+    },
+    {
+      "category": "event",
+      "id": "logouts_change",
+      "name": "On Logouts Change"
+    },
+    {
+      "category": "event",
+      "id": "guild_lives_change",
+      "name": "On Guild Lives Change"
+    },
+    {
+      "category": "event",
+      "id": "points_change",
+      "name": "On Points Change"
+    },
+    {
+      "category": "event",
+      "id": "guild_break_ally",
+      "name": "On Guild Break Ally"
+    },
+    {
+      "category": "event",
+      "id": "deaths_change",
+      "name": "On Deaths Change"
+    },
+    {
+      "category": "event",
+      "id": "guild_member_invite",
+      "name": "On Guild Member Invite"
+    },
+    {
+      "category": "event",
+      "id": "kills_change",
+      "name": "On Kills Change"
+    },
+    {
+      "category": "event",
+      "id": "guild_revoke_ally_invitation",
+      "name": "On Guild Revoke Ally Invitation"
+    },
+    {
+      "category": "event",
+      "id": "guild_region_leave",
+      "name": "On Guild Region Leave"
+    },
+    {
+      "category": "event",
+      "id": "guild_base_change",
+      "name": "On Guild Base Change"
+    },
+    {
+      "category": "event",
+      "id": "guild_chat_event",
+      "name": "On Guild Chat Event"
+    },
+    {
+      "category": "event",
+      "id": "guild_create",
+      "name": "On Guild Create"
+    },
+    {
+      "category": "event",
+      "id": "guild_pre_chat_event",
+      "name": "On Guild Pre Chat Event"
+    },
+    {
+      "category": "event",
+      "id": "guild_enlarge",
+      "name": "On Guild Enlarge"
+    },
+    {
+      "category": "event",
+      "id": "guild_member_leave",
+      "name": "On Guild Member Leave"
+    },
+    {
+      "category": "event",
+      "id": "guild_ban",
+      "name": "On Guild Ban"
+    },
+    {
+      "category": "event",
+      "id": "guild_rename",
+      "name": "On Guild Rename"
+    },
+    {
+      "category": "event",
+      "id": "guild_send_ally_invitation",
+      "name": "On Guild Send Ally Invitation"
+    },
+    {
+      "category": "event",
+      "id": "guild_region_enter",
+      "name": "On Guild Region Enter"
+    },
+    {
+      "category": "event",
+      "id": "guild_delete",
+      "name": "On Guild Delete"
+    },
+    {
+      "category": "event",
+      "id": "deaths_change-2",
+      "name": "On Deaths Change"
+    },
+    {
+      "category": "event",
+      "id": "guild_unban",
+      "name": "On Guild Unban"
+    },
+    {
+      "category": "event",
+      "id": "guild_accept_ally_invitation",
+      "name": "On Guild Accept Ally Invitation"
+    },
+    {
+      "category": "event",
+      "id": "guild_tag_change",
+      "name": "On Guild Tag Change"
+    },
+    {
+      "category": "event",
+      "id": "guild_move",
+      "name": "On Guild Move"
+    },
+    {
+      "category": "event",
+      "id": "guild_member_deputy",
+      "name": "On Guild Member Deputy"
+    },
+    {
+      "category": "event",
+      "id": "guild_member_kick",
+      "name": "On Guild Member Kick"
+    },
+    {
+      "category": "event",
+      "id": "guild_member_leader",
+      "name": "On Guild Member Leader"
+    },
+    {
+      "category": "event",
+      "id": "guild_member_revoke_invitation",
+      "name": "On Guild Member Revoke Invitation"
+    },
+    {
+      "category": "event",
+      "id": "guild_entity_explode",
+      "name": "On Guild Entity Explode"
+    },
+    {
+      "category": "event",
+      "id": "guild_member_accept_invitation",
+      "name": "On Guild Member Accept Invitation"
+    },
+    {
+      "category": "event",
+      "id": "guild_extend_validity",
+      "name": "On Guild Extend Validity"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerIsOwnerCondition",
+      "name": "Is Owner"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerHasGuildCondition",
+      "name": "Has Guild"
+    },
+    {
+      "category": "condition",
+      "id": "GuildCanBeAttackedCondition",
+      "name": "Guild Can Be Attacked"
+    },
+    {
+      "category": "condition",
+      "id": "GuildIsBannedCondition",
+      "name": "Guild Is Banned"
+    },
+    {
+      "category": "condition",
+      "id": "GuildPvPIsEnabledCondition",
+      "name": "Guild PvP Is Enabled"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerIsDeputyCondition",
+      "name": "Is Deputy"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerIsInAnyGuildRegionCondition",
+      "name": "Is In Any Guild Region"
+    },
+    {
+      "category": "condition",
+      "id": "GuildDoesExistCondition",
+      "name": "Guild Does Exist"
+    },
+    {
+      "category": "condition",
+      "id": "GuildCanBuildCondition",
+      "name": "Guild Can Build"
+    },
+    {
+      "category": "condition",
+      "id": "GuildIsLocationInRegion",
+      "name": "Is Location In Guild Region"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerIsInGuildCondition",
+      "name": "Is In Guild"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerIsInGuildRegionCondition",
+      "name": "Is In Guild Region"
+    },
+    {
+      "category": "effect",
+      "id": "GuildDeleteEffect",
+      "name": "Delete Guild"
+    },
+    {
+      "category": "effect",
+      "id": "GuildAddMemberEffect",
+      "name": "Add Guild Member"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerAddKillsEffect",
+      "name": "Add Kills"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetOwnerEffect",
+      "name": "Set Guild Owner"
+    },
+    {
+      "category": "effect",
+      "id": "GuildRemoveFromExpirationTimeEffect",
+      "name": "Remove Expiration Time"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerAddDeathsEffect",
+      "name": "Add Deaths"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetLivesEffect",
+      "name": "Set Guild Lives"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerRemoveDeathsEffect",
+      "name": "Remove Deaths"
+    },
+    {
+      "category": "effect",
+      "id": "GuildRemoveMemberEffect",
+      "name": "Remove Guild Member"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetNameEffect",
+      "name": "Set Guild Name"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetTagEffect",
+      "name": "Set Guild Tag"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerRemoveKillsEffect",
+      "name": "Remove Kills"
+    },
+    {
+      "category": "effect",
+      "id": "GuildRemoveLivesEffect",
+      "name": "Remove Guild Lives"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetHomeEffect",
+      "name": "Set Guild Home"
+    },
+    {
+      "category": "effect",
+      "id": "GuildAddLivesEffect",
+      "name": "Add Guild Lives"
+    },
+    {
+      "category": "effect",
+      "id": "GuildAddDeputyEffect",
+      "name": "Add Guild Deputy"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerSetGuildEffect",
+      "name": "Set Guild"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetExpirationDateEffect",
+      "name": "Set Expiration Time"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerRemovePointsEffect",
+      "name": "Remove Points"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerSetKillsEffect",
+      "name": "Set Kills"
+    },
+    {
+      "category": "effect",
+      "id": "GuildRemoveDeputyEffect",
+      "name": "Remove Guild Deputy"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerSetPointsEffect",
+      "name": "Set Points"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerAddPointsEffect",
+      "name": "Add Points"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetEnlargeEffect",
+      "name": "Set Guild Enlarge"
+    },
+    {
+      "category": "effect",
+      "id": "GuildAddToExpirationTimeEffect",
+      "name": "Add To Expiration Time"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerSetDeathsEffect",
+      "name": "Set Deaths"
+    },
+    {
+      "category": "expression",
+      "id": "EventChatTypeExpression",
+      "name": "Chat Type"
+    },
+    {
+      "category": "expression",
+      "id": "EventCauseExpression",
+      "name": "Cause"
+    },
+    {
+      "category": "expression",
+      "id": "EventLocationExpression",
+      "name": "Location"
+    },
+    {
+      "category": "expression",
+      "id": "EventReceiversExpression",
+      "name": "Receivers"
+    },
+    {
+      "category": "expression",
+      "id": "EventAlliedGuildExpression",
+      "name": "Ally"
+    },
+    {
+      "category": "expression",
+      "id": "EventMessageExpression",
+      "name": "Message"
+    },
+    {
+      "category": "expression",
+      "id": "EventReasonExpression",
+      "name": "Reason"
+    },
+    {
+      "category": "expression",
+      "id": "EventAffectedBlocksExpression",
+      "name": "Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "EventTagExpression",
+      "name": "Tag"
+    },
+    {
+      "category": "expression",
+      "id": "EventTimeExpression",
+      "name": "Time"
+    },
+    {
+      "category": "expression",
+      "id": "EventAffectedPlayerExpression",
+      "name": "Player"
+    },
+    {
+      "category": "expression",
+      "id": "EventMemberExpression",
+      "name": "Member"
+    },
+    {
+      "category": "expression",
+      "id": "EventNameExpression",
+      "name": "Name"
+    },
+    {
+      "category": "expression",
+      "id": "EventGuildExpression",
+      "name": "Guild"
+    },
+    {
+      "category": "expression",
+      "id": "EventNewLivesExpression",
+      "name": "Lives"
+    },
+    {
+      "category": "expression",
+      "id": "EventPlayerExpression",
+      "name": "Player"
+    },
+    {
+      "category": "expression",
+      "id": "EventChangeExpression",
+      "name": "Change"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsToTeleportGuildExpression",
+      "name": "Items To Teleport Guild"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsToEnlargeGuildExpression",
+      "name": "Items To Enlarge Guild"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsForGuildVipExpression",
+      "name": "Items To Create Guild Vip"
+    },
+    {
+      "category": "expression",
+      "id": "GuildListExpression",
+      "name": "All Guilds"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigExpForGuildVipExpression",
+      "name": "Exp To Create Guild Vip"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigMoneyForGuildVipExpression",
+      "name": "Money To Create Guild"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsToExtensionValidityGuildExpression",
+      "name": "Items To Extension Validity"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsToJoinGuildExpression",
+      "name": "Items To Join Guild"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsForGuildExpression",
+      "name": "Items To Create Guild"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigMoneyForGuildExpression",
+      "name": "Money To Create Guild"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigExpForGuildExpression",
+      "name": "Exp To Create Guild"
+    },
+    {
+      "category": "expression",
+      "id": "GuildNameFromTagExpression",
+      "name": "Guild Name From Tag"
+    },
+    {
+      "category": "expression",
+      "id": "GuildFromNameExpression",
+      "name": "Guild From Name"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerKillsExpression",
+      "name": "Player Kills"
+    },
+    {
+      "category": "expression",
+      "id": "GuildLivesExpression",
+      "name": "Guild Lives"
+    },
+    {
+      "category": "expression",
+      "id": "GuildDeputiesExpression",
+      "name": "Guild Deputies"
+    },
+    {
+      "category": "expression",
+      "id": "GuildEndercrystalLocationExpression",
+      "name": "Guild Endercrystal Location"
+    },
+    {
+      "category": "expression",
+      "id": "GuildValidityTimeExpression",
+      "name": "Guild Validity Time"
+    },
+    {
+      "category": "expression",
+      "id": "GuildTagExpression",
+      "name": "Guild Tag"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerPointsExpression",
+      "name": "Player Points"
+    },
+    {
+      "category": "expression",
+      "id": "GuildPointsExpression",
+      "name": "Guild Points"
+    },
+    {
+      "category": "expression",
+      "id": "GuildMembersExpression",
+      "name": "Guild Members"
+    },
+    {
+      "category": "expression",
+      "id": "GuildPvPExpression",
+      "name": "Guild PvP"
+    },
+    {
+      "category": "expression",
+      "id": "GuildAlliesExpression",
+      "name": "Guild Allies"
+    },
+    {
+      "category": "expression",
+      "id": "GuildDeathsExpression",
+      "name": "Guild Deaths"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerGuildExpression",
+      "name": "Player Guild"
+    },
+    {
+      "category": "expression",
+      "id": "GuildNameExpression",
+      "name": "Guild Name"
+    },
+    {
+      "category": "expression",
+      "id": "GuildKillsExpression",
+      "name": "Guild Kills"
+    },
+    {
+      "category": "expression",
+      "id": "GuildAtPlayerLocationExpression",
+      "name": "Guild At Player Location"
+    },
+    {
+      "category": "expression",
+      "id": "GuildUpperBoundLocationExpression",
+      "name": "Guild Upper Bound Location"
+    },
+    {
+      "category": "expression",
+      "id": "GuildOwnerExpression",
+      "name": "Guild Owner"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerKDRExpression",
+      "name": "Player KDR"
+    },
+    {
+      "category": "expression",
+      "id": "GuildOnlineMembersExpression",
+      "name": "Guild Online Members"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerDeathsExpression",
+      "name": "Player Deaths"
+    },
+    {
+      "category": "expression",
+      "id": "GuildPlayersInRegionExpression",
+      "name": "Players In Guild Region"
+    },
+    {
+      "category": "expression",
+      "id": "GuildValidityDateExpression",
+      "name": "Guild Validity Date"
+    },
+    {
+      "category": "expression",
+      "id": "GuildAreaExpression",
+      "name": "Guild Area"
+    },
+    {
+      "category": "expression",
+      "id": "GuildOnlineDeputiesExpression",
+      "name": "Guild Online Deputies"
+    },
+    {
+      "category": "expression",
+      "id": "GuildFromTagExpression",
+      "name": "Guild From Tag"
+    },
+    {
+      "category": "expression",
+      "id": "GuildBornExpression",
+      "name": "Guild Born"
+    },
+    {
+      "category": "expression",
+      "id": "GuildKDRExpression",
+      "name": "Guild KDR"
+    },
+    {
+      "category": "expression",
+      "id": "GuildLowerBoundLocationExpression",
+      "name": "Guild Lower Bound Location"
+    },
+    {
+      "category": "expression",
+      "id": "GuildHomeLocationExpression",
+      "name": "Guild Home Location"
+    },
+    {
+      "category": "expression",
+      "id": "GuildEnlargeLevelExpression",
+      "name": "Guild Enlarge Level"
+    },
+    {
+      "category": "expression",
+      "id": "GuildAtLocationExpression",
+      "name": "Guild At Location"
+    },
+    {
+      "category": "expression",
+      "id": "TopGuildExpression",
+      "name": "Guild In Position"
+    },
+    {
+      "category": "expression",
+      "id": "GuildPositionExpression",
+      "name": "Guild Top Position"
+    },
+    {
+      "category": "expression",
+      "id": "TopPlayerExpression",
+      "name": "Player In Position"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerPositionExpression",
+      "name": "Player Top Position"
+    },
+    {
+      "category": "type",
+      "id": "cause",
+      "name": "cause"
+    },
+    {
+      "category": "type",
+      "id": "guild",
+      "name": "guild"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

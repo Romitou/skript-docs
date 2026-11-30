@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-frame",
+  "generation": "20261130-081437-v1.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffImageSave",
+      "name": "Save image"
+    },
+    {
+      "category": "effect",
+      "id": "EffImageResize",
+      "name": "Resize image"
+    },
+    {
+      "category": "expression",
+      "id": "ExprImageFile",
+      "name": "Image File"
+    },
+    {
+      "category": "expression",
+      "id": "ExprImageDefinition",
+      "name": "Image definition"
+    },
+    {
+      "category": "expression",
+      "id": "ExprImageSub",
+      "name": "image Definition"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockPixel",
+      "name": "Block pixel"
+    },
+    {
+      "category": "type",
+      "id": "bufferedimage",
+      "name": "BufferedImage"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

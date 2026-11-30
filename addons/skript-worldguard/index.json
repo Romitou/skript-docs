@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261130-182628-v1.0.1.json",
+      "changes": "20261130-182628-v1.0.1.changes.json",
+      "changeSummary": {
+        "added": 19,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 19,
       "plugin": {
         "name": "skript-worldguard",

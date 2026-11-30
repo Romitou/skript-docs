@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "addon": "settickrateaddon",
+  "generation": "20261129-191440-v2",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffSetTickRate",
+      "name": "Set Tick Rate"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

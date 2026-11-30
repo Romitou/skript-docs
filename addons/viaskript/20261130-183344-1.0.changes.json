@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "addon": "viaskript",
+  "generation": "20261130-183344-1.0",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ProtocolVersion",
+      "name": "Protocol Version"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

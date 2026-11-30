@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "addon": "sk-cheeseevts",
+  "generation": "20261129-191440-1.2.1-PROD",
+  "added": [
+    {
+      "category": "event",
+      "id": "custom_event",
+      "name": "On Custom Event"
+    },
+    {
+      "category": "effect",
+      "id": "CallCustomEvent",
+      "name": "Call Custom Event"
+    },
+    {
+      "category": "expression",
+      "id": "NewCustomEvent",
+      "name": "New Custom Event"
+    },
+    {
+      "category": "expression",
+      "id": "GetPassedValues",
+      "name": "Values of a custom event"
+    },
+    {
+      "category": "type",
+      "id": "customevent",
+      "name": "Custom Event"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

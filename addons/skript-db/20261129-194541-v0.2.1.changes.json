@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-db",
+  "generation": "20261129-194541-v0.2.1",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffExecuteStatement",
+      "name": "Execute Statement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDBError",
+      "name": "DB Error"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnsafe",
+      "name": "Unsafe"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDataSource",
+      "name": "Data Source"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

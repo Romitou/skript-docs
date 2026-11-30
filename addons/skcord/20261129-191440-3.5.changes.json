@@ -1,0 +1,55 @@
+{
+  "formatVersion": 1,
+  "addon": "skcord",
+  "generation": "20261129-191440-3.5",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffDeleteWebhookMessage",
+      "name": "Webhook - Delete message"
+    },
+    {
+      "category": "effect",
+      "id": "EffEditWebhookMessage",
+      "name": "Webhook - Edit message content"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendWebhook",
+      "name": "Webhook - Send message as webhook"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedFooter",
+      "name": "Embed - Footer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedField",
+      "name": "Embed - Field"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedAuthor",
+      "name": "Embed - Author"
+    },
+    {
+      "category": "section",
+      "id": "SecSendWebhook",
+      "name": "Webhook - Build Message"
+    },
+    {
+      "category": "section",
+      "id": "SecEditWebhookMessage",
+      "name": "Webhook - Edit Message"
+    },
+    {
+      "category": "section",
+      "id": "SecEmbedBuilder",
+      "name": "Webhook - Create a new Embed"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

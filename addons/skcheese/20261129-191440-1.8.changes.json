@@ -1,0 +1,170 @@
+{
+  "formatVersion": 1,
+  "addon": "skcheese",
+  "generation": "20261129-191440-1.8",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondAllTrue",
+      "name": "All True?"
+    },
+    {
+      "category": "condition",
+      "id": "CondIfNot",
+      "name": "If Not"
+    },
+    {
+      "category": "effect",
+      "id": "EffGoto",
+      "name": "Labels - Goto"
+    },
+    {
+      "category": "effect",
+      "id": "EffRuntimeError",
+      "name": "Runtime Error / Warning"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnwrapWrappedList",
+      "name": "WrappedList - Unwrap List"
+    },
+    {
+      "category": "effect",
+      "id": "EffWaitForFuture",
+      "name": "Futures - Wait for Future"
+    },
+    {
+      "category": "effect",
+      "id": "EffCompleteFuture",
+      "name": "Futures - Complete Future"
+    },
+    {
+      "category": "effect",
+      "id": "EffEval",
+      "name": "Evaluate"
+    },
+    {
+      "category": "effect",
+      "id": "EffLabel",
+      "name": "Labels - New Label"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssert",
+      "name": "Assert"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastString",
+      "name": "String Builder - Last String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewFuture",
+      "name": "Futures - New Future"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTree",
+      "name": "Tree of List Variable"
+    },
+    {
+      "category": "expression",
+      "id": "InvertedBoolean",
+      "name": "Inverted Boolean"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPairValue",
+      "name": "Pairs - Value of Pair"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWrappedList",
+      "name": "WrappedList - New Wrapped List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecNewString",
+      "name": "Sec New String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParsedAs",
+      "name": "Parsed As Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShift",
+      "name": "Bits - Shift"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBit",
+      "name": "Bits - Bit of Number"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBitwise",
+      "name": "Bits - Bitwise Operation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecFunction",
+      "name": "Run Function (Expression Section)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNumber",
+      "name": "Binary and Hexadecimal Numbers"
+    },
+    {
+      "category": "section",
+      "id": "SecSwitchCase",
+      "name": "Switch Case"
+    },
+    {
+      "category": "section",
+      "id": "SecSwitch",
+      "name": "Switch Case"
+    },
+    {
+      "category": "section",
+      "id": "SecNewString",
+      "name": "String Builder - New String Builder"
+    },
+    {
+      "category": "section",
+      "id": "SecProfilerMarker",
+      "name": "Profiler Marker"
+    },
+    {
+      "category": "section",
+      "id": "SecRunFunction",
+      "name": "Run Function (Section)"
+    },
+    {
+      "category": "type",
+      "id": "pair",
+      "name": "Pair"
+    },
+    {
+      "category": "type",
+      "id": "future",
+      "name": "Future"
+    },
+    {
+      "category": "type",
+      "id": "wrappedlist",
+      "name": "Wrapped List"
+    },
+    {
+      "category": "function",
+      "id": "pair_function",
+      "name": "pair"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "addon": "skematic",
+  "generation": "20261129-203342-v3.0.5",
+  "added": [
+    {
+      "category": "event",
+      "id": "paste_schematic",
+      "name": "On Paste schematic"
+    },
+    {
+      "category": "effect",
+      "id": "EffPaste",
+      "name": "Paste schematic"
+    },
+    {
+      "category": "effect",
+      "id": "EffSave",
+      "name": "Save schematic"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSchematic",
+      "name": "Schematic"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecraftVersion",
+      "name": "Schematic minecraft version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDimensions",
+      "name": "Schematic dimensions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDataVersion",
+      "name": "Schematic data version"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

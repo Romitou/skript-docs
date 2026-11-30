@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "addon": "rotatesk",
+  "generation": "20261130-151617-1.0.0",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ExprPacketYawPitch",
+      "name": "Packet Based Yaw/Pitch"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

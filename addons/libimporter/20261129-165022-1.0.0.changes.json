@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "addon": "libimporter",
+  "generation": "20261129-165022-1.0.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffectLoadJavaLibs",
+      "name": "Load Java Libs"
+    },
+    {
+      "category": "effect",
+      "id": "EffectLoadNativeLib",
+      "name": "Load Native Lib"
+    },
+    {
+      "category": "effect",
+      "id": "EffectDebugClass",
+      "name": "Debug Class"
+    },
+    {
+      "category": "effect",
+      "id": "EffectListMethods",
+      "name": "List Methods"
+    },
+    {
+      "category": "effect",
+      "id": "EffectDynamicCall",
+      "name": "Dynamic Call"
+    },
+    {
+      "category": "effect",
+      "id": "EffectCreateInstance",
+      "name": "Create Instance"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionGetInstance",
+      "name": "Get Instance"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionDynamicCall",
+      "name": "Dynamic Call"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

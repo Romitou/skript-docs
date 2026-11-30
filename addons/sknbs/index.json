@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261130-181713-1.3.json",
+      "changes": "20261130-181713-1.3.changes.json",
+      "changeSummary": {
+        "added": 8,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 8,
       "plugin": {
         "name": "skNBS",

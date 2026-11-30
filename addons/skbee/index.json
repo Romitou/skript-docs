@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-151617-3.26.0.json",
+      "changes": "20261130-151617-3.26.0.changes.json",
+      "changeSummary": {
+        "added": 508,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 508,
       "plugin": {
         "name": "SkBee",

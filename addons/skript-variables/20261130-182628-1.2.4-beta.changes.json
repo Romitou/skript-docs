@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-variables",
+  "generation": "20261130-182628-1.2.4-beta",
+  "added": [
+    {
+      "category": "event",
+      "id": "variable_apply",
+      "name": "On Variable Apply"
+    },
+    {
+      "category": "condition",
+      "id": "CondProfilerRecording",
+      "name": "Profiler Recording"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartProfile",
+      "name": "Start Profile"
+    },
+    {
+      "category": "effect",
+      "id": "EffOpenEditor",
+      "name": "Open Editor"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopProfile",
+      "name": "Stop Profile"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProfilerElapsedTime",
+      "name": "Profiler Elapsed Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProfilerExecutionCount",
+      "name": "Profiler Execution Count"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

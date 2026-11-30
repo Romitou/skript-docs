@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-scoreboards",
+  "generation": "20261130-081437-v1.0.2",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondScoreboardVisibility",
+      "name": "Is Scoreboard Visible"
+    },
+    {
+      "category": "effect",
+      "id": "EffScoreboardVisibility",
+      "name": "Scoreboard Visibility"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewScoreboard",
+      "name": "New Scoreboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreboardLine",
+      "name": "Scoreboard Line"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerScoreboard",
+      "name": "Scoreboard of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreboardTitle",
+      "name": "Scoreboard Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreboardViewers",
+      "name": "Scoreboard Viewers"
+    },
+    {
+      "category": "type",
+      "id": "scoreboard",
+      "name": "Scoreboard"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

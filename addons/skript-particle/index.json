@@ -20,6 +20,14 @@
       "reason": "optional dependency added to deps.json",
       "status": "succeeded",
       "file": "20261130-152429-v1.4.1.json",
+      "changes": "20261130-152429-v1.4.1.changes.json",
+      "changeSummary": {
+        "previous": "20261129-194541-v1.4.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 54
+      },
       "syntaxCount": 54,
       "plugin": {
         "name": "skript-particle",
@@ -52,6 +60,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-194541-v1.4.1.json",
+      "changes": "20261129-194541-v1.4.1.changes.json",
+      "changeSummary": {
+        "added": 54,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 54,
       "plugin": {
         "name": "skript-particle",

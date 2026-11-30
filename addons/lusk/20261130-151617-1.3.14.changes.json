@@ -1,0 +1,1970 @@
+{
+  "formatVersion": 1,
+  "addon": "lusk",
+  "generation": "20261130-151617-1.3.14",
+  "added": [
+    {
+      "category": "event",
+      "id": "campfire_-_on_start",
+      "name": "On Campfire - on Start"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_pre_damage",
+      "name": "On Player - on Pre Damage"
+    },
+    {
+      "category": "event",
+      "id": "anvil_gui_-_on_anvil_gui_click",
+      "name": "On Anvil GUI - on Anvil Gui Click"
+    },
+    {
+      "category": "event",
+      "id": "brewing_stand_-_on_brewing_start",
+      "name": "On Brewing Stand - on Brewing Start"
+    },
+    {
+      "category": "event",
+      "id": "skript_-_on_effect_command",
+      "name": "On Skript - on Effect Command"
+    },
+    {
+      "category": "event",
+      "id": "bell_-_on_ring",
+      "name": "On Bell - on Ring"
+    },
+    {
+      "category": "event",
+      "id": "bell_-_on_resonate",
+      "name": "On Bell - on Resonate"
+    },
+    {
+      "category": "event",
+      "id": "brewing_stand_-_on_brew",
+      "name": "On Brewing Stand - on Brew"
+    },
+    {
+      "category": "event",
+      "id": "dispenser_-_on_armor_dispense",
+      "name": "On Dispenser - on Armor Dispense"
+    },
+    {
+      "category": "event",
+      "id": "enderman_-_on_escape",
+      "name": "On Enderman - on Escape"
+    },
+    {
+      "category": "event",
+      "id": "tameable_-_on_death_message",
+      "name": "On Tameable - on Death Message"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_sleep_fail",
+      "name": "On Player - on Sleep Fail"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_knockback",
+      "name": "On Entity - on Knockback"
+    },
+    {
+      "category": "event",
+      "id": "brewing_stand_-_on_fuel",
+      "name": "On Brewing Stand - on Fuel"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_pickup_attempt",
+      "name": "On Player - on Pickup Attempt"
+    },
+    {
+      "category": "event",
+      "id": "block_-_on_damage_update",
+      "name": "On Block - on Damage Update"
+    },
+    {
+      "category": "event",
+      "id": "anvil_gui_-_on_anvil_gui_open",
+      "name": "On Anvil GUI - on Anvil Gui Open"
+    },
+    {
+      "category": "event",
+      "id": "dispenser_-_on_dispense_fail",
+      "name": "On Dispenser - on Dispense Fail"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_shoot",
+      "name": "On Entity - on Shoot"
+    },
+    {
+      "category": "event",
+      "id": "elder_guardian_-_on_appear",
+      "name": "On Elder Guardian - on Appear"
+    },
+    {
+      "category": "event",
+      "id": "whitelist_-_on_player_profile_verify",
+      "name": "On Whitelist - on Player Profile Verify"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_main_hand_change",
+      "name": "On Player - on Main Hand Change"
+    },
+    {
+      "category": "event",
+      "id": "furnace_-_on_item_extract",
+      "name": "On Furnace - on Item Extract"
+    },
+    {
+      "category": "event",
+      "id": "ender_dragon_-_on_phase_change",
+      "name": "On Ender Dragon - on Phase Change"
+    },
+    {
+      "category": "event",
+      "id": "furnace_-_on_start_smelting",
+      "name": "On Furnace - on Start Smelting"
+    },
+    {
+      "category": "event",
+      "id": "composter_-_on_hopper_compost_item",
+      "name": "On Composter - on Hopper Compost Item"
+    },
+    {
+      "category": "event",
+      "id": "cauldron_-_on_level_change",
+      "name": "On Cauldron - on Level Change"
+    },
+    {
+      "category": "event",
+      "id": "11161",
+      "name": "On Entity - on Collide With Block"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_place",
+      "name": "On Entity - on Place"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_knockback_by_entity",
+      "name": "On Entity - on Knockback by Entity"
+    },
+    {
+      "category": "event",
+      "id": "enderman_-_on_attack_decide",
+      "name": "On Enderman - on Attack Decide"
+    },
+    {
+      "category": "event",
+      "id": "smithing_table_-_on_item_smith",
+      "name": "On Smithing Table - on Item Smith"
+    },
+    {
+      "category": "event",
+      "id": "grindstone_-_on_prepare",
+      "name": "On Grindstone - on Prepare"
+    },
+    {
+      "category": "event",
+      "id": "anvil_gui_-_on_anvil_gui_close",
+      "name": "On Anvil GUI - on Anvil Gui Close"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_pose_change",
+      "name": "On Entity - on Pose Change"
+    },
+    {
+      "category": "event",
+      "id": "warden_-_on_anger_change",
+      "name": "On Warden - on Anger Change"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_post-respawn",
+      "name": "On Player - on Post-Respawn"
+    },
+    {
+      "category": "event",
+      "id": "composter_-_on_compost",
+      "name": "On Composter - on Compost"
+    },
+    {
+      "category": "event",
+      "id": "block_-_on_fluid_level_change",
+      "name": "On Block - on Fluid Level Change"
+    },
+    {
+      "category": "event",
+      "id": "dispenser_-_on_pre_dispense",
+      "name": "On Dispenser - on Pre Dispense"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_inventory_slot_drop",
+      "name": "On Player - on Inventory Slot Drop"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_push_by_entity_attack",
+      "name": "On Entity - on Push by Entity Attack"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_love_mode_enter",
+      "name": "On Entity - on Love Mode Enter"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_velocity_change",
+      "name": "On Player - on Velocity Change"
+    },
+    {
+      "category": "event",
+      "id": "creeper_-_on_igniteextinguish",
+      "name": "On Creeper - on Ignite/Extinguish"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_sitstand_up",
+      "name": "On Entity - on Sit/Stand up"
+    },
+    {
+      "category": "event",
+      "id": "crossbow_-_on_load",
+      "name": "On Crossbow - on Load"
+    },
+    {
+      "category": "event",
+      "id": "whitelist_-_on_toggle",
+      "name": "On Whitelist - on Toggle"
+    },
+    {
+      "category": "event",
+      "id": "bat_-_on_sleepwake_up",
+      "name": "On Bat - on Sleep/Wake up"
+    },
+    {
+      "category": "event",
+      "id": "hopper_-_on_inventory_search",
+      "name": "On Hopper - on Inventory Search"
+    },
+    {
+      "category": "event",
+      "id": "item_frame_-_on_change",
+      "name": "On Item Frame - on Change"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_interact",
+      "name": "On Player - on Interact"
+    },
+    {
+      "category": "event",
+      "id": "worldborder_-_on_changecenter_change",
+      "name": "On WorldBorder - on Change/Center Change"
+    },
+    {
+      "category": "event",
+      "id": "allay_-_on_duplicate",
+      "name": "On Allay - on Duplicate"
+    },
+    {
+      "category": "event",
+      "id": "warden_-_on_sniff_toggle",
+      "name": "On Warden - on Sniff Toggle"
+    },
+    {
+      "category": "event",
+      "id": "lectern_-_on_page_flip",
+      "name": "On Lectern - on Page Flip"
+    },
+    {
+      "category": "event",
+      "id": "loom_-_on_pattern_select",
+      "name": "On Loom - on Pattern Select"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_rename",
+      "name": "On Entity - on Rename"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_dye",
+      "name": "On Entity - on Dye"
+    },
+    {
+      "category": "event",
+      "id": "block_-_on_ignite_[lusk_extension]",
+      "name": "On Block - on Ignite [Lusk Extension]"
+    },
+    {
+      "category": "event",
+      "id": "flower_pot_-_on_manipulate",
+      "name": "On Flower Pot - on Manipulate"
+    },
+    {
+      "category": "event",
+      "id": "armor_stand_-_on_manipulate",
+      "name": "On Armor Stand - on Manipulate"
+    },
+    {
+      "category": "condition",
+      "id": "CondDroppedItemWillFlyAtPlayer",
+      "name": "Dropped Item - Will Fly at Player"
+    },
+    {
+      "category": "condition",
+      "id": "CondWhitelistEnabled",
+      "name": "Server - Whitelist is Enabled"
+    },
+    {
+      "category": "condition",
+      "id": "CondWillBeDamaged",
+      "name": "Will Be Damaged"
+    },
+    {
+      "category": "condition",
+      "id": "CondServerAllows",
+      "name": "Server - allows Nether/End/Flight"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInstantWorldBorderChange",
+      "name": "WorldBorder - Change is Instant"
+    },
+    {
+      "category": "condition",
+      "id": "CondTriggerAdvancements",
+      "name": "Should Trigger Advancements"
+    },
+    {
+      "category": "condition",
+      "id": "CondRiseComposterLevel",
+      "name": "Will Raise Composter Level"
+    },
+    {
+      "category": "condition",
+      "id": "CondConsumeBrewingFuel",
+      "name": "Brewing Stand - Will Consume Fuel"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityShootConsumeItem",
+      "name": "Entity Shoot - Bow/Item"
+    },
+    {
+      "category": "condition",
+      "id": "CondWhitelistEnforced",
+      "name": "Server - Whitelist is Enforced"
+    },
+    {
+      "category": "condition",
+      "id": "CondSlotDropInfo",
+      "name": "on Inventory Slot Drop - Drop Info"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlacingFlower",
+      "name": "is Placing in Pot"
+    },
+    {
+      "category": "condition",
+      "id": "CondItemFrameFixed",
+      "name": "Item Frame - is Fixed"
+    },
+    {
+      "category": "condition",
+      "id": "CondAnvilGuiCanBeClosed",
+      "name": "Anvil GUI - Can Be Closed"
+    },
+    {
+      "category": "condition",
+      "id": "CondAllayCanBeDuplicated",
+      "name": "Allay - can Be Duplicated"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxDefending",
+      "name": "Fox - is Defending"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxFaceplanted",
+      "name": "Fox - is Faceplanted"
+    },
+    {
+      "category": "condition",
+      "id": "11181",
+      "name": "Entity - Should Burn In Day"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxCrouching",
+      "name": "Fox - is Crouching"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxLeaping",
+      "name": "Fox - is Leaping"
+    },
+    {
+      "category": "condition",
+      "id": "CondEnderSignalItemDrop",
+      "name": "Ender Signal - is Going to Drop/Shatter"
+    },
+    {
+      "category": "condition",
+      "id": "CondGoatHasHorns",
+      "name": "Goat - Has Left/Right/Both/Either Horn"
+    },
+    {
+      "category": "condition",
+      "id": "CondIronGolemCreatedByPlayer",
+      "name": "Iron Golem - Created By a Player"
+    },
+    {
+      "category": "condition",
+      "id": "CondItemFrameVisible",
+      "name": "Item Frame - is Visible / is Invisible"
+    },
+    {
+      "category": "condition",
+      "id": "CondBoundingBoxOverlaps",
+      "name": "Bounding Box - Overlaps"
+    },
+    {
+      "category": "condition",
+      "id": "CondAnvilGuiViewing",
+      "name": "Anvil GUI - is Viewing"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanBeEnchanted",
+      "name": "Item - Can Be Enchanted with"
+    },
+    {
+      "category": "condition",
+      "id": "CondEquipmentSlotDisabledArmorStand",
+      "name": "Armor Stand - is Equipment Slot Disabled"
+    },
+    {
+      "category": "condition",
+      "id": "CondBoundingBoxWithin",
+      "name": "Bounding Box - X is Within"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxTrusts",
+      "name": "Fox - Trusts Players"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCollidable",
+      "name": "Entity/Block/BlockState/Item - is Collidable"
+    },
+    {
+      "category": "condition",
+      "id": "CondTridentCollided",
+      "name": "Trident - has Collided"
+    },
+    {
+      "category": "condition",
+      "id": "CondSkeletonHorseTrapped",
+      "name": "Skeleton Horse - is Trapped"
+    },
+    {
+      "category": "condition",
+      "id": "9124",
+      "name": "Sign - is Editable"
+    },
+    {
+      "category": "condition",
+      "id": "CondVindicatorJohnny",
+      "name": "Vindicator - is Johnny"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerSlim",
+      "name": "Player - is Slim"
+    },
+    {
+      "category": "condition",
+      "id": "9021",
+      "name": "Enderman - Has Been Stared At"
+    },
+    {
+      "category": "condition",
+      "id": "CondOcelotTrusting",
+      "name": "Ocelot - is Trusting"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerCrawling",
+      "name": "Player - is Crawling"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockFaceCartesian",
+      "name": "Blockface - is Cartesian"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntitySleeping",
+      "name": "Entity - is Sleeping"
+    },
+    {
+      "category": "condition",
+      "id": "CondBellRinging",
+      "name": "Bell - is Ringing"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockStateIsPlaced",
+      "name": "BlockState - is Placed"
+    },
+    {
+      "category": "condition",
+      "id": "CondSuspiciousStewHasCustomEffects",
+      "name": "Suspicious Stew - has Custom Potion Effects"
+    },
+    {
+      "category": "condition",
+      "id": "CondSignIsWaxed",
+      "name": "Sign - is Waxed"
+    },
+    {
+      "category": "condition",
+      "id": "11180",
+      "name": "Entity - Can Breathe Underwater"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerSeenCredits",
+      "name": "Has Seen Credits"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockIsWaterLogged",
+      "name": "Block - is Waterlogged"
+    },
+    {
+      "category": "condition",
+      "id": "CondTridentEnchanted",
+      "name": "Trident - is Enchanted"
+    },
+    {
+      "category": "condition",
+      "id": "CondBucketableIsFromBucket",
+      "name": "Bucketable - is From a Bucket"
+    },
+    {
+      "category": "condition",
+      "id": "CondProjectileHasLeftShooter",
+      "name": "Projectile - has Left The Shooter"
+    },
+    {
+      "category": "condition",
+      "id": "CondVersionValid",
+      "name": "Version - is Valid"
+    },
+    {
+      "category": "condition",
+      "id": "CondCatIsLyingDown",
+      "name": "Cat - is Lying Down"
+    },
+    {
+      "category": "condition",
+      "id": "CondWardenAgitated",
+      "name": "Warden - is Agitated"
+    },
+    {
+      "category": "condition",
+      "id": "8796",
+      "name": "Animal - is Interested"
+    },
+    {
+      "category": "condition",
+      "id": "11184",
+      "name": "Entity - is Leashed"
+    },
+    {
+      "category": "condition",
+      "id": "CondChickenJockey",
+      "name": "Chicken - is Chicken Jockey"
+    },
+    {
+      "category": "condition",
+      "id": "11174",
+      "name": "Bell - is Resonating"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasChargedProjectiles",
+      "name": "Crossbow - has Charged Projectiles"
+    },
+    {
+      "category": "condition",
+      "id": "CondDolphinBeenFedFish",
+      "name": "Dolphin - Has Been Fed Fish"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityAngry",
+      "name": "Entity - is Angry"
+    },
+    {
+      "category": "condition",
+      "id": "CondTridentLoyal",
+      "name": "Trident - is Loyal"
+    },
+    {
+      "category": "condition",
+      "id": "CondWardenCalm",
+      "name": "Warden - is Calm"
+    },
+    {
+      "category": "condition",
+      "id": "8789",
+      "name": "Animal - is Sitting"
+    },
+    {
+      "category": "condition",
+      "id": "CondLlamaInCaravan",
+      "name": "Llama - is In Caravan"
+    },
+    {
+      "category": "condition",
+      "id": "CondEndCrystalShowingBottom",
+      "name": "End Crystal - is Showing Bottom"
+    },
+    {
+      "category": "condition",
+      "id": "CondNPC",
+      "name": "Citizens - is NPC"
+    },
+    {
+      "category": "condition",
+      "id": "CondHorseEating",
+      "name": "Horse - is Eating"
+    },
+    {
+      "category": "condition",
+      "id": "9113",
+      "name": "Entity - is Converting"
+    },
+    {
+      "category": "condition",
+      "id": "CondArmorIsDyed",
+      "name": "Armor - is Dyed"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityStanding",
+      "name": "Entity - is Standing"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsScreaming",
+      "name": "Entity - is Screaming"
+    },
+    {
+      "category": "condition",
+      "id": "CondLlamaHasCaravanTail",
+      "name": "Llama - Has Caravan Tail"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockIsFull",
+      "name": "Block - is Full Block"
+    },
+    {
+      "category": "condition",
+      "id": "9039",
+      "name": "Entity - Can Sit"
+    },
+    {
+      "category": "condition",
+      "id": "9121",
+      "name": "Jukebox - is Playing"
+    },
+    {
+      "category": "condition",
+      "id": "9024",
+      "name": "Entity - is In Powdered Snow"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockCanBeWaterLogged",
+      "name": "Block - can Be Waterlogged"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityHasFixedPose",
+      "name": "Entity - has Fixed Pose"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsAggressive",
+      "name": "Entity - is Aggressive"
+    },
+    {
+      "category": "condition",
+      "id": "CondCatIsLookingUp",
+      "name": "Cat - is Looking Up"
+    },
+    {
+      "category": "condition",
+      "id": "9026",
+      "name": "Entity - is Underwater"
+    },
+    {
+      "category": "condition",
+      "id": "9040",
+      "name": "Entity - is From a Mob Spawner"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsRoaring",
+      "name": "Entity - is Roaring"
+    },
+    {
+      "category": "condition",
+      "id": "CondHorseEatingGrass",
+      "name": "Horse - is Eating Grass"
+    },
+    {
+      "category": "condition",
+      "id": "11183",
+      "name": "Entity - is Dancing"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerCanCriticalDamage",
+      "name": "Player - Can Critical Damage"
+    },
+    {
+      "category": "condition",
+      "id": "CondHorseRearing",
+      "name": "Horse - is Rearing"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasStoredEnchantments",
+      "name": "Enchanted Book - has Stored Enchantments"
+    },
+    {
+      "category": "condition",
+      "id": "CondCharged",
+      "name": "Crossbow / Creeper / Wither / Wither Skull - is Charged"
+    },
+    {
+      "category": "effect",
+      "id": "EffEnforceWhitelist",
+      "name": "Enforce Whitelist"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelComposterRising",
+      "name": "Cancel Composter Level Rise"
+    },
+    {
+      "category": "effect",
+      "id": "EffToggleWhitelist",
+      "name": "Toggle Whitelist"
+    },
+    {
+      "category": "effect",
+      "id": "EffPass",
+      "name": "Do Nothing..."
+    },
+    {
+      "category": "effect",
+      "id": "9131",
+      "name": "Jukebox - Eject Disc"
+    },
+    {
+      "category": "effect",
+      "id": "9132",
+      "name": "Jukebox - Start/Stop Playing"
+    },
+    {
+      "category": "effect",
+      "id": "EffEndCrystalBottom",
+      "name": "End Crystal - Hide/Show Bottom Plate"
+    },
+    {
+      "category": "effect",
+      "id": "EffBlockWaterLog",
+      "name": "Block - Water Log"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerShowCredits",
+      "name": "Player - Show Credits"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnvilGuiClose",
+      "name": "Anvil GUI - Close"
+    },
+    {
+      "category": "effect",
+      "id": "EffArmadilloRoll",
+      "name": "Armadillo - roll Out/Up"
+    },
+    {
+      "category": "effect",
+      "id": "EffLlamaLeaveCaravan",
+      "name": "Llama - Leave Caravan"
+    },
+    {
+      "category": "effect",
+      "id": "EffAllayDuplicate",
+      "name": "Allay - Duplicate"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnvilGuiPreventClosing",
+      "name": "Anvil GUI - Prevent Closing"
+    },
+    {
+      "category": "effect",
+      "id": "9044",
+      "name": "Enderman - Randomly Teleport"
+    },
+    {
+      "category": "effect",
+      "id": "EffAllayDance",
+      "name": "Allay - Start/Stop Dance"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntityBurnInDay",
+      "name": "Entity - Make Burn Under the Sun"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerSleep",
+      "name": "Player - Sleep"
+    },
+    {
+      "category": "effect",
+      "id": "EffWardenDisturbance",
+      "name": "Warden - Disturb"
+    },
+    {
+      "category": "effect",
+      "id": "EffItemFrameSetItemSilently",
+      "name": "Item Frame - set Item Silently"
+    },
+    {
+      "category": "effect",
+      "id": "EffGoatRam",
+      "name": "Goat - Ram"
+    },
+    {
+      "category": "effect",
+      "id": "EffEnderSignalTargetLocation",
+      "name": "Ender Signal - Set Target Location Without Updating"
+    },
+    {
+      "category": "effect",
+      "id": "EffLlamaJoinCaravan",
+      "name": "Llama - Join Caravan"
+    },
+    {
+      "category": "effect",
+      "id": "EffEndermanTeleportTowards",
+      "name": "Enderman - Teleport Towards Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnvilGuiOpen",
+      "name": "Anvil GUI - Open"
+    },
+    {
+      "category": "effect",
+      "id": "9046",
+      "name": "Player - Fake Experience"
+    },
+    {
+      "category": "effect",
+      "id": "EffRingBell",
+      "name": "Bell - Ring"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerRiptide",
+      "name": "Player - Start/Stop Riptiding"
+    },
+    {
+      "category": "effect",
+      "id": "EffItemFrameRotate",
+      "name": "Item Frame - Rotate"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntitySnapshotSpawn",
+      "name": "Entity Snapshot - Spawn"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerVersion",
+      "name": "Server - Version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkriptVersion",
+      "name": "Skript - Version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOpenAnvilGuis",
+      "name": "Anvil GUI - All Open Anvil Gui"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTameableDeathMessage",
+      "name": "Tameable Death Message Event -  Death Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderChangeSize",
+      "name": "WorldBorder - New/Old Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHopperSearchedBlock",
+      "name": "Hopper - Searched Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGui",
+      "name": "Anvil GUI - The Anvil Gui"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderChangeDuration",
+      "name": "WorldBorder - Change Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingFuelPower",
+      "name": "Brewing Stand Fuel Power"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPusher",
+      "name": "Pusher"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityShootItem",
+      "name": "Entity Shoot - Bow/Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUsedTool",
+      "name": "Used Tool/Used Hand/Used Equipment Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCauldronChangeReason",
+      "name": "Cauldron - Change Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkriptEffectCommand",
+      "name": "Skript - Effect Command String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderDragonPhase",
+      "name": "Ender Dragon Phase"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewVelocity",
+      "name": "on Velocity Change - New Velocity Vector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFluidLevelChangeNewBlockData",
+      "name": "Fluid Level Change Event - new Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndermanEscapeReason",
+      "name": "Enderman - Escape Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDyeColor",
+      "name": "Dye Event - Dye Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWardenEventAnger",
+      "name": "Warden Anger (Event)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoomPatternType",
+      "name": "Loom Pattern Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderCenterChangeCenter",
+      "name": "Past/Future World Border Center"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityShootForce",
+      "name": "Entity Shoot - Force"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClickedItem",
+      "name": "on Inventory Click - Clicked Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnenchanted",
+      "name": "Item - Unenchanted/Disenchanted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCases",
+      "name": "Small Capital Case"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVersion",
+      "name": "Version - from String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewAnvilGui",
+      "name": "Anvil GUI - New Anvil Gui"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxBlocks",
+      "name": "Bounding Box - Blocks Within"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewBoundingBox",
+      "name": "Bounding Box - New Bounding Box"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBannerPattern",
+      "name": "Banner Pattern - From Pattern Type and Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockFaceBetween",
+      "name": "BlockFace - Between Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxEntities",
+      "name": "Bounding Box - Entities Within"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseEatingState",
+      "name": "Horse - is Eating (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrowDamage",
+      "name": "Arrow - Damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxOf",
+      "name": "Bounding Box - of Entity/Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxLocations",
+      "name": "Bounding Box - Corners/Center"
+    },
+    {
+      "category": "expression",
+      "id": "9054",
+      "name": "Allay - can Be Duplication (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxEnchantLevel",
+      "name": "Enchantment - Maximum Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxesOfVoxelShape",
+      "name": "Bounding Box - of Voxel Shape"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndCrystalBeamTarget",
+      "name": "End Crystal - Beam Target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityNBTString",
+      "name": "Entity/Snapshot - NBT String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVindicatorJohnny",
+      "name": "Vindicator - Johnny State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderSignalDespawnTime",
+      "name": "Ender Signal - Despawn Time/ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVoxelShapeOf",
+      "name": "Voxel Shape - of Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFireballItem",
+      "name": "Fireball - Displayed Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStoredEnchantments",
+      "name": "Enchanted Book - Stored Enchantments"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySpawnCategory",
+      "name": "Entity - Spawn Category"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingIngredient",
+      "name": "BrewingStand - Ingredient"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySnapshot",
+      "name": "Entity - Snapshot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerEntityType",
+      "name": "Spawner/Trial Spawner - Entity Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityCollidableExemptions",
+      "name": "Entity - Collidable Exemptions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndermanHeldBlock",
+      "name": "Enderman - Held Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "9082",
+      "name": "Player - Previous Game Mode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWardenAnger",
+      "name": "Warden - Anger"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityOrigin",
+      "name": "Entity - Origin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiInventory",
+      "name": "Anvil GUI - Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "9162",
+      "name": "Jukebox - Record/Disc"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxVariant",
+      "name": "Fox - Variant"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseEatingGrassState",
+      "name": "Horse - is Eating Grass (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBucketableBaseBucketItem",
+      "name": "Bucketable - Base Bucket Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorColor",
+      "name": "Armor - Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBucketablePickupSound",
+      "name": "Bucketable - Bucket Pickup Sound"
+    },
+    {
+      "category": "expression",
+      "id": "9057",
+      "name": "Entity - is Sitting (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChargedProjectiles",
+      "name": "Crossbow - Charged Projectiles"
+    },
+    {
+      "category": "expression",
+      "id": "9059",
+      "name": "Armor Stand - is Small (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxTrustedPlayers",
+      "name": "Fox - Trusted Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFuseTicks",
+      "name": "Creeper/Primed TNT/TNT Minecart - Max/Regular Fuse Time/Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "9143",
+      "name": "Cat - is Lying Down (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBestEquipmentSlot",
+      "name": "Best Equipment Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityIsTamed",
+      "name": "Entity - is Tamed (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockBlastResistance",
+      "name": "Block - Blast Resistance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityHighSpeedSwimSplashSound",
+      "name": "Entity - High Speed Swimming Splash Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerVersion",
+      "name": "Player - Client Version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndCrystalShowingBottom",
+      "name": "End Crystal - is Showing Bottom (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameIsVisible",
+      "name": "Item Frame - is Visible / is Invisible (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityVariant",
+      "name": "Entity - Variant"
+    },
+    {
+      "category": "expression",
+      "id": "11901",
+      "name": "Entity - Should Burn During The Day (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityLoveDuration",
+      "name": "Entity - Love Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityCustomNameVisibility",
+      "name": "Entity - Client Sided Custom Name Visibility (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySwimSplashSound",
+      "name": "Entity - Swimming Splash Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandBlockCommand",
+      "name": "Command Block - Command"
+    },
+    {
+      "category": "expression",
+      "id": "11897",
+      "name": "Cat - is Looking Up (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingFuel",
+      "name": "BrewingStand - Fuel Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityDamageSound",
+      "name": "Entity - Damage/Hurt Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGoatHornsState",
+      "name": "Goat - has Left/Right Horn (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBucketableIsFromBucket",
+      "name": "Bucketable - is From a Bucket (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRarityColor",
+      "name": "Item Rarity - Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySmallFallDamageSound",
+      "name": "Entity - Small Fall Damage Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerTabListOrder",
+      "name": "Player - Player Tab List Order"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySnapshotType",
+      "name": "Entity Snapshot - Entity Type"
+    },
+    {
+      "category": "expression",
+      "id": "9056",
+      "name": "Entity - is Interested (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaCaravanHead",
+      "name": "Llama - Caravan Head"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockFaceOpposite",
+      "name": "BlockFace - Opposite BlockFace"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameRotation",
+      "name": "Item Frame - Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCoordinates",
+      "name": "AxisAngle/Quaternion/Vector(2D/3D/4D)/Location/EulerAngle/Chunk - XYZ(W) Coordinate/Coordinate List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxFaceplanted",
+      "name": "Fox - is Faceplanted (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSupportedEnchantments",
+      "name": "Item - Supported/Preferred Enchantments"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWardenPrey",
+      "name": "Warden - Prey"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxCrouching",
+      "name": "Fox - is Crouching (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTridentLoyalty",
+      "name": "Trident - Loyalty"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinEnchantLevel",
+      "name": "Enchantment - Minimum Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameDropChance",
+      "name": "Item Frame - Item Drop Chance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDolphinMoisture",
+      "name": "Dolphin - Moisture Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseRearingState",
+      "name": "Horse - is Rearing (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "9076",
+      "name": "Fox - is Sleeping (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockIsWaterLogged",
+      "name": "Block - is Waterlogged (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSignIsWaxed",
+      "name": "Sign - is Waxed (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndermanBeenStaredAt",
+      "name": "Enderman - Has Been Stared At (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaCaravanTail",
+      "name": "Llama - Caravan Tail"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiSlots",
+      "name": "Anvil GUI - First/Second/Result Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxVolume",
+      "name": "Bounding Box - Volume"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChickenJockey",
+      "name": "Chicken - is Chicken Jockey (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiTexts",
+      "name": "Anvil GUI - Text Input/Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseJumpStrength",
+      "name": "Horse - Jump Strength"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRarity",
+      "name": "Item - Rarity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllayJukebox",
+      "name": "Allay - Jukebox"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChickenEggLayTime",
+      "name": "Chicken - Egg Lay Time/Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandIsInvisible",
+      "name": "Armor Stand - is Invisible (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySpawnReason",
+      "name": "Entity - Spawn Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandCanMove",
+      "name": "Armor Stand - can Move (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandHasArms",
+      "name": "Armor Stand - has Arms (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityBigFallDamageSound",
+      "name": "Entity - Big Fall Damage Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIronGolemCreatedByPlayerState",
+      "name": "Iron Golem - was Created By a Player (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderSignalItemDrop",
+      "name": "Ender Signal - is Going to Drop/Shatter (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSuspiciousStewCustomPotionEffects",
+      "name": "Suspicious Stew - Custom Potion Effects"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxDefending",
+      "name": "Fox - is Defending (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllayDuplicationCooldown",
+      "name": "Allay - Duplication Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderSignalItem",
+      "name": "Ender Signal - Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiOfPlayer",
+      "name": "Anvil GUI - Opened Anvil GUI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockFaceVector",
+      "name": "BlockFace - Vector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkeletonHorseTrapTime",
+      "name": "Skeleton Horse - Trap Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandCanTick",
+      "name": "Armor Stand - can Tick (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDolphinTreasure",
+      "name": "Dolphin - Treasure Chest Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandDisabledSlots",
+      "name": "Armor Stand - Disabled Slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxCoordinates",
+      "name": "Bounding Box - Corners/Center Coordinates"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityId",
+      "name": "Entity - Protocol ID"
+    },
+    {
+      "category": "expression",
+      "id": "8823",
+      "name": "Block/BlockData/BlockState/Item - Slipperiness"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandHasBasePlate",
+      "name": "Armor Stand - has Base Plate (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySnapshotAsString",
+      "name": "Entity Snapshot - As String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrowPierceAmount",
+      "name": "Arrow - Pierce Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBellShakingTime",
+      "name": "Bell - Shaking Time/Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityWidth",
+      "name": "Entity - Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmadilloState",
+      "name": "Armadillo - State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProjectileHasLeftShooter",
+      "name": "Projectile - has Left The Shooter (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityIsScreaming",
+      "name": "Entity - is Screaming (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingFuelLevel",
+      "name": "Brewing - Fuel Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingTime",
+      "name": "Brewing - Remaining Time/Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaStrength",
+      "name": "Llama - Strength"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOcelotTrustingState",
+      "name": "Ocelot - is Trusting (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySnapshotFromString",
+      "name": "Entity Snapshot - From String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySwimSound",
+      "name": "Entity - Swimming Sound"
+    },
+    {
+      "category": "expression",
+      "id": "9166",
+      "name": "Sign - is Editable (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkeletonHorseTrappedState",
+      "name": "Skeleton Horse - Trapped State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiInteractableSlots",
+      "name": "Anvil GUI - Interactable Slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityHeight",
+      "name": "Entity - Height"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderSignalTargetLocation",
+      "name": "Ender Signal - Target Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockFaceModXYZ",
+      "name": "BlockFace - Mod XYZ"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxLeaping",
+      "name": "Fox - is Leaping (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "9070",
+      "name": "Entity - is Angry (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameItem",
+      "name": "Item Frame - Item (Silently Set)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockLiquidLevel",
+      "name": "Block - Liquid Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBellResonatingTime",
+      "name": "Bell - Resonating Time/Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDolphinHasFishState",
+      "name": "Dolphin - Has Been Fish (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityPose",
+      "name": "Entity - Pose/Fixed Pose"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameIsFixed",
+      "name": "Item Frame - is Fixed (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityDeathSound",
+      "name": "Entity - Death Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxMeasurements",
+      "name": "Bounding Box - Height and Width X/Z"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityIsAggressive",
+      "name": "Entity - is Aggressive (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandIsMarker",
+      "name": "Armor Stand - is Marker (Property)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseDomesticationLevel",
+      "name": "Horse - Domestication Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandRotations",
+      "name": "Armor Stand - Rotations"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityEquipmentSlot",
+      "name": "Entity - Item from Equipment Slot"
+    },
+    {
+      "category": "section",
+      "id": "SecSilent",
+      "name": "Run Silently"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtClick",
+      "name": "Entity - on Right Click Section"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtHeal",
+      "name": "Entity - on Heal Section"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtAnvilGui",
+      "name": "Anvil Gui - on Open/Close/Click Section"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtJump",
+      "name": "Entity - on Jump Section"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtDamage",
+      "name": "Entity - on Damage Section"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtResurrect",
+      "name": "Entity - on Resurrect Section"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtBreak",
+      "name": "Block - on Break Section"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtDeath",
+      "name": "Entity - on Death Section"
+    },
+    {
+      "category": "type",
+      "id": "anvilguiinventory",
+      "name": "Anvil Gui"
+    },
+    {
+      "category": "type",
+      "id": "eulerangle",
+      "name": "Euler Angle"
+    },
+    {
+      "category": "type",
+      "id": "11206",
+      "name": "Block Face"
+    },
+    {
+      "category": "type",
+      "id": "blockstate",
+      "name": "BlockState"
+    },
+    {
+      "category": "type",
+      "id": "ignitecause",
+      "name": "Ignition Cause"
+    },
+    {
+      "category": "type",
+      "id": "blockaction",
+      "name": "Block Action"
+    },
+    {
+      "category": "type",
+      "id": "9097",
+      "name": "Cauldron Change Reason"
+    },
+    {
+      "category": "type",
+      "id": "9096",
+      "name": "Bounding Box"
+    },
+    {
+      "category": "type",
+      "id": "voxelshape",
+      "name": "Voxel Shape"
+    },
+    {
+      "category": "type",
+      "id": "armadillostate",
+      "name": "Armadillo State"
+    },
+    {
+      "category": "type",
+      "id": "11913",
+      "name": "Armor Stand Interaction"
+    },
+    {
+      "category": "type",
+      "id": "bodypart",
+      "name": "Body Parts"
+    },
+    {
+      "category": "type",
+      "id": "AxolotlVariant",
+      "name": "Axolotl - Variant"
+    },
+    {
+      "category": "type",
+      "id": "9098",
+      "name": "Ender Dragon Phase"
+    },
+    {
+      "category": "type",
+      "id": "11207",
+      "name": "Enderman Escape Reason"
+    },
+    {
+      "category": "type",
+      "id": "9099",
+      "name": "Pose"
+    },
+    {
+      "category": "type",
+      "id": "9100",
+      "name": "Spawn Category"
+    },
+    {
+      "category": "type",
+      "id": "FoxType",
+      "name": "Fox - Type"
+    },
+    {
+      "category": "type",
+      "id": "HorseColor",
+      "name": "Horse - Color"
+    },
+    {
+      "category": "type",
+      "id": "HorseStyle",
+      "name": "Horse - Style"
+    },
+    {
+      "category": "type",
+      "id": "rotation",
+      "name": "Rotations"
+    },
+    {
+      "category": "type",
+      "id": "LlamaColor",
+      "name": "Llama - Color"
+    },
+    {
+      "category": "type",
+      "id": "MushroomCowVariant",
+      "name": "Mushroom Cow - Variant"
+    },
+    {
+      "category": "type",
+      "id": "ParrotVariant",
+      "name": "Parrot - Variant"
+    },
+    {
+      "category": "type",
+      "id": "SalmonVariant",
+      "name": "Salmon - Variant"
+    },
+    {
+      "category": "type",
+      "id": "TropicalFishPattern",
+      "name": "Tropical Fish - Pattern"
+    },
+    {
+      "category": "type",
+      "id": "sound",
+      "name": "Sound"
+    },
+    {
+      "category": "type",
+      "id": "timespanperiod",
+      "name": "Timespan Period"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

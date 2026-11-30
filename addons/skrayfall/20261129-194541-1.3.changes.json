@@ -1,0 +1,100 @@
+{
+  "formatVersion": 1,
+  "addon": "skrayfall",
+  "generation": "20261129-194541-1.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "crafting_click",
+      "name": "On Crafting Click"
+    },
+    {
+      "category": "condition",
+      "id": "CondisScoreboardSet",
+      "name": "Condis Scoreboard Set"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveScoreBelowName",
+      "name": "Remove Score Below Name"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveScoreboard",
+      "name": "Remove Scoreboard"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveScoreTab",
+      "name": "Remove Score Tab"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteScore",
+      "name": "Delete Score"
+    },
+    {
+      "category": "effect",
+      "id": "EffMaxHealth",
+      "name": "Max Health"
+    },
+    {
+      "category": "effect",
+      "id": "EffNameOfScore",
+      "name": "Name Of Score"
+    },
+    {
+      "category": "effect",
+      "id": "EffActionBar",
+      "name": "Action Bar"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetScore",
+      "name": "Set Score"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetScoreTab",
+      "name": "Set Score Tab"
+    },
+    {
+      "category": "effect",
+      "id": "EffTabTitles",
+      "name": "Tab Titles"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaySoundPacket",
+      "name": "Play Sound Packet"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetScoreBelowName",
+      "name": "Set Score Below Name"
+    },
+    {
+      "category": "effect",
+      "id": "EffTitle",
+      "name": "Title"
+    },
+    {
+      "category": "effect",
+      "id": "EffParticles",
+      "name": "Particles"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNoNBT",
+      "name": "No NBT"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShinyItem",
+      "name": "Shiny Item"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

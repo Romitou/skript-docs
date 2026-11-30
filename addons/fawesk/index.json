@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261129-200607-2.5.json",
+      "changes": "20261129-200607-2.5.changes.json",
+      "changeSummary": {
+        "added": 8,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 8,
       "plugin": {
         "name": "Fawesk",

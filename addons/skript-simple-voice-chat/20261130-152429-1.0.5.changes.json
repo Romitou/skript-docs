@@ -1,0 +1,190 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-simple-voice-chat",
+  "generation": "20261130-152429-1.0.5",
+  "added": [
+    {
+      "category": "event",
+      "id": "voice_chat_unregister_volume_category",
+      "name": "On voice chat unregister volume category"
+    },
+    {
+      "category": "event",
+      "id": "join_group",
+      "name": "On join group"
+    },
+    {
+      "category": "event",
+      "id": "voice_chat_server_started",
+      "name": "On voice chat server started"
+    },
+    {
+      "category": "event",
+      "id": "voice_chat_player_changed_state",
+      "name": "On voice chat player changed state"
+    },
+    {
+      "category": "event",
+      "id": "voice_chat_server_starting",
+      "name": "On voice chat server starting"
+    },
+    {
+      "category": "event",
+      "id": "voice_distance",
+      "name": "On voice distance"
+    },
+    {
+      "category": "event",
+      "id": "voice_chat_server_stopping",
+      "name": "On voice chat server stopping"
+    },
+    {
+      "category": "event",
+      "id": "create_group",
+      "name": "On create group"
+    },
+    {
+      "category": "event",
+      "id": "static_packet_event",
+      "name": "On static packet event"
+    },
+    {
+      "category": "event",
+      "id": "remove_group",
+      "name": "On remove group"
+    },
+    {
+      "category": "event",
+      "id": "microphone_packet",
+      "name": "On microphone packet"
+    },
+    {
+      "category": "event",
+      "id": "voice_chat_register_volume_category",
+      "name": "On voice chat register volume category"
+    },
+    {
+      "category": "event",
+      "id": "leave_group",
+      "name": "On leave group"
+    },
+    {
+      "category": "event",
+      "id": "voice_chat_send_host",
+      "name": "On voice chat send host"
+    },
+    {
+      "category": "event",
+      "id": "voice_chat_player_connected",
+      "name": "On voice chat player connected"
+    },
+    {
+      "category": "event",
+      "id": "voice_chat_player_disconnect",
+      "name": "On voice chat player disconnect"
+    },
+    {
+      "category": "event",
+      "id": "disable_voice_chat",
+      "name": "On disable voice chat"
+    },
+    {
+      "category": "condition",
+      "id": "CondMicrophonePacketEventIsWhispering",
+      "name": "Microphone Use Is Whispering"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerStateChangeIsDisabled",
+      "name": "Player State Change Is Disabled"
+    },
+    {
+      "category": "condition",
+      "id": "ConGroupIsPersistent",
+      "name": "Voice Connection Group Can Persist"
+    },
+    {
+      "category": "condition",
+      "id": "ConGroupHasPassword",
+      "name": "Voice Connection Group Has A Password"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVolumeCategories",
+      "name": "Voice Chat Volume Categories"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVoicechatServerPort",
+      "name": "Voice Chat Server Port"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVoiceHost",
+      "name": "Voice Chat Host"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReceiverConnection",
+      "name": "Receiving Voice Chat Connection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBroadcastRadius",
+      "name": "Voice Chat Broadcast Radius"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDistance",
+      "name": "Voice Distance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroups",
+      "name": "Voice Chat Groups"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewGroup",
+      "name": "Voice Chat New Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewVolumeCategory",
+      "name": "Voice Chat New Volume Category"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupNameOrID",
+      "name": "Voice Connection Group Name/ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVoiceConnectionGroup",
+      "name": "Voice Chat Connection Group"
+    },
+    {
+      "category": "type",
+      "id": "voicechatconnection",
+      "name": "Voicechat Connection"
+    },
+    {
+      "category": "type",
+      "id": "voicechatgroup",
+      "name": "Voice Chat Connection Group"
+    },
+    {
+      "category": "type",
+      "id": "voicechatvolumecategory",
+      "name": "Voice Chat Volume Category"
+    },
+    {
+      "category": "type",
+      "id": "voicechatgrouptype",
+      "name": "Voice Chat Group Type"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

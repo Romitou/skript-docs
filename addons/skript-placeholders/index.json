@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261130-081437-1.7.1.json",
+      "changes": "20261130-081437-1.7.1.changes.json",
+      "changeSummary": {
+        "added": 5,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 5,
       "plugin": {
         "name": "skript-placeholders",

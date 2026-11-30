@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-194541-1.4.0.json",
+      "changes": "20261129-194541-1.4.0.changes.json",
+      "changeSummary": {
+        "added": 22,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 22,
       "plugin": {
         "name": "skript-gui",

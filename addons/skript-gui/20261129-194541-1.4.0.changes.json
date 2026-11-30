@@ -1,0 +1,120 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-gui",
+  "generation": "20261129-194541-1.4.0",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondIsLocked",
+      "name": "Is GUI Locked"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasGUI",
+      "name": "Has GUI"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelClose",
+      "name": "Cancel GUI Close"
+    },
+    {
+      "category": "effect",
+      "id": "EffLock",
+      "name": "Lock/Unlock GUI"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowGUI",
+      "name": "Show GUI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlobalGUIs",
+      "name": "All Global GUIs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUIValues",
+      "name": "GUI Values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastGUI",
+      "name": "Last Created GUI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUIWithId",
+      "name": "GUI with ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNextSlot",
+      "name": "Next GUI Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVirtualInventory",
+      "name": "Virtual Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaginatedList",
+      "name": "Paginated List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuInventory",
+      "name": "Menu Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLockStatus",
+      "name": "GUI Lock Status"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLayout",
+      "name": "GUI Layout"
+    },
+    {
+      "category": "expression",
+      "id": "ExprId",
+      "name": "ID of GUI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUI",
+      "name": "GUI of Player"
+    },
+    {
+      "category": "section",
+      "id": "SecOpenClose",
+      "name": "GUI Open/Close"
+    },
+    {
+      "category": "section",
+      "id": "SecSlotChange",
+      "name": "GUI Slot Change"
+    },
+    {
+      "category": "section",
+      "id": "SecMakeSlot",
+      "name": "Make GUI Slot"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateGUI",
+      "name": "Create/Edit GUI"
+    },
+    {
+      "category": "type",
+      "id": "gui",
+      "name": "GUI"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

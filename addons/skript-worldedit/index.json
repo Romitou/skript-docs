@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-182628-1.1.6.json",
+      "changes": "20261130-182628-1.1.6.changes.json",
+      "changeSummary": {
+        "added": 46,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 46,
       "plugin": {
         "name": "skript-worldedit",

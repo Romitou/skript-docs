@@ -1,0 +1,270 @@
+{
+  "formatVersion": 1,
+  "addon": "mongosk",
+  "generation": "20261119-172740-2.5.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "mongo_command_started",
+      "name": "On Mongo command started"
+    },
+    {
+      "category": "event",
+      "id": "mongo_command_succeeded",
+      "name": "On Mongo command succeeded"
+    },
+    {
+      "category": "event",
+      "id": "mongo_command_failed",
+      "name": "On Mongo command failed"
+    },
+    {
+      "category": "condition",
+      "id": "CondMongoDocIsEmpty",
+      "name": "Mongo document is empty?"
+    },
+    {
+      "category": "condition",
+      "id": "CondMongoDocHasKey",
+      "name": "Mongo document has key?"
+    },
+    {
+      "category": "condition",
+      "id": "CondMongoDocHasValue",
+      "name": "Mongo document has value?"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloseMongoServer",
+      "name": "Close Mongo client"
+    },
+    {
+      "category": "effect",
+      "id": "SectMongoValue",
+      "name": "Mongo section document value"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateMongoCollection",
+      "name": "Create Mongo collection"
+    },
+    {
+      "category": "effect",
+      "id": "EffManageMongoDocument",
+      "name": "Manage Mongo document"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastMongoError",
+      "name": "Last Mongo error"
+    },
+    {
+      "category": "expression",
+      "id": "SectMongoDocument",
+      "name": "Mongo section document"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMongoDocument",
+      "name": "New Mongo document"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMongoQuery",
+      "name": "New Mongo query"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoServer",
+      "name": "Mongo server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoProjection",
+      "name": "Mongo projection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoSort",
+      "name": "Mongo sort"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoValues",
+      "name": "Mongo document values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoKeys",
+      "name": "Mongo document keys"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoJoinedSorts",
+      "name": "Mongo joined sorts"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoCollection",
+      "name": "Mongo collection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoCommandResult",
+      "name": "Mongo command result"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoEmbeddedValue",
+      "name": "Mongo Embedded Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoDatabase",
+      "name": "Mongo database"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoDocumentField",
+      "name": "Mongo document field"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoDistinctResult",
+      "name": "Mongo distinct query"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllMongoCollections",
+      "name": "All Mongo collections"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllMongoDatabases",
+      "name": "All Mongo databases"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoFindResult",
+      "name": "Mongo find query"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoFilter",
+      "name": "Mongo filter"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoJoinedFilters",
+      "name": "Mongo joined filters"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryLimit",
+      "name": "Mongo query filter"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryComment",
+      "name": "Mongo query comment"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryDiskUsage",
+      "name": "Mongo query disk usage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQuerySkip",
+      "name": "Mongo query skip"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoDocumentJson",
+      "name": "Mongo document JSON"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoCollectionDatabase",
+      "name": "Mongo database name of a collection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoCollectionDocCount",
+      "name": "Mongo collection document count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoName",
+      "name": "Mongo name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQuerySort",
+      "name": "Mongo query sort"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryProjection",
+      "name": "Mongo query projection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryCollection",
+      "name": "Mongo query collection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryFilter",
+      "name": "Mongo query filter"
+    },
+    {
+      "category": "type",
+      "id": "mongoskserver",
+      "name": "MongoSK Server"
+    },
+    {
+      "category": "type",
+      "id": "mongoskdatabase",
+      "name": "MongoSK Database"
+    },
+    {
+      "category": "type",
+      "id": "mongoskcollection",
+      "name": "MongoSK Collection"
+    },
+    {
+      "category": "type",
+      "id": "mongoskdocument",
+      "name": "MongoSK Document"
+    },
+    {
+      "category": "type",
+      "id": "mongoskfilter",
+      "name": "MongoSK Filter"
+    },
+    {
+      "category": "type",
+      "id": "mongoskquery",
+      "name": "MongoSK Query"
+    },
+    {
+      "category": "type",
+      "id": "mongosksort",
+      "name": "MongoSK Sort"
+    },
+    {
+      "category": "type",
+      "id": "mongobinary",
+      "name": "MongoSK Binary"
+    },
+    {
+      "category": "type",
+      "id": "mongoskprojection",
+      "name": "MongoSK Projection"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

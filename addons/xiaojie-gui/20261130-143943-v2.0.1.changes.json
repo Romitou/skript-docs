@@ -1,0 +1,330 @@
+{
+  "formatVersion": 1,
+  "addon": "xiaojie-gui",
+  "generation": "20261130-143943-v2.0.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "page_turn",
+      "name": "On Page Turn"
+    },
+    {
+      "category": "event",
+      "id": "menu_close",
+      "name": "On Menu Close"
+    },
+    {
+      "category": "event",
+      "id": "menu_open",
+      "name": "On Menu Open"
+    },
+    {
+      "category": "event",
+      "id": "menu_interact",
+      "name": "On Menu Interact"
+    },
+    {
+      "category": "condition",
+      "id": "CondMenuDestroyed",
+      "name": "Menu is Destroyed"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerInvHidden",
+      "name": "Player Inventory Hidden"
+    },
+    {
+      "category": "condition",
+      "id": "CondIconsLocked",
+      "name": "Icons Locked"
+    },
+    {
+      "category": "effect",
+      "id": "EffHidePlayerInv",
+      "name": "Hide Player Inventory"
+    },
+    {
+      "category": "effect",
+      "id": "EffLockIcons",
+      "name": "Lock Icons"
+    },
+    {
+      "category": "effect",
+      "id": "EffDestroyMenu",
+      "name": "Destroy Menu"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloseMenu",
+      "name": "Close Menu"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloseSession",
+      "name": "Close Menu Session"
+    },
+    {
+      "category": "effect",
+      "id": "EffClearSession",
+      "name": "Clear Session"
+    },
+    {
+      "category": "effect",
+      "id": "EffUpdateSessionTitle",
+      "name": "Update Menu Session Title"
+    },
+    {
+      "category": "effect",
+      "id": "EffRefreshSession",
+      "name": "Refresh Menu Session"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetMenuList",
+      "name": "Set Menu List"
+    },
+    {
+      "category": "effect",
+      "id": "EffOpenMenu",
+      "name": "Open Menu"
+    },
+    {
+      "category": "effect",
+      "id": "EffUpdatePageTitle",
+      "name": "Update Page Title"
+    },
+    {
+      "category": "effect",
+      "id": "EffTurnPage",
+      "name": "Turn Page"
+    },
+    {
+      "category": "effect",
+      "id": "EffInsertPage",
+      "name": "Insert Page"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllMenus",
+      "name": "Get All Menus"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllMenuIds",
+      "name": "Get All Menu IDs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventCursorItem",
+      "name": "Cursor Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuClickType",
+      "name": "Menu Click Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventNumberKey",
+      "name": "Pressed Number Key"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventSlot",
+      "name": "Clicked Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuListIndex",
+      "name": "Menu List Index"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventDraggedSlots",
+      "name": "Dragged Slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventPage",
+      "name": "Event Page"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventTitle",
+      "name": "Event Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllButtons",
+      "name": "Get All Buttons"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventIcon",
+      "name": "Clicked Icon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionOccupiedSlots",
+      "name": "Occupied Slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionContents",
+      "name": "Menu Contents"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCurrentPage",
+      "name": "Menu Current Page"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuById",
+      "name": "Get Menu by ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionIcon",
+      "name": "Menu Session Icon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPageTitle",
+      "name": "Page Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSlot2Key",
+      "name": "Key of Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKey2Slot",
+      "name": "Slots of Key"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetPlayerSession",
+      "name": "Player's Menu Window"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinClickDelay",
+      "name": "Minimum Click Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuId",
+      "name": "Menu ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultPage",
+      "name": "Default Page"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionTitle",
+      "name": "Menu Session Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuMode",
+      "name": "Menu Mode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionViewer",
+      "name": "Menu Session's Viewer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuViewers",
+      "name": "Menu Viewers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultTitle",
+      "name": "Default Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultLayout",
+      "name": "Default Layout"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPageNumber",
+      "name": "Page Number"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionPage",
+      "name": "Menu Session Page"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionMenu",
+      "name": "Session's Menu"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventoryType",
+      "name": "Menu Inventory Type"
+    },
+    {
+      "category": "section",
+      "id": "SecBuildMenu",
+      "name": "Build Menu"
+    },
+    {
+      "category": "section",
+      "id": "SecDefineButton",
+      "name": "Define Button"
+    },
+    {
+      "category": "section",
+      "id": "EffSecEditMenu",
+      "name": "Edit Menu"
+    },
+    {
+      "category": "section",
+      "id": "SecInsertPage",
+      "name": "Build and Insert Page"
+    },
+    {
+      "category": "section",
+      "id": "EffSecSlotCallback",
+      "name": "Set Slot Callback"
+    },
+    {
+      "category": "section",
+      "id": "EffSecOverrideSlot",
+      "name": "Override Slot"
+    },
+    {
+      "category": "section",
+      "id": "EffSecMapKey2Icon",
+      "name": "Map Key to Icon"
+    },
+    {
+      "category": "section",
+      "id": "EffSecCreateMenu",
+      "name": "Create Menu"
+    },
+    {
+      "category": "type",
+      "id": "menu",
+      "name": "Menu"
+    },
+    {
+      "category": "type",
+      "id": "menusession",
+      "name": "Menu Window"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

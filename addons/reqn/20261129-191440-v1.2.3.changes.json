@@ -1,0 +1,70 @@
+{
+  "formatVersion": 1,
+  "addon": "reqn",
+  "generation": "20261129-191440-v1.2.3",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffRequest",
+      "name": "Request"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastHttpResponse",
+      "name": "Last Http Response"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLEncode",
+      "name": "URL Encode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJSONEncode",
+      "name": "JSON Encode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResponseCode",
+      "name": "Response Code"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResponseKeys",
+      "name": "Response Keys"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResponseStatus",
+      "name": "Response Status"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResponseValues",
+      "name": "Response Values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResponseMessage",
+      "name": "Response Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResponseHeaders",
+      "name": "Response Headers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResponseBody",
+      "name": "Response Body"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResponseSpecificValues",
+      "name": "Response Specific Values"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

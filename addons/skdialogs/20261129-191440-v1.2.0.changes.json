@@ -1,0 +1,80 @@
+{
+  "formatVersion": 1,
+  "addon": "skdialogs",
+  "generation": "20261129-191440-v1.2.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "dialog_click",
+      "name": "On Dialog Click"
+    },
+    {
+      "category": "effect",
+      "id": "EffOption",
+      "name": "Dialog Property"
+    },
+    {
+      "category": "effect",
+      "id": "EffClose",
+      "name": "Close Dialog"
+    },
+    {
+      "category": "effect",
+      "id": "EffListEntry",
+      "name": "Dialog List Entry"
+    },
+    {
+      "category": "effect",
+      "id": "EffShow",
+      "name": "Show Dialog"
+    },
+    {
+      "category": "effect",
+      "id": "EffServerLink",
+      "name": "Server Link"
+    },
+    {
+      "category": "effect",
+      "id": "EffOptionEntry",
+      "name": "Dropdown Option"
+    },
+    {
+      "category": "effect",
+      "id": "EffBody",
+      "name": "Dialog Body"
+    },
+    {
+      "category": "effect",
+      "id": "EffButton",
+      "name": "Dialog Button"
+    },
+    {
+      "category": "effect",
+      "id": "EffInput",
+      "name": "Dialog Input"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClicked",
+      "name": "Clicked Button / Dialog Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInputValue",
+      "name": "Dialog Input Value"
+    },
+    {
+      "category": "section",
+      "id": "SecDialog",
+      "name": "Create Dialog"
+    },
+    {
+      "category": "section",
+      "id": "SecDropdown",
+      "name": "Dropdown Input Section"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

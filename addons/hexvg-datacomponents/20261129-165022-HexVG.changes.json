@@ -1,0 +1,110 @@
+{
+  "formatVersion": 1,
+  "addon": "hexvg-datacomponents",
+  "generation": "20261129-165022-HexVG",
+  "added": [
+    {
+      "category": "event",
+      "id": "data_component_remove",
+      "name": "On Data Component Remove"
+    },
+    {
+      "category": "event",
+      "id": "data_component_change",
+      "name": "On Data Component Change"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsValidComponent",
+      "name": "Is Valid Component"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasDataComponent",
+      "name": "Has Data Component"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityHasComponent",
+      "name": "Entity Has Component"
+    },
+    {
+      "category": "condition",
+      "id": "CondComponentEquals",
+      "name": "Component Equals"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelComponentChange",
+      "name": "Cancel Component Change"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveEntityComponent",
+      "name": "Remove Entity Component"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveDataComponent",
+      "name": "Remove Data Component"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetDataComponent",
+      "name": "Set Data Component"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetEntityComponent",
+      "name": "Set Entity Component"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKnownComponents",
+      "name": "Known Components"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventComponentNewValue",
+      "name": "Event Component New Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventComponentName",
+      "name": "Event Component Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventComponentOldValue",
+      "name": "Event Component Old Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllDataComponents",
+      "name": "All Data Components"
+    },
+    {
+      "category": "expression",
+      "id": "ExprComponentCount",
+      "name": "Component Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDataComponent",
+      "name": "Data Component"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityComponent",
+      "name": "Entity Component"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemWithComponent",
+      "name": "Item With Component"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261129-171050-v1.2.json",
+      "changes": "20261129-171050-v1.2.changes.json",
+      "changeSummary": {
+        "added": 4,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 4,
       "plugin": {
         "name": "Floodgate-Skript",

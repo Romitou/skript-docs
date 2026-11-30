@@ -1,0 +1,70 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-storage",
+  "generation": "20261130-081437-1.2.2",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondFileExist",
+      "name": "File Exist"
+    },
+    {
+      "category": "condition",
+      "id": "CondContainNode",
+      "name": "Contains Node"
+    },
+    {
+      "category": "effect",
+      "id": "StopQueue",
+      "name": "Stop Queue"
+    },
+    {
+      "category": "effect",
+      "id": "StartQueue",
+      "name": "Start Queue"
+    },
+    {
+      "category": "effect",
+      "id": "ClearNodes",
+      "name": "Clear Nodes"
+    },
+    {
+      "category": "effect",
+      "id": "CreateShortcut",
+      "name": "Create File Shortcut"
+    },
+    {
+      "category": "effect",
+      "id": "CreateJSON",
+      "name": "Create Data from JSON"
+    },
+    {
+      "category": "expression",
+      "id": "DataHeader",
+      "name": "YAML Headers"
+    },
+    {
+      "category": "expression",
+      "id": "DataComments",
+      "name": "YAML Comments"
+    },
+    {
+      "category": "expression",
+      "id": "NodeSection",
+      "name": "Node Section"
+    },
+    {
+      "category": "expression",
+      "id": "NodeValue",
+      "name": "Node Value"
+    },
+    {
+      "category": "expression",
+      "id": "NodeDefault",
+      "name": "Default Node"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

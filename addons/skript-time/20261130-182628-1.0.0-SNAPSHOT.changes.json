@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-time",
+  "generation": "20261130-182628-1.0.0-SNAPSHOT",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ExprDateTime",
+      "name": "DateTime - New date and time"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

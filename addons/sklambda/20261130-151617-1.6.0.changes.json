@@ -1,0 +1,300 @@
+{
+  "formatVersion": 1,
+  "addon": "sklambda",
+  "generation": "20261130-151617-1.6.0",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondListenerState",
+      "name": "Listener State"
+    },
+    {
+      "category": "condition",
+      "id": "CondFutureState",
+      "name": "Future State"
+    },
+    {
+      "category": "condition",
+      "id": "CondPredicatePasses",
+      "name": "Predicate Passes"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelListener",
+      "name": "Cancel / Unregister Listener (in trigger)"
+    },
+    {
+      "category": "effect",
+      "id": "EffSkipTrigger",
+      "name": "Skip Trigger"
+    },
+    {
+      "category": "effect",
+      "id": "EffPauseListener",
+      "name": "Pause / Resume Listener"
+    },
+    {
+      "category": "effect",
+      "id": "EffManageListeners",
+      "name": "Unregister All / Last / Owned Listeners"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetCommandVisibility",
+      "name": "Reset Command Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterListener",
+      "name": "Unregister Listener"
+    },
+    {
+      "category": "effect",
+      "id": "EffHideCommandsWhere",
+      "name": "Hide Commands Where"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterListener",
+      "name": "Register Listener"
+    },
+    {
+      "category": "effect",
+      "id": "EffCompleteFuture",
+      "name": "Complete Future"
+    },
+    {
+      "category": "effect",
+      "id": "EffRunLambda",
+      "name": "Run Lambda"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerCommands",
+      "name": "Hide or Show Commands for Players"
+    },
+    {
+      "category": "effect",
+      "id": "EffFailFuture",
+      "name": "Fail Future"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowOnlyCommands",
+      "name": "Show Only Commands"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWatchValue",
+      "name": "Watched Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewFuture",
+      "name": "New Future"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCallLambda",
+      "name": "Call Lambda"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFunctionLambda",
+      "name": "Function Lambda"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerOrigin",
+      "name": "Listener Origin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerOwner",
+      "name": "Listener Owner"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNegatedLambda",
+      "name": "Negated Lambda"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerTriggers",
+      "name": "Listener Triggers Remaining"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSettledFuture",
+      "name": "Settled Future"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFutureError",
+      "name": "Future Failure Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFutureResult",
+      "name": "Future Result"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListeners",
+      "name": "Active Listeners"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerCountdown",
+      "name": "Listener Countdown Remaining"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndReason",
+      "name": "Listener End Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerCooldown",
+      "name": "Listener Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundLambda",
+      "name": "Partially Applied Lambda"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapped",
+      "name": "Mapped List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTakenWhile",
+      "name": "Taken/Dropped While"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPiped",
+      "name": "Piped Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFutureOfLambda",
+      "name": "Future of Lambda"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinMaxBy",
+      "name": "Min / Max By"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSorted",
+      "name": "Sorted List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFutureMapped",
+      "name": "Chained Future"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPageCount",
+      "name": "Page / Window Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScanned",
+      "name": "Scanned List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaged",
+      "name": "Page / Window of a List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprZipped",
+      "name": "Zipped Lists"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReduced",
+      "name": "Reduced List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLambda",
+      "name": "Inline Lambda"
+    },
+    {
+      "category": "section",
+      "id": "SecStrayBlock",
+      "name": "Stray Block"
+    },
+    {
+      "category": "section",
+      "id": "SecAwaitFuture",
+      "name": "Await Future"
+    },
+    {
+      "category": "section",
+      "id": "SecWatch",
+      "name": "Watch Section (Listener)"
+    },
+    {
+      "category": "section",
+      "id": "SecAwait",
+      "name": "Await Section"
+    },
+    {
+      "category": "section",
+      "id": "SecListen",
+      "name": "Listen Section (Listener)"
+    },
+    {
+      "category": "section",
+      "id": "SecLambdaDefine",
+      "name": "Lambda Definition"
+    },
+    {
+      "category": "section",
+      "id": "SecWatchCondition",
+      "name": "Watch Condition (Listener)"
+    },
+    {
+      "category": "type",
+      "id": "lambda",
+      "name": "Lambda"
+    },
+    {
+      "category": "type",
+      "id": "future",
+      "name": "Future"
+    },
+    {
+      "category": "type",
+      "id": "listener",
+      "name": "Listener"
+    },
+    {
+      "category": "type",
+      "id": "endreason",
+      "name": "Listener End Reason"
+    },
+    {
+      "category": "function",
+      "id": "never",
+      "name": "never"
+    },
+    {
+      "category": "function",
+      "id": "always",
+      "name": "always"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

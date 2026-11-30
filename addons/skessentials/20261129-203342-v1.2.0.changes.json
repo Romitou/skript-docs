@@ -1,0 +1,165 @@
+{
+  "formatVersion": 1,
+  "addon": "skessentials",
+  "generation": "20261129-203342-v1.2.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "essentials_private_message_pre_sent",
+      "name": "On Essentials Private Message Pre Sent"
+    },
+    {
+      "category": "event",
+      "id": "essentials_private_message_sent",
+      "name": "On Essentials Private Message Sent"
+    },
+    {
+      "category": "event",
+      "id": "essentials_tpa_request",
+      "name": "On Essentials TPA Request"
+    },
+    {
+      "category": "event",
+      "id": "essentials_jail",
+      "name": "On Essentials Jail"
+    },
+    {
+      "category": "event",
+      "id": "essentials_player_balance_change",
+      "name": "On Essentials Player Balance Change"
+    },
+    {
+      "category": "event",
+      "id": "essentials_player_afk_status_change",
+      "name": "On Essentials Player AFK Status Change"
+    },
+    {
+      "category": "condition",
+      "id": "CondJailed",
+      "name": "Is Jailed"
+    },
+    {
+      "category": "condition",
+      "id": "CondAfk",
+      "name": "Is AFK"
+    },
+    {
+      "category": "condition",
+      "id": "CondVanished",
+      "name": "Is Vanished"
+    },
+    {
+      "category": "condition",
+      "id": "CondGodMode",
+      "name": "Is God Mode"
+    },
+    {
+      "category": "effect",
+      "id": "EffVanish",
+      "name": "Vanish Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffGod",
+      "name": "God Mode"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateJail",
+      "name": "Create Jail"
+    },
+    {
+      "category": "effect",
+      "id": "EffAfkStatus",
+      "name": "AFK Status"
+    },
+    {
+      "category": "effect",
+      "id": "EffJail",
+      "name": "Jail a Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffPrivateMessage",
+      "name": "Private Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMessageRecipient",
+      "name": "Recipient"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVanishedPlayers",
+      "name": "Vanished Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMessageSender",
+      "name": "Private Message Sender"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTPATarget",
+      "name": "TPA Target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGodModePlayers",
+      "name": "God Mode Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetJailCount",
+      "name": "Jail Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAfkPlayers",
+      "name": "AFK Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetJailNames",
+      "name": "Created Jails"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTPARequester",
+      "name": "TPA Request"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPrivateMessage",
+      "name": "Private Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetJailLocation",
+      "name": "Jail Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBalanceTopInteger",
+      "name": "Get the player at a certain balance top"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNick",
+      "name": "Nick Players"
+    },
+    {
+      "category": "type",
+      "id": "afkcause",
+      "name": "Essentials AFK causes"
+    },
+    {
+      "category": "type",
+      "id": "privatemessageresponse",
+      "name": "Essentials Private Message Response"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

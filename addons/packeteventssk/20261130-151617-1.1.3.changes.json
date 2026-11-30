@@ -1,0 +1,140 @@
+{
+  "formatVersion": 1,
+  "addon": "packeteventssk",
+  "generation": "20261130-151617-1.1.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "general_-_on_packet",
+      "name": "On General - On Packet"
+    },
+    {
+      "category": "condition",
+      "id": "CondPacketTypeIsBound",
+      "name": "Packet Type Is Bound"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelPacket",
+      "name": "Cancel Packet"
+    },
+    {
+      "category": "effect",
+      "id": "EffKillFakeEntity",
+      "name": "Kill Fake Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffRideFakeEntity",
+      "name": "Ride Fake Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffFetchSkin",
+      "name": "Fetch Skin"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeleportFakeEntity",
+      "name": "Teleport Fake Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendOrReceivePacket",
+      "name": "Send Or Receive Packet"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnFakeEntity",
+      "name": "Spawn Fake Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffGlow",
+      "name": "Glow"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisplayedSkin",
+      "name": "Displayed Skin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntitiesAll",
+      "name": "Fake Entities All"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVisibleFakeEntities",
+      "name": "Visible Fake Entities"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityFromUuid",
+      "name": "Fake Entity From Uuid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketPacketType",
+      "name": "Packet Packet Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlowReceivers",
+      "name": "Glow Receivers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityFromId",
+      "name": "Fake Entity From Id"
+    },
+    {
+      "category": "expression",
+      "id": "SecExprNewFakeEntity",
+      "name": "Expr New Fake Entity"
+    },
+    {
+      "category": "expression",
+      "id": "SecExprNewMeta",
+      "name": "Expr New Meta"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityId",
+      "name": "Entity Id"
+    },
+    {
+      "category": "expression",
+      "id": "SecExprNewPacket",
+      "name": "Expr New Packet"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeLivingEntityAttribute",
+      "name": "Fake Living Entity Attribute"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinFromValue",
+      "name": "Skin From Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMetaField",
+      "name": "Meta Field"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketField",
+      "name": "Packet Field"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFakeEntityField",
+      "name": "Fake Entity Field"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

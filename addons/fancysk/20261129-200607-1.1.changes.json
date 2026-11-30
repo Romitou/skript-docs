@@ -1,0 +1,75 @@
+{
+  "formatVersion": 1,
+  "addon": "fancysk",
+  "generation": "20261129-200607-1.1",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffRemoveNPC",
+      "name": "Remove NPC"
+    },
+    {
+      "category": "effect",
+      "id": "EffRefreshNPC",
+      "name": "Refresh NPC"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateNPC",
+      "name": "Create NPC"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeleportHologram",
+      "name": "Teleport Hologram"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetText",
+      "name": "Set Text"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeleportNPC",
+      "name": "Teleport NPC"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddLine",
+      "name": "Add Line"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetNPCDisplayName",
+      "name": "Set NPC Display Name"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveLine",
+      "name": "Remove Line"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetHologramScale",
+      "name": "Set Hologram Scale"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetNPCScale",
+      "name": "Set NPC Scale"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetNPCSkin",
+      "name": "Set NPC Skin"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetNPCAttribute",
+      "name": "Set NPC Attribute"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

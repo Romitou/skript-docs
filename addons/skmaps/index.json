@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-193350-v1.2.0.json",
+      "changes": "20261129-193350-v1.2.0.changes.json",
+      "changeSummary": {
+        "added": 16,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 16,
       "plugin": {
         "name": "SkMaps",

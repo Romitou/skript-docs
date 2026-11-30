@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "addon": "skvote",
+  "generation": "20261130-143943-v1.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "online_vote",
+      "name": "On Online Vote"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

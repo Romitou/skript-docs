@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261129-171050-2.5.3.json",
+      "changes": "20261129-171050-2.5.3.changes.json",
+      "changeSummary": {
+        "added": 139,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 139,
       "plugin": {
         "name": "FunnySkAddon",

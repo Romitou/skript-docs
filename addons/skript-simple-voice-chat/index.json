@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261130-152429-1.0.5.json",
+      "changes": "20261130-152429-1.0.5.changes.json",
+      "changeSummary": {
+        "added": 36,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 36,
       "plugin": {
         "name": "skript-simple-voice-chat",

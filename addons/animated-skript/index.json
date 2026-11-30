@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261129-200607-1.4.3.json",
+      "changes": "20261129-200607-1.4.3.changes.json",
+      "changeSummary": {
+        "added": 76,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 76,
       "plugin": {
         "name": "Animated-Skript",

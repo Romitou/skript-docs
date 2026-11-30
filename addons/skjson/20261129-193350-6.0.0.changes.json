@@ -1,0 +1,260 @@
+{
+  "formatVersion": 1,
+  "addon": "skjson",
+  "generation": "20261129-193350-6.0.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "*http_response_received",
+      "name": "Http response received"
+    },
+    {
+      "category": "event",
+      "id": "*json_file_change",
+      "name": "Json file change"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonFileExist",
+      "name": "Check if JSON file exists"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonType",
+      "name": "Type of Json"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsListened",
+      "name": "JSON file is listened by storage watcher"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonIsEmpty",
+      "name": "Check if JSON is empty"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCached",
+      "name": "Is JSON file cached"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonPathExists",
+      "name": "Json path exists"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonHas",
+      "name": "Json has value/keys"
+    },
+    {
+      "category": "effect",
+      "id": "AEffUnbindFile",
+      "name": "Unbind the storage for the given id"
+    },
+    {
+      "category": "effect",
+      "id": "EffVirtualStorage",
+      "name": "Virtual json storage"
+    },
+    {
+      "category": "effect",
+      "id": "AEffSaveStorage",
+      "name": "Save cached json to file"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendRequest",
+      "name": "Send created/prepared request"
+    },
+    {
+      "category": "effect",
+      "id": "AEffHandleWatcher",
+      "name": "Cached storage watcher - un/bind from file"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveJsonPath",
+      "name": "Remove json path"
+    },
+    {
+      "category": "effect",
+      "id": "EffMergeJson",
+      "name": "Merge json"
+    },
+    {
+      "category": "effect",
+      "id": "EffMapJson",
+      "name": "formatting Json to Skript list variable"
+    },
+    {
+      "category": "effect",
+      "id": "AEffBindFile",
+      "name": "Bind JSON file as simply string id"
+    },
+    {
+      "category": "effect",
+      "id": "EffNewFile",
+      "name": "Create JSON file with/out content"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetJsonPath",
+      "name": "Set json path"
+    },
+    {
+      "category": "expression",
+      "id": "JsonLoopExpression",
+      "name": "Json loop"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetCacheStorage",
+      "name": "Get cached json storage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJsonCopy",
+      "name": "Json deep copy"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewJson",
+      "name": "New json element"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJsonLoop",
+      "name": "Json Loop"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPrettyPrint",
+      "name": "Pretty print"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSortJson",
+      "name": "Sort JSON in descending/ascending order by key/value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCountElements",
+      "name": "Count keys/values in the json"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJson",
+      "name": "Json"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAllKeys",
+      "name": "Get all keys from Json object"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSimpleRequest",
+      "name": "Prepare Web requests"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrayObject",
+      "name": "Array/Object"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllJsonFiles",
+      "name": "Get all files paths in given directory"
+    },
+    {
+      "category": "expression",
+      "id": "JsonSupportElements",
+      "name": "Support literals"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJsonValues",
+      "name": "Json values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSimpleHeaders",
+      "name": "headers of request/response"
+    },
+    {
+      "category": "expression",
+      "id": "propExprResponseStatus",
+      "name": "Response status"
+    },
+    {
+      "category": "expression",
+      "id": "propExprQueryParams",
+      "name": "Request query params"
+    },
+    {
+      "category": "expression",
+      "id": "propExprResponse",
+      "name": "Response of request [sync]"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJsonSize",
+      "name": "Size of json object/array"
+    },
+    {
+      "category": "expression",
+      "id": "propExprResponseStatusCode",
+      "name": "Response status code"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSimpleBody",
+      "name": "body of request/response"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFormattingJsonToVariable",
+      "name": "Formatting skript variable to json"
+    },
+    {
+      "category": "expression",
+      "id": "propExprAttachment",
+      "name": "Request attachment/s"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStrictLiteralJson",
+      "name": "Simple json literal"
+    },
+    {
+      "category": "type",
+      "id": "jsonelement",
+      "name": "jsonelement"
+    },
+    {
+      "category": "type",
+      "id": "requestmethod",
+      "name": "Request methods"
+    },
+    {
+      "category": "type",
+      "id": "request",
+      "name": "request"
+    },
+    {
+      "category": "type",
+      "id": "response",
+      "name": "response"
+    },
+    {
+      "category": "function",
+      "id": "attachment",
+      "name": "attachment"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

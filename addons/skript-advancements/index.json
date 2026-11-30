@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-194541-2.0.5.1.json",
+      "changes": "20261129-194541-2.0.5.1.changes.json",
+      "changeSummary": {
+        "added": 58,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 58,
       "plugin": {
         "name": "skript-advancements",

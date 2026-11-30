@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-191440-v1.2.3.json",
+      "changes": "20261129-191440-v1.2.3.changes.json",
+      "changeSummary": {
+        "added": 12,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 12,
       "plugin": {
         "name": "Reqn",

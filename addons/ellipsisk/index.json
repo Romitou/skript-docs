@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-165022-1.0.0.json",
+      "changes": "20261129-165022-1.0.0.changes.json",
+      "changeSummary": {
+        "added": 3,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 3,
       "plugin": {
         "name": "ellipsiSk",

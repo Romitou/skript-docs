@@ -1,0 +1,110 @@
+{
+  "formatVersion": 1,
+  "addon": "skungee",
+  "generation": "20261130-143943-2.0.0-BETA-5",
+  "added": [
+    {
+      "category": "event",
+      "id": "signal",
+      "name": "On signal"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsOnline",
+      "name": "Server is Online"
+    },
+    {
+      "category": "effect",
+      "id": "EffSignal",
+      "name": "Signal"
+    },
+    {
+      "category": "effect",
+      "id": "EffServerCommand",
+      "name": "Server Command"
+    },
+    {
+      "category": "effect",
+      "id": "EffBungeePlayerCommand",
+      "name": "Bungee Player Command"
+    },
+    {
+      "category": "effect",
+      "id": "EffMessage",
+      "name": "Proxy Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffActionbar",
+      "name": "Proxy Actionbar"
+    },
+    {
+      "category": "effect",
+      "id": "EffConnect",
+      "name": "Connect Player To Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSignals",
+      "name": "Signals Event Expression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyServers",
+      "name": "Proxy Servers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyPlayers",
+      "name": "Proxied Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServer",
+      "name": "Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkVariable",
+      "name": "Network Variable"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerVersion",
+      "name": "Server Version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerServer",
+      "name": "Player Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerMaxPlayers",
+      "name": "Server Max Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerMotd",
+      "name": "Server MOTD"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerWhitelisted",
+      "name": "Server Whitelisted"
+    },
+    {
+      "category": "type",
+      "id": "skungeeserver",
+      "name": "Skungee Server"
+    },
+    {
+      "category": "type",
+      "id": "skungeeplayer",
+      "name": "Skungee Player"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

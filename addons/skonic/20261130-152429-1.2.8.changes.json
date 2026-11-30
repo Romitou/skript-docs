@@ -1,0 +1,125 @@
+{
+  "formatVersion": 1,
+  "addon": "skonic",
+  "generation": "20261130-152429-1.2.8",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffDownloadPlayerSkin",
+      "name": "Download Player Skin"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeSkin",
+      "name": "Change Skin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinFromURL",
+      "name": "Skin from URL"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinFromFile",
+      "name": "Skin from File"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromValue",
+      "name": "Head from Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromURL",
+      "name": "Head from URL"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromName",
+      "name": "Head from Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinFromUUID",
+      "name": "Skin from UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLInValue",
+      "name": "URL In Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromPlayer",
+      "name": "Head from Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromSkin",
+      "name": "Head from Skin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromUUID",
+      "name": "Head from UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchBookWith",
+      "name": "Enchanted Book With Enchantments"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinWith",
+      "name": "Skin With"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOwnerOfHead",
+      "name": "Owner of Head"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSkin",
+      "name": "Player's Skin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinSignature",
+      "name": "Skin Signature"
+    },
+    {
+      "category": "expression",
+      "id": "ExprValueOfHead",
+      "name": "Value of Head"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSmelted",
+      "name": "Smelted Form"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLOfHead",
+      "name": "URL of Head"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinValue",
+      "name": "Skin Value"
+    },
+    {
+      "category": "type",
+      "id": "skin",
+      "name": "Skin"
+    },
+    {
+      "category": "type",
+      "id": "chatcolor",
+      "name": "Chat Color"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

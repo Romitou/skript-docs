@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-081437-v1.7.2.json",
+      "changes": "20261130-081437-v1.7.2.changes.json",
+      "changeSummary": {
+        "added": 22,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 22,
       "plugin": {
         "name": "skript-yaml",

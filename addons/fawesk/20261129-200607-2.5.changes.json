@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "addon": "fawesk",
+  "generation": "20261129-200607-2.5",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffRamStructureStorageClear",
+      "name": "Clear RAM Structure Storage"
+    },
+    {
+      "category": "effect",
+      "id": "EffPasteSchematic",
+      "name": "Paste Schematic"
+    },
+    {
+      "category": "effect",
+      "id": "EffSaveSchematic",
+      "name": "Save Schematic"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRamStructureStorage",
+      "name": "RAM Structure Storage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSchematicBlocks",
+      "name": "Schematic Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocations",
+      "name": "Locations"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlocks",
+      "name": "Blocks"
+    },
+    {
+      "category": "type",
+      "id": "clipboardformat",
+      "name": "Clipboard Format"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

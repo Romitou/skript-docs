@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "addon": "sknbs",
+  "generation": "20261130-181713-1.3",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffPauseResume",
+      "name": "Pause Resume"
+    },
+    {
+      "category": "effect",
+      "id": "EffSeekNBS",
+      "name": "Seek NBS"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNBSSong",
+      "name": "NBS Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNBSPlaylist",
+      "name": "NBS Playlist"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayNBS",
+      "name": "Play NBS"
+    },
+    {
+      "category": "type",
+      "id": "song",
+      "name": "NBS Song"
+    },
+    {
+      "category": "type",
+      "id": "playlist",
+      "name": "NBS Playlist"
+    },
+    {
+      "category": "type",
+      "id": "songplayer",
+      "name": "NBS SongPlayer"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

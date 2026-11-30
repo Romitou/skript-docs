@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "addon": "skore",
+  "generation": "20261129-194541-2.0.6",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondPlayerSkoreboard",
+      "name": "Skoreboard - Player has Skoreboard"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetupSkoreboard",
+      "name": "Skoreboard - Setup"
+    },
+    {
+      "category": "effect",
+      "id": "EffRepeat",
+      "name": "Skoreboard - Update Line Section Repeat"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTitle",
+      "name": "Skoreboard - Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprValue",
+      "name": "Skoreboard - Value"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

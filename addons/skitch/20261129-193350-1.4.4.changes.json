@@ -1,0 +1,365 @@
+{
+  "formatVersion": 1,
+  "addon": "skitch",
+  "generation": "20261129-193350-1.4.4",
+  "added": [
+    {
+      "category": "event",
+      "id": "private_message_event",
+      "name": "On Private Message Event"
+    },
+    {
+      "category": "event",
+      "id": "live_chat_message",
+      "name": "On Live Chat Message"
+    },
+    {
+      "category": "event",
+      "id": "going_live",
+      "name": "On Going Live"
+    },
+    {
+      "category": "event",
+      "id": "custom_reward_event",
+      "name": "On Custom Reward Event"
+    },
+    {
+      "category": "event",
+      "id": "cheer_event",
+      "name": "On Cheer Event"
+    },
+    {
+      "category": "event",
+      "id": "gift_subscription_event",
+      "name": "On Gift Subscription Event"
+    },
+    {
+      "category": "event",
+      "id": "stop_live",
+      "name": "On Stop Live"
+    },
+    {
+      "category": "event",
+      "id": "raid_event",
+      "name": "On Raid Event"
+    },
+    {
+      "category": "event",
+      "id": "game_change_event",
+      "name": "On Game Change Event"
+    },
+    {
+      "category": "event",
+      "id": "follow_event",
+      "name": "On Follow Event"
+    },
+    {
+      "category": "event",
+      "id": "prediction_event",
+      "name": "On Prediction Event"
+    },
+    {
+      "category": "event",
+      "id": "clip_create_event",
+      "name": "On Clip Create Event"
+    },
+    {
+      "category": "event",
+      "id": "subscription_event",
+      "name": "On Subscription Event"
+    },
+    {
+      "category": "event",
+      "id": "skitch_command",
+      "name": "On Skitch Command"
+    },
+    {
+      "category": "effect",
+      "id": "EffLiveReply",
+      "name": "Twitch Reply"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveChannelModerator",
+      "name": "Twitch Remove Channel Moderator"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddChannelVip",
+      "name": "Twitch Add Channel VIP"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetSubscribersOnlyMode",
+      "name": "Set Subscribers Only Mode"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetUniqueChatMode",
+      "name": "Set Unique Chat Mode"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveBlockedTerm",
+      "name": "Twitch Remove Blocked Term"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddChannelModerator",
+      "name": "Twitch Add Channel Moderator"
+    },
+    {
+      "category": "effect",
+      "id": "EffTwitchUnBan",
+      "name": "Twitch Un Ban"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddBlockedTerm",
+      "name": "Twitch Add Blocked Term"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetEmoteOnlyMode",
+      "name": "Set Emote Only Mode"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendShoutOut",
+      "name": "Twitch Send Shoutout"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveChannelVip",
+      "name": "Remove Channel Vip"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetFollowerOnlyMode",
+      "name": "Set Follower Only Mode"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetSlowMode",
+      "name": "Set SlowMode"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteMessages",
+      "name": "Twitch Delete Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnnounce",
+      "name": "Twitch Send Announce"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendLiveMessage",
+      "name": "Twitch Bot Send Live Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffTwitchBan",
+      "name": "Twitch Ban"
+    },
+    {
+      "category": "effect",
+      "id": "EffTimeout",
+      "name": "Twitch Timeout"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoginTwitchBot",
+      "name": "Twitch Bot Login"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveUser",
+      "name": "Live User"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCheerBits",
+      "name": "Cheer Bits"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveChannel",
+      "name": "Live Channel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStreamTitle",
+      "name": "Stream Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPredictionTopPredictor",
+      "name": "Top Predictor"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetBlockedTerms",
+      "name": "Blocked Terms"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChatters",
+      "name": "Chatters"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGameTitle",
+      "name": "Game Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetModerators",
+      "name": "Get Moderators"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRewardTitle",
+      "name": "Reward Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveMessage",
+      "name": "Live Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveChannelId",
+      "name": "Live Channel ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGiftSubAmount",
+      "name": "Gift Sub Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClipTitle",
+      "name": "Clip Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveMessageId",
+      "name": "Live Message ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChatColor",
+      "name": "Chat Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetSubscriberMonths",
+      "name": "Subscriber Months"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveUptime",
+      "name": "Live Uptime"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSubTier",
+      "name": "Sub Tier"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRewardCost",
+      "name": "Reward Cost"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChannelImageUrl",
+      "name": "Channel Image"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChannelVips",
+      "name": "Channel Vips"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveUserId",
+      "name": "Live User ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClipTitle-2",
+      "name": "Clip Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUserImageUrl",
+      "name": "User Image"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPermissions",
+      "name": "Permissions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastPrediction",
+      "name": "Last Prediction"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveThumbnail",
+      "name": "Live Thumbnail"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSubscriber",
+      "name": "Subscriber Status"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArgument",
+      "name": "Skitch Command Argument"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIsOnline",
+      "name": "Twitch Channel Status"
+    },
+    {
+      "category": "expression",
+      "id": "ExprViewerCount",
+      "name": "Viewer Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPredictionTitle",
+      "name": "Prediction Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPredictionTime",
+      "name": "Prediction Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPredictionOutcome",
+      "name": "Prediction Outcome"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChannelId",
+      "name": "Channel Id"
+    },
+    {
+      "category": "section",
+      "id": "SecPrediction",
+      "name": "Prediction"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

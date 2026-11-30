@@ -1,0 +1,260 @@
+{
+  "formatVersion": 1,
+  "addon": "skdragonrecode",
+  "generation": "20261129-191440-v1.1",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondParticleIsDirectional",
+      "name": "Particles - Is Directional"
+    },
+    {
+      "category": "condition",
+      "id": "CondParticleIsDirectional-2",
+      "name": "Particles - Is Directional"
+    },
+    {
+      "category": "condition",
+      "id": "ParticleSection",
+      "name": "Particle Section"
+    },
+    {
+      "category": "condition",
+      "id": "CondParticleRequiresData",
+      "name": "Particles - Requires material"
+    },
+    {
+      "category": "condition",
+      "id": "CondEffectIsActive",
+      "name": "Particles - Effect is active"
+    },
+    {
+      "category": "condition",
+      "id": "ParticleEffectSection",
+      "name": "Particle Effect Section"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopParticleEffects",
+      "name": "Stop particle effects"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveParticleEffects",
+      "name": "Remove particle effects"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterNewParticleEffect",
+      "name": "Register new particle effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnCurrentParticle",
+      "name": "Particles - Draw last created/current particle"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartParticleEffect",
+      "name": "Start particle effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllEffectTypeNames",
+      "name": "All particle effect type names"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllParticleTypeNames",
+      "name": "All particle names"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllActiveEffectIDs",
+      "name": "Particles - All active effects"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCurrentParticleEffectID",
+      "name": "Particles - Current/last created particle effect ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCurrentParticle",
+      "name": "Particles - Current/last created particle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllParticleProperties",
+      "name": "Particles - Property"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewVector",
+      "name": "New Vector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewColor",
+      "name": "New Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectOrbitProperties",
+      "name": "Particles - Effect orbit properties"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotateWithPlayer",
+      "name": "Particles - Auto yaw"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectLocationFromVector",
+      "name": "Particles - Vector location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotation",
+      "name": "Particles - Effect rotation axis"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectReverse",
+      "name": "Particles - Effect reverse"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectSwing",
+      "name": "Particles - Effect swing"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotate",
+      "name": "Particles - Auto rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectAllPlayers",
+      "name": "Particles - Clientside/visible players of effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectWingProperies",
+      "name": "Particles - Wing effect properties"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectDisplacement",
+      "name": "Particles - Vector displacement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotationXYZ",
+      "name": "Particles - Rotation XYZ values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotationalVelocity",
+      "name": "Particles - Effect rotation vector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectFill",
+      "name": "Particles - Effect fill"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectLocation",
+      "name": "Particles - Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectStyle",
+      "name": "Particles - Effect style"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectOrbitVelocity",
+      "name": "Particles - Effect orbit axis"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectSolidMode",
+      "name": "Particles - Effect solid mode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRadiusTypes",
+      "name": "Particles - Effect radius types"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleColorRGB",
+      "name": "Particles - Color RGB values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleOffsetXYZ",
+      "name": "Particles - Offset XYZ values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleCount",
+      "name": "Particles - Particle amount/count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleColors",
+      "name": "Particles - Colors"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectExtra",
+      "name": "Particles - Effect extra value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleSpeed",
+      "name": "Particles - Particle speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectParticle",
+      "name": "Particles - Particle type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleOffset",
+      "name": "Particles - Offset vector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleType",
+      "name": "Particles - Particle type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleDirection",
+      "name": "Particles - Particle Direction"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRadius",
+      "name": "Particles - Effect radius"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleMaterial",
+      "name": "Particles - Material type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectDensity",
+      "name": "Particles - Effect density"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

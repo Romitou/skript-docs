@@ -20,6 +20,13 @@
       "reason": "retry: deps.json changed",
       "status": "succeeded",
       "file": "20261129-203342-v3.0.5.json",
+      "changes": "20261129-203342-v3.0.5.changes.json",
+      "changeSummary": {
+        "added": 7,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 7,
       "plugin": {
         "name": "Skematic",

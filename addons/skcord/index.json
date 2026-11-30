@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261129-191440-3.5.json",
+      "changes": "20261129-191440-3.5.changes.json",
+      "changeSummary": {
+        "added": 9,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 9,
       "plugin": {
         "name": "SkCord",

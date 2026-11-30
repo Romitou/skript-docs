@@ -1,0 +1,1040 @@
+{
+  "formatVersion": 1,
+  "addon": "khoryl",
+  "generation": "20261129-165022-1.2.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "villager_career_change-2",
+      "name": "On villager career change"
+    },
+    {
+      "category": "event",
+      "id": "villager_acquire_trade",
+      "name": "On villager acquire trade"
+    },
+    {
+      "category": "event",
+      "id": "combust_by_entity",
+      "name": "On combust by entity"
+    },
+    {
+      "category": "event",
+      "id": "combust_by_block",
+      "name": "On combust by block"
+    },
+    {
+      "category": "condition",
+      "id": "CondAware",
+      "name": "Mob Awareness"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasStung",
+      "name": "Bee Has Stung"
+    },
+    {
+      "category": "condition",
+      "id": "CondCaveVinesBerries",
+      "name": "Cave Vines Berry"
+    },
+    {
+      "category": "condition",
+      "id": "CondClimbing",
+      "name": "Entity Climbing"
+    },
+    {
+      "category": "condition",
+      "id": "CondArms",
+      "name": "Armour Stand Has Arms"
+    },
+    {
+      "category": "condition",
+      "id": "CondVisualFire",
+      "name": "Visual Fire"
+    },
+    {
+      "category": "condition",
+      "id": "CondMarker",
+      "name": "Armour Stand Has Marker"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasFlower",
+      "name": "Bee Has Flower"
+    },
+    {
+      "category": "condition",
+      "id": "CondTrading",
+      "name": "Merchant Trading"
+    },
+    {
+      "category": "condition",
+      "id": "CondZombieBaby",
+      "name": "Zombie Baby"
+    },
+    {
+      "category": "condition",
+      "id": "CondValid",
+      "name": "Entity Is Valid"
+    },
+    {
+      "category": "condition",
+      "id": "CondFrozen",
+      "name": "Entity Is Frozen"
+    },
+    {
+      "category": "condition",
+      "id": "CondSmall",
+      "name": "Armour Stand Are Small"
+    },
+    {
+      "category": "condition",
+      "id": "CondCamelIsDashing",
+      "name": "Camel Is Dashing"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayingDead",
+      "name": "Axolotl Playing Dead"
+    },
+    {
+      "category": "condition",
+      "id": "CondCollidable",
+      "name": "Collidable"
+    },
+    {
+      "category": "condition",
+      "id": "CondStriderShivering",
+      "name": "Strider Shivering"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlaying",
+      "name": "Jukeboxes - Is Playing"
+    },
+    {
+      "category": "condition",
+      "id": "ConIsExactTeleport",
+      "name": "End Gateway Is Exact Teleport"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasNectar",
+      "name": "Bee Has Nectar"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasHive",
+      "name": "Bee Has Hive"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanSummon",
+      "name": "Sculk Shrieker Can Summon"
+    },
+    {
+      "category": "condition",
+      "id": "CondSignEditable",
+      "name": "Signs - Editable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSlowWhenEmpty",
+      "name": "Minecart Is Slow When Empty"
+    },
+    {
+      "category": "condition",
+      "id": "CondSignalFire",
+      "name": "Campfire Is Signal Fire"
+    },
+    {
+      "category": "condition",
+      "id": "CondInsideVehicle",
+      "name": "Entity Is Inside Vehicle"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanPickupItems",
+      "name": "Living Entity Can Pickup Items"
+    },
+    {
+      "category": "condition",
+      "id": "CondRepeaterLocked",
+      "name": "Repeater Lock"
+    },
+    {
+      "category": "condition",
+      "id": "CondShrieking",
+      "name": "Sculk Shrieker Shrieking"
+    },
+    {
+      "category": "condition",
+      "id": "CondFrameVisible",
+      "name": "Item Frame Visible"
+    },
+    {
+      "category": "condition",
+      "id": "CondBloom",
+      "name": "Sculk Catalyst Bloom"
+    },
+    {
+      "category": "condition",
+      "id": "CondVisible",
+      "name": "Armour Stand Are Visible"
+    },
+    {
+      "category": "condition",
+      "id": "CondGlowingText",
+      "name": "Signs - Glowing Text"
+    },
+    {
+      "category": "condition",
+      "id": "CondCarryingChest",
+      "name": "Chested Horse Carrying"
+    },
+    {
+      "category": "condition",
+      "id": "CondDrownedConverting",
+      "name": "Zombie Drowned Converting"
+    },
+    {
+      "category": "condition",
+      "id": "CondAngry",
+      "name": "Wolf is Angry"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsFull",
+      "name": "Entity Block Storage Is Full"
+    },
+    {
+      "category": "condition",
+      "id": "CondLeftHorn",
+      "name": "Goat Has Left Horn"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasEye",
+      "name": "End Portal Frame Has Eye"
+    },
+    {
+      "category": "condition",
+      "id": "ConIsShowingBottom",
+      "name": "Ender Crystal Is Showing Bottom"
+    },
+    {
+      "category": "condition",
+      "id": "CondCharging",
+      "name": "Vex Charging"
+    },
+    {
+      "category": "condition",
+      "id": "CondRecipeReward",
+      "name": "Merchant Recipe Has Experience Reward"
+    },
+    {
+      "category": "condition",
+      "id": "CondHiveSedated",
+      "name": "Beehive Is Sedated"
+    },
+    {
+      "category": "condition",
+      "id": "CondRecord",
+      "name": "Jukeboxes - Has Record"
+    },
+    {
+      "category": "condition",
+      "id": "CondAI",
+      "name": "AI"
+    },
+    {
+      "category": "condition",
+      "id": "CondSwimming",
+      "name": "Entity Swimming"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsScreaming",
+      "name": "Goat Is Screaming"
+    },
+    {
+      "category": "condition",
+      "id": "CondRiptiding",
+      "name": "Riptiding"
+    },
+    {
+      "category": "condition",
+      "id": "CondRightHorn",
+      "name": "Goat Has Left Horn"
+    },
+    {
+      "category": "condition",
+      "id": "CondVillagerConverting",
+      "name": "Zombie Villager Converting"
+    },
+    {
+      "category": "condition",
+      "id": "CondShivering",
+      "name": "Steerable Saddle"
+    },
+    {
+      "category": "condition",
+      "id": "CondLeashed",
+      "name": "Leashed"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInVehicle",
+      "name": "Entity Is In Vehicle"
+    },
+    {
+      "category": "condition",
+      "id": "CondBasePlate",
+      "name": "Armour Stand Has Base Plate"
+    },
+    {
+      "category": "effect",
+      "id": "EffDispense",
+      "name": "Dispenser Dispense"
+    },
+    {
+      "category": "effect",
+      "id": "EffOpenCloseLidded",
+      "name": "Open/Close Lidded"
+    },
+    {
+      "category": "effect",
+      "id": "EffDropperDrop",
+      "name": "Dropper Drop"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopPlaying",
+      "name": "Jukeboxes - Stop Playing"
+    },
+    {
+      "category": "effect",
+      "id": "EffVillagerWakeup",
+      "name": "Villager Wakeup"
+    },
+    {
+      "category": "effect",
+      "id": "EffStorageReleaseEntities",
+      "name": "Release Entities"
+    },
+    {
+      "category": "effect",
+      "id": "SetCamelDashing",
+      "name": "Set Camel Dashing"
+    },
+    {
+      "category": "effect",
+      "id": "SetSignalFire",
+      "name": "Set Campfire Signal Fire"
+    },
+    {
+      "category": "effect",
+      "id": "SetSlowWhenEmpty",
+      "name": "Set Minecart Slow When Empty"
+    },
+    {
+      "category": "effect",
+      "id": "SetVisualFire",
+      "name": "Set Visual Fire"
+    },
+    {
+      "category": "effect",
+      "id": "SetExactTeleport",
+      "name": "Set End Gateway Exact Teleport"
+    },
+    {
+      "category": "effect",
+      "id": "SetBerries",
+      "name": "Set Cave Vines Berry"
+    },
+    {
+      "category": "effect",
+      "id": "SetVisible",
+      "name": "Armour Stand Visible"
+    },
+    {
+      "category": "effect",
+      "id": "SetRecipeReward",
+      "name": "Merchant Recipe Experience Reward"
+    },
+    {
+      "category": "effect",
+      "id": "SetPickupItems",
+      "name": "Pickup Items"
+    },
+    {
+      "category": "effect",
+      "id": "SetSignEditable",
+      "name": "Signs - Editable"
+    },
+    {
+      "category": "effect",
+      "id": "SetStriderCharging",
+      "name": "Set Strider Shivering"
+    },
+    {
+      "category": "effect",
+      "id": "SetAI",
+      "name": "AI"
+    },
+    {
+      "category": "effect",
+      "id": "SetBloom",
+      "name": "Sculk Catalyst Bloom"
+    },
+    {
+      "category": "effect",
+      "id": "SetSmall",
+      "name": "Armour Stand Small"
+    },
+    {
+      "category": "effect",
+      "id": "SetCharging",
+      "name": "Set Steerable Saddle"
+    },
+    {
+      "category": "effect",
+      "id": "SetCollidable",
+      "name": "Collidable"
+    },
+    {
+      "category": "effect",
+      "id": "SetShowingBottom",
+      "name": "Set Ender Crystal Showing Bottom"
+    },
+    {
+      "category": "effect",
+      "id": "SetCarryingChest",
+      "name": "Set Horse Chest"
+    },
+    {
+      "category": "effect",
+      "id": "SetBasePlate",
+      "name": "Armour Stand Base Plate"
+    },
+    {
+      "category": "effect",
+      "id": "EffVillagerSleep",
+      "name": "Villager Sleep"
+    },
+    {
+      "category": "effect",
+      "id": "SetFrameVisible",
+      "name": "Item Frame Visible"
+    },
+    {
+      "category": "effect",
+      "id": "SetGlowingText",
+      "name": "Signs - Glowing Text"
+    },
+    {
+      "category": "effect",
+      "id": "SetMarker",
+      "name": "Armour Stand Marker"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyBlockStateItem",
+      "name": "Apply BlockState To Item"
+    },
+    {
+      "category": "effect",
+      "id": "SetArms",
+      "name": "Armour Stand Arms"
+    },
+    {
+      "category": "effect",
+      "id": "SetShrieking",
+      "name": "Sculk Shrieker Shrieking"
+    },
+    {
+      "category": "effect",
+      "id": "SetHasEye",
+      "name": "End Portal Frame Set Eye"
+    },
+    {
+      "category": "effect",
+      "id": "SetSwimming",
+      "name": "Entity Swimming"
+    },
+    {
+      "category": "effect",
+      "id": "SetCanSummon",
+      "name": "Sculk Shrieker Can Summon"
+    },
+    {
+      "category": "effect",
+      "id": "SetGoatLeftHorn",
+      "name": "Goat Left Horn"
+    },
+    {
+      "category": "effect",
+      "id": "SetPlayingDead",
+      "name": "Axolotl Playing Dead"
+    },
+    {
+      "category": "effect",
+      "id": "SetAwareness",
+      "name": "Mob Awareness"
+    },
+    {
+      "category": "effect",
+      "id": "SetVexCharging",
+      "name": "Vex Charging"
+    },
+    {
+      "category": "effect",
+      "id": "SetGoatRightHorn",
+      "name": "Goat Right Horn"
+    },
+    {
+      "category": "effect",
+      "id": "SetAngry",
+      "name": "Wolf Angry"
+    },
+    {
+      "category": "effect",
+      "id": "EffMerchantMerchantRecipe",
+      "name": "Merchant Recipes"
+    },
+    {
+      "category": "effect",
+      "id": "SetOccupiedSlots",
+      "name": "Bookshelf Occupied Slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipe",
+      "name": "Recipe"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCombuster",
+      "name": "Combuster"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCombustTime",
+      "name": "Combuster"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCampfireAmountItems",
+      "name": "Campfire Items Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprApplyBlockStateItem",
+      "name": "Apply BlockState To Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnger",
+      "name": "Warden Anger"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMerchantRecipe",
+      "name": "Merchant Recipe"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCurrentBoost",
+      "name": "Current Steerable Boost"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDripstoneDirections",
+      "name": "Dripstone Directions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGatewayExitLocation",
+      "name": "End Gateway Exit Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeehiveFlower",
+      "name": "Beehive Flower"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMerchantFromEntity",
+      "name": "Merchant From Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipeMultiplier",
+      "name": "Merchant Recipe Multiplier"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipeUses",
+      "name": "Merchant Recipe Uses"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOccupiedSlots",
+      "name": "Chiseled Bookshelf Occupied Slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeeNectar",
+      "name": "Bee Nectar"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDirectional",
+      "name": "Block Directional"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVillagerLevel",
+      "name": "Villager Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaximumAir",
+      "name": "Maximum Air"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSteerMaterial",
+      "name": "Steerable Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaColor",
+      "name": "Llama Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStorageMaxEntities",
+      "name": "Beacon Secondary Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMerchantRecipes",
+      "name": "Merchant Recipes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVillagerConversionTime",
+      "name": "Zombie Villager Conversion Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCollidableExemptions",
+      "name": "Collidable Exemptions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTilt",
+      "name": "Big Dripleaf Tilt"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerSpawnCount",
+      "name": "Spawner Spawn Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFlowerAmount",
+      "name": "Pink Petals Flower Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinimumDelay",
+      "name": "Minimum Repeater Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerRequiredPlayers",
+      "name": "Spawner Required Nearby Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRepeaterDelay",
+      "name": "Repeater Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSlimeSize",
+      "name": "Slime size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFreezeTicks",
+      "name": "Freeze Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMerchantTrader",
+      "name": "Merchant Trader"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCollarColor",
+      "name": "Wolf Collar Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeeStung",
+      "name": "Bee Stung"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGoatScreaming",
+      "name": "Goat Screaming"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVariant",
+      "name": "Axolotl Variant"
+    },
+    {
+      "category": "expression",
+      "id": "ExprConversionPlayer",
+      "name": "Zombie Villager Conversion Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFlags",
+      "name": "Item Flags"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSnifferExploredLocations",
+      "name": "Sniffer Explored Locations"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipeExperience",
+      "name": "Merchant Recipe Experience"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaying",
+      "name": "Jukeboxes - Playing"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecord",
+      "name": "Jukeboxes - Record"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPattern",
+      "name": "Tropical Fish Pattern"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBundleItems",
+      "name": "Bundle Items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecartFlyingVector",
+      "name": "Minecart Flying Velocity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerDelay",
+      "name": "Spawner Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecartDisplayOffset",
+      "name": "Minecart Display Offset"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerMaxDelay",
+      "name": "Spawner Max Spawn Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWarningLevel",
+      "name": "Sculk Shrieker warning level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoost",
+      "name": "Steerable Boost"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaDecor",
+      "name": "Llama Inventory Decor"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxPower",
+      "name": "Analogue Powerable Maximum Power"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeeCannotEnterHive",
+      "name": "Bee Cannot Enter Hive"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDrownedConversionTime",
+      "name": "Zombie Drowned Conversion Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDripstoneThickness",
+      "name": "Dripstone Thickness"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeaconAffectedEntities",
+      "name": "Beacon Affected Enitites"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderCrystalBeamLocation",
+      "name": "Ender Crystal Beam Target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFrameItem",
+      "name": "Item Frame Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastVibrationFrequency",
+      "name": "Sculk Sensor Last Vibration Frequency"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecartDerailVector",
+      "name": "Minecart Derail Velocity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVillagerExperience",
+      "name": "Villager Experience"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeeHive",
+      "name": "Bee Hive"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeaconSecondaryEffect",
+      "name": "Beacon Secondary Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecartSpeed",
+      "name": "Minecart Max Speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPower",
+      "name": "Analogue Powerable Power"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerSpawnRadius",
+      "name": "Spawner Radius"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPhase",
+      "name": "Sculk Sensor Phase"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeaconPrimaryEffect",
+      "name": "Beacon Primary Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAge",
+      "name": "Tadpole Age"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaInventory",
+      "name": "Llama Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipeResult",
+      "name": "Merchant Recipe Result"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerMinDelay",
+      "name": "Spawner Min Spawn Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecartBlockData",
+      "name": "Minecart Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkullOwner",
+      "name": "Skull Owner"
+    },
+    {
+      "category": "expression",
+      "id": "ExprZombieProfession",
+      "name": "Zombie Villager Profession"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCandleCount",
+      "name": "Candle Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProfession",
+      "name": "Villager Profession"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPatternColour",
+      "name": "Tropical Fish Pattern Colour"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipeMaxUses",
+      "name": "Merchant Recipe Max Uses"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFarmlandMoisture",
+      "name": "Farmland Moisture"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeeFlower",
+      "name": "Bee Flower"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecartDamage",
+      "name": "Minecart Damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxFreezeTicks",
+      "name": "Max Freeze Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTongueTarget",
+      "name": "Frog Tongue Target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVillagerType",
+      "name": "Villager Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFrameDropChance",
+      "name": "Item Frame Drop Chance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaximumDelay",
+      "name": "Maximum Repeater Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxCandles",
+      "name": "Max Candle Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBodyColour",
+      "name": "Tropical Fish Body Colour"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeeAnger",
+      "name": "Bee Anger Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeaconTier",
+      "name": "Beacon Tier"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGatewayAge",
+      "name": "End Gateway Age"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFrogVariant",
+      "name": "Frog Variant"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaStrength",
+      "name": "Llama Strength"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipeIngredients",
+      "name": "Merchant Recipe Ingredients"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBannerBaseColour",
+      "name": "Banner base Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFrameRotation",
+      "name": "Item Frame Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerMaxNearbyEntities",
+      "name": "Spawner Max Nearby Entities"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRemainingAir",
+      "name": "Remaining Air"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCampfireCookTime",
+      "name": "Campfire Cook Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCampfireItem",
+      "name": "Campfire Item"
+    },
+    {
+      "category": "type",
+      "id": "merchantrecipe",
+      "name": "Merchant Recipe"
+    },
+    {
+      "category": "type",
+      "id": "llamainventory",
+      "name": "LLama Inventory"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

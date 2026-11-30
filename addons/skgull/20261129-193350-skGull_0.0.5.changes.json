@@ -1,0 +1,155 @@
+{
+  "formatVersion": 1,
+  "addon": "skgull",
+  "generation": "20261129-193350-skGull_0.0.5",
+  "added": [
+    {
+      "category": "event",
+      "id": "zone_boundary",
+      "name": "On Zone Boundary"
+    },
+    {
+      "category": "event",
+      "id": "click_hold",
+      "name": "On Click Hold"
+    },
+    {
+      "category": "event",
+      "id": "player_see_entity",
+      "name": "On Player See Entity"
+    },
+    {
+      "category": "event",
+      "id": "player_look_at_entity",
+      "name": "On Player Look At Entity"
+    },
+    {
+      "category": "event",
+      "id": "player_looking_at_entity",
+      "name": "On Player Looking At Entity"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsHolding",
+      "name": "Is Holding"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsVisible",
+      "name": "Is Visible"
+    },
+    {
+      "category": "condition",
+      "id": "CondInZone",
+      "name": "Is In Zone (Cuboid)"
+    },
+    {
+      "category": "effect",
+      "id": "EffFakeBorder",
+      "name": "Fake Border"
+    },
+    {
+      "category": "effect",
+      "id": "EffAIControl",
+      "name": "AI Control"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeShiny",
+      "name": "Make Item Shiny"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeDull",
+      "name": "Make Item Dull"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetHold",
+      "name": "Reset Hold"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteZone",
+      "name": "Delete Zone"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntityDoorPower",
+      "name": "Entity Door Power"
+    },
+    {
+      "category": "effect",
+      "id": "EffPersonalBorder",
+      "name": "Personal Border"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetEntityPath",
+      "name": "Set Entity Path"
+    },
+    {
+      "category": "effect",
+      "id": "EffPathfind",
+      "name": "Pathfind Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntityPatrol",
+      "name": "Force Entity Patrol"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetMenuSlot",
+      "name": "Set Menu Slot"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateZone",
+      "name": "Create Zone"
+    },
+    {
+      "category": "effect",
+      "id": "EffSphereRaycast",
+      "name": "Sphere Raycast"
+    },
+    {
+      "category": "effect",
+      "id": "EffAskGroq",
+      "name": "Ask Groq"
+    },
+    {
+      "category": "effect",
+      "id": "EffEmitSound",
+      "name": "Emit Sound Loop"
+    },
+    {
+      "category": "effect",
+      "id": "EffOpenPagedMenu",
+      "name": "Open Paged Menu"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnimateArmorStand",
+      "name": "Animate Armor Stand"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitPart",
+      "name": "Hit Part"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllZones",
+      "name": "All Active Zones"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHoldTime",
+      "name": "Hold Time"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,280 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-particle",
+  "generation": "20261129-194541-v1.4.1",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffToggleAxes",
+      "name": "Toggle Axes"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetOrdering",
+      "name": "Shape Animation Ordering"
+    },
+    {
+      "category": "effect",
+      "id": "EffRotateShape",
+      "name": "Rotate Shape"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastCreatedParticle",
+      "name": "Last Created Particle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDrawnShapes",
+      "name": "Drawn Shape"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeCopy",
+      "name": "Shape Copy"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegularPolyhedron",
+      "name": "Particle Regular Polyhedron"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSphere",
+      "name": "Particle Sphere"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegularPolygon",
+      "name": "Particle Regular Polygon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRectangle",
+      "name": "Particle Rectangle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLine",
+      "name": "Particle Line"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSphericalCap",
+      "name": "Particle Spherical Cap"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRotation",
+      "name": "Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIrregularPolygon",
+      "name": "Particle Irregular Polygon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCircle",
+      "name": "Particle Circle or Cylinder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeart",
+      "name": "Particle Heart"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEllipsoid",
+      "name": "Particle Ellipsoid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBezierCurve",
+      "name": "Particle Bezier Curve"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCuboid",
+      "name": "Particle Cuboid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEllipse",
+      "name": "Particle Ellipse or Elliptical Cylinder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStar",
+      "name": "Particle Star"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArc",
+      "name": "Particle Arc or Sector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHelix",
+      "name": "Particle Helix / Spiral"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEllipticalArc",
+      "name": "Particle Elliptical Arc or Sector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeLocations",
+      "name": "Shape Locations"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStarRadii",
+      "name": "Star Radii"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeScale",
+      "name": "Shape Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeOffset",
+      "name": "Shape Offset"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeLWH",
+      "name": "Shape Length/Width/Height"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeStyle",
+      "name": "Shape Style"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStarPoints",
+      "name": "Star Points"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeNormal",
+      "name": "Normal Vector of Shape"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHelixWindingRate",
+      "name": "Helix Winding Rate"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeCutoffAngle",
+      "name": "Shape Cutoff Angle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeOrientation",
+      "name": "Shape Orientation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeSideLength",
+      "name": "Shape Side Length - Polygonal/Polyhedral"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeParticleDensity",
+      "name": "Shape Particle Density / Particle Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapePoints",
+      "name": "Shape Points"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeRadius",
+      "name": "Shape Radius"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeRelativeAxis",
+      "name": "Shape Relative Axis"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeParticle",
+      "name": "Shape Particle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeSides",
+      "name": "Shape Side Count - Polygonal/Polyhedral"
+    },
+    {
+      "category": "section",
+      "id": "SecParticle",
+      "name": "Custom Particle Section"
+    },
+    {
+      "category": "section",
+      "id": "EffSecDrawShapeAnimation",
+      "name": "Draw Shape Animation"
+    },
+    {
+      "category": "section",
+      "id": "EffSecDrawShape",
+      "name": "Draw Shape"
+    },
+    {
+      "category": "type",
+      "id": "customparticle",
+      "name": "Custom Particle"
+    },
+    {
+      "category": "type",
+      "id": "particlemotion",
+      "name": "Particle Motion"
+    },
+    {
+      "category": "type",
+      "id": "radialshape",
+      "name": "Radial Shape"
+    },
+    {
+      "category": "type",
+      "id": "lwhshape",
+      "name": "Length/Width/Height Shape"
+    },
+    {
+      "category": "type",
+      "id": "cutoffshape",
+      "name": "Cutoff Shape"
+    },
+    {
+      "category": "type",
+      "id": "polyshape",
+      "name": "Polygonal/Polyhedral Shape"
+    },
+    {
+      "category": "type",
+      "id": "shapestyle",
+      "name": "Shape Style"
+    },
+    {
+      "category": "type",
+      "id": "shape",
+      "name": "Shape"
+    },
+    {
+      "category": "function",
+      "id": "axisAngleDegrees",
+      "name": "axisAngleDegrees"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

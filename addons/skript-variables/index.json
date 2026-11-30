@@ -21,6 +21,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-182628-1.2.4-beta.json",
+      "changes": "20261130-182628-1.2.4-beta.changes.json",
+      "changeSummary": {
+        "added": 7,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 7,
       "plugin": {
         "name": "skript-variables",

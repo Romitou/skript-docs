@@ -1,0 +1,100 @@
+{
+  "formatVersion": 1,
+  "addon": "sknoise",
+  "generation": "20261129-193350-1.0",
+  "added": [
+    {
+      "category": "expression",
+      "id": "CellularDistanceExpr",
+      "name": "Cellular Distance Function"
+    },
+    {
+      "category": "expression",
+      "id": "GainExpr",
+      "name": "Gain of Generator"
+    },
+    {
+      "category": "expression",
+      "id": "FractalExpr",
+      "name": "Fractal Type of Generator"
+    },
+    {
+      "category": "expression",
+      "id": "WeightedStrengthExpr",
+      "name": "Weighted Strength of Generator"
+    },
+    {
+      "category": "expression",
+      "id": "LacunarityExpr",
+      "name": "Lacunarity of Generator"
+    },
+    {
+      "category": "expression",
+      "id": "CellularJitterExpr",
+      "name": "Cellular Jitter of Generator"
+    },
+    {
+      "category": "expression",
+      "id": "OctavesExpr",
+      "name": "Octave Count of Generator"
+    },
+    {
+      "category": "expression",
+      "id": "PingPongStrengthExpr",
+      "name": "PingPong Strength of Generator"
+    },
+    {
+      "category": "expression",
+      "id": "CellularReturnExpr",
+      "name": "Cellular Return Type"
+    },
+    {
+      "category": "expression",
+      "id": "AverageExpr",
+      "name": "Average of Numbers"
+    },
+    {
+      "category": "expression",
+      "id": "FrequencyExpr",
+      "name": "Frequency of Generator"
+    },
+    {
+      "category": "expression",
+      "id": "NewGeneratorExpr",
+      "name": "New Generator"
+    },
+    {
+      "category": "expression",
+      "id": "GetValueExpr",
+      "name": "Get Value of Generator"
+    },
+    {
+      "category": "type",
+      "id": "cellulardistancetype",
+      "name": "cellular distance type"
+    },
+    {
+      "category": "type",
+      "id": "cellularreturntype",
+      "name": "cellular return type"
+    },
+    {
+      "category": "type",
+      "id": "fractaltype",
+      "name": "fractal type"
+    },
+    {
+      "category": "type",
+      "id": "noisegenerator",
+      "name": "noise generator"
+    },
+    {
+      "category": "type",
+      "id": "generatortype",
+      "name": "generator type"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

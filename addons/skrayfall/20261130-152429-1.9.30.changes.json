@@ -1,0 +1,483 @@
+{
+  "formatVersion": 1,
+  "addon": "skrayfall",
+  "generation": "20261130-152429-1.9.30",
+  "previous": "20261129-194541-1.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "on_unstore",
+      "name": "On On Unstore"
+    },
+    {
+      "category": "event",
+      "id": "armorstand_damage",
+      "name": "On armorstand damage"
+    },
+    {
+      "category": "event",
+      "id": "on_store",
+      "name": "On On Store"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsGlowing",
+      "name": "Is Glowing"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsScoreboardSet",
+      "name": "Sidebar Is Set"
+    },
+    {
+      "category": "condition",
+      "id": "CondCoreProtectIsNaturalUnnatural",
+      "name": "Is Natural/Unnatural"
+    },
+    {
+      "category": "condition",
+      "id": "CondCoreProtectIsNaturalUnnatural_condition",
+      "name": "Is Natural/Unnatural"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakePlayerGlow",
+      "name": "Make Player Glow"
+    },
+    {
+      "category": "effect",
+      "id": "RemoveGroupIdScore",
+      "name": "Delete Group Score"
+    },
+    {
+      "category": "effect",
+      "id": "EffFakeFakeLightning",
+      "name": "Fake Lightning (No Sound)"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteIdScore",
+      "name": "Delete Group Score"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteModernBossBar",
+      "name": "Delete ID based Bossbar"
+    },
+    {
+      "category": "effect",
+      "id": "EffBossBarHide",
+      "name": "Hide BossBar"
+    },
+    {
+      "category": "effect",
+      "id": "EffBossBarShow",
+      "name": "Show/Unhide Bossbar"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnglowPlayer",
+      "name": "Unglow/Stop Glowing"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteEffect",
+      "name": "Delete/Stop Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeBossBarValue",
+      "name": "Set Bossbar Progress/Value"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetPlayerListName",
+      "name": "Players Tab Name"
+    },
+    {
+      "category": "effect",
+      "id": "EffBossBarAddFlag",
+      "name": "Add/Set Bossbar Flag"
+    },
+    {
+      "category": "effect",
+      "id": "AddRemovePlayerFromGroupScore",
+      "name": "Add/Remove Players from Group Scores"
+    },
+    {
+      "category": "effect",
+      "id": "EffBossBarRemoveFlag",
+      "name": "Remove/Delete Bossbar Flag"
+    },
+    {
+      "category": "effect",
+      "id": "AddRemovePlayerFromGroupScore_effect",
+      "name": "Add/Remove Players from Group Scores"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetBossBar",
+      "name": "Add Player to ID Based Bossbar"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemovePlayerFromBossBar",
+      "name": "Remove Player from BossBar"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeBossBarColor",
+      "name": "Set Bossbar Color"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeBossBarTitle",
+      "name": "Set Bossbar Title/Name"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibBleed",
+      "name": "Bleed Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibAtom",
+      "name": "Atom Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeBossBarStyle",
+      "name": "Set Bossbar Style"
+    },
+    {
+      "category": "effect",
+      "id": "EffEditGroupIdScore",
+      "name": "Update Group Score"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibWave",
+      "name": "Wave Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetMetaData",
+      "name": "Set Meta Data"
+    },
+    {
+      "category": "effect",
+      "id": "EffEditIdScore",
+      "name": "Edit ID based score"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateGroupIdScore",
+      "name": "Create Group Based Score"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetIdBasedScore",
+      "name": "Set ID based Score"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibCircle",
+      "name": "Circle Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibLine",
+      "name": "Line Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibText",
+      "name": "Text Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayResourcePackSound",
+      "name": "Play Resource Pack Sound"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibArc",
+      "name": "Arc Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectTornado",
+      "name": "Tornado Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateModernBossBar",
+      "name": "Create ID based Bossbar"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibAnimatedBallEffect",
+      "name": "Animated Ball Effect"
+    },
+    {
+      "category": "expression",
+      "id": "SingleIDScoreValue",
+      "name": "Single ID Score Value"
+    },
+    {
+      "category": "expression",
+      "id": "GroupScoreValue",
+      "name": "Group Score Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRayfallOffhand",
+      "name": "skRayFall Offhand"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreBoardTitle",
+      "name": "Name/Title of Sidebar"
+    },
+    {
+      "category": "expression",
+      "id": "SingleIDScoreValue_expression",
+      "name": "Single ID Score Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextToLocation",
+      "name": "Convert Text to Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarTitle",
+      "name": "Title/Name of BossBar"
+    },
+    {
+      "category": "expression",
+      "id": "GroupScoreValue_expression",
+      "name": "Group Score Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarValue",
+      "name": "Value/Progress of Bossbar"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNumberOfEnchants",
+      "name": "Number of Enchantments"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMetaData",
+      "name": "Meta Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpecificEnchantIndex",
+      "name": "Info of Enchantment"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAbsoluteInventoryCount",
+      "name": "Absolute Amount of Items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNoNbt",
+      "name": "No NBT"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorValue",
+      "name": "Armor Value"
+    },
+    {
+      "category": "type",
+      "id": "skrayfallbossbarcolor",
+      "name": "Bossbar Color"
+    },
+    {
+      "category": "type",
+      "id": "skrayfallbossbarflag",
+      "name": "Bossbar Flag"
+    },
+    {
+      "category": "type",
+      "id": "skrayfallbossbarstyle",
+      "name": "Bossbar Style"
+    }
+  ],
+  "removed": [
+    {
+      "category": "condition",
+      "id": "CondisScoreboardSet",
+      "name": "Condis Scoreboard Set"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNoNBT",
+      "name": "No NBT"
+    }
+  ],
+  "changed": [
+    {
+      "category": "effect",
+      "id": "EffRemoveScoreBelowName",
+      "name": "Wipe Below Name",
+      "fields": [
+        "name",
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveScoreTab",
+      "name": "Wipe Tablist Score",
+      "fields": [
+        "name",
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveScoreboard",
+      "name": "Wipe/Delete/Remove Sidebar",
+      "fields": [
+        "name",
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffMaxHealth",
+      "name": "Max Health",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteScore",
+      "name": "Delete Sidebar Score",
+      "fields": [
+        "name",
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffNameOfScore",
+      "name": "Set Sidebar Name",
+      "fields": [
+        "name",
+        "documented",
+        "description",
+        "patterns"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffActionBar",
+      "name": "Set Action Bar",
+      "fields": [
+        "name",
+        "documented",
+        "description",
+        "patterns"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffTabTitles",
+      "name": "Set Tab Header \u0026 Footer",
+      "fields": [
+        "name",
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffSetScoreTab",
+      "name": "Set Tablist Score",
+      "fields": [
+        "name",
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaySoundPacket",
+      "name": "Play Sound",
+      "fields": [
+        "name",
+        "documented",
+        "description",
+        "patterns"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffSetScore",
+      "name": "Set Sidebar Score",
+      "fields": [
+        "name",
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffSetScoreBelowName",
+      "name": "Set Below Name Score",
+      "fields": [
+        "name",
+        "documented",
+        "description",
+        "patterns"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffTitle",
+      "name": "Send Title",
+      "fields": [
+        "name",
+        "documented",
+        "description",
+        "patterns"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffParticles",
+      "name": "Show Particle",
+      "fields": [
+        "name",
+        "documented",
+        "description",
+        "patterns"
+      ]
+    },
+    {
+      "category": "expression",
+      "id": "ExprShinyItem",
+      "name": "Shiny Item",
+      "fields": [
+        "documented",
+        "description",
+        "examples"
+      ]
+    }
+  ],
+  "unchanged": 1
+}

@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-143943-2.0.0-BETA-5.json",
+      "changes": "20261130-143943-2.0.0-BETA-5.changes.json",
+      "changeSummary": {
+        "added": 20,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 20,
       "plugin": {
         "name": "Skungee",

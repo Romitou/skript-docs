@@ -1,0 +1,120 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-yaml",
+  "generation": "20261130-081437-v1.7.2",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondYamlIsEmpty",
+      "name": "Is YAML Empty"
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlIsModified",
+      "name": "Is YAML Modified"
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlFileExists",
+      "name": "Does YAML Exist"
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlIsLoaded",
+      "name": "Is YAML Loaded"
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlNodeIsType",
+      "name": "YAML Node Is Type"
+    },
+    {
+      "category": "condition",
+      "id": "CondNodeHasValue",
+      "name": "Does YAML Path Have Value"
+    },
+    {
+      "category": "condition",
+      "id": "CondNodeHasList",
+      "name": "Does YAML Path Have List"
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlPathExists",
+      "name": "Does YAML Path Exist"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnloadYaml",
+      "name": "Unload YAML"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteYamlFromDirectory",
+      "name": "Delete all YAML from one or more directories"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteYaml",
+      "name": "Delete YAML"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadYamlDirectory",
+      "name": "Load all YAML from directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadYaml",
+      "name": "Load YAML"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeYamlId",
+      "name": "Change YAML ID"
+    },
+    {
+      "category": "effect",
+      "id": "EffSaveYaml",
+      "name": "Save YAML"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllYamlNodes",
+      "name": "All YAML Nodes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllLoadedYaml",
+      "name": "Return All YAML (un)loaded in memory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoopYaml",
+      "name": "Yaml Loop"
+    },
+    {
+      "category": "expression",
+      "id": "ExprYamlComments",
+      "name": "YAML Comments/header"
+    },
+    {
+      "category": "expression",
+      "id": "ExprYaml",
+      "name": "YAML"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListValue",
+      "name": "YAML list value"
+    },
+    {
+      "category": "function",
+      "id": "loadYaml",
+      "name": "loadYaml"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

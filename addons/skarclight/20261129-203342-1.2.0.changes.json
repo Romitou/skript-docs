@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "addon": "skarclight",
+  "generation": "20261129-203342-1.2.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffModSpawnEntity",
+      "name": "Spawn Modded Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModEntityType",
+      "name": "Modded Entity Type"
+    },
+    {
+      "category": "type",
+      "id": "modentitytype",
+      "name": "Mod Entity Type"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

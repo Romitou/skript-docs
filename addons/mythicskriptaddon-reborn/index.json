@@ -20,6 +20,13 @@
       "reason": "first generation",
       "status": "succeeded",
       "file": "20261130-151617-v1.3.0.json",
+      "changes": "20261130-151617-v1.3.0.changes.json",
+      "changeSummary": {
+        "added": 148,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
       "syntaxCount": 148,
       "plugin": {
         "name": "MythicSkriptAddon",

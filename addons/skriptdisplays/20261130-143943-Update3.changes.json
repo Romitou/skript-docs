@@ -1,0 +1,105 @@
+{
+  "formatVersion": 1,
+  "addon": "skriptdisplays",
+  "generation": "20261130-143943-Update3",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffRemoveStructure",
+      "name": "Remove Structure"
+    },
+    {
+      "category": "effect",
+      "id": "EffFixPositions",
+      "name": "Fix Positions"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetStructureSize",
+      "name": "Set Structure Size"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetViewDistance",
+      "name": "Set View Distance"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetBlockDisplay",
+      "name": "Set Block Display"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetStructureBrightness",
+      "name": "Set Structure Brightness"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetDimentions",
+      "name": "Set Dimentions"
+    },
+    {
+      "category": "effect",
+      "id": "EffRotateStructure",
+      "name": "Rotate Structure"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetBrightness",
+      "name": "Set Brightness"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnDisplay",
+      "name": "Spawn Display"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaceStructure",
+      "name": "Place Structure"
+    },
+    {
+      "category": "effect",
+      "id": "EffMoveStructure",
+      "name": "Move Structure"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateStructure",
+      "name": "Create Structure"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartInterpolation",
+      "name": "Start Interpolation"
+    },
+    {
+      "category": "type",
+      "id": "displaystructure",
+      "name": "TestStructure"
+    },
+    {
+      "category": "type",
+      "id": "placedstructure",
+      "name": "PlacedStructure"
+    },
+    {
+      "category": "type",
+      "id": "blockdisplay",
+      "name": "BlockDisplay"
+    },
+    {
+      "category": "type",
+      "id": "itemdisplay",
+      "name": "ItemDisplay"
+    },
+    {
+      "category": "type",
+      "id": "textdisplay",
+      "name": "TextDisplay"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

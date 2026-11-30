@@ -1,0 +1,240 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-worldedit",
+  "generation": "20261130-182628-1.1.6",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondSchematicExists",
+      "name": "Schematic - Exists"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteSchematic",
+      "name": "Schematic - Delete"
+    },
+    {
+      "category": "effect",
+      "id": "EffNaturalize",
+      "name": "Region - Naturalize"
+    },
+    {
+      "category": "effect",
+      "id": "EffInsetOutset",
+      "name": "Region - Inset/Outset"
+    },
+    {
+      "category": "effect",
+      "id": "EffOverlay",
+      "name": "Region - Overlay"
+    },
+    {
+      "category": "effect",
+      "id": "EffBiome",
+      "name": "Region - Biome"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegenerate",
+      "name": "Region - Regenerate"
+    },
+    {
+      "category": "effect",
+      "id": "EffFaces",
+      "name": "Region - Create Faces"
+    },
+    {
+      "category": "effect",
+      "id": "EffWalls",
+      "name": "Region - Create Walls"
+    },
+    {
+      "category": "effect",
+      "id": "EffSet",
+      "name": "Set Blocks"
+    },
+    {
+      "category": "effect",
+      "id": "EffFlora",
+      "name": "Region - Flora"
+    },
+    {
+      "category": "effect",
+      "id": "EffCenter",
+      "name": "Region - Place Centre"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreatePyramid",
+      "name": "Shape - Pyramid"
+    },
+    {
+      "category": "effect",
+      "id": "EffPasteSchematic",
+      "name": "Schematic - Paste"
+    },
+    {
+      "category": "effect",
+      "id": "EffForest",
+      "name": "Region - Forest"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateSphere",
+      "name": "Shape - Sphere"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpline",
+      "name": "Create Spline"
+    },
+    {
+      "category": "effect",
+      "id": "EffExpandContract",
+      "name": "Region - Expand/Contract"
+    },
+    {
+      "category": "effect",
+      "id": "EffHollow",
+      "name": "Region - Hollow Out"
+    },
+    {
+      "category": "effect",
+      "id": "EffReplace",
+      "name": "Replace Blocks"
+    },
+    {
+      "category": "effect",
+      "id": "EffSaveSchematic",
+      "name": "Schematic - Save"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateCylinder",
+      "name": "Shape - Cylinder"
+    },
+    {
+      "category": "effect",
+      "id": "EffMove",
+      "name": "Region - Move"
+    },
+    {
+      "category": "effect",
+      "id": "EffSmooth",
+      "name": "Region - Smooth"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMask",
+      "name": "Mask"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVertices",
+      "name": "Region - Vertices"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPattern",
+      "name": "Pattern"
+    },
+    {
+      "category": "expression",
+      "id": "ExprConvexPolyRegion",
+      "name": "Region - Convex Polyhedral"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEllipsoidRegion",
+      "name": "Region - Ellipsoid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCuboidRegion",
+      "name": "Region - Cuboid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockCount",
+      "name": "Region - Block Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCylinderRegion",
+      "name": "Region - Cylinder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFaces",
+      "name": "Region - Faces"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWalls",
+      "name": "Region - Walls"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCentre",
+      "name": "Region - Centre"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSelection",
+      "name": "Player Selection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVolume",
+      "name": "Region - Volume"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDimensions",
+      "name": "Region - Dimensions"
+    },
+    {
+      "category": "section",
+      "id": "SecPasteSchematic",
+      "name": "Schematic - Paste"
+    },
+    {
+      "category": "section",
+      "id": "SecSaveSchematic",
+      "name": "Schematic - Save"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateShape",
+      "name": "Shape - General"
+    },
+    {
+      "category": "type",
+      "id": "worldeditshape",
+      "name": "World Edit Shapes"
+    },
+    {
+      "category": "type",
+      "id": "worldedittreetype",
+      "name": "World Edit Tree Types"
+    },
+    {
+      "category": "type",
+      "id": "worldeditpattern",
+      "name": "World Edit Pattern"
+    },
+    {
+      "category": "type",
+      "id": "worldeditmask",
+      "name": "World Edit Mask"
+    },
+    {
+      "category": "type",
+      "id": "worldeditregion",
+      "name": "World Edit Region"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

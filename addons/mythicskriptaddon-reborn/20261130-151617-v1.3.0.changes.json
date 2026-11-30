@@ -1,0 +1,750 @@
+{
+  "formatVersion": 1,
+  "addon": "mythicskriptaddon-reborn",
+  "generation": "20261130-151617-v1.3.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "mythicspawner_spawn",
+      "name": "On MythicSpawner Spawn"
+    },
+    {
+      "category": "event",
+      "id": "mythicmobs_skript_skill",
+      "name": "On MythicMobs Skript Skill"
+    },
+    {
+      "category": "event",
+      "id": "mythicmob_spawn",
+      "name": "On MythicMob Spawn"
+    },
+    {
+      "category": "event",
+      "id": "mythicmobs_skript_condition",
+      "name": "On MythicMobs Skript Condition"
+    },
+    {
+      "category": "event",
+      "id": "mythicmob_loot_drop",
+      "name": "On MythicMob Loot Drop"
+    },
+    {
+      "category": "event",
+      "id": "mythicmob_death",
+      "name": "On MythicMob Death"
+    },
+    {
+      "category": "condition",
+      "id": "HasThreatTable",
+      "name": "Has Threat Table"
+    },
+    {
+      "category": "condition",
+      "id": "ConditionAmHasCustomSpawner",
+      "name": "Am Has Custom Spawner"
+    },
+    {
+      "category": "condition",
+      "id": "ItemStackisMythicItem",
+      "name": "Item Stackis Mythic Item"
+    },
+    {
+      "category": "condition",
+      "id": "ActiveMobIsDead",
+      "name": "Active Mob Is Dead"
+    },
+    {
+      "category": "condition",
+      "id": "ConditionEntityIsActiveMob",
+      "name": "Entity Is Active Mob"
+    },
+    {
+      "category": "condition",
+      "id": "ActiveMobHasImmunityTable",
+      "name": "Active Mob Has Immunity Table"
+    },
+    {
+      "category": "condition",
+      "id": "ConditionSpawnerContainsMob",
+      "name": "Spawner Contains Mob"
+    },
+    {
+      "category": "condition",
+      "id": "IsSpecificMythicItem",
+      "name": "Is Specific Mythic Item"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerHasMythicItem",
+      "name": "Player Has Mythic Item"
+    },
+    {
+      "category": "effect",
+      "id": "SetConditionMeet",
+      "name": "Set Condition Meet"
+    },
+    {
+      "category": "effect",
+      "id": "RemoveMob",
+      "name": "Remove Mob"
+    },
+    {
+      "category": "effect",
+      "id": "MakeSpawnerSpawn",
+      "name": "Make Spawner Spawn"
+    },
+    {
+      "category": "effect",
+      "id": "RemoveMythicFromEntity",
+      "name": "Remove Mythic From Entity"
+    },
+    {
+      "category": "effect",
+      "id": "ActivateMythicSpawner",
+      "name": "Activate Mythic Spawner"
+    },
+    {
+      "category": "effect",
+      "id": "DropCombat",
+      "name": "Drop Combat"
+    },
+    {
+      "category": "effect",
+      "id": "ClearThreatTable",
+      "name": "Clear Threat Table"
+    },
+    {
+      "category": "effect",
+      "id": "SetOwner",
+      "name": "Set Owner"
+    },
+    {
+      "category": "effect",
+      "id": "SetMovLevelofSpawner",
+      "name": "Set Mov Levelof Spawner"
+    },
+    {
+      "category": "effect",
+      "id": "SetDisplayname",
+      "name": "Set Displayname"
+    },
+    {
+      "category": "effect",
+      "id": "SetDamage",
+      "name": "Set Damage"
+    },
+    {
+      "category": "effect",
+      "id": "SetStance",
+      "name": "Set Stance"
+    },
+    {
+      "category": "effect",
+      "id": "SetAttackSpeed",
+      "name": "Set Attack Speed"
+    },
+    {
+      "category": "effect",
+      "id": "SetPlayerKills",
+      "name": "Set Player Kills"
+    },
+    {
+      "category": "effect",
+      "id": "SetMaxHealth",
+      "name": "Set Max Health"
+    },
+    {
+      "category": "effect",
+      "id": "SetLevel",
+      "name": "Set Level"
+    },
+    {
+      "category": "effect",
+      "id": "RemoveMobItem",
+      "name": "Remove Mob Item"
+    },
+    {
+      "category": "effect",
+      "id": "SetLastAggroCause",
+      "name": "Set Last Aggro Cause"
+    },
+    {
+      "category": "effect",
+      "id": "SetFollowRange",
+      "name": "Set Follow Range"
+    },
+    {
+      "category": "effect",
+      "id": "AttachMobToSpawner",
+      "name": "Attach Mob To Spawner"
+    },
+    {
+      "category": "effect",
+      "id": "ChangeMaterialOfMobItem",
+      "name": "Change Material Of Mob Item"
+    },
+    {
+      "category": "effect",
+      "id": "SetKnockbackResist",
+      "name": "Set Knockback Resist"
+    },
+    {
+      "category": "effect",
+      "id": "CooldownMythicSpawner",
+      "name": "Cooldown Mythic Spawner"
+    },
+    {
+      "category": "effect",
+      "id": "SetSpeed",
+      "name": "Set Speed"
+    },
+    {
+      "category": "effect",
+      "id": "WarmupMythicSpawner",
+      "name": "Warmup Mythic Spawner"
+    },
+    {
+      "category": "effect",
+      "id": "SetMobTypeOfSpawner",
+      "name": "Set Mob Type Of Spawner"
+    },
+    {
+      "category": "effect",
+      "id": "AddItemToMobDrop",
+      "name": "Add Item To Mob Drop"
+    },
+    {
+      "category": "effect",
+      "id": "SetFaction",
+      "name": "Set Faction"
+    },
+    {
+      "category": "effect",
+      "id": "SetArmor",
+      "name": "Set Armor"
+    },
+    {
+      "category": "effect",
+      "id": "SetTarget",
+      "name": "Set Target"
+    },
+    {
+      "category": "effect",
+      "id": "RemoveThreatEntity",
+      "name": "Remove Threat Entity"
+    },
+    {
+      "category": "effect",
+      "id": "SetHealth",
+      "name": "Set Health"
+    },
+    {
+      "category": "effect",
+      "id": "SetAmount",
+      "name": "Set Amount"
+    },
+    {
+      "category": "effect",
+      "id": "TakeMythicItem",
+      "name": "Take Mythic Item"
+    },
+    {
+      "category": "effect",
+      "id": "SendSignal",
+      "name": "Send Signal"
+    },
+    {
+      "category": "effect",
+      "id": "DropMythicItem",
+      "name": "Drop Mythic Item"
+    },
+    {
+      "category": "effect",
+      "id": "TriggerSkill",
+      "name": "Trigger Skill"
+    },
+    {
+      "category": "effect",
+      "id": "ModThreatofEntity",
+      "name": "Mod Threatof Entity"
+    },
+    {
+      "category": "effect",
+      "id": "GiveMythicItem",
+      "name": "Give Mythic Item"
+    },
+    {
+      "category": "effect",
+      "id": "MakeMobCastSkill",
+      "name": "Make Mob Cast Skill"
+    },
+    {
+      "category": "effect",
+      "id": "MakePlayerCastSkill",
+      "name": "Make Player Cast Skill"
+    },
+    {
+      "category": "effect",
+      "id": "SetOtherLootForLootBag",
+      "name": "Set Other Loot For Loot Bag"
+    },
+    {
+      "category": "effect",
+      "id": "SetPhysicalLootForLootBag",
+      "name": "Set Physical Loot For Loot Bag"
+    },
+    {
+      "category": "expression",
+      "id": "TargetType",
+      "name": "Target Type"
+    },
+    {
+      "category": "expression",
+      "id": "MeetCondtion",
+      "name": "Meet Condtion"
+    },
+    {
+      "category": "expression",
+      "id": "ConditionActiveMob",
+      "name": "Active Mob"
+    },
+    {
+      "category": "expression",
+      "id": "ConditionName",
+      "name": "Name"
+    },
+    {
+      "category": "expression",
+      "id": "EventTarget",
+      "name": "Target"
+    },
+    {
+      "category": "expression",
+      "id": "ConditionEntity",
+      "name": "Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ConditionTargetLocation",
+      "name": "Target Location"
+    },
+    {
+      "category": "expression",
+      "id": "ConditionTargetEntity",
+      "name": "Target Entity"
+    },
+    {
+      "category": "expression",
+      "id": "DeathEventAttacker",
+      "name": "Death Event Attacker"
+    },
+    {
+      "category": "expression",
+      "id": "ConditionLocation",
+      "name": "Location"
+    },
+    {
+      "category": "expression",
+      "id": "ConditionArgs",
+      "name": "Args"
+    },
+    {
+      "category": "expression",
+      "id": "GetAllMythicMobs",
+      "name": "Get All Mythic Mobs"
+    },
+    {
+      "category": "expression",
+      "id": "EventSkillName",
+      "name": "Skill Name"
+    },
+    {
+      "category": "expression",
+      "id": "EventTrigger",
+      "name": "Trigger"
+    },
+    {
+      "category": "expression",
+      "id": "EventSkillArgs",
+      "name": "Skill Args"
+    },
+    {
+      "category": "expression",
+      "id": "GetMobType",
+      "name": "Get Mob Type"
+    },
+    {
+      "category": "expression",
+      "id": "GetTargetSelector",
+      "name": "Get Target Selector"
+    },
+    {
+      "category": "expression",
+      "id": "GetOwner",
+      "name": "Get Owner"
+    },
+    {
+      "category": "expression",
+      "id": "GetAllMobsFromSpawner",
+      "name": "Get All Mobs From Spawner"
+    },
+    {
+      "category": "expression",
+      "id": "SpawnerLocation",
+      "name": "Spawner Location"
+    },
+    {
+      "category": "expression",
+      "id": "GetDropper",
+      "name": "Get Dropper"
+    },
+    {
+      "category": "expression",
+      "id": "GetMythicSpawners",
+      "name": "Get Mythic Spawners"
+    },
+    {
+      "category": "expression",
+      "id": "GetTrigger",
+      "name": "Get Trigger"
+    },
+    {
+      "category": "expression",
+      "id": "ItemStackForMythicItemByName",
+      "name": "Item Stack For Mythic Item By Name"
+    },
+    {
+      "category": "expression",
+      "id": "GetTrigger_expression",
+      "name": "Get Trigger"
+    },
+    {
+      "category": "expression",
+      "id": "GetPlayerKills",
+      "name": "Get Player Kills"
+    },
+    {
+      "category": "expression",
+      "id": "GetEntityOfMob",
+      "name": "Get Entity Of Mob"
+    },
+    {
+      "category": "expression",
+      "id": "GetSignal",
+      "name": "Get Signal"
+    },
+    {
+      "category": "expression",
+      "id": "GetGenerations",
+      "name": "Get Generations"
+    },
+    {
+      "category": "expression",
+      "id": "GetAllDrops",
+      "name": "Get All Drops"
+    },
+    {
+      "category": "expression",
+      "id": "GetLastAggro",
+      "name": "Get Last Aggro"
+    },
+    {
+      "category": "expression",
+      "id": "MobtypeOfSpawner",
+      "name": "Mobtype Of Spawner"
+    },
+    {
+      "category": "expression",
+      "id": "GetWorld",
+      "name": "Get World"
+    },
+    {
+      "category": "expression",
+      "id": "GetMaxHealth",
+      "name": "Get Max Health"
+    },
+    {
+      "category": "expression",
+      "id": "GetStance",
+      "name": "Get Stance"
+    },
+    {
+      "category": "expression",
+      "id": "GetActiveMob",
+      "name": "Get Active Mob"
+    },
+    {
+      "category": "expression",
+      "id": "GetOwnerUUID",
+      "name": "Get Owner UUID"
+    },
+    {
+      "category": "expression",
+      "id": "SpawnerName",
+      "name": "Spawner Name"
+    },
+    {
+      "category": "expression",
+      "id": "GetMythicTypeOfItem",
+      "name": "Get Mythic Type Of Item"
+    },
+    {
+      "category": "expression",
+      "id": "GetMythicSpawnerByName",
+      "name": "Get Mythic Spawner By Name"
+    },
+    {
+      "category": "expression",
+      "id": "GetMythicMobByName",
+      "name": "Get Mythic Mob By Name"
+    },
+    {
+      "category": "expression",
+      "id": "GetMobByUUID",
+      "name": "Get Mob By UUID"
+    },
+    {
+      "category": "expression",
+      "id": "GetHealth",
+      "name": "Get Health"
+    },
+    {
+      "category": "expression",
+      "id": "GetFaction",
+      "name": "Get Faction"
+    },
+    {
+      "category": "expression",
+      "id": "GetTopThreat",
+      "name": "Get Top Threat"
+    },
+    {
+      "category": "expression",
+      "id": "GetPower",
+      "name": "Get Power"
+    },
+    {
+      "category": "expression",
+      "id": "GetLootBagItems",
+      "name": "Get Loot Bag Items"
+    },
+    {
+      "category": "expression",
+      "id": "GetActiveMobs",
+      "name": "Get Active Mobs"
+    },
+    {
+      "category": "expression",
+      "id": "GetThreatTable",
+      "name": "Get Threat Table"
+    },
+    {
+      "category": "expression",
+      "id": "GetAmount",
+      "name": "Get Amount"
+    },
+    {
+      "category": "expression",
+      "id": "GetLevel",
+      "name": "Get Level"
+    },
+    {
+      "category": "expression",
+      "id": "SpawnerCooldown",
+      "name": "Spawner Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "GetMythicSpawnerByActiveMob",
+      "name": "Get Mythic Spawner By Active Mob"
+    },
+    {
+      "category": "expression",
+      "id": "GetLootBagOthers",
+      "name": "Get Loot Bag Others"
+    },
+    {
+      "category": "expression",
+      "id": "GetCause",
+      "name": "Get Cause"
+    },
+    {
+      "category": "expression",
+      "id": "GetCause_expression",
+      "name": "Get Cause"
+    },
+    {
+      "category": "expression",
+      "id": "SpawnerWarmup",
+      "name": "Spawner Warmup"
+    },
+    {
+      "category": "expression",
+      "id": "GetEntityType",
+      "name": "Get Entity Type"
+    },
+    {
+      "category": "expression",
+      "id": "GetOriginLocation",
+      "name": "Get Origin Location"
+    },
+    {
+      "category": "expression",
+      "id": "GetSpawnerWorld",
+      "name": "Get Spawner World"
+    },
+    {
+      "category": "expression",
+      "id": "GetMaxMobsFromSpawner",
+      "name": "Get Max Mobs From Spawner"
+    },
+    {
+      "category": "expression",
+      "id": "GetEntityTargets",
+      "name": "Get Entity Targets"
+    },
+    {
+      "category": "expression",
+      "id": "GetLocation",
+      "name": "Get Location"
+    },
+    {
+      "category": "expression",
+      "id": "GetMovLevelOfSpawner",
+      "name": "Get Mov Level Of Spawner"
+    },
+    {
+      "category": "expression",
+      "id": "GetUUID",
+      "name": "Get UUID"
+    },
+    {
+      "category": "expression",
+      "id": "GetCaster",
+      "name": "Get Caster"
+    },
+    {
+      "category": "expression",
+      "id": "GetDisplayName",
+      "name": "Get Display Name"
+    },
+    {
+      "category": "expression",
+      "id": "GetTargetLocations",
+      "name": "Get Target Locations"
+    },
+    {
+      "category": "expression",
+      "id": "GetCaster_expression",
+      "name": "Get Caster"
+    },
+    {
+      "category": "expression",
+      "id": "GetMythicItemByName",
+      "name": "Get Mythic Item By Name"
+    },
+    {
+      "category": "expression",
+      "id": "GetThreatValueOf",
+      "name": "Get Threat Value Of"
+    },
+    {
+      "category": "expression",
+      "id": "GetEntitiesFromSelector",
+      "name": "Get Entities From Selector"
+    },
+    {
+      "category": "expression",
+      "id": "GetLocationsFromSelector",
+      "name": "Get Locations From Selector"
+    },
+    {
+      "category": "expression",
+      "id": "GetMythicMobConfig",
+      "name": "Get Mythic Mob Config"
+    },
+    {
+      "category": "expression",
+      "id": "GetAmountOfMythicItem",
+      "name": "Get Amount Of Mythic Item"
+    },
+    {
+      "category": "expression",
+      "id": "MakeMythicItemReal",
+      "name": "Make Mythic Item Real"
+    },
+    {
+      "category": "expression",
+      "id": "SpawnMythicMob",
+      "name": "Spawn Mythic Mob"
+    },
+    {
+      "category": "expression",
+      "id": "ConvertToMythicMob",
+      "name": "Convert To Mythic Mob"
+    },
+    {
+      "category": "type",
+      "id": "colordata",
+      "name": "color data"
+    },
+    {
+      "category": "type",
+      "id": "activeplayer",
+      "name": "activeplayer"
+    },
+    {
+      "category": "type",
+      "id": "mythicitem",
+      "name": "mythicitem"
+    },
+    {
+      "category": "type",
+      "id": "dropdata",
+      "name": "dropdata"
+    },
+    {
+      "category": "type",
+      "id": "lootbag",
+      "name": "lootbag"
+    },
+    {
+      "category": "type",
+      "id": "skilldata",
+      "name": "skilldata"
+    },
+    {
+      "category": "type",
+      "id": "mythicmob",
+      "name": "mythicmob"
+    },
+    {
+      "category": "type",
+      "id": "activemob",
+      "name": "activemob"
+    },
+    {
+      "category": "type",
+      "id": "mythicspawner",
+      "name": "mythicspawner"
+    },
+    {
+      "category": "type",
+      "id": "mobdrop",
+      "name": "mobdrop"
+    },
+    {
+      "category": "type",
+      "id": "mobitem",
+      "name": "mobitem"
+    },
+    {
+      "category": "type",
+      "id": "skilltargeter",
+      "name": "skilltargeter"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

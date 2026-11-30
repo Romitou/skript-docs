@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-translate",
+  "generation": "20261130-182628-1.3",
+  "previous": "20261130-081437-1.1",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ExprLanguageFromCode",
+      "name": "Language From Code"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTranslated",
+      "name": "Translated Text"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 4
+}

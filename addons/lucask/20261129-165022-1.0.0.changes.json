@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "addon": "lucask",
+  "generation": "20261129-165022-1.0.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "ChestOpenEffect",
+      "name": "Chest Open Effect"
+    },
+    {
+      "category": "effect",
+      "id": "TeamEffect",
+      "name": "Team Effect"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}
