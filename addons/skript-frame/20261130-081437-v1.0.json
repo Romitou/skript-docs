@@ -1,0 +1,167 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-Frame",
+    "version": "1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffImageSave",
+      "name": "Save image",
+      "documented": true,
+      "description": [
+        "Save an image as a file"
+      ],
+      "patterns": [
+        "(save|write) image %~types.bufferedimage% at %text%"
+      ],
+      "examples": [
+        "# /!\\ if the file already exist, it will be replaced /!\\",
+        "# /!\\ You can't use a local variable in this effect /!\\",
+        "command download: \u003cstring\u003e \u003cstring\u003e",
+        "\ttrigger:",
+        "\t\tset {image} to image from url arg-1",
+        "\t\tsave image {image} at \"plugins/images/%arg-2%.png\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffImageResize",
+      "name": "Resize image",
+      "documented": true,
+      "description": [
+        "Resize an image by given pixel definition"
+      ],
+      "patterns": [
+        "resize image %~types.bufferedimage% by %integer% and %integer%"
+      ],
+      "examples": [
+        "set {image} to image from url arg-1",
+        "resize image {image} by 256 and 256"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprImageFile",
+      "name": "Image File",
+      "documented": true,
+      "description": [
+        "Get an image from a file"
+      ],
+      "patterns": [
+        "[the] image [from] file %text%"
+      ],
+      "examples": [
+        "set {_image} to image from file \"claptrap.png\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "BufferedImage"
+    },
+    {
+      "id": "ExprImageDefinition",
+      "name": "Image definition",
+      "documented": true,
+      "description": [
+        "Get the width or height of an image"
+      ],
+      "patterns": [
+        "[the] (width|height) of image %~types.bufferedimage%"
+      ],
+      "examples": [
+        "# /!\\ to resize an image you have to use the resize effect /!\\",
+        "set {_image} to image from url \"https://i.imgur.com/fC0OOYE.png\"",
+        "broadcast \"%width of {_image}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprImageSub",
+      "name": "image Definition",
+      "documented": true,
+      "description": [
+        "Get the width or height of an image"
+      ],
+      "patterns": [
+        "[the] (trimmed|cropped|clipped) image at %integers% of image %~types.bufferedimage%",
+        "[the] image %~types.bufferedimage%'s (trimmed|cropped|clipped) image at %integers%"
+      ],
+      "examples": [
+        "# /!\\ to resize an image you have to use the resize effect /!\\",
+        "set {image} to image from url \"https://i.imgur.com/fC0OOYE.png\"",
+        "set {_subimage} to cropped image at (0, 0, 128 and 128) of image {image}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "BufferedImage"
+    },
+    {
+      "id": "ExprBlockPixel",
+      "name": "Block pixel",
+      "documented": true,
+      "description": [
+        "Return a vector of relative cursor's pixel position from target block face"
+      ],
+      "patterns": [
+        "[the] target block pixel of %entity%",
+        "%entity%'[s] target block pixel"
+      ],
+      "examples": [
+        "set {_vector} to target block pixel of player",
+        "broadcast \"X:%x component of {_vector}% and Y: %y component of {_vector}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "bufferedimage",
+      "name": "BufferedImage",
+      "documented": true,
+      "description": [
+        "Represents an Image from a file or an URL"
+      ],
+      "patterns": [
+        "bufferedimage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 7,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

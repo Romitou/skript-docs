@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-worldguard",
+  "name": "skript-worldguard",
+  "repo": "SkriptLang/skript-worldguard",
+  "generations": [
+    {
+      "id": "20261130-081437-v1.0.1",
+      "release": {
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "url": "https://github.com/SkriptLang/skript-worldguard/releases/tag/v1.0.1",
+        "publishedAt": "2026-01-02T03:58:51Z"
+      },
+      "assetId": 335393240,
+      "assetName": "skript-worldguard-1.0.1.jar",
+      "jarUrl": "https://github.com/SkriptLang/skript-worldguard/releases/download/v1.0.1/skript-worldguard-1.0.1.jar",
+      "jarSha256": "3704908b5a7d831d6d51528d4b7a20edf831bb88d84cf22be4761dc9db998b02",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_FOUND",
+      "errorMessage": "No plugin named 'skript-worldguard' is installed",
+      "log": "20261130-081437-v1.0.1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "skript-worldguard",
+        "version": "1.0.1",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: WorldGuard. The syntaxes skript-worldguard only registers when they are installed are missing.",
+        "skript-worldguard did not load on Minecraft 1.21.11 (TARGET_NOT_FOUND)",
+        "skript-worldguard did not load on Minecraft 26.3 (TARGET_NOT_FOUND)"
+      ],
+      "generatedAt": "2026-11-30T08:14:37Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

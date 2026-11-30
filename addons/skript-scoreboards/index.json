@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-scoreboards",
+  "name": "skript-scoreboards",
+  "repo": "UnderscoreTud/skript-scoreboards",
+  "latest": "20261130-081437-v1.0.2",
+  "generations": [
+    {
+      "id": "20261130-081437-v1.0.2",
+      "release": {
+        "tag": "v1.0.2",
+        "name": "skript-scoreboards 1.0.2",
+        "url": "https://github.com/UnderscoreTud/skript-scoreboards/releases/tag/v1.0.2",
+        "publishedAt": "2024-09-26T16:51:38Z"
+      },
+      "assetId": 195119416,
+      "assetName": "skript-scoreboards-1.0.2.jar",
+      "jarUrl": "https://github.com/UnderscoreTud/skript-scoreboards/releases/download/v1.0.2/skript-scoreboards-1.0.2.jar",
+      "jarSha256": "ca4a324bc96aa9a6eb57b4081f7ad36c8bd30ceb9ad5abb3cc5ec6df487f9477",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-081437-v1.0.2.json",
+      "syntaxCount": 8,
+      "plugin": {
+        "name": "skript-scoreboards",
+        "version": "1.0.2",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T08:14:37Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

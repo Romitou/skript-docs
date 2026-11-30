@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-translate",
+  "name": "Skript-Translate",
+  "repo": "NagasonicDev/Skript-Translate",
+  "latest": "20261130-081437-1.1",
+  "generations": [
+    {
+      "id": "20261130-081437-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "Skript-Translate 1.1",
+        "url": "https://github.com/NagasonicDev/Skript-Translate/releases/tag/1.1",
+        "publishedAt": "2025-02-01T23:06:26Z"
+      },
+      "assetId": 225396479,
+      "assetName": "Skript-Translate-1.1.jar",
+      "jarUrl": "https://github.com/NagasonicDev/Skript-Translate/releases/download/1.1/Skript-Translate-1.1.jar",
+      "jarSha256": "87a23f6073a0efb3c86afe092301f5c201a93db57aa47b1b5762d2b11479bc64",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-081437-1.1.json",
+      "syntaxCount": 4,
+      "plugin": {
+        "name": "Skript-Translate",
+        "version": "1.1",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T08:14:37Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

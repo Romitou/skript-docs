@@ -1,0 +1,555 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-yaml",
+    "version": "1.7.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondYamlIsEmpty",
+      "name": "Is YAML Empty",
+      "documented": true,
+      "description": [
+        "Checks if a cached YAML file using said ID is empty.\n  - Input is the ID."
+      ],
+      "patterns": [
+        "[skript-]y[a]ml %text% is empty",
+        "[skript-]y[a]ml %text% is(n't| not) empty"
+      ],
+      "examples": [
+        "yaml \"config\" is empty:",
+        "\tbroadcast \"is empty\""
+      ],
+      "since": [
+        "1.1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondYamlIsModified",
+      "name": "Is YAML Modified",
+      "documented": true,
+      "description": [
+        "Checks if a YAML file has been modified since it was last loaded or saved."
+      ],
+      "patterns": [
+        "y[a]ml %text% is (modified|unsaved)",
+        "y[a]ml %text% is not (modified|unsaved)"
+      ],
+      "examples": [
+        "# Basic check",
+        "yaml \"config\" is modified:",
+        "    broadcast \"Config has unsaved changes!\"",
+        "    save yaml \"config\"",
+        "# Negation",
+        "yaml \"config\" is not modified:",
+        "    broadcast \"Config is up to date!\"",
+        "# Synonyms",
+        "yaml \"config\" is unsaved:",
+        "    save yaml \"config\"",
+        "# Auto-save example",
+        "every 5 minutes:",
+        "    if yaml \"playerdata\" is modified:",
+        "        save yaml \"playerdata\"",
+        "        broadcast \"Player data auto-saved!\"",
+        "# Prevent data loss on quit",
+        "on quit:",
+        "    if yaml \"playerdata\" is modified:",
+        "        save yaml \"playerdata\"",
+        "        broadcast \"Saved unsaved changes before shutdown!\"",
+        "# Conditional save function",
+        "function saveIfModified(yamlId: text):",
+        "    if yaml \"%{_yamlId}%\" is modified:",
+        "        save yaml \"%{_yamlId}%\"",
+        "        return true",
+        "    return false",
+        "# Comment change triggers modified state",
+        "set yaml comment \"A new comment\" in \"config\"",
+        "if yaml \"config\" is modified:",
+        "    save yaml \"config\""
+      ],
+      "since": [
+        "1.7.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondYamlFileExists",
+      "name": "Does YAML Exist",
+      "documented": true,
+      "description": [
+        "Checks if a YAML file exists at a file location.\nYou shouldn't have to use this condition since the load yaml effect will create the file if it doesn't exist"
+      ],
+      "patterns": [
+        "[(non[(-| )]relative)] y[a]ml file %text% exists",
+        "[(non[(-| )]relative)] y[a]ml file %text% does(n't| not) exist"
+      ],
+      "examples": [
+        "yaml file \"plugins/skript-yaml/test.yml\" exists:",
+        "yaml file \"plugins/skript-yaml/test.yml\" doesn't exist:"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondYamlIsLoaded",
+      "name": "Is YAML Loaded",
+      "documented": true,
+      "description": [
+        "Checks if one or more YAML files are loaded into memory using said ID."
+      ],
+      "patterns": [
+        "y[a]ml[s] %texts% (is|are) loaded",
+        "y[a]ml[s] %texts% ((are|is) not|(is|are)n[']t) loaded"
+      ],
+      "examples": [
+        "yaml \"config\" is loaded:",
+        "yaml \"config\" and \"messages\" aren't loaded:"
+      ],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondYamlNodeIsType",
+      "name": "YAML Node Is Type",
+      "documented": true,
+      "description": [
+        "Checks if a YAML node is a specific type (list, value, or node)."
+      ],
+      "patterns": [
+        "y[a]ml (node|path) %text% (of|in|from) %text% is [a] (list|node|value)",
+        "y[a]ml (node|path) %text% (of|in|from) %text% is(n't| not) [a] (list|node|value)"
+      ],
+      "examples": [
+        "if yaml node \"test1.test2\" of \"config\" is value:",
+        "    broadcast \"It's a value!\"",
+        "else if yaml node \"my.list\" of \"config\" is list:",
+        "    broadcast \"It's a list!\"",
+        "else if yaml node \"test1\" of \"config\" is node:",
+        "    broadcast \"It's a node!\""
+      ],
+      "since": [
+        "1.7.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondNodeHasValue",
+      "name": "Does YAML Path Have Value",
+      "documented": true,
+      "description": [
+        "Checks if one or more values exist at a path in a cached YAML file using said ID.\n  - First input is the path.\n  - Second input is the ID.\n  - If multiple paths are checked at once it will return false on the first one found to not contain a value."
+      ],
+      "patterns": [
+        "[skript-]y[a]ml [(node|path)[s]] %texts% (of|in|from) %text% has [a] value[s]",
+        "[skript-]y[a]ml [(node|path)[s]] %texts% (of|in|from) %text% does(n't| not) have [a] value[s]"
+      ],
+      "examples": [
+        "set skript-yaml value \"test.test\" from \"config\" to \"test\"",
+        "yaml path \"test.test\" in \"config\" has value:",
+        "\tbroadcast \"value exists\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondNodeHasList",
+      "name": "Does YAML Path Have List",
+      "documented": true,
+      "description": [
+        "Checks if one or more paths contain a list in a cached YAML file using said ID.\n  - First input is the path.\n  - Second input is the ID."
+      ],
+      "patterns": [
+        "[skript-]y[a]ml [(node|path)[s]] %text% (of|in|from) %text% has [a] list",
+        "[skript-]y[a]ml [(node|path)[s]] %text% (of|in|from) %text% does(n't| not) have [a] list"
+      ],
+      "examples": [
+        "if yaml node \"listnode\" from \"example\" has list:",
+        "\tloop yaml list \"listnode\" from \"example\":",
+        "\t\tbroadcast \"%loop-val%\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondYamlPathExists",
+      "name": "Does YAML Path Exist",
+      "documented": true,
+      "description": [
+        "Checks if one or more paths exist in a cached YAML file using said ID.\n  - First input is the path.\n  - Second input is the ID.\n  - If multiple paths are checked at once it will return false on the first one found to not exist."
+      ],
+      "patterns": [
+        "[skript-]y[a]ml [(node|path)[s]] %texts% (of|in|from) %text% exists",
+        "[skript-]y[a]ml [(node|path)[s]] %texts% (of|in|from) %text% does(n't| not) exist"
+      ],
+      "examples": [
+        "set skript-yaml value \"test.test\" from \"config\" to \"test\"",
+        "set skript-yaml value \"test2.test2\" from \"config\" to \"test\"",
+        "yaml path \"test.test\" and \"test2.test2\" in \"config\" exists:",
+        "\tbroadcast \"this works\"",
+        "yaml path \"test.test\" and \"boop.boop\" in \"config\" exists:",
+        "\tbroadcast \"this will fail\""
+      ],
+      "since": [
+        "1.2.1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffUnloadYaml",
+      "name": "Unload YAML",
+      "documented": true,
+      "description": [
+        "Unloads one or more YAML files or directories full of YAML files from memory."
+      ],
+      "patterns": [
+        "unload y[a]ml [(director(y|ies))] %texts%"
+      ],
+      "examples": [
+        "unload yaml \"config\"",
+        "unload yaml directory \"plugins\\skript-yaml\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteYamlFromDirectory",
+      "name": "Delete all YAML from one or more directories",
+      "documented": true,
+      "description": [
+        "Syntax 1: Deletes all YAML files from one or more directories and removes them from memory.\nSyntax 2\u00263: Only deletes any loaded YAML files from one or more directories and removes them from memory.\n  - The input is one or more directories (ie. \"plugins/MyAwesomePlugin/\" and \"plugins/skript-yaml/\")."
+      ],
+      "patterns": [
+        "delete (all|any) [loaded] y[a]ml from [(non[(-| )]relative)] director(y|ies) %texts%",
+        "delete (all|any) [loaded] y[a]ml from [(non[(-| )]relative)] director(y|ies) %texts% using [the] filename as [the] id"
+      ],
+      "examples": [
+        "delete all yaml from directory \"/plugins/skript-yaml/test\"",
+        "delete all loaded yaml from directory \"/plugins/skript-yaml/test\"",
+        "delete all loaded yaml from directory \"/plugins/skript-yaml/test\" using the filename as the id"
+      ],
+      "since": [
+        "1.2.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteYaml",
+      "name": "Delete YAML",
+      "documented": true,
+      "description": [
+        "Deletes a YAML file and optionally removes it from memory.\n  - If you want to keep the file loaded in memory, use the 'and keep loaded in memory' option"
+      ],
+      "patterns": [
+        "delete y[a]ml %texts% [and keep loaded in memory]"
+      ],
+      "examples": [
+        "delete yaml \"config\"",
+        "delete yaml \"config\" and keep loaded in memory"
+      ],
+      "since": [
+        "1.1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLoadYamlDirectory",
+      "name": "Load all YAML from directory",
+      "documented": true,
+      "description": [
+        "Loads a directory YAML files into memory.\n  - The input is a directory (ie. \"plugins/MyAwesomePlugin/\").\n  - If for example a file in that directory is named test.yml then the output ID would be 'plugins/MyAwesomePlugin/test.yml'\n  - Using the optional filename ID would output `test.yml`"
+      ],
+      "patterns": [
+        "[re]load all y[a]ml from [(non[(-| )]relative)] director(y|ies) %texts%",
+        "[re]load all y[a]ml from [(non[(-| )]relative)] director(y|ies) %texts% using [the] filename as [the] id"
+      ],
+      "examples": [
+        "#This isn't something you would really want to do, or is it?",
+        "load all yaml from directory \"/plugins/skript-yaml/test\"",
+        "loop all of the currently loaded yaml files:",
+        "\tloop yaml nodes \"\" from loop-value-1:",
+        "\t\tloop yaml nodes loop-value-2 from loop-value-1:",
+        "\t\t\tbroadcast yaml value \"%loop-value-2%.%loop-value-3%\" from loop-value-1"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLoadYaml",
+      "name": "Load YAML",
+      "documented": true,
+      "description": [
+        "Loads a YAML file into memory.\n  - The first input is the YAML file path (ie. \"plugins/MyAwesomePlugin/config.yml\").\n  - The second input allows you to choose your own ID for this file.\n  - If the second input isn't used then the files name minus the extention is used as the ID for example `config.yml` becomes `config`.\n  - When using non-relative, the file path should be relative to root directory of the pc (ie. \"C:/MinecraftServer/plugins/MyAwesomePlugin/config.yml\")"
+      ],
+      "patterns": [
+        "[re]load [(non[(-| )]relative)] y[a]ml %texts%",
+        "[re]load [(non[(-| )]relative)] y[a]ml %text% as %text%",
+        "[re]load [(non[(-| )]relative)] y[a]ml %texts% using [the] [file] path[s] as [the] id[s]"
+      ],
+      "examples": [
+        "#Both examples produce the same id for use in other effects/expressions",
+        "load yaml \"plugins/MyAwesomePlugin/config.yml\"",
+        "load yaml \"plugins/MyAwesomePlugin/config.yml\" as \"config\"",
+        "#to get similar function as the other addons you would do this sort of thing with the id...",
+        "\tload yaml \"plugins/MyAwesomePlugin/config.yml\" as file path",
+        "\tset yaml value \"version\" from \"plugins/MyAwesomePlugin/config.yml\" to 1.0",
+        "\tbroadcast \"%yaml value \"\"version\"\" from \"\"plugins/MyAwesomePlugin/config.yml\"\"%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChangeYamlId",
+      "name": "Change YAML ID",
+      "documented": true,
+      "description": [
+        "Changes the ID of a loaded YAML file or reassigns its file path.\n  - The first syntax changes the ID of a YAML file. Any changes to the ID are made at your own risk as this can cause issues with any other scripts that use the YAML file.\n  - The second syntax reassigns the file path of a YAML file. This is useful when a file has been deleted but kept in memory.\n  - The YAML file must be loaded before changing its ID or file path.\n  - The new ID must not already be in use by another loaded YAML file."
+      ],
+      "patterns": [
+        "(change|rename|update) y[a]ml id [from] %text% to %text%",
+        "(change|rename|update) y[a]ml %text% file path to [(non[(-| )]relative)] %text%"
+      ],
+      "examples": [
+        "# Change the ID of a YAML file",
+        "change yaml id from \"config\" to \"newconfig\"",
+        "# Change the ID of a YAML file with variables",
+        "set {_oldId} to \"oldconfig\"",
+        "set {_newId} to \"newconfig\"",
+        "change yaml id from \"%{_oldId}%\" to \"%{_newId}%\"",
+        "# Reassign the file path of a deleted YAML",
+        "change yaml \"config\" file path to \"plugins/MyPlugin/newconfig.yml\"",
+        "# Change multiple YAML IDs",
+        "change yaml id from \"config1\" to \"newconfig1\"",
+        "change yaml id from \"config2\" to \"newconfig2\""
+      ],
+      "since": [
+        "1.7.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSaveYaml",
+      "name": "Save YAML",
+      "documented": true,
+      "description": [
+        "Saves the current cached YAML elements to file.\n\t - Using the `[with an indentation of %-number%]` option allows you to save the file with a different amount of spacing between 1 and 10\n\t - Option to remove extra lines between nodes\n\t - Use `to %string%` or `as %string%` to save to a different file path"
+      ],
+      "patterns": [
+        "save y[a]ml %texts% [with an indentation of %number%] [([and] with(out| no) extra lines between nodes)]",
+        "save y[a]ml %texts% (to|as) [(non[(-| )]relative)] [file] %text% [with an indentation of %number%] [([and] with(out| no) extra lines between nodes)]"
+      ],
+      "examples": [
+        "save yaml \"config\"",
+        "save yaml \"config\" with an indentation of 2",
+        "save yaml \"config\" to \"plugins/MyPlugin/backup.yml\"",
+        "save yaml \"config\" as \"plugins/MyPlugin/config_backup.yml\" with an indentation of 4"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllYamlNodes",
+      "name": "All YAML Nodes",
+      "documented": true,
+      "description": [
+        "Gets a list of all nodes of a cached YAML file."
+      ],
+      "patterns": [
+        "[all] [skript-]y[a]ml (node|path)[s] (of|in|from) %text%"
+      ],
+      "examples": [
+        "set yaml value \"test1.test2\" from \"config\" to \"test3\"",
+        "set yaml value \"boop.beep\" from \"config\" to \"bop\"",
+        "set {_list::*} to all yaml nodes of \"config\"",
+        "broadcast \"%{_list::*}%\""
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAllLoadedYaml",
+      "name": "Return All YAML (un)loaded in memory",
+      "documented": true,
+      "description": [
+        "Returns a list of all \"cached\" yaml file IDs or from a certain directory or list of directories.\n - Can also return list of directories.\n - Can also return list of unloaded yaml files from a certain directory or list of directories.\n - To remain consistent with the load effect, the list of unloaded yaml files will not include the server path so that you don't have to use the non-relative option.\n - Some of the listed unloaded yaml files can include the server path which will require you to use the non-relative option in the yaml load effect."
+      ],
+      "patterns": [
+        "[(the|all [(of the|the)])] [currently] loaded y[a]ml [files] [from (director(y|ies) %texts%|all directories)]",
+        "[(the|all [(of the|the)])] [currently] unloaded y[a]ml [files] from director(y|ies) %texts%",
+        "[(the|all [(of the|the)])] [currently] loaded y[a]ml directories"
+      ],
+      "examples": [
+        "set {_list::*} to the currently loaded yaml files",
+        "broadcast \"%{_list::*}%\"",
+        "loop the loaded yaml",
+        "\tbroadcast loop-value",
+        "loop the loaded yaml from directory \"plugins\\skript-yaml\"",
+        "\tbroadcast loop-value",
+        "loop the loaded yaml directories",
+        "\tbroadcast loop-value",
+        "loop the unloaded yaml from directory \"plugins\\skript-yaml\"",
+        "\tbroadcast loop-value"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLoopYaml",
+      "name": "Yaml Loop",
+      "documented": true,
+      "description": [
+        "The currently looped value of a yaml expression."
+      ],
+      "patterns": [
+        "[the] loop-(id|val|list|node|key|subnodekey[s])[-%*integer%]"
+      ],
+      "examples": [
+        "loop yaml node keys \"node\" from \"config\":",
+        "\tmessage yaml value loop-node from loop-id",
+        "loop yaml node list \"node\" from \"config\":",
+        "\tmessage yaml value loop-node from loop-id"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprYamlComments",
+      "name": "YAML Comments/header",
+      "documented": true,
+      "description": [
+        "Gets, sets, deletes comments or the header of a cached yaml file\n  - Headers don't contain '#' so add it yourself if you want it\n  - Comments can only be at root level ie. 'root' not 'root.something'\n  - Both comment and header expressions can be set to multiple elements\n  - This expression does not save to file\n  - Option to have an extra line or not depending if you use comment or header\n  - Any 'extra lines' are removed when deleting comments/headers"
+      ],
+      "patterns": [
+        "[the] comment[s] (of|from) y[a]ml node[s] %texts% (of|in|from) %text% [(with [an] extra line)]",
+        "[the] (comment[s] (at|on) [the] top of |header (of|from)) %text% [(with [an] extra line)]"
+      ],
+      "examples": [
+        "set the comments of yaml node \"test\" from \"config\" to \"First line\" and \"Second line\"",
+        "delete the comments of yaml node \"test\" from \"config\"",
+        "set {_header::*} to \"First line\" and \"Second line\"",
+        "set the comments at the top of \"config\" to {_header::*}",
+        "delete the comments at the top of \"config\"",
+        "set the header of \"config\" to {_header::*}"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprYaml",
+      "name": "YAML",
+      "documented": true,
+      "description": [
+        "Gets, sets, removes values/nodes etc.. of a cached yaml file\n  - Requires the id used/created from the load effect\n  - This expression does not save to file\n  - Lists accept list variables for input\n  - Using 'without string checks' optional is a tiny bit faster but doesn't check/convert strings for numbers or booleans"
+      ],
+      "patterns": [
+        "[skript-]y[a]ml (value|(node|path) list|(node|path)[s with] key[s]|list) %text% (of|in|from) %text% [without string checks]"
+      ],
+      "examples": [
+        "set yaml value \"test1.test2\" from \"config\" to \"test3\" # sets the node \"test1.test2\" to the string \"test3\"",
+        "set yaml list \"list.name\" from \"config\" to {_list::*}",
+        "set {_test} to yaml value \"test1.test2\" from \"config\"",
+        "broadcast \"%{_test}%\"",
+        "# To delete a value you can use either of these two syntax",
+        "delete yaml value \"test1.test2\" in \"uniqueID\"",
+        "remove \"test2\" from yaml node key \"test1\" in \"uniqueID\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprListValue",
+      "name": "YAML list value",
+      "documented": true,
+      "description": [
+        "Gets, sets, removes values from a list from a cached yaml file using an index\n  - Requires index between 1 and the size of the list\n  - Requires the id used/created from the load effect\n  - This expression does not save to file\n  - Using 'without string checks' optional is a tiny bit faster but doesn't check/convert strings for numbers or booleans"
+      ],
+      "patterns": [
+        "(index|value) %number% (of|in|from) [skript-]y[a]ml list %text% (of|in|from) %text% [without string checks]"
+      ],
+      "examples": [
+        "set index 1 in yaml list \"test1.test2\" from \"config\" to \"test3\"",
+        "set {_test} to yaml index 1 in list \"test1.test2\" from \"config\"",
+        "broadcast \"%{_test}%\""
+      ],
+      "since": [
+        "1.3.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [
+    {
+      "id": "loadYaml",
+      "name": "loadYaml",
+      "documented": true,
+      "description": [
+        "Loads a yaml file. Returns true is the load was successful.",
+        " - 1st parameter: (string) The id you would like to use",
+        " - 2nd parameter: (string) The file path",
+        " - 3rd parameter: (boolean) Whether you want to use a non relative path ie. c:/somefolder rather than relative to the server"
+      ],
+      "patterns": [
+        "loadYaml(name: string, file: string, isNonRelative: boolean = false)"
+      ],
+      "examples": [
+        "loadYaml(\"someId\", \"plugins/someThing/someYamlFile.yml\")",
+        "loadYaml(\"someId\", \"plugins/someThing/someYamlFile.yml\", true)"
+      ],
+      "since": [
+        "1.3.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 22,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

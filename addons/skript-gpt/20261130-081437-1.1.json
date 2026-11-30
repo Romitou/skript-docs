@@ -1,0 +1,148 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-GPT",
+    "version": "1.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffCompletionRequest",
+      "name": "ChatGPT Completion Request",
+      "documented": true,
+      "description": [
+        "Generate a completion of an input string using the OpenAI ChatGPT API, based on an input prompt."
+      ],
+      "patterns": [
+        "(generate|make) [a] [gpt] completion with (prompt|input) %text% [and model %text%] [and max tokens %number%] [and temperature %number%]",
+        "(generate|make) [a] [gpt] completion with (prompt|input) %text% [and model %text%] [and max tokens %number%] [and temperature %number%] without echo"
+      ],
+      "examples": [
+        "command /completion:",
+        "\ttrigger:",
+        "\t\tgenerate a chatgpt completion with prompt \"On July 9, 2006, Italy\"",
+        "\t\tset {_completion} to generated prompt",
+        "\t\treplace all \"%nl%%nl%\" in {_name} with \"\" #ChatGPT sometime add a double newline at the beginning of the completion.",
+        "\t\tsend message {_completion}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChatCompletionRequest",
+      "name": "ChatGPT Chat Completion Request",
+      "documented": true,
+      "description": [
+        "Generate a response to a prompt string using the OpenAI ChatGPT API, based on an input prompt."
+      ],
+      "patterns": [
+        "(generate|make) [a] chat[gpt] completion with (prompt|input) %text% [and model %text%] [and max tokens %number%] [and temperature %number%]",
+        "(generate|make) [a] chat[gpt] completion with conversation %types.conversationmessage% [and model %text%] [and max tokens %number%] [and temperature %number%]"
+      ],
+      "examples": [
+        "command /swordgpt:",
+        "\ttrigger:",
+        "\t\tgenerate a chatgpt completion with prompt \"Give me the name of an epic sword. In your response only include the name, and color it with minecraft colors. Do not include anything else. JUST THE NAME. JUST THE NAME IN THE RESPONSE. Example: \u0026dAncient \u00265Sword or \u0026eSword of \u0026cFire\"",
+        "\t\tset {_name} to generated prompt",
+        "\t\treplace all \"%nl%%nl%\" in {_name} with \"\" #ChatGPT sometime add a double newline at the beginning of the completion.",
+        "\t\tadd 1 diamond sword named {_name} to player's inventory",
+        "--------------------------",
+        "command /completion [\u003ctext\u003e]:\n\ttrigger:\n\t\tif arg is set:\n\t\t\tsend message \"\u00267DereWah:\u0026f %arg%\"\n\t\t\tset {_c} to arg parsed as conversation message\n\t\t\tadd {_c} to {gpt::%player%::*}\n\t\t\tgenerate a chat completion with conversation {gpt::%player%::*}\n\t\t\tset {_p} to last generated prompt\n\t\t\tadd {_p} to {gpt::%player%::*}\n\t\t\tsend \"\u00267ChatGPT:\u0026f %{_p}%\"\n\t\telse:\n\t\t\tsend message \"\u0026cYou cleared your previous conversation.\"\n\t\t\tclear {gpt::%player%::*}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprGeneratedText",
+      "name": "Generated Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [last] [gpt] generated prompt"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "conversation message"
+    },
+    {
+      "id": "ExprNewConversationMessage",
+      "name": "New Conversation Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new conversation message [with role user]",
+        "[a] new conversation message with role assistant",
+        "[a] new conversation message with role system"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "conversation message"
+    },
+    {
+      "id": "ExprRoleConversationMessage",
+      "name": "Role Conversation Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] gpt role of %types.conversationmessage%",
+        "%types.conversationmessage%'[s] gpt role"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprContentConversationMessage",
+      "name": "Content Conversation Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] gpt content of %types.conversationmessage%",
+        "%types.conversationmessage%'[s] gpt content"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "conversationmessage",
+      "name": "conversation message",
+      "documented": true,
+      "description": [
+        "Represents one message of a conversation. Holds a role and a content value."
+      ],
+      "patterns": [
+        "conversationmessage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 7,
+    "ambiguous": 0,
+    "undocumented": 4
+  }
+}

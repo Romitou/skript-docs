@@ -1,0 +1,281 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-storage",
+    "version": "1.2.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondFileExist",
+      "name": "File Exist",
+      "documented": true,
+      "description": [
+        "Check if the specific file exist or not.",
+        "This special condition will also convert the input string as possible shortcut."
+      ],
+      "patterns": [
+        "[the] (y[a]ml|t[o]ml|json|file) %text% exist[s]",
+        "[the] (y[a]ml|t[o]ml|json|file) %text% (don't|doesn't) exist[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondContainNode",
+      "name": "Contains Node",
+      "documented": true,
+      "description": [
+        "Check if the specific data file contains a node or not.",
+        "This special condition will also convert the input string as possible shortcut."
+      ],
+      "patterns": [
+        "[the] (y[a]ml|t[o]ml|json|file) %text% contain[s] [the] node %text%",
+        "[the] (y[a]ml|t[o]ml|json|file) %text% (don't|doesn't) contain[s] [the] node %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "StopQueue",
+      "name": "Stop Queue",
+      "documented": true,
+      "description": [
+        "Stop or clear the queue for a specific path.",
+        "Of course a queue should be started before this effect in order to work.",
+        "Restarting-it (or stopping it) will make every changes happen in one time only (one time file save)",
+        "You can also clear the queue, and therefore every changes will be lost."
+      ],
+      "patterns": [
+        "(restart|stop|save) [the] queue for [the] [path] %text%",
+        "clear [the] queue for [the] [path] %text%"
+      ],
+      "examples": [
+        "stop the queue for \"config\" # Save the changes",
+        "clear queue for \"plugins/test.json\" # Cancel the changes"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "StartQueue",
+      "name": "Start Queue",
+      "documented": true,
+      "description": [
+        "Start a new queue for a specific file path.",
+        "Every change made with that path will be queued, and not saved directly.",
+        "You will either need to save the queue (make every save) or clear it (cancel every changes) to return to a normal state.",
+        "This system is recommended when you are managing a huge quantity of data in a single time."
+      ],
+      "patterns": [
+        "(enable|start) [the] queue for [the] [path] %text%"
+      ],
+      "examples": [
+        "start queue for \"config\"",
+        "enable the queue for \"plugins/test.json\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ClearNodes",
+      "name": "Clear Nodes",
+      "documented": true,
+      "description": [
+        "Reset the specified file by deleting every comments (if YAML case) and possible nodes values.",
+        "It will basically reset the file to an emtpy one."
+      ],
+      "patterns": [
+        "(remove|delete|reset|clear) [all] node[s] (of|in|from) [the] [file] %text%"
+      ],
+      "examples": [
+        "clear nodes of \"config\"",
+        "remove all nodes of \"plugins/file.json\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CreateShortcut",
+      "name": "Create File Shortcut",
+      "documented": true,
+      "description": [
+        "Shortcut are completely optional and here to help you gain time while coding.",
+        "Instead of specifying the whole file path every time, simple load a shortcut key, which will be replaced by the desired file.",
+        "If you create a shortcut for an already existing one, it will be overed.",
+        "The private mark will make the shortcut only available in the current script only, to avoid conflict with other potential scripts."
+      ],
+      "patterns": [
+        "[storage] (make|create|register) [a] [new] [private] shortcut for [the] [path] %text% as [the] [name] %text%",
+        "[storage] (delete|remove) [the] shortcut [(with name|named)] %text%"
+      ],
+      "examples": [
+        "create shortcut for path \"plugins/PluginName/config.yml\" as \"config\"",
+        "# Therefore, you can only do 'value \"test.hello\" from \"config\"' now",
+        "remove shortcut \"config\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CreateJSON",
+      "name": "Create Data from JSON",
+      "documented": true,
+      "description": [
+        "Convert (and check) JSON string to a flat file data.",
+        "This will create the desired path, and if exist, will override it.",
+        "If the inputted JSON is not valid, no exception will be thrown instead of a whole stack trace.",
+        "The specified variable will be clear if no error was found, else it will contains the error message."
+      ],
+      "patterns": [
+        "(create|init|make) [the] [file] %text% (with|from) [the] [json] %text% [and store (it|the (error|exception)) in %object%]"
+      ],
+      "examples": [
+        "create \"config\" from json \"{\"\"Example\"\": 30}\" and store the error in {_error} # Don't forget to double the \" !",
+        "if {_err} is set:",
+        "\tsend \"An error occured while parsing JSON: %{_err}%\" to console"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "DataHeader",
+      "name": "YAML Headers",
+      "documented": true,
+      "description": [
+        "Represent the header at the top of an YAML file.",
+        "This property can only work with YAML files, and will simply do nothing if used with JSON or TOML",
+        "The comment # are already included, means you should not add them yourself!",
+        "The framed mark will simply make the header text between a frame, looking more professional."
+      ],
+      "patterns": [
+        "[all] [the] [storage] [(data|yaml)] [file] [framed] header[s] of %text%",
+        "[all] [the] %text%'[s] [storage] [(data|yaml)] [file] [framed] header[s]"
+      ],
+      "examples": [
+        "set header of \"config\" to \"First line\" and \"Second line\"",
+        "set framed header of \"config\" to \"First line\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "DataComments",
+      "name": "YAML Comments",
+      "documented": true,
+      "description": [
+        "Represent the comment linked to a node in an YAML file.",
+        "This property can only work with YAML files, and will simply do nothing if used with JSON or TOML",
+        "The comment # are already included, means you should not add them yourself!"
+      ],
+      "patterns": [
+        "[storage] [the] comment[s] of [the] (key|node) %text% of [the] [(yaml|file)] %text%",
+        "[storage] [the] [(yaml|file)] %text%'[s] comment[s] of [the] (key|node) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "NodeSection",
+      "name": "Node Section",
+      "documented": true,
+      "description": [
+        "Return the string list of every nodes the files have, with a specific layer of not.",
+        "Imagine a second you have this file (YAML file for example, but works with other types too):",
+        "First:",
+        "    Second: Hello World!",
+        "    Third:",
+        "        Fourth: 50",
+        "    Lastly: 30",
+        "SecondMain: Welcome!",
+        "Then, the following code will returns:",
+        "node section \"First\" of \"config\" # [Second, Third.Fourth, Lastly]",
+        "node section \"First\" of \"config\" as one layer # [Second, Third, Lastly]",
+        "node section \"\" of \"config\" # [First.Lastly, First.Third.Fourth, First.Second, SecondMain]",
+        "node section \"\" of \"config\" as one layer # [First, SecondMain]"
+      ],
+      "patterns": [
+        "[storage] [the] [node] section [(with key|keyed)] %text% (of|in|from) %text% [(as one (layer|keyset))]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "NodeValue",
+      "name": "Node Value",
+      "documented": true,
+      "description": [
+        "Represent a node value.",
+        "You can get the value from its key, shortcut file are allowed here.",
+        "You can set, remove and remove all keys on that property.",
+        "In order to keep the comments, for Yaml files, only header \u0026 first-layer nodes comments are allowed. Every other will be deleted!",
+        "The default mark is only used in set changer (when you set a value).",
+        "If the specified node is already set to something, then it'll not override it and do nothing.",
+        "Useful when generating default tree for configuration files, and / or updating it while keeping old values."
+      ],
+      "patterns": [
+        "[storage] [the] [default] value[s] %text% (of|from|in) [the] [(file|shortcut)] %text% [(as (array|list))]",
+        "[storage] [the] [(file|shortcut)] %text%'[s] [default] value[s] %text% [(as (array|list))]"
+      ],
+      "examples": [
+        "send value \"Node.Path\" from \"config\" to console # Shortcut usage",
+        "broadcast value \"Node.Path.1\" from \"plugins/PluginName/data.json\"",
+        "set value \"Node.Path\" from \"config\" to \"Hello World!\" # Simple string",
+        "set value \"Team.Red.Color\" from \"config\" to red # Custom type",
+        "set {_color} to value \"Team.Red.Color\" from \"config\" parsed as color",
+        "# Now you can use {_color} as you like, for sheep, banner, etc..."
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "NodeDefault",
+      "name": "Default Node",
+      "documented": true,
+      "description": [
+        "It only works with getter, so you can't set that to anything. Use the 'value XX of XX' property to change them.",
+        "This expression will try to get the desired node, and will if the value is not set:",
+        "- If the 'set' mark is specified, set the default value provided and return it",
+        "- Else, only return the default value provided without changing the file"
+      ],
+      "patterns": [
+        "get [the] [value] %text% (of|from|in) [the] [file] %text% or [set] [default] [to] %objects%"
+      ],
+      "examples": [
+        "set {_value} to get value \"Node.Path\" of \"config\" or default \"50\" # Will return '50' if the node is not set",
+        "set {_value} to get value \"Node.Path\" of \"config\" or set default \"50\" # Will return AND set the node to '50' if the node is not set"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 12,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

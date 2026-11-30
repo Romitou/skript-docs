@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-yaml",
+  "name": "skript-yaml",
+  "repo": "Sashie/skript-yaml",
+  "latest": "20261130-081437-v1.7.2",
+  "generations": [
+    {
+      "id": "20261130-081437-v1.7.2",
+      "release": {
+        "tag": "v1.7.2",
+        "name": "v1.7.2",
+        "url": "https://github.com/Sashie/skript-yaml/releases/tag/v1.7.2",
+        "publishedAt": "2025-07-23T16:50:08Z"
+      },
+      "assetId": 275654871,
+      "assetName": "skript-yaml-1.7.2.jar",
+      "jarUrl": "https://github.com/Sashie/skript-yaml/releases/download/v1.7.2/skript-yaml-1.7.2.jar",
+      "jarSha256": "da715f2623db79e7d49ddbbf879fb1c0c04e4836e7836f4f1db27bad981d6e6a",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-081437-v1.7.2.json",
+      "syntaxCount": 22,
+      "plugin": {
+        "name": "skript-yaml",
+        "version": "1.7.2",
+        "apiVersion": "1.16"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T08:14:37Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "8a1560abe5a6a69d"
+    }
+  ]
+}

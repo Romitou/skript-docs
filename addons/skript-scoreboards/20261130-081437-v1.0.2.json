@@ -1,0 +1,219 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-scoreboards",
+    "version": "1.0.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondScoreboardVisibility",
+      "name": "Is Scoreboard Visible",
+      "documented": true,
+      "description": [
+        "Check if a scoreboard is shown or hidden."
+      ],
+      "patterns": [
+        "%scoreboards% (is|are) (shown|visible|hidden)",
+        "%scoreboards% (isn't|is not|aren't|are not) (shown|visible|hidden)"
+      ],
+      "examples": [
+        "function toggle_scoreboard(scoreboard: scoreboard):",
+        "\tif {_scoreboard} is hidden:",
+        "\t\tshow {_scoreboard}",
+        "\telse:",
+        "\t\thide {_scoreboard}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffScoreboardVisibility",
+      "name": "Scoreboard Visibility",
+      "documented": true,
+      "description": [
+        "Show or hide a scoreboard."
+      ],
+      "patterns": [
+        "(show|hide) %scoreboards%"
+      ],
+      "examples": [
+        "show the scoreboard of all players",
+        "hide the scoreboard of {-scoreboard}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprNewScoreboard",
+      "name": "New Scoreboard",
+      "documented": true,
+      "description": [
+        "Create a new scoreboard."
+      ],
+      "patterns": [
+        "[a [new]] score[ ]board"
+      ],
+      "examples": [
+        "on load:",
+        "\tset {-global-scoreboard} to new scoreboard",
+        "\tset title of {-global-scoreboard} to \"\u0026c\u0026lMy Scoreboard\"",
+        "\tset line 1 of {-global-scoreboard} to \"\u0026cPlayer Count: \u0026f%size of all players%\"",
+        "\tset line 2 of {-global-scoreboard} to \"\u0026cServer IP: \u0026fmyserver.com\"",
+        "on join:",
+        "\tset scoreboard of player to {-global-scoreboard}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Scoreboard"
+    },
+    {
+      "id": "ExprScoreboardLine",
+      "name": "Scoreboard Line",
+      "documented": true,
+      "description": [
+        "Get or set the lines or scores of lines in a scoreboard. Scores are the values that are displayed on the right side of the scoreboard.",
+        "Custom line scores are only supported in Minecraft 1.20.3 and newer."
+      ],
+      "patterns": [
+        "[all [[of] the]|the] (lines|scores) of %scoreboards%",
+        "[the] [score[s] of [the]] line[s] %integers% of %scoreboards%",
+        "[the] [score of [the]] %integer%(st|nd|rd|th) line of %scoreboards%",
+        "[[the] score of] %scoreboards%'[s] %integer%(st|nd|rd|th) line",
+        "score:[the] %integer%(st|nd|rd|th) line's score of %scoreboards%",
+        "score:%scoreboards%'[s] %integer%(st|nd|rd|th) line's score"
+      ],
+      "examples": [
+        "on join:",
+        "\tset title of scoreboard of player to \"\u0026c\u0026lMy Scoreboard\"",
+        "\tset line 1 of scoreboard of player to \"\u0026cPlayer: \u0026f%player%\"",
+        "\tset line 2 of scoreboard of player to \"\u0026cKills: \u0026f%{kills::%player%}%\"",
+        "\t# Skipped lines will be empty",
+        "\tset line 4 of scoreboard of player to \"IP: \u0026fmyserver.com\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Minecraft 1.20.3+ (custom scores)"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerScoreboard",
+      "name": "Scoreboard of Player",
+      "documented": true,
+      "description": [
+        "Get or set the scoreboard of a player.",
+        "If the player does not have a scoreboard, it will create a new one."
+      ],
+      "patterns": [
+        "[the] [score[ ]]board[s] of %players%",
+        "%players%'[s] [score[ ]]board[s]"
+      ],
+      "examples": [
+        "on join:",
+        "\tset {_board} to player's scoreboard",
+        "\tset title of {_board} to \"\u0026c\u0026lMy Scoreboard\"",
+        "\tset line 1 of {_board} to \"\u0026cPlayer: \u0026f%player%\"",
+        "\tset line 2 of {_board} to \"\u0026cKills: \u0026f%{kills::%player%}%\"",
+        "\t# Skipped lines will be empty",
+        "\tset line 4 of {_board} to \"IP: \u0026fmyserver.com\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Scoreboard"
+    },
+    {
+      "id": "ExprScoreboardTitle",
+      "name": "Scoreboard Title",
+      "documented": true,
+      "description": [
+        "Get or set the title of a scoreboard."
+      ],
+      "patterns": [
+        "[the] [[score[ ]]board] (title|name) of %scoreboards%",
+        "%scoreboards%'[s] [[score[ ]]board] (title|name)"
+      ],
+      "examples": [
+        "on join:",
+        "\tset title of scoreboard of player to \"\u0026c\u0026lMy Scoreboard\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprScoreboardViewers",
+      "name": "Scoreboard Viewers",
+      "documented": true,
+      "description": [
+        "Get or set the viewers of a scoreboard."
+      ],
+      "patterns": [
+        "[the] [score[ ]]board (viewers|players) of %scoreboards%",
+        "%scoreboards%'[s] [score[ ]]board (viewers|players)"
+      ],
+      "examples": [
+        "on join:",
+        "\tadd player to scoreboard viewers of {-global-scoreboard}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "scoreboard",
+      "name": "Scoreboard",
+      "documented": true,
+      "description": [
+        "A scoreboard object. A player can only view one scoreboard at a time.",
+        "Scoreboards do not persist between server restarts."
+      ],
+      "patterns": [
+        "scoreboard"
+      ],
+      "examples": [
+        "set {_board} to a new scoreboard",
+        "set title of {_board} to \"Test\"",
+        "set line 1 of {_board} to \"Line 1\"",
+        "add player to {_board}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 8,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}
