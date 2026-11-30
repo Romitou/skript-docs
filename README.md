@@ -48,6 +48,7 @@ version Modrinth (`release.url`, `jarUrl`, `assetId` à 0).
 index.json                                 une ligne par add-on : dernière génération réussie, dernière génération
 addons/<slug>/index.json                   l'historique des générations de l'add-on
 addons/<slug>/<génération>.json            les syntaxes produites par une génération réussie
+addons/<slug>/<génération>.changes.json    ce qui a changé depuis la génération réussie précédente
 addons/<slug>/<génération>.log             fin du journal du serveur d'une génération en échec
 addons.json, deps.json                     configuration (voir plus haut et plus bas)
 status.json                                mois du dernier passage
@@ -55,8 +56,8 @@ status.json                                mois du dernier passage
 
 Une **génération** est une exécution de l'extraction sur une release ; elle n'est jamais modifiée
 ni remplacée. Son identifiant est sa date et son heure (UTC) suivies du tag :
-`20261119-165207-v3.0.0`. Pour suivre les changements, lire `index.json` puis `latest.file` des
-add-ons dont `latest.generation` a changé ; pour du contenu stable, lire
+`20261119-165207-v3.0.0`. Pour suivre les changements, lire `index.json`, puis, pour les add-ons
+dont `latest.generation` a changé, son changelog (`changes`) ou ses syntaxes (`latest.file`) ; pour du contenu stable, lire
 `raw.githubusercontent.com` à un commit plutôt que sur `main`.
 
 ### `index.json`
@@ -84,7 +85,9 @@ de la plus récente à la plus ancienne. Pour chacune : `id`, `release` (`tag`, 
 `prerelease`, `publishedAt`), `assetId`, `assetName`, `jarUrl`, `jarSha256`, `reason` (pourquoi
 elle a eu lieu), `status` (`succeeded` | `failed`), `errorCode`, `errorMessage`, `file`, `log`,
 `syntaxCount`, `plugin` (`name`, `version`, `apiVersion` du `plugin.yml`), `image`, `minecraft`,
-`skript`, `dependencies` (plugins installés à côté), `warnings`, `generatedAt`.
+`skript`, `dependencies` (plugins installés à côté), `warnings`, `generatedAt`, et pour une
+génération réussie `changes` (son changelog) et `changeSummary` (`previous`, `added`, `removed`,
+`changed`, `unchanged`).
 
 ### `addons/<slug>/<génération>.json`
 
@@ -111,6 +114,30 @@ Les `id` sont ceux de la documentation de Skript (`DocumentationIdProvider` : no
 élément sans `@Name` a `documented: false` et un titre tiré de sa classe (`ExprMongoKeys` →
 « Mongo Keys »). `stats.ambiguous` compte les éléments attribués sans autre preuve (voir
 [Attribution](#attribution-des-syntaxes)).
+
+### `addons/<slug>/<génération>.changes.json`
+
+Le changelog d'une génération réussie, par rapport à la génération réussie précédente de l'add-on
+(`previous`, absent pour la première : tout est alors `added`). Les syntaxes sont comparées par
+catégorie et `id` ; un `id` qui change de catégorie est retiré de l'une et ajouté à l'autre.
+
+```json
+{
+  "formatVersion": 1, "addon": "mongosk", "generation": "20261201-101500-v3.1.0",
+  "previous": "20261119-165207-v3.0.0",
+  "added":   [{ "category": "effect", "id": "EffMongoInsert", "name": "Insert" }],
+  "removed": [{ "category": "type", "id": "mongoskdocument", "name": "MongoSK Document" }],
+  "changed": [{ "category": "expression", "id": "ExprMongoKeys", "name": "Mongo document keys",
+                "fields": ["patterns"] }],
+  "unchanged": 51
+}
+```
+
+`fields` nomme les champs de l'export qui diffèrent (`name`, `description`, `patterns`, `examples`,
+`since`, `requiredPlugins`, `keywords`, `documented`, `deprecated`, `returnType`, `cancellable`).
+Une génération refaite sans changement (nouvelles images, dépendance ajoutée…) a un changelog vide :
+un consommateur peut l'ignorer. `scanner changes` écrit les changelogs qui manquent aux générations
+publiées avant leur existence.
 
 ## Fonctionnement
 

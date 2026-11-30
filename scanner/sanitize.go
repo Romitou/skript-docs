@@ -133,7 +133,14 @@ func (s *sanitizer) items(items []Item, category string) []Item {
 		// Skript only keeps ids unique per category; an importer matches them per add-on.
 		if other, taken := s.seen[id]; taken {
 			renamed := fitID(id + "_" + category)
-			s.warnings = append(s.warnings, fmt.Sprintf("The id %q is used in categories %s and %s: the %s one is renamed %q.", id, other, category, category, renamed))
+			for n := 2; s.seen[renamed] != ""; n++ {
+				renamed = fitID(fmt.Sprintf("%s_%s_%d", id, category, n))
+			}
+			if other == category {
+				s.warnings = append(s.warnings, fmt.Sprintf("The id %q is used by several elements of category %s: this one is renamed %q.", id, category, renamed))
+			} else {
+				s.warnings = append(s.warnings, fmt.Sprintf("The id %q is used in categories %s and %s: the %s one is renamed %q.", id, other, category, category, renamed))
+			}
 			id = renamed
 		}
 		s.seen[id] = category

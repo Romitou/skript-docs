@@ -4,11 +4,13 @@
 //	scanner plan     [--addon SLUG] [--force] [--max N] [--github-output FILE] > plan.json
 //	scanner extract  --job JSON --out DIR
 //	scanner publish  --plan plan.json --results DIR
+//	scanner changes
 //
 // validate checks addons.json, deps.json and images.json; plan lists the tracked add-ons whose
 // latest GitHub release needs a new generation; extract runs one in a throwaway, network-less
 // Paper + Skript container; publish checks the results and adds them under addons/ as new
-// generations. The workflow runs extract in a job with no write
+// generations, each with its changelog; changes writes the changelogs older generations lack. The
+// workflow runs extract in a job with no write
 // access: it executes the add-on's code. publish, which may commit, never does.
 package main
 
@@ -41,6 +43,8 @@ func main() {
 		err = runExtract(ctx, os.Args[2:])
 	case "publish":
 		err = runPublish(os.Args[2:])
+	case "changes":
+		err = runChanges(os.Args[2:])
 	default:
 		usage()
 	}
@@ -51,7 +55,7 @@ func main() {
 }
 
 func usage() {
-	fmt.Fprintln(os.Stderr, "usage: scanner validate|plan|extract|publish [flags] (see the README)")
+	fmt.Fprintln(os.Stderr, "usage: scanner validate|plan|extract|publish|changes [flags] (see the README)")
 	os.Exit(2)
 }
 
@@ -209,5 +213,14 @@ func runPublish(args []string) error {
 	for _, line := range summary {
 		fmt.Println(line)
 	}
+	return err
+}
+
+func runChanges(args []string) error {
+	fs := flag.NewFlagSet("changes", flag.ExitOnError)
+	p := pathFlags(fs)
+	_ = fs.Parse(args)
+	written, err := BackfillChanges(p.data)
+	fmt.Printf("%d changelogs written\n", written)
 	return err
 }

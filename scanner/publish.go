@@ -148,9 +148,18 @@ func publishOne(data string, plan Plan, planned map[string]Job, done map[string]
 	if err := os.MkdirAll(folder, 0o755); err != nil {
 		return "", err
 	}
+	index, err := loadAddonIndex(data, job.AddonSlug)
+	if err != nil {
+		return "", fmt.Errorf("%s: %w", job.AddonSlug, err)
+	}
 	if gen.Status == "succeeded" {
 		if err := writeJSON(filepath.Join(folder, gen.File), export); err != nil {
 			return "", err
+		}
+		if err := writeChanges(folder, job.AddonSlug, &gen, export, index.latestOf()); err != nil {
+			// The generation stands without its changelog: consumers then import it in full.
+			gen.Changes, gen.ChangeSummary = "", nil
+			gen.Warnings = append(gen.Warnings, "No changelog: "+truncate(err.Error(), 500))
 		}
 	} else if log, err := readLimited(filepath.Join(dir, "server.log"), 1<<20); err == nil && len(log) > 0 {
 		gen.Log = gen.ID + ".log"
@@ -159,10 +168,6 @@ func publishOne(data string, plan Plan, planned map[string]Job, done map[string]
 		}
 	}
 
-	index, err := loadAddonIndex(data, job.AddonSlug)
-	if err != nil {
-		return "", fmt.Errorf("%s: %w", job.AddonSlug, err)
-	}
 	index.FormatVersion = FormatVersion
 	index.Slug, index.Name, index.Repo = job.AddonSlug, clean(job.AddonName, 128), job.Repo
 	index.Generations = append([]Generation{gen}, index.Generations...)
@@ -174,7 +179,11 @@ func publishOne(data string, plan Plan, planned map[string]Job, done map[string]
 		return "", err
 	}
 	if gen.Status == "succeeded" {
-		return fmt.Sprintf("%s %s: %d syntaxes (%s)", job.AddonSlug, job.Release.Tag, gen.SyntaxCount, job.Reason), nil
+		line := fmt.Sprintf("%s %s: %d syntaxes", job.AddonSlug, job.Release.Tag, gen.SyntaxCount)
+		if c := gen.ChangeSummary; c != nil && c.Previous != "" {
+			line += fmt.Sprintf(", +%d -%d ~%d", c.Added, c.Removed, c.Changed)
+		}
+		return line + " (" + job.Reason + ")", nil
 	}
 	return fmt.Sprintf("%s %s: failed, %s (%s)", job.AddonSlug, job.Release.Tag, gen.ErrorCode, job.Reason), nil
 }

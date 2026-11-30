@@ -214,6 +214,9 @@ func TestPublishKeepsHistory(t *testing.T) {
 	if index.Latest != first || len(index.Generations) != 1 || index.Generations[0].File != first+".json" || index.Repo != "Romitou/MongoSK" {
 		t.Fatalf("after generation 1: %+v", index)
 	}
+	if c := index.Generations[0].ChangeSummary; index.Generations[0].Changes != first+".changes.json" || c == nil || c.Previous != "" || c.Added != 2 || c.Unchanged != 0 {
+		t.Fatalf("first changelog: %+v %+v", index.Generations[0].Changes, c)
+	}
 
 	// Generation 2, same release, new images, fails: kept next to the first, which stays latest.
 	t2 := t1.Add(6 * time.Hour)
@@ -237,10 +240,28 @@ func TestPublishKeepsHistory(t *testing.T) {
 	t3 := t2.Add(time.Hour)
 	next := job
 	next.Release.Tag, next.AssetID, next.JarURL = "v3.1.0", 9, "https://github.com/Romitou/MongoSK/releases/download/v3.1.0/MongoSK-3.1.0.jar"
-	run(t3, []Job{next}, map[string]Result{"r": {Job: next, Status: "succeeded"}}, map[string][]byte{"r": export(t, nil)}, nil)
+	// v3.1.0 adds an effect, changes the expression's patterns and drops the type.
+	changed := export(t, func(e map[string]any) {
+		e["effects"] = []any{map[string]any{"id": "EffMongoInsert", "name": "Insert", "patterns": []string{"insert %mongoskdocument%"}}}
+		e["expressions"].([]any)[0].(map[string]any)["patterns"] = []string{"mongo keys of %mongoskdocuments%"}
+		e["types"] = []any{}
+	})
+	summary = run(t3, []Job{next}, map[string]Result{"r": {Job: next, Status: "succeeded"}}, map[string][]byte{"r": changed}, nil)
 	index = readIndex()
 	if len(index.Generations) != 3 || index.Latest != "20261119-235207-v3.1.0" {
 		t.Fatalf("after generation 3: %+v", index)
+	}
+	if c := index.Generations[0].ChangeSummary; c == nil || c.Previous != first || c.Added != 1 || c.Removed != 1 || c.Changed != 1 || c.Unchanged != 0 {
+		t.Fatalf("changelog against the previous success (not the failure): %+v", c)
+	}
+	if !strings.Contains(strings.Join(summary, "\n"), "+1 -1 ~1") {
+		t.Errorf("summary %v", summary)
+	}
+	var changes Changes
+	readJSON(filepath.Join(data, "addons", "mongosk", "20261119-235207-v3.1.0.changes.json"), &changes)
+	if changes.Addon != "mongosk" || changes.Previous != first || len(changes.Changed) != 1 || changes.Changed[0].ID != "ExprMongoKeys" ||
+		!slices.Equal(changes.Changed[0].Fields, []string{"patterns"}) || changes.Added[0].Category != "effect" || changes.Removed[0].ID != "mongoskdocument" {
+		t.Fatalf("changelog file: %+v", changes)
 	}
 	var root RootIndex
 	readJSON(filepath.Join(data, "index.json"), &root)
@@ -292,5 +313,36 @@ func TestGitHubRetriesServerErrors(t *testing.T) {
 	calls = 0
 	if err := g.RepoExists(context.Background(), "o/down"); !errors.Is(err, ErrGitHubUnavailable) || calls != 4 {
 		t.Errorf("a persistent 503 must give up after 4 calls with ErrGitHubUnavailable, got %v after %d", err, calls)
+	}
+}
+
+func TestBackfillChanges(t *testing.T) {
+	data := t.TempDir()
+	folder := addonDir(data, "a")
+	os.MkdirAll(folder, 0o755)
+	os.WriteFile(filepath.Join(folder, "g1.json"), export(t, nil), 0o644)
+	os.WriteFile(filepath.Join(folder, "g3.json"), export(t, func(e map[string]any) { e["types"] = []any{} }), 0o644)
+	writeJSON(filepath.Join(folder, "index.json"), AddonIndex{Slug: "a", Generations: []Generation{
+		{ID: "g3", Status: "succeeded", File: "g3.json"},
+		{ID: "g2", Status: "failed"},
+		{ID: "g1", Status: "succeeded", File: "g1.json"},
+	}})
+	if n, err := BackfillChanges(data); err != nil || n != 2 {
+		t.Fatalf("got %d, %v", n, err)
+	}
+	var index AddonIndex
+	readJSON(filepath.Join(folder, "index.json"), &index)
+	if g := index.Generations[0]; g.Changes != "g3.changes.json" || g.ChangeSummary.Previous != "g1" || g.ChangeSummary.Removed != 1 || g.ChangeSummary.Unchanged != 1 {
+		t.Errorf("g3: %+v %+v", g, g.ChangeSummary)
+	}
+	if g := index.Generations[2]; g.ChangeSummary == nil || g.ChangeSummary.Previous != "" || g.ChangeSummary.Added != 2 {
+		t.Errorf("g1: %+v", g.ChangeSummary)
+	}
+	if index.Generations[1].Changes != "" {
+		t.Error("a failure has no changelog")
+	}
+	// Run again: nothing left to write.
+	if n, _ := BackfillChanges(data); n != 0 {
+		t.Errorf("second run wrote %d", n)
 	}
 }

@@ -152,6 +152,17 @@ func TestSanitize(t *testing.T) {
 	if e.Types[0].ID != "mongoskdocument_type" || e.Expressions[0].Examples[0] != "\tindented" {
 		t.Errorf("clash or examples: %+v %+v", e.Types, e.Expressions)
 	}
+	// Three elements of a category with one id: all three keep a distinct id.
+	dup, err := Sanitize(export(t, func(e map[string]any) {
+		e["effects"] = []any{
+			map[string]any{"id": "Dup", "patterns": []string{"a"}},
+			map[string]any{"id": "Dup", "patterns": []string{"b"}},
+			map[string]any{"id": "Dup", "patterns": []string{"c"}},
+		}
+	}))
+	if err != nil || len(dup.Effects) != 3 || dup.Effects[0].ID != "Dup" || dup.Effects[1].ID != "Dup_effect" || dup.Effects[2].ID != "Dup_effect_2" {
+		t.Errorf("duplicate ids: %+v %v", dup.Effects, err)
+	}
 	raw, _ := json.Marshal(e)
 	if strings.Contains(string(raw), "SENTINEL_UNKNOWN") {
 		t.Errorf("unknown fields must be dropped: %s", raw)

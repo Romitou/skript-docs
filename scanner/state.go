@@ -64,17 +64,21 @@ type Generation struct {
 	ErrorCode    string      `json:"errorCode,omitempty"`
 	ErrorMessage string      `json:"errorMessage,omitempty"`
 	File         string      `json:"file,omitempty"` // the export, next to index.json
-	Log          string      `json:"log,omitempty"`  // end of the server's log, failures only
-	SyntaxCount  int         `json:"syntaxCount"`
-	Plugin       PluginMeta  `json:"plugin"`
-	Image        string      `json:"image,omitempty"`
-	Minecraft    string      `json:"minecraft,omitempty"`
-	Skript       string      `json:"skript,omitempty"`
-	Dependencies []string    `json:"dependencies"`
-	Warnings     []string    `json:"warnings"`
-	GeneratedAt  time.Time   `json:"generatedAt"`
-	Toolchain    string      `json:"toolchain"` // hash of extractor/images.json
-	DepsHash     string      `json:"depsHash"`  // hash of deps.json
+	// Changes is the changelog (successes): what changed since the previous successful generation,
+	// summed up in ChangeSummary.
+	Changes       string         `json:"changes,omitempty"`
+	ChangeSummary *ChangeSummary `json:"changeSummary,omitempty"`
+	Log           string         `json:"log,omitempty"` // end of the server's log, failures only
+	SyntaxCount   int            `json:"syntaxCount"`
+	Plugin        PluginMeta     `json:"plugin"`
+	Image         string         `json:"image,omitempty"`
+	Minecraft     string         `json:"minecraft,omitempty"`
+	Skript        string         `json:"skript,omitempty"`
+	Dependencies  []string       `json:"dependencies"`
+	Warnings      []string       `json:"warnings"`
+	GeneratedAt   time.Time      `json:"generatedAt"`
+	Toolchain     string         `json:"toolchain"` // hash of extractor/images.json
+	DepsHash      string         `json:"depsHash"`  // hash of deps.json
 }
 
 // AddonIndex is addons/<slug>/index.json.
