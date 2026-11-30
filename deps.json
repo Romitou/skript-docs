@@ -70,6 +70,12 @@
       "note": "MythicMobs 5.14.0, Modrinth"
     },
     {
+      "name": "NoteBlockAPI",
+      "url": "https://cdn.modrinth.com/data/7FN5Qhm4/versions/dgwmlp5B/NoteBlockAPI-1.7.0.jar",
+      "sha256": "9f83897b4fa465828ab94003aeb2c7ffa3e0503cd091a881f0d3900b39c50f6c",
+      "note": "NoteBlockAPI 1.7.0, Modrinth"
+    },
+    {
       "name": "packetevents",
       "url": "https://cdn.modrinth.com/data/HYKaKraK/versions/m78nFxYg/packetevents-spigot-2.14.0.jar",
       "sha256": "060087c58ec268eae7dd0eb1f17ac3bea1eaadda1693414141ff64e506091bd7",
@@ -122,6 +128,12 @@
       "url": "https://github.com/MilkBowl/Vault/releases/download/1.7.3/Vault.jar",
       "sha256": "a6b5ed97f43a5cf5bbaf00a7c8cd23c5afc9bd003f849875af8b36e6cf77d01d",
       "note": "Vault 1.7.3-b131, GitHub release"
+    },
+    {
+      "name": "ViaVersion",
+      "url": "https://cdn.modrinth.com/data/P1OZGk5p/versions/MBRBVfoZ/ViaVersion-5.12.3.jar",
+      "sha256": "8dec6b62c7ec4f355e59175fc8eaeb825719ae8d308723617097dcaab7073531",
+      "note": "ViaVersion 5.12.3, Modrinth"
     },
     {
       "name": "voicechat",
