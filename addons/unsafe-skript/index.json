@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "slug": "unsafe-skript",
+  "name": "unsafe-skript",
+  "repo": "Skriptness/unsafe-skript",
+  "generations": [
+    {
+      "id": "20261130-183344-1.0-alpha1",
+      "release": {
+        "tag": "1.0-alpha1",
+        "name": "First Release: Introducing unsafe-skript [1.0-alpha1]",
+        "url": "https://github.com/Skriptness/unsafe-skript/releases/tag/1.0-alpha1",
+        "prerelease": true,
+        "publishedAt": "2023-07-01T14:06:40Z"
+      },
+      "assetId": 115144178,
+      "assetName": "unsafe-skript-1.0-alpha1.jar",
+      "jarUrl": "https://github.com/Skriptness/unsafe-skript/releases/download/1.0-alpha1/unsafe-skript-1.0-alpha1.jar",
+      "jarSha256": "e586026119be9401832f48426b57e3e5210411131b88cefb37cfd07adb89875b",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin unsafe-skript did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-183344-1.0-alpha1.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "unsafe-skript",
+        "version": "1.0-alpha1",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "unsafe-skript did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "unsafe-skript did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T18:33:44Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

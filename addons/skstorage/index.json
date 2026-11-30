@@ -5,6 +5,38 @@
   "repo": "Losin6450/SkStorage",
   "generations": [
     {
+      "id": "20261130-183344-1.0",
+      "release": {
+        "tag": "1.0",
+        "name": "SkStorage 1.0",
+        "url": "https://github.com/Losin6450/SkStorage/releases/tag/1.0",
+        "publishedAt": "2021-11-14T22:19:38Z"
+      },
+      "assetId": 49413141,
+      "assetName": "SkStorage-1.0.jar",
+      "jarUrl": "https://github.com/Losin6450/SkStorage/releases/download/1.0/SkStorage-1.0.jar",
+      "jarSha256": "093ac211f70a9b5110510a1ee5920e85832a55f6f19bd33c1354961e8587a0ec",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "NO_SYNTAX",
+      "errorMessage": "The add-on registered no syntax on this server.",
+      "log": "20261130-183344-1.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkStorage",
+        "version": "1.0",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:33:44Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
+    {
       "id": "20261130-143943-1.0",
       "release": {
         "tag": "1.0",

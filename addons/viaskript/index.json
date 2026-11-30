@@ -3,7 +3,40 @@
   "slug": "viaskript",
   "name": "ViaSkript",
   "repo": "LightningReflex/ViaSkript",
+  "latest": "20261130-183344-1.0",
   "generations": [
+    {
+      "id": "20261130-183344-1.0",
+      "release": {
+        "tag": "1.0",
+        "name": "1.0 Release",
+        "url": "https://github.com/LightningReflex/ViaSkript/releases/tag/1.0",
+        "publishedAt": "2023-08-01T18:19:48Z"
+      },
+      "assetId": 119631687,
+      "assetName": "ViaSkript-1.0.jar",
+      "jarUrl": "https://github.com/LightningReflex/ViaSkript/releases/download/1.0/ViaSkript-1.0.jar",
+      "jarSha256": "a22e3f8b96427eab7b06be698ec3d88d9a54a3bcc207c893c54dfcdeb9880dbf",
+      "reason": "retry: deps.json changed",
+      "status": "succeeded",
+      "file": "20261130-183344-1.0.json",
+      "syntaxCount": 1,
+      "plugin": {
+        "name": "ViaSkript",
+        "version": "1.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "ViaVersion"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:33:44Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
     {
       "id": "20261130-143943-1.0",
       "release": {

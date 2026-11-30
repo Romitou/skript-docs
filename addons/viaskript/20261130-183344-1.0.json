@@ -1,0 +1,39 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "ViaSkript",
+    "version": "1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ProtocolVersion",
+      "name": "Protocol Version",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player%'s real protocol version"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 1,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

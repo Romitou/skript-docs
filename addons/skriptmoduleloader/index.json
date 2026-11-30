@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "slug": "skriptmoduleloader",
+  "name": "SkriptModuleLoader",
+  "repo": "ReCasted69/SkriptModuleLoader",
+  "generations": [
+    {
+      "id": "20261130-183344-1.3.0",
+      "release": {
+        "tag": "1.3.0",
+        "name": "SML 1.3.0",
+        "url": "https://modrinth.com/plugin/skript-module-loader/version/4xwzBeEb",
+        "publishedAt": "2026-02-27T08:40:37.512258Z"
+      },
+      "assetId": 0,
+      "assetName": "SkriptModuleLoader-1.3.0.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/2CquA8vO/versions/4xwzBeEb/SkriptModuleLoader-1.3.0.jar",
+      "jarSha256": "3c64c0fd4877177f405c5ca2a0247829422999f40f6c5fd515b2b34da4645458",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "JAR_CHECKSUM",
+      "errorMessage": "the downloaded jar's sha512 is not the one Modrinth published (f17dd55097f3c939f0fe4638618d09978c1431e2ce36dd240b7ed55f966323385c450a664fcf207eb7344bac4a64d3105adcdcd8eab11378d92f53afdff3d739)",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "",
+        "version": "",
+        "apiVersion": ""
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:33:44Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+[…]
+ify an api-version.
+[18:31:21 INFO]: [Skript] Loading server plugin Skript v2.17.1
+[18:31:21 INFO]: [SkmcSyntaxExporter] Loading server plugin SkmcSyntaxExporter v1.0.0
+[18:31:21 INFO]: [SkriptSA] Loading server plugin SkriptSA v1.0.4
+[18:31:21 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:31:21 WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:31:21 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:31:21 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:31:21 INFO]: Preparing level "world"
+[18:31:21 INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[18:31:22 INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[18:31:23 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[18:31:23 INFO]: Preparing spawn area: 100%
+[18:31:23 INFO]: Prepared spawn area in 2050 ms
+[18:31:23 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[18:31:23 INFO]: Preparing spawn area: 100%
+[18:31:23 INFO]: Prepared spawn area in 790 ms
+[18:31:23 INFO]: Done preparing level "world" (2.260s)
+[18:31:23 INFO]: [Skript] Enabling Skript v2.17.1
+[18:31:23 INFO]: [Skript] You're currently running a custom Skript version. No updates will be automatically installed.
+[18:31:26 INFO]: [Skript] Loaded 5998 aliases in 1324ms
+[18:31:26 INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[18:31:26 INFO]: [SkmcSyntaxExporter] Enabling SkmcSyntaxExporter v1.0.0
+[18:31:26 INFO]: [SkriptSA] Enabling SkriptSA v1.0.4*
+[18:31:27 INFO]: [com.j256.ormlite.table.TableUtils] creating table 'boosts'
+[18:31:27 INFO]: [com.j256.ormlite.table.TableUtils] executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `boosts` (`uuid` VARCHAR , `username` VARCHAR , `since` VARCHAR , PRIMARY KEY (`uuid`) ) 
+[18:31:27 WARN]: java.net.UnknownHostException: api.superawesome.dk
+[18:31:27 WARN]: 	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source)
+[18:31:27 WARN]: 	at java.base/java.net.SocksSocketImpl.connect(Unknown Source)
+[18:31:27 WARN]: 	at java.base/java.net.Socket.connect(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.NetworkClient.doConnect(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source)
+[18:31:27 WARN]: 	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source)
+[18:31:27 WARN]: 	at java.base/java.net.URL.openStream(Unknown Source)
+[18:31:27 WARN]: 	at org.apache.commons.io.IOUtils.toString(IOUtils.java:3204)
+[18:31:27 WARN]: 	at org.apache.commons.io.IOUtils.toString(IOUtils.java:3179)
+[18:31:27 WARN]: 	at org.apache.commons.io.IOUtils.toString(IOUtils.java:3293)
+[18:31:27 WARN]: 	at addon.jar//dk.nydt.skriptsa.tasks.Updater.setData(Updater.java:55)
+[18:31:27 WARN]: 	at addon.jar//dk.nydt.skriptsa.SkriptSA.onEnable(SkriptSA.java:47)
+[18:31:27 WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280)
+[18:31:27 WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:201)
+[18:31:27 WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109)
+[18:31:27 WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519)
+[18:31:27 WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:616)
+[18:31:27 WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:573)
+[18:31:27 WARN]: 	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:643)
+[18:31:27 WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:343)
+[18:31:27 WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1251)
+[18:31:27 WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300)
+[18:31:27 WARN]: 	at java.base/java.lang.Thread.run(Unknown Source)
+[18:31:27 ERROR]: Error occurred while enabling SkriptSA v1.0.4 (Is it up to date?)
+java.lang.NoSuchMethodError: 'void ch.njol.skript.registrations.EventValues.registerEventValue(java.lang.Class, java.lang.Class, ch.njol.skript.util.Getter, int)'
+	at addon.jar//dk.nydt.skriptsa.skript.events.superawesome.EvtServerBoost.<clinit>(EvtServerBoost.java:18) ~[?:?]
+	at java.base/java.lang.Class.forName0(Native Method) ~[?:?]
+	at java.base/java.lang.Class.forName(Unknown Source) ~[?:?]
+	at Skript.jar//org.skriptlang.skript.util.ClassLoader.loadClasses(ClassLoader.java:191) ~[?:?]
+	at Skript.jar//org.skriptlang.skript.util.ClassLoader.loadClasses(ClassLoader.java:113) ~[?:?]
+	at Skript.jar//ch.njol.skript.util.Utils.getClasses(Utils.java:213) ~[?:?]
+	at Skript.jar//ch.njol.skript.SkriptAddon.loadClasses(SkriptAddon.java:77) ~[?:?]
+	at addon.jar//dk.nydt.skriptsa.SkriptSA.onEnable(SkriptSA.java:51) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-26.3.build.270-stable.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:201) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519) ~[paper-api-26.3.build.270-stable.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:616) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:573) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:643) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:343) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1251) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:31:27 INFO]: [SkriptSA] Disabling SkriptSA v1.0.4
+[18:31:27 WARN]: java.lang.NullPointerException: Cannot invoke "org.json.simple.JSONArray.iterator()" because "this.currentBoosts" is null
+[18:31:27 WARN]: 	at addon.jar//dk.nydt.skriptsa.tasks.Updater.saveData(Updater.java:100)
+[18:31:27 WARN]: 	at addon.jar//dk.nydt.skriptsa.storage.DBManager.saveBoost(DBManager.java:62)
+[18:31:27 WARN]: 	at addon.jar//dk.nydt.skriptsa.SkriptSA.onDisable(SkriptSA.java:60)
+[18:31:27 WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:286)
+[18:31:27 WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugin(PaperPluginInstanceManager.java:236)
+[18:31:27 WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.disablePlugin(PaperPluginManagerImpl.java:114)
+[18:31:27 WARN]: 	at org.bukkit.plugin.SimplePluginManager.disablePlugin(SimplePluginManager.java:549)
+[18:31:27 WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:205)
+[18:31:27 WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109)
+[18:31:27 WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519)
+[18:31:27 WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:616)
+[18:31:27 WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:573)
+[18:31:27 WARN]: 	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:643)
+[18:31:27 WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:343)
+[18:31:27 WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1251)
+[18:31:27 WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300)
+[18:31:27 WARN]: 	at java.base/java.lang.Thread.run(Unknown Source)
+[18:31:27 INFO]: [spark] Starting background profiler...
+[18:31:27 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:31:27 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:31:27 INFO]: Running delayed init tasks
+[18:31:27 INFO]: [Skript] Loading variables...
+[18:31:27 INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[18:31:27 INFO]: [Skript] All scripts loaded without errors.
+[18:31:27 INFO]: [Skript]     No scripts were found, maybe you should write some ;)
+[18:31:27 INFO]: [Skript] Finished loading.
+[18:31:27 INFO]: [SkmcSyntaxExporter] Wrote /output/export.json
+[18:31:27 INFO]: Done (26.814s)! For help, type "help"
+[18:31:27 INFO]: Stopping server
+[18:31:27 ERROR]: [PaperVersionFetcher] Error while parsing version list
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchMinecraftVersionList(PaperVersionFetcher.java:150) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:74) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:31:27 ERROR]: [PaperVersionFetcher] Error while parsing version
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchDistanceFromSiteApi(PaperVersionFetcher.java:209) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:76) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:31:27 ERROR]: *** Error obtaining version information! Cannot fetch version info ***
+[18:31:27 INFO]: [SkmcSyntaxExporter] Disabling SkmcSyntaxExporter v1.0.0
+[18:31:27 INFO]: [Skript] Disabling Skript v2.17.1
+[18:31:27 INFO]: Saving players
+[18:31:27 INFO]: Saving worlds
+[18:31:27 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:31:27 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[18:31:27 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[18:31:27 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[18:31:28 INFO]: [ChunkHolderManager] Saved 968 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.46s
+[18:31:28 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[18:31:28 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[18:31:28 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:31:28 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[18:31:28 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[18:31:28 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[18:31:28 INFO]: [ChunkHolderManager] Saved 528 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.15s
+[18:31:28 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[18:31:28 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[18:31:28 INFO]: Waiting for all RegionFile I/O tasks to complete...
+[18:31:28 INFO]: All RegionFile I/O tasks to complete
+[18:31:28 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[18:31:28 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
