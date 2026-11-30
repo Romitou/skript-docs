@@ -2,9 +2,12 @@ package main
 
 import (
 	"context"
+	"crypto/sha512"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"fmt"
+	"io"
 	"os"
 	"path/filepath"
 	"strings"
@@ -90,6 +93,11 @@ func extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 		return "", nil, err
 	}
 	result.JarSHA256 = sum
+	if job.JarSHA512 != "" {
+		if got, err := fileSHA512(jarPath); err != nil || got != job.JarSHA512 {
+			return "", nil, fail("JAR_CHECKSUM", "the downloaded jar's sha512 is not the one Modrinth published (%s)", job.JarSHA512)
+		}
+	}
 	plugin, err := InspectJar(jarPath)
 	if err != nil {
 		return "", nil, err
@@ -194,4 +202,17 @@ func truncate(s string, max int) string {
 		cut = cut[:len(cut)-1]
 	}
 	return cut + "…"
+}
+
+func fileSHA512(path string) (string, error) {
+	f, err := os.Open(path)
+	if err != nil {
+		return "", err
+	}
+	defer f.Close()
+	h := sha512.New()
+	if _, err := io.Copy(h, f); err != nil {
+		return "", err
+	}
+	return hex.EncodeToString(h.Sum(nil)), nil
 }

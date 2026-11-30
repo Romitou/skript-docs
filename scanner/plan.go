@@ -72,7 +72,7 @@ func missingOptional(g Generation) []string {
 
 // MakePlan lists the generations to run. A repository GitHub cannot answer for, or whose latest
 // release has no jar, is skipped and reported on stderr: the others still get done.
-func MakePlan(ctx context.Context, github *GitHub, tracked []TrackedAddon, opts PlanOptions) (Plan, error) {
+func MakePlan(ctx context.Context, github *GitHub, modrinth *Modrinth, tracked []TrackedAddon, opts PlanOptions) (Plan, error) {
 	plan := Plan{Toolchain: opts.Toolchain, DepsHash: opts.DepsHash, Jobs: []Job{}}
 	sorted := append([]TrackedAddon(nil), tracked...)
 	sort.Slice(sorted, func(i, j int) bool { return sorted[i].Slug < sorted[j].Slug })
@@ -89,14 +89,9 @@ func MakePlan(ctx context.Context, github *GitHub, tracked []TrackedAddon, opts 
 		if opts.Only != "" && addon.Slug != opts.Only {
 			continue
 		}
-		releases, err := github.Releases(ctx, addon.Repo)
+		rel, asset, sha512, err := latestVersion(ctx, github, modrinth, addon)
 		if err != nil {
-			fmt.Fprintf(os.Stderr, "%s (%s): %v\n", addon.Slug, addon.Repo, err)
-			continue
-		}
-		rel, asset, err := LatestRelease(addon, releases)
-		if err != nil {
-			fmt.Fprintf(os.Stderr, "%s (%s): %v\n", addon.Slug, addon.Repo, err)
+			fmt.Fprintf(os.Stderr, "%s (%s): %v\n", addon.Slug, addon.Source(), err)
 			continue
 		}
 		index, err := loadAddonIndex(opts.Data, addon.Slug)
@@ -111,7 +106,7 @@ func MakePlan(ctx context.Context, github *GitHub, tracked []TrackedAddon, opts 
 		plan.Jobs = append(plan.Jobs, Job{
 			AddonSlug: addon.Slug, AddonName: addon.Name, Repo: addon.Repo,
 			Release: ReleaseInfo{Tag: rel.TagName, Name: rel.Name, URL: rel.HTMLURL, Prerelease: rel.Prerelease, PublishedAt: rel.PublishedAt},
-			AssetID: asset.ID, AssetName: asset.Name, JarURL: asset.DownloadURL, Reason: reason,
+			AssetID: asset.ID, AssetName: asset.Name, JarURL: asset.DownloadURL, JarSHA512: sha512, Reason: reason,
 		})
 		if opts.Max > 0 && len(plan.Jobs) >= opts.Max {
 			fmt.Fprintf(os.Stderr, "plan: %d jobs, the rest waits for the next run\n", opts.Max)
@@ -119,6 +114,61 @@ func MakePlan(ctx context.Context, github *GitHub, tracked []TrackedAddon, opts 
 		}
 	}
 	return plan, nil
+}
+
+// latestVersion is the version to document: the latest GitHub release, or, when the entry names
+// its Modrinth project, the most recently published of that release and the latest Modrinth
+// version. The same version on both stays the GitHub release (its generations stay current);
+// when one source fails, the other answers.
+func latestVersion(ctx context.Context, github *GitHub, modrinth *Modrinth, addon TrackedAddon) (Release, Asset, string, error) {
+	rel, asset, ghErr := latestGitHub(ctx, github, addon)
+	if addon.Modrinth == "" {
+		return rel, asset, "", ghErr
+	}
+	mRel, mAsset, sha512, mErr := latestModrinth(ctx, modrinth, addon)
+	switch {
+	case mErr != nil && ghErr != nil:
+		return Release{}, Asset{}, "", fmt.Errorf("GitHub: %v; Modrinth: %v", ghErr, mErr)
+	case mErr != nil:
+		fmt.Fprintf(os.Stderr, "%s: modrinth:%s: %v (GitHub release used)\n", addon.Slug, addon.Modrinth, mErr)
+		return rel, asset, "", nil
+	case ghErr != nil:
+		fmt.Fprintf(os.Stderr, "%s: %s: %v (Modrinth version used)\n", addon.Slug, addon.Repo, ghErr)
+		return mRel, mAsset, sha512, nil
+	case sameVersion(rel.TagName, mRel.TagName) || !mRel.PublishedAt.After(rel.PublishedAt):
+		return rel, asset, "", nil
+	default:
+		return mRel, mAsset, sha512, nil
+	}
+}
+
+func latestGitHub(ctx context.Context, github *GitHub, addon TrackedAddon) (Release, Asset, error) {
+	releases, err := github.Releases(ctx, addon.Repo)
+	if err != nil {
+		return Release{}, Asset{}, err
+	}
+	return LatestRelease(addon, releases)
+}
+
+func latestModrinth(ctx context.Context, modrinth *Modrinth, addon TrackedAddon) (Release, Asset, string, error) {
+	versions, err := modrinth.Versions(ctx, addon.Modrinth)
+	if err != nil {
+		return Release{}, Asset{}, "", err
+	}
+	return LatestModrinth(addon, versions)
+}
+
+// sameVersion tells whether a GitHub tag and a Modrinth version number name the same version:
+// "v1.2.0", "1.2.0" and "1.2" do.
+func sameVersion(a, b string) bool {
+	norm := func(s string) string {
+		s = strings.TrimPrefix(strings.ToLower(strings.TrimSpace(s)), "v")
+		for strings.HasSuffix(s, ".0") && strings.Count(s, ".") > 1 {
+			s = strings.TrimSuffix(s, ".0")
+		}
+		return s
+	}
+	return norm(a) == norm(b)
 }
 
 // fileHash identifies a configuration file's content (empty for a missing file).

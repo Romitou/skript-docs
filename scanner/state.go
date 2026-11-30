@@ -31,6 +31,7 @@ type Job struct {
 	AssetID   int64       `json:"assetId"`
 	AssetName string      `json:"assetName"`
 	JarURL    string      `json:"jarUrl"`
+	JarSHA512 string      `json:"jarSha512,omitempty"` // Modrinth's checksum of the jar, checked by extract
 	Reason    string      `json:"reason"`
 }
 

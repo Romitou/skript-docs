@@ -138,7 +138,7 @@ func TestMakePlan(t *testing.T) {
 	tracked := []TrackedAddon{{Slug: "new", Name: "New", Repo: "o/new"}, {Slug: "done", Name: "Done", Repo: "o/done"},
 		{Slug: "nojar", Name: "NoJar", Repo: "o/nojar"}, {Slug: "gone", Name: "Gone", Repo: "o/gone"}}
 
-	plan, err := MakePlan(context.Background(), &GitHub{HTTP: http.DefaultClient}, tracked, PlanOptions{Data: data, Toolchain: "t"})
+	plan, err := MakePlan(context.Background(), &GitHub{HTTP: http.DefaultClient}, &Modrinth{HTTP: http.DefaultClient}, tracked, PlanOptions{Data: data, Toolchain: "t"})
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -146,11 +146,11 @@ func TestMakePlan(t *testing.T) {
 		plan.Jobs[0].Reason != "first generation" {
 		t.Fatalf("unexpected plan %+v", plan.Jobs)
 	}
-	plan, _ = MakePlan(context.Background(), &GitHub{HTTP: http.DefaultClient}, tracked, PlanOptions{Data: data, Toolchain: "t", Only: "done", Force: true})
+	plan, _ = MakePlan(context.Background(), &GitHub{HTTP: http.DefaultClient}, &Modrinth{HTTP: http.DefaultClient}, tracked, PlanOptions{Data: data, Toolchain: "t", Only: "done", Force: true})
 	if len(plan.Jobs) != 1 || plan.Jobs[0].Reason != "forced" {
 		t.Fatalf("--addon done --force: %+v", plan.Jobs)
 	}
-	if _, err := MakePlan(context.Background(), &GitHub{HTTP: http.DefaultClient}, tracked, PlanOptions{Only: "unknown"}); err == nil {
+	if _, err := MakePlan(context.Background(), &GitHub{HTTP: http.DefaultClient}, &Modrinth{HTTP: http.DefaultClient}, tracked, PlanOptions{Only: "unknown"}); err == nil {
 		t.Error("--addon with an untracked slug must fail")
 	}
 }

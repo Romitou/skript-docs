@@ -7,11 +7,13 @@ import (
 )
 
 // TrackedAddon is an entry of addons.json: a GitHub repository whose latest release gets its
-// syntaxes generated. Added and removed by pull request.
+// syntaxes generated, or, when the entry names its Modrinth project, the latest version published
+// there. Added and removed by pull request.
 type TrackedAddon struct {
 	Slug        string `json:"slug"`                  // folder under addons/, and the key consumers match on
 	Name        string `json:"name"`                  // display name
 	Repo        string `json:"repo"`                  // owner/name on github.com
+	Modrinth    string `json:"modrinth,omitempty"`    // Modrinth project slug: versions come from there
 	Asset       string `json:"asset,omitempty"`       // regexp picking the jar when a release has several
 	Prereleases bool   `json:"prereleases,omitempty"` // also document pre-releases
 }
@@ -46,6 +48,9 @@ func LoadTracked(path string) ([]TrackedAddon, error) {
 		if !repoPattern.MatchString(a.Repo) {
 			problems = append(problems, where+": repo must be owner/name")
 		}
+		if a.Modrinth != "" && !modrinthSlugPattern.MatchString(a.Modrinth) {
+			problems = append(problems, where+": invalid Modrinth project slug")
+		}
 		if a.Asset != "" {
 			if _, err := regexp.Compile(a.Asset); err != nil {
 				problems = append(problems, where+": invalid asset pattern: "+err.Error())
@@ -56,4 +61,12 @@ func LoadTracked(path string) ([]TrackedAddon, error) {
 		return nil, fmt.Errorf("%s:\n  %s", path, strings.Join(problems, "\n  "))
 	}
 	return file.Addons, nil
+}
+
+// Source names where the entry's versions come from, for messages.
+func (a TrackedAddon) Source() string {
+	if a.Modrinth != "" {
+		return "modrinth:" + a.Modrinth
+	}
+	return a.Repo
 }

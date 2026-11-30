@@ -72,7 +72,7 @@ func pathFlags(fs *flag.FlagSet) *paths {
 func runValidate(ctx context.Context, args []string) error {
 	fs := flag.NewFlagSet("validate", flag.ExitOnError)
 	p := pathFlags(fs)
-	checkRepos := fs.Bool("check-repos", false, "also check each repository is public on GitHub")
+	checkRepos := fs.Bool("check-repos", false, "also check each repository is public on GitHub, and each Modrinth project exists")
 	_ = fs.Parse(args)
 
 	tracked, err := LoadTracked(p.tracked)
@@ -86,17 +86,22 @@ func runValidate(ctx context.Context, args []string) error {
 		return err
 	}
 	if *checkRepos {
-		github := NewGitHub()
+		github, modrinth := NewGitHub(), NewModrinth()
 		var failed []string
-		for _, a := range tracked {
-			err := github.RepoExists(ctx, a.Repo)
+		check := func(a TrackedAddon, what string, err error) {
 			switch {
 			case err == nil:
-			case errors.Is(err, ErrRepoNotFound):
-				failed = append(failed, fmt.Sprintf("%s: %s: %v", a.Slug, a.Repo, err))
+			case errors.Is(err, ErrRepoNotFound), errors.Is(err, ErrModrinthNotFound):
+				failed = append(failed, fmt.Sprintf("%s: %s: %v", a.Slug, what, err))
 			default:
-				// GitHub's own trouble (5xx even after retries): not the entry's fault.
-				fmt.Fprintf(os.Stderr, "warning: %s: %s could not be checked: %v\n", a.Slug, a.Repo, err)
+				// The service's own trouble (5xx even after retries): not the entry's fault.
+				fmt.Fprintf(os.Stderr, "warning: %s: %s could not be checked: %v\n", a.Slug, what, err)
+			}
+		}
+		for _, a := range tracked {
+			check(a, a.Repo, github.RepoExists(ctx, a.Repo))
+			if a.Modrinth != "" {
+				check(a, "modrinth:"+a.Modrinth, modrinth.ProjectExists(ctx, a.Modrinth))
 			}
 		}
 		if len(failed) > 0 {
@@ -127,7 +132,7 @@ func runPlan(ctx context.Context, args []string) error {
 	if _, err := LoadImages(p.images, ""); err != nil {
 		return err
 	}
-	plan, err := MakePlan(ctx, NewGitHub(), tracked, PlanOptions{
+	plan, err := MakePlan(ctx, NewGitHub(), NewModrinth(), tracked, PlanOptions{
 		Data: p.data, Toolchain: fileHash(p.images), DepsHash: fileHash(p.deps),
 		Only: strings.TrimSpace(*only), Force: *force, Max: *max, Catalog: catalog,
 	})

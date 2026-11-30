@@ -1,7 +1,8 @@
 # skript-docs
 
 Syntaxes des add-ons [Skript](https://github.com/SkriptLang/Skript), **générées automatiquement à
-partir de leurs releases GitHub** et publiées ici en JSON, avec l'historique de chaque génération.
+partir de leurs releases GitHub ou de leurs versions Modrinth** et publiées ici en JSON, avec
+l'historique de chaque génération.
 
 Les syntaxes ne sont pas lues dans le code source mais **sur un vrai serveur** : le jar de la
 dernière release d'un add-on est lancé dans un serveur Paper + Skript jetable, sans réseau, avec un
@@ -14,6 +15,7 @@ Une ligne dans [`addons.json`](addons.json), par pull request :
 
 ```json
 { "slug": "mongosk", "name": "MongoSK", "repo": "Romitou/MongoSK" }
+{ "slug": "skbee", "name": "SkBee", "repo": "ShaneBeee/SkBee", "modrinth": "skbee" }
 ```
 
 | Champ | |
@@ -21,12 +23,24 @@ Une ligne dans [`addons.json`](addons.json), par pull request :
 | `slug` | Dossier sous `addons/` et clé des consommateurs : minuscules, chiffres et tirets, unique. |
 | `name` | Nom affiché. |
 | `repo` | Dépôt GitHub public, `owner/name`, qui publie le jar dans ses releases. |
-| `asset` | Facultatif : expression régulière choisissant le jar quand une release en contient plusieurs. Par défaut, tous les `.jar` sauf `-sources`/`-javadoc`, et le plus gros (souvent la version « shaded ») s'il en reste plusieurs. |
-| `prereleases` | Facultatif, `false` par défaut : documenter aussi les pré-versions. |
+| `modrinth` | Facultatif : slug du projet sur [Modrinth](https://modrinth.com), quand l'add-on y est publié (voir [Modrinth](#modrinth)). |
+| `asset` | Facultatif : expression régulière choisissant le jar quand une release en contient plusieurs. Par défaut, tous les `.jar` sauf `-sources`/`-javadoc`, et le plus gros (souvent la version « shaded ») s'il en reste plusieurs ; sur Modrinth, le fichier principal de la version. |
+| `prereleases` | Facultatif, `false` par défaut : documenter aussi les pré-versions (bêtas et alphas sur Modrinth). |
 
 La CI vérifie le fichier et l'existence des dépôts. Si l'add-on dépend d'autres plugins, les ajouter
 à [`deps.json`](#dépendances-depsjson). Retirer une ligne arrête les générations ; l'historique reste
 (marqué `tracked: false`), sauf à supprimer aussi `addons/<slug>/`.
+
+### Modrinth
+
+Beaucoup d'auteurs publient sur Modrinth plus souvent que sur GitHub, ou seulement là. Quand
+l'entrée donne `modrinth`, `plan` regarde aussi les versions du projet pour serveur (paper, spigot,
+bukkit, purpur, folia) : la dernière stable, ou la dernière bêta si le projet n'a rien d'autre. Il
+documente **la plus récemment publiée** entre cette version et la dernière release GitHub ; la même
+version des deux côtés (`v1.2` et `1.2.0` par exemple) reste celle de GitHub. Si l'une des deux
+sources ne répond pas ou n'a pas de jar, l'autre est utilisée. Le jar vient alors de
+`cdn.modrinth.com`, et son sha512 publié par Modrinth est vérifié ; la génération pointe vers la
+version Modrinth (`release.url`, `jarUrl`, `assetId` à 0).
 
 ## Les données
 
@@ -102,7 +116,8 @@ Les `id` sont ceux de la documentation de Skript (`DocumentationIdProvider` : no
 
 ```
 toutes les 6 h ─► plan : pour chaque add-on d'addons.json, la dernière release du dépôt
-                         (hors brouillons, hors pré-versions sauf demande) et son jar ;
+                         (hors brouillons, hors pré-versions sauf demande) ou la dernière version
+                         Modrinth si elle est plus récente, et son jar ;
                          une génération si quelque chose a changé depuis la précédente
                ─► extract (une tâche par add-on, aucune permission d'écriture, aucun secret) :
                          télécharge le jar, lit plugin.yml, installe les dépendances de deps.json,
@@ -119,6 +134,7 @@ Une nouvelle génération a lieu quand :
 - les images d'extraction ont changé (`extractor/images.json` : nouvelle version de Skript ou de
   Minecraft), y compris pour une release déjà générée avec succès ;
 - la dernière génération a échoué et `deps.json` a changé (une dépendance manquante a été ajoutée) ;
+- la dernière génération a réussi sans une dépendance facultative, désormais dans `deps.json` ;
 - elle est demandée : onglet *Actions* → *Extract syntaxes* → *Run workflow*, avec le `slug` d'un
   add-on et `force`.
 
@@ -174,7 +190,8 @@ Un jar d'add-on est du code arbitraire.
   ignoré ; les exports sont vérifiés (format, 3 000 syntaxes au plus, champs nettoyés et bornés,
   champs inconnus retirés).
 - **Téléchargements** : seulement les fichiers des releases du dépôt déclaré
-  (`https://github.com/<repo>/releases/download/…`), 64 Mo au plus. Les dépendances viennent de
+  (`https://github.com/<repo>/releases/download/…`) ou des versions du projet Modrinth déclaré
+  (`https://cdn.modrinth.com/data/<projet>/versions/…`, sha512 vérifié), 64 Mo au plus. Les dépendances viennent de
   `deps.json`, avec leur sha256 vérifié.
 - **Ce qui est suivi** passe par une pull request relue ; un consommateur (Skript-MC par exemple)
   peut en plus faire relire chaque génération avant de la publier.
@@ -221,7 +238,7 @@ bibliothèques au plus, sans intervalle de versions ; un échec donne `LIBRARY_D
    d'`extractor/` (ou à la main). Après la première publication, passer le paquet
    `skript-docs-extractor` en **public** (*Packages* → paramètres du paquet) : la tâche `extract`
    les tire alors sans se connecter.
-2. **Workflow d'extraction** : rien à configurer, il ne lit que GitHub.
+2. **Workflow d'extraction** : rien à configurer, il ne lit que GitHub et l'API publique de Modrinth.
 3. Un dépôt public sans activité pendant 60 jours voit ses workflows planifiés désactivés par
    GitHub : `status.json`, réécrit chaque mois, produit au moins un commit par mois.
 
@@ -257,9 +274,10 @@ SCANNER_IMAGE_REPOSITORY=skript-docs-extractor ./scanner-bin extract --job "$(jq
 ./scanner-bin publish --plan plan.json --results results
 ```
 
-`plan` et `validate --check-repos` lisent `GITHUB_TOKEN` s'il est défini (limite de l'API GitHub).
+`plan` et `validate --check-repos` lisent `GITHUB_TOKEN` s'il est défini (limite de l'API GitHub) ;
+`validate --check-repos` vérifie aussi que les projets Modrinth existent.
 Variables d'`extract` : `SCANNER_IMAGE_REPOSITORY` (images locales), `SCANNER_ALLOWED_HOSTS` (hôtes
-de téléchargement, ceux de GitHub par défaut), `SCANNER_MAX_JAR_MB` (64), `SCANNER_TIMEOUT` (4m),
+de téléchargement, ceux de GitHub et `cdn.modrinth.com` par défaut), `SCANNER_MAX_JAR_MB` (64), `SCANNER_TIMEOUT` (4m),
 `SCANNER_MEMORY` (1536m), `SCANNER_CPUS` (2), `SCANNER_DOCKER_RUNTIME` (par exemple `runsc`),
 `SCANNER_MAVEN_IMAGE` (`maven:3.9-eclipse-temurin-21`) et `SCANNER_MAVEN_DOCKER_ARGS` (arguments de
 `docker run` en plus pour Maven, derrière un proxy par exemple).
@@ -269,6 +287,7 @@ de téléchargement, ceux de GitHub par défaut), `SCANNER_MAX_JAR_MB` (64), `SC
 | Code | Signification |
 |---|---|
 | `DOWNLOAD_FAILED`, `HOST_NOT_ALLOWED`, `JAR_TOO_LARGE` | Le jar n'a pas pu être téléchargé (ou pas depuis un hôte autorisé). |
+| `JAR_CHECKSUM` | Le jar téléchargé depuis Modrinth ne correspond pas au sha512 publié. |
 | `INVALID_JAR`, `NO_PLUGIN_YML` | Ce n'est pas un plugin Bukkit/Paper. |
 | `NOT_A_SKRIPT_ADDON`, `SKRIPT_ITSELF` | Le plugin ne dépend pas de Skript, ou c'est Skript lui-même. |
 | `MISSING_DEPENDENCY`, `DEPENDENCY_CHECKSUM` | Une dépendance obligatoire manque à `deps.json`, ou son jar ne correspond plus au sha256. |
@@ -280,8 +299,8 @@ de téléchargement, ceux de GitHub par défaut), `SCANNER_MAX_JAR_MB` (64), `SC
 | `INVALID_EXPORT`, `NO_SYNTAX` | L'export a été refusé à la publication, ou il est vide. |
 | `SCANNER_ERROR`, `UNKNOWN` | Erreur interne. |
 
-Une release dont aucune pièce jointe n'est un jar utilisable n'est pas planifiée ; le journal du
-workflow (*Plan*) le signale.
+Une release dont aucune pièce jointe n'est un jar utilisable (ni de version Modrinth plus récente)
+n'est pas planifiée ; le journal du workflow (*Plan*) le signale.
 
 ## Contenu publié
 

@@ -41,8 +41,9 @@ func splitList(raw string) []string {
 	return out
 }
 
-// DefaultAllowedHosts are where GitHub serves release assets (github.com redirects to the others).
-const DefaultAllowedHosts = "github.com,objects.githubusercontent.com,release-assets.githubusercontent.com"
+// DefaultAllowedHosts are where add-on jars come from: where GitHub serves release assets
+// (github.com redirects to the others) and Modrinth's CDN.
+const DefaultAllowedHosts = "github.com,objects.githubusercontent.com,release-assets.githubusercontent.com,cdn.modrinth.com"
 
 func LoadConfig() (Config, error) {
 	cfg := Config{

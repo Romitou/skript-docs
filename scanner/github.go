@@ -48,6 +48,22 @@ func NewGitHub() *GitHub {
 
 // get calls the API, retrying a few times on GitHub's own server errors (5xx), which happen.
 func (g *GitHub) get(ctx context.Context, path string, into any) error {
+	headers := map[string]string{"Accept": "application/vnd.github+json"}
+	if g.Token != "" {
+		headers["Authorization"] = "Bearer " + g.Token
+	}
+	return getJSON(ctx, g.HTTP, GitHubAPI+path, headers, ErrRepoNotFound, ErrGitHubUnavailable, into)
+}
+
+// retryDelay is the base wait between retries (2 s, 8 s, 18 s); shortened in tests.
+var retryDelay = 2 * time.Second
+
+// ErrGitHubUnavailable is a server error GitHub kept answering.
+var ErrGitHubUnavailable = errors.New("GitHub server error")
+
+// getJSON GETs a JSON API (GitHub, Modrinth), retrying server errors (5xx) and rate limits (429)
+// a few times: notFound on a 404, unavailable when the server kept failing.
+func getJSON(ctx context.Context, client *http.Client, url string, headers map[string]string, notFound, unavailable error, into any) error {
 	var err error
 	for attempt := 0; attempt < 4; attempt++ {
 		if attempt > 0 {
@@ -58,7 +74,7 @@ func (g *GitHub) get(ctx context.Context, path string, into any) error {
 			}
 		}
 		var retry bool
-		retry, err = g.getOnce(ctx, path, into)
+		retry, err = getJSONOnce(ctx, client, url, headers, notFound, unavailable, into)
 		if !retry {
 			return err
 		}
@@ -66,40 +82,36 @@ func (g *GitHub) get(ctx context.Context, path string, into any) error {
 	return err
 }
 
-// retryDelay is the base wait between retries (2 s, 8 s, 18 s); shortened in tests.
-var retryDelay = 2 * time.Second
-
-// ErrGitHubUnavailable is a server error GitHub kept answering.
-var ErrGitHubUnavailable = errors.New("GitHub server error")
-
-func (g *GitHub) getOnce(ctx context.Context, path string, into any) (retry bool, err error) {
-	req, err := http.NewRequestWithContext(ctx, http.MethodGet, GitHubAPI+path, nil)
+func getJSONOnce(ctx context.Context, client *http.Client, url string, headers map[string]string, notFound, unavailable error, into any) (retry bool, err error) {
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
 	if err != nil {
 		return false, err
 	}
-	req.Header.Set("Accept", "application/vnd.github+json")
-	req.Header.Set("User-Agent", "skript-docs-scanner")
-	if g.Token != "" {
-		req.Header.Set("Authorization", "Bearer "+g.Token)
+	req.Header.Set("User-Agent", userAgent)
+	for k, v := range headers {
+		req.Header.Set(k, v)
 	}
-	resp, err := g.HTTP.Do(req)
+	resp, err := client.Do(req)
 	if err != nil {
-		return true, fmt.Errorf("%w: %v", ErrGitHubUnavailable, err)
+		return true, fmt.Errorf("%w: %v", unavailable, err)
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode == http.StatusNotFound {
-		return false, ErrRepoNotFound
+		return false, notFound
 	}
-	if resp.StatusCode >= 500 {
+	if resp.StatusCode >= 500 || resp.StatusCode == http.StatusTooManyRequests {
 		body, _ := io.ReadAll(io.LimitReader(resp.Body, 300))
-		return true, fmt.Errorf("%w: GET %s: HTTP %d: %s", ErrGitHubUnavailable, path, resp.StatusCode, body)
+		return true, fmt.Errorf("%w: GET %s: HTTP %d: %s", unavailable, url, resp.StatusCode, body)
 	}
 	if resp.StatusCode != http.StatusOK {
 		body, _ := io.ReadAll(io.LimitReader(resp.Body, 300))
-		return false, fmt.Errorf("GET %s: HTTP %d: %s", path, resp.StatusCode, body)
+		return false, fmt.Errorf("GET %s: HTTP %d: %s", url, resp.StatusCode, body)
 	}
 	return false, json.NewDecoder(io.LimitReader(resp.Body, 32<<20)).Decode(into)
 }
+
+// userAgent identifies the scanner to the APIs it calls (Modrinth asks for a contact).
+const userAgent = "skript-docs-scanner (github.com/Romitou/skript-docs)"
 
 // Releases lists a repository's most recent releases, newest first (GitHub's order).
 func (g *GitHub) Releases(ctx context.Context, repo string) ([]Release, error) {
