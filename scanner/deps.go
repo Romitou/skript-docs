@@ -59,6 +59,16 @@ func LoadCatalog(path string) (Catalog, error) {
 	return catalog, nil
 }
 
+// HasAny tells whether the catalog has one of these plugins.
+func (c Catalog) HasAny(names []string) bool {
+	for _, name := range names {
+		if _, ok := c.byName[strings.ToLower(name)]; ok {
+			return true
+		}
+	}
+	return false
+}
+
 // Resolution is what a plugin gets installed next to it.
 type Resolution struct {
 	Jars        []string // downloaded jars to install

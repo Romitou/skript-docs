@@ -8,6 +8,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"testing"
 	"time"
@@ -99,6 +100,18 @@ func TestDecide(t *testing.T) {
 	failed.Status = "failed"
 	check("failed, nothing changed", with(failed), opts, false)
 	check("failed, new deps", with(failed), PlanOptions{Toolchain: "t1", DepsHash: "d2"}, true)
+
+	// A success that lacked an optional dependency: generated again once deps.json has it.
+	lacking := last
+	lacking.Warnings = []string{missingOptionalPrefix + "TAB, Vault (download failed). The syntaxes X only registers when they are installed are missing."}
+	if got := missingOptional(lacking); !slices.Equal(got, []string{"TAB", "Vault"}) {
+		t.Errorf("missingOptional: %v", got)
+	}
+	withTab := Catalog{byName: map[string]int{"tab": 0}}
+	withOther := Catalog{byName: map[string]int{"luckperms": 0}}
+	check("optional dependency added", with(lacking), PlanOptions{Toolchain: "t1", DepsHash: "d2", Catalog: withTab}, true)
+	check("other dependency added", with(lacking), PlanOptions{Toolchain: "t1", DepsHash: "d2", Catalog: withOther}, false)
+	check("optional dependency, deps.json unchanged", with(lacking), PlanOptions{Toolchain: "t1", DepsHash: "d1", Catalog: withTab}, false)
 }
 
 func TestMakePlan(t *testing.T) {

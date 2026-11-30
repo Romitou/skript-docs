@@ -30,6 +30,10 @@ type Result struct {
 	ExtractedAt  time.Time  `json:"extractedAt"`
 }
 
+// missingOptionalPrefix starts the warning listing the optional dependencies deps.json lacks;
+// plan reads it back to generate again once one is added.
+const missingOptionalPrefix = "Optional dependencies absent from deps.json: "
+
 // Extract runs one job and writes its result in out. Only an unwritable output is an error:
 // every extraction failure is a result, with a code.
 func Extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, job Job, out string) error {
@@ -107,8 +111,8 @@ func extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 	}
 	if len(deps.MissingSoft) > 0 {
 		result.Warnings = append(result.Warnings, fmt.Sprintf(
-			"Optional dependencies absent from deps.json: %s. The syntaxes %s only registers when they are installed are missing.",
-			strings.Join(deps.MissingSoft, ", "), plugin.Name))
+			"%s%s. The syntaxes %s only registers when they are installed are missing.",
+			missingOptionalPrefix, strings.Join(deps.MissingSoft, ", "), plugin.Name))
 	}
 	for _, depJar := range deps.Jars {
 		if err := copyFile(depJar, filepath.Join(inputDir, filepath.Base(depJar))); err != nil {

@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"os"
 	"sort"
+	"strings"
 )
 
 // PlanOptions are the flags of `scanner plan`.
@@ -17,12 +18,15 @@ type PlanOptions struct {
 	Only      string // one addon slug (workflow_dispatch), empty for all
 	Force     bool   // generate again even when nothing changed
 	Max       int    // jobs per run; the rest waits for the next run
+	Catalog   Catalog
 }
 
 // Decide tells whether the latest release needs a new generation, given the add-on's newest one:
 // a new release, or a new jar on the same release; new extractor images (the syntaxes a Skript
 // version sees may differ); after a failure, a changed deps.json (a missing dependency may have
-// been added); or forced. Nothing else: a generation is never repeated for nothing.
+// been added); after a success, an optional dependency it lacked now in deps.json (the syntaxes
+// it registers with it were missing); or forced. Nothing else: a generation is never repeated for
+// nothing.
 func Decide(index AddonIndex, rel Release, asset Asset, opts PlanOptions) (string, bool) {
 	if len(index.Generations) == 0 {
 		return "first generation", true
@@ -39,9 +43,31 @@ func Decide(index AddonIndex, rel Release, asset Asset, opts PlanOptions) (strin
 		return "new extractor images", true
 	case last.Status == "failed" && last.DepsHash != opts.DepsHash:
 		return "retry: deps.json changed", true
+	case last.DepsHash != opts.DepsHash && opts.Catalog.HasAny(missingOptional(last)):
+		return "optional dependency added to deps.json", true
 	default:
 		return "", false
 	}
+}
+
+// missingOptional reads the optional dependencies a generation lacked from its warning (see
+// extract).
+func missingOptional(g Generation) []string {
+	var names []string
+	for _, w := range g.Warnings {
+		rest, ok := strings.CutPrefix(w, missingOptionalPrefix)
+		if !ok {
+			continue
+		}
+		list, _, _ := strings.Cut(rest, ". ")
+		for _, name := range strings.Split(list, ",") {
+			name, _, _ = strings.Cut(strings.TrimSpace(name), " (")
+			if name != "" {
+				names = append(names, name)
+			}
+		}
+	}
+	return names
 }
 
 // MakePlan lists the generations to run. A repository GitHub cannot answer for, or whose latest

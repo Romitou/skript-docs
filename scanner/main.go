@@ -120,7 +120,8 @@ func runPlan(ctx context.Context, args []string) error {
 	if err != nil {
 		return err
 	}
-	if _, err := LoadCatalog(p.deps); err != nil {
+	catalog, err := LoadCatalog(p.deps)
+	if err != nil {
 		return err
 	}
 	if _, err := LoadImages(p.images, ""); err != nil {
@@ -128,7 +129,7 @@ func runPlan(ctx context.Context, args []string) error {
 	}
 	plan, err := MakePlan(ctx, NewGitHub(), tracked, PlanOptions{
 		Data: p.data, Toolchain: fileHash(p.images), DepsHash: fileHash(p.deps),
-		Only: strings.TrimSpace(*only), Force: *force, Max: *max,
+		Only: strings.TrimSpace(*only), Force: *force, Max: *max, Catalog: catalog,
 	})
 	if err != nil {
 		return err
