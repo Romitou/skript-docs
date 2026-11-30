@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "slug": "skcheez",
+  "name": "SkCheez",
+  "repo": "cheeezburga/SkCheez",
+  "latest": "20261130-181713-0.1.0-beta",
+  "generations": [
+    {
+      "id": "20261130-181713-0.1.0-beta",
+      "release": {
+        "tag": "0.1.0-beta",
+        "name": "0.1.0-beta",
+        "url": "https://github.com/cheeezburga/SkCheez/releases/tag/0.1.0-beta",
+        "prerelease": true,
+        "publishedAt": "2024-03-13T14:11:48Z"
+      },
+      "assetId": 156480013,
+      "assetName": "SkCheez-0.1.0-beta.jar",
+      "jarUrl": "https://github.com/cheeezburga/SkCheez/releases/download/0.1.0-beta/SkCheez-0.1.0-beta.jar",
+      "jarSha256": "79c5245bb4f9d8f268b80acd7788dd5122c9e806d211ad0011fe8251843d8314",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261130-181713-0.1.0-beta.json",
+      "syntaxCount": 10,
+      "plugin": {
+        "name": "SkCheez",
+        "version": "0.1.0-beta",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:17:13Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

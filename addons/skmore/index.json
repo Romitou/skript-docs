@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "slug": "skmore",
+  "name": "SkMore",
+  "repo": "tarna/SkMore",
+  "generations": [
+    {
+      "id": "20261130-181713-0.1.0",
+      "release": {
+        "tag": "0.1.0",
+        "name": "v0.1.0 Initial Release",
+        "url": "https://github.com/tarna/SkMore/releases/tag/0.1.0",
+        "prerelease": true,
+        "publishedAt": "2021-10-05T22:48:58Z"
+      },
+      "assetId": 46312241,
+      "assetName": "skmore-0.1.0.jar",
+      "jarUrl": "https://github.com/tarna/SkMore/releases/download/0.1.0/skmore-0.1.0.jar",
+      "jarSha256": "e82038b490d01084f71c098e865749ad6a3636fb1d907b1c79de8d16ef420f70",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "NO_SYNTAX",
+      "errorMessage": "The add-on registered no syntax on this server.",
+      "log": "20261130-181713-0.1.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkMore",
+        "version": "1.0.0",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:17:13Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkCheez",
+    "version": "0.1.0-beta",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondHasAttributeModifiers",
+      "name": "Has Attribute Modifiers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item types% (has|have) [a|an] [attribute] modifier[s]",
+        "%item types% (doesn't|does not|do not|don't) have [a|an] [attribute] modifier[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasPlaceableKeys",
+      "name": "Has Placeable Keys",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item types% (has|have) place(able| on) key[s]",
+        "%item types% (doesn't|does not|do not|don't) have place(able| on) key[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasDestroyableKeys",
+      "name": "Has Destroyable Keys",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item types% (has|have) destroyable key[s]",
+        "%item types% (doesn't|does not|do not|don't) have destroyable key[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprAttrModifierProperties",
+      "name": "Attribute Modifier - Properties",
+      "documented": true,
+      "description": [
+        "Represents the properties of an attribute modifier, which can be changed.",
+        "See the equipment slot and attribute modifier operation types."
+      ],
+      "patterns": [
+        "[attribute[ ]] modifier attribute of %attribute modifiers%",
+        "[attribute[ ]]modifier name of %attribute modifiers%",
+        "[attribute[ ]]modifier (amount|increment) of %attribute modifiers%",
+        "[attribute[ ]]modifier operat(or|ion) of %attribute modifiers%",
+        "[attribute[ ]]modifier slot of %attribute modifiers%",
+        "[attribute[ ]]modifier uuid of %attribute modifiers%"
+      ],
+      "examples": [
+        "set modifier attribute of {_modifier} to attack speed",
+        "set modifier name of {_modifier} to \"A Name\"",
+        "add 1 to modifier amount of {_modifier}",
+        "set modifier operation of {_modifier} to add number",
+        "set modifier slot of {_modifier} to hand slot",
+        "set modifier uuid of {_modifier} to random uuid"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprAttrModifierCreate",
+      "name": "Attr Modifier Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[new] %attribute type% [attribute] modifier (named|with name|with id) %text% with amount %number% [with operation %attribute modifier operation%] [with uuid %text%] [for [equipment] slot %equipment slot%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Attribute Modifier"
+    },
+    {
+      "id": "ExprPlaceableKeys",
+      "name": "Destroyable Keys - Item",
+      "documented": true,
+      "description": [
+        "Get or modify the destroyable keys of an item."
+      ],
+      "patterns": [
+        "[the] place(able| on) keys of %item types%",
+        "%item types%'[s] place(able| on) keys"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprAttrModifiersItem",
+      "name": "Attribute Modifiers - Item",
+      "documented": true,
+      "description": [
+        "Gets the attribute modifiers of a given item."
+      ],
+      "patterns": [
+        "[the] [attribute] modifiers of %item types%",
+        "%item types%'[s] [attribute] modifiers"
+      ],
+      "examples": [
+        "set {_modifiers::*} to attribute modifiers on player's tool",
+        "set {_attackSpeed::*} to modifiers of player's tool where [modifier attribute of input is attack speed]",
+        "add {_modifier} to modifiers of {_item}",
+        "add {_modifiers::*} to modifiers of {_item}",
+        "remove {_modifier} from modifiers of {_item}",
+        "reset modifiers of {_item}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Attribute Modifier"
+    },
+    {
+      "id": "ExprDestroyableKeys",
+      "name": "Destroyable Keys - Item",
+      "documented": true,
+      "description": [
+        "Get or modify the destroyable keys of an item."
+      ],
+      "patterns": [
+        "[the] destroyable keys of %item types%",
+        "%item types%'[s] destroyable keys"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "attributemodifier",
+      "name": "Attribute Modifier",
+      "documented": true,
+      "description": [
+        "Represents an attribute modifier, which can be applied to items.",
+        "Due to the complexity of these, they cannot be stored in variables long term."
+      ],
+      "patterns": [
+        "attributemodifier"
+      ],
+      "examples": [
+        "set {_m} to attribute modifier named \"example\" with amount 4 with operation add number"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "attributemodifieroperation",
+      "name": "Attribute Modifier Operation",
+      "documented": true,
+      "description": [
+        "Enum class representing the operations an attribute modifier can use."
+      ],
+      "patterns": [
+        "add_number, add_scalar, multiply_scalar_1"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 10,
+    "ambiguous": 0,
+    "undocumented": 4
+  }
+}

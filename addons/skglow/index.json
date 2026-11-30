@@ -5,6 +5,34 @@
   "repo": "MinecraftMan1013number2/skGlow",
   "generations": [
     {
+      "id": "20261130-181713-v2.0.1",
+      "release": {
+        "tag": "v2.0.1",
+        "name": "Small update",
+        "url": "https://github.com/MinecraftMan1013number2/skGlow/releases/tag/v2.0.1",
+        "publishedAt": "2023-01-30T23:07:45Z"
+      },
+      "assetId": 93651303,
+      "assetName": "skGlow-2.0.1.jar",
+      "jarUrl": "https://github.com/MinecraftMan1013number2/skGlow/releases/download/v2.0.1/skGlow-2.0.1.jar",
+      "jarSha256": "577bf4166c050403fd4a92bf83e989f6996286072e99c966a3d8141e3af30b12",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "MISSING_DEPENDENCY",
+      "errorMessage": "SkGlow requires eGlow, absent from deps.json",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkGlow",
+        "version": "2.0.1",
+        "apiVersion": "1.13"
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T18:17:13Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
+    {
       "id": "20261130-151617-v2.0.1",
       "release": {
         "tag": "v2.0.1",

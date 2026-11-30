@@ -698,7 +698,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.1.1",
+        "generation": "20261130-181713-1.1.1",
         "release": "1.1.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -711,7 +711,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.1",
+        "generation": "20261130-181713-1.1",
         "release": "1.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -762,7 +762,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-1.1.0",
+        "generation": "20261130-181713-1.1.0",
         "release": "1.1.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -775,7 +775,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-145832-v1.0_revision",
+        "generation": "20261130-181713-v1.0_revision",
         "release": "v1.0_revision",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -820,14 +820,46 @@
       }
     },
     {
+      "slug": "skcheez",
+      "name": "SkCheez",
+      "repo": "cheeezburga/SkCheez",
+      "tracked": true,
+      "latest": {
+        "generation": "20261130-181713-0.1.0-beta",
+        "release": "0.1.0-beta",
+        "file": "addons/skcheez/20261130-181713-0.1.0-beta.json",
+        "syntaxCount": 10,
+        "jarSha256": "79c5245bb4f9d8f268b80acd7788dd5122c9e806d211ad0011fe8251843d8314",
+        "generatedAt": "2026-11-30T18:17:13Z"
+      },
+      "last": {
+        "generation": "20261130-181713-0.1.0-beta",
+        "release": "0.1.0-beta",
+        "status": "succeeded"
+      }
+    },
+    {
       "slug": "skchzzk",
       "name": "skChzzk",
       "repo": "as7ar/skChzzk",
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-151617-1.3",
+        "generation": "20261130-181713-1.3",
         "release": "1.3",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
+      "slug": "skcoapi",
+      "name": "SkCoAPI",
+      "repo": "takejohn/SkCoAPI",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-181713-v0.3.0",
+        "release": "v0.3.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
       }
@@ -877,7 +909,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-151617-v0.17-alex-MC1.18-hack-4",
+        "generation": "20261130-181713-v0.17-alex-MC1.18-hack-4",
         "release": "v0.17-alex-MC1.18-hack-4",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -903,13 +935,26 @@
       }
     },
     {
+      "slug": "skelegram",
+      "name": "Skelegram",
+      "repo": "DereWah/Skelegram",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-181713-1.1-ALPHA",
+        "release": "1.1-ALPHA",
+        "status": "failed",
+        "errorCode": "TARGET_NOT_ENABLED"
+      }
+    },
+    {
       "slug": "skellett",
       "name": "Skellett",
       "repo": "TheLimeGlass/Skellett",
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-151617-2.0.10",
+        "generation": "20261130-181713-2.0.10",
         "release": "2.0.10",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -941,7 +986,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-151617-2.0",
+        "generation": "20261130-181713-2.0",
         "release": "2.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1049,8 +1094,21 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-151617-v2.0.1",
+        "generation": "20261130-181713-v2.0.1",
         "release": "v2.0.1",
+        "status": "failed",
+        "errorCode": "MISSING_DEPENDENCY"
+      }
+    },
+    {
+      "slug": "skgrpc",
+      "name": "SkGrpc",
+      "repo": "OfficialDonut/SkGrpc",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-181713-0.0.3",
+        "release": "0.0.3",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
       }
@@ -1081,7 +1139,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-151617-v1.6.1",
+        "generation": "20261130-181713-v1.6.1",
         "release": "v1.6.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1113,7 +1171,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-151617-1.4.3",
+        "generation": "20261130-181713-1.4.3",
         "release": "1.4.3",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1202,7 +1260,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-0.4.0",
+        "generation": "20261130-181713-0.4.0",
         "release": "0.4.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1228,16 +1286,35 @@
       }
     },
     {
+      "slug": "skmore",
+      "name": "SkMore",
+      "repo": "tarna/SkMore",
+      "tracked": true,
+      "latest": null,
+      "last": {
+        "generation": "20261130-181713-0.1.0",
+        "release": "0.1.0",
+        "status": "failed",
+        "errorCode": "NO_SYNTAX"
+      }
+    },
+    {
       "slug": "sknbs",
       "name": "skNBS",
       "repo": "Eclectus-Studio/skNBS",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261130-152429-1.3",
+      "latest": {
+        "generation": "20261130-181713-1.3",
         "release": "1.3",
-        "status": "failed",
-        "errorCode": "MISSING_DEPENDENCY"
+        "file": "addons/sknbs/20261130-181713-1.3.json",
+        "syntaxCount": 8,
+        "jarSha256": "5db553e04cf22784ca89c2d3c07ca08def3a6574820bfe73946bcb1e40d07855",
+        "generatedAt": "2026-11-30T18:17:13Z"
+      },
+      "last": {
+        "generation": "20261130-181713-1.3",
+        "release": "1.3",
+        "status": "succeeded"
       }
     },
     {
@@ -1304,7 +1381,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-1.1",
+        "generation": "20261130-181713-1.1",
         "release": "1.1",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"
@@ -1374,7 +1451,7 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-152429-2.5.0",
+        "generation": "20261130-181713-2.5.0",
         "release": "2.5.0",
         "status": "failed",
         "errorCode": "TARGET_NOT_ENABLED"

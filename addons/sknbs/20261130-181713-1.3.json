@@ -1,0 +1,139 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skNBS",
+    "version": "1.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffPauseResume",
+      "name": "Pause Resume",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pause nbs %types.songplayer%",
+        "resume nbs %types.songplayer%",
+        "stop nbs %types.songplayer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSeekNBS",
+      "name": "Seek NBS",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "forward %number% seconds in nbs %types.songplayer%",
+        "rewind %number% seconds in nbs %types.songplayer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprNBSSong",
+      "name": "NBS Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "nbs song from %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "NBS Song"
+    },
+    {
+      "id": "ExprNBSPlaylist",
+      "name": "NBS Playlist",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "nbs playlist from %types.song%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "NBS Playlist"
+    },
+    {
+      "id": "ExprPlayNBS",
+      "name": "Play NBS",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play radio nbs %types.song/types.playlist% to %players%",
+        "play position nbs %types.song/types.playlist% at %location% with range %number% to %players%",
+        "play noteblock nbs %types.song/types.playlist% at %block% with range %number% to %players%",
+        "play entity nbs %types.song/types.playlist% at %entity% with range %number% to %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "NBS SongPlayer"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "song",
+      "name": "NBS Song",
+      "documented": true,
+      "description": [
+        "Represents a NoteBlockAPI Song."
+      ],
+      "patterns": [
+        "song"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "playlist",
+      "name": "NBS Playlist",
+      "documented": true,
+      "description": [
+        "Represents a NoteBlockAPI Playlist."
+      ],
+      "patterns": [
+        "playlist"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "songplayer",
+      "name": "NBS SongPlayer",
+      "documented": true,
+      "description": [
+        "Represents a NoteBlockAPI SongPlayer (a currently playing song)."
+      ],
+      "patterns": [
+        "songplayer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 8,
+    "ambiguous": 0,
+    "undocumented": 5
+  }
+}

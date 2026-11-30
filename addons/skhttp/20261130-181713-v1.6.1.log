@@ -1,0 +1,198 @@
+[…]
+tServicesDiscoveryService.getUrl(MinecraftServicesDiscoveryService.java:125) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at com.mojang.authlib.services.MinecraftServicesDiscoveryService.lambda$getServicesKeySet$0(MinecraftServicesDiscoveryService.java:117) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at com.mojang.authlib.services.RetryableFetch$1.run(RetryableFetch.java:40) ~[authlib-10.0.77.jar:26.3-270-98df9e0]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:14:45 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 939.7ms
+[18:14:45 INFO]: Found new data pack paper, loading it automatically
+[18:14:46 INFO]: No existing world data, creating new world
+[18:14:47 INFO]: Loaded 1866 advancements
+[18:14:47 INFO]: Starting minecraft server version 26.3
+[18:14:47 INFO]: Loading properties
+[18:14:47 INFO]: This server is running Paper version 26.3-270-main@98df9e0 (2026-11-29T15:27:09Z) (Implementing API version 26.3.build.270-stable)
+[18:14:47 INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[18:14:47 INFO]: Server Ping Player Sample Count: 12
+[18:14:47 INFO]: Using 4 threads for Netty based IO
+[18:14:48 INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[18:14:48 INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[18:14:48 INFO]: Default game type: SURVIVAL
+[18:14:48 INFO]: Generating keypair
+[18:14:48 INFO]: Starting Minecraft server on 127.0.0.1:25565
+[18:14:48 INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[18:14:48 INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[18:14:48 WARN]: [io.netty.util.internal.MacAddressUtil] Failed to find a usable hardware address from the network interfaces; using random bytes: 5c:4e:df:92:f2:60:80:21
+[18:14:48 INFO]: [Skript] Loading server plugin Skript v2.17.1
+[18:14:48 INFO]: [SkJson] Loading server plugin SkJson v6.0.0
+[18:14:48 INFO]: [[96mSkJson[0m] [0mConfig file created at: config.yml[0m
+[18:14:48 INFO]: [[96mSkJson[0m] [0mLoaded config file: /work/plugins/SkJson/config.yml[0m
+[18:14:48 INFO]: [[96mSkJson[0m] [0m[92m✓ Fallback enabled.[0m
+[18:14:48 INFO]: [[96mSkJson[0m] [0m[37m[1mWATCHER* [0mWatch type set to DEFAULT - standard file watching[0m
+[18:14:48 INFO]: [[96mSkJson[0m] [0mChecking for updates[0m
+[18:14:48 ERROR]: [[96mSkJson[91m] [91mUpdate failed api.github.com[0m
+[18:14:48 INFO]: [[96mSkJson[0m] [0mJson watchers found & enabled.[0m
+[18:14:48 INFO]: [SkmcSyntaxExporter] Loading server plugin SkmcSyntaxExporter v1.0.0
+[18:14:48 INFO]: [SkHttp] Loading server plugin SkHttp v1.6.1
+[18:14:48 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:14:48 WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:14:48 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:14:48 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:14:48 INFO]: Preparing level "world"
+[18:14:48 INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[18:14:49 INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[18:14:50 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[18:14:50 INFO]: Preparing spawn area: 100%
+[18:14:50 INFO]: Prepared spawn area in 1501 ms
+[18:14:50 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[18:14:50 INFO]: Preparing spawn area: 100%
+[18:14:50 INFO]: Prepared spawn area in 598 ms
+[18:14:50 INFO]: Done preparing level "world" (1.735s)
+[18:14:50 INFO]: [Skript] Enabling Skript v2.17.1
+[18:14:50 INFO]: [Skript] You're currently running a custom Skript version. No updates will be automatically installed.
+[18:14:52 INFO]: [Skript] Loaded 5998 aliases in 759ms
+[18:14:52 INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[18:14:52 INFO]: [SkJson] Enabling SkJson v6.0.0
+[18:14:52 INFO]: [[96mSkJson[0m] [0mEnabling SkJson...[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mHooking into server paper 26.3-270-98df9e0 (mc: 26.3)[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mServer type: PAPER_CORE[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mServer version: 26.3-270-98df9e0 (mc: 26.3)[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mServer name: paper[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mAttempting to hook into Skript plugin...[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mHooking into Skript plugin... Hooks initialized.[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mTrying register Skript addon...[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mTrying register Skript elements...[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mRegistering module: core[0m[0m
+[18:14:52 WARN]: [[96mSkJson[93m] [93mYou are using Skript-reflect, which is not compatible with this expression. Please do not use[91m 'literal <json element>[<index>]'[33m[1m but use instead of it [97m'<json element>.<index>'[33m[1m for arrays.
+ And for objects use please[97m 'literal <json element>.<key>'.[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [33mTypes [97m1[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [35mEvents [97m1[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [96mEffects [97m10[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [92mExpressions [97m17[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [31mConditions [97m7[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [92mEvent Values [97m3[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mRegistering module: http[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [35mEvents [97m1[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [37mFunctions [97m1[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [96mEffects [97m1[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [92mExpressions [97m9[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0m[90m + [92mEvent Values [97m1[0m[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mFallback properties: 4.x[0m
+[18:14:52 INFO]: [[96mSkJson[0m] [0mBStats metrics enabled.[0m
+[18:14:52 INFO]: [SkmcSyntaxExporter] Enabling SkmcSyntaxExporter v1.0.0
+[18:14:52 INFO]: [SkHttp] Enabling SkHttp v1.6.1
+[18:14:52 ERROR]: Error occurred while enabling SkHttp v1.6.1 (Is it up to date?)
+java.lang.NoSuchMethodError: 'void ch.njol.skript.registrations.EventValues.registerEventValue(java.lang.Class, java.lang.Class, ch.njol.skript.util.Getter, int)'
+	at addon.jar//lol.aabss.skhttp.elements.http.sections.EffSecSendHttpRequest.<clinit>(EffSecSendHttpRequest.java:45) ~[?:?]
+	at java.base/java.lang.Class.forName0(Native Method) ~[?:?]
+	at java.base/java.lang.Class.forName(Unknown Source) ~[?:?]
+	at Skript.jar//org.skriptlang.skript.util.ClassLoader.loadClasses(ClassLoader.java:191) ~[?:?]
+	at Skript.jar//org.skriptlang.skript.util.ClassLoader.loadClasses(ClassLoader.java:113) ~[?:?]
+	at Skript.jar//ch.njol.skript.util.Utils.getClasses(Utils.java:213) ~[?:?]
+	at Skript.jar//ch.njol.skript.SkriptAddon.loadClasses(SkriptAddon.java:77) ~[?:?]
+	at addon.jar//lol.aabss.skhttp.SkHttp.onEnable(SkHttp.java:61) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-26.3.build.270-stable.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:201) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519) ~[paper-api-26.3.build.270-stable.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:616) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:573) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:643) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:343) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1251) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:14:52 INFO]: [SkHttp] Disabling SkHttp v1.6.1
+[18:14:52 INFO]: [spark] Starting background profiler...
+[18:14:53 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:14:53 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:14:53 INFO]: Running delayed init tasks
+[18:14:53 INFO]: [Skript] Loading variables...
+[18:14:53 INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[18:14:53 INFO]: [Skript] All scripts loaded without errors.
+[18:14:53 INFO]: [Skript]     No scripts were found, maybe you should write some ;)
+[18:14:53 INFO]: [Skript] Finished loading.
+[18:14:53 INFO]: [SkmcSyntaxExporter] Wrote /output/export.json
+[18:14:53 INFO]: Done (12.760s)! For help, type "help"
+[18:14:53 INFO]: Stopping server
+[18:14:53 ERROR]: [PaperVersionFetcher] Error while parsing version list
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchMinecraftVersionList(PaperVersionFetcher.java:150) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:74) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:14:53 ERROR]: [PaperVersionFetcher] Error while parsing version
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchDistanceFromSiteApi(PaperVersionFetcher.java:209) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:76) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[18:14:53 ERROR]: *** Error obtaining version information! Cannot fetch version info ***
+[18:14:53 INFO]: [SkmcSyntaxExporter] Disabling SkmcSyntaxExporter v1.0.0
+[18:14:53 INFO]: [SkJson] Disabling SkJson v6.0.0
+[18:14:53 INFO]: [[96mSkJson[0m] [0mDisabling SkJson.[0m
+[18:14:53 INFO]: [[96mSkJson[0m] [0mUnregistering all watchers...[0m
+[18:14:53 INFO]: [[96mSkJson[0m] [0mAll watchers successfully unregistered![0m
+[18:14:53 INFO]: [[96mSkJson[0m] [0mCache storage was freed.[0m
+[18:14:53 INFO]: [Skript] Disabling Skript v2.17.1
+[18:14:53 INFO]: Saving players
+[18:14:53 INFO]: Saving worlds
+[18:14:53 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:14:53 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[18:14:53 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[18:14:53 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[18:14:53 INFO]: [ChunkHolderManager] Saved 968 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.24s
+[18:14:53 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[18:14:53 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[18:14:53 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:14:53 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[18:14:53 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[18:14:53 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[18:14:53 INFO]: [ChunkHolderManager] Saved 528 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.06s
+[18:14:53 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[18:14:53 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[18:14:53 INFO]: Waiting for all RegionFile I/O tasks to complete...
+[18:14:53 INFO]: All RegionFile I/O tasks to complete
+[18:14:53 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[18:14:53 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

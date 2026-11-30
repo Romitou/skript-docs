@@ -1,0 +1,46 @@
+{
+  "formatVersion": 1,
+  "slug": "skcoapi",
+  "name": "SkCoAPI",
+  "repo": "takejohn/SkCoAPI",
+  "generations": [
+    {
+      "id": "20261130-181713-v0.3.0",
+      "release": {
+        "tag": "v0.3.0",
+        "name": "v0.3.0",
+        "url": "https://github.com/takejohn/SkCoAPI/releases/tag/v0.3.0",
+        "prerelease": true,
+        "publishedAt": "2023-12-26T14:07:12Z"
+      },
+      "assetId": 142492436,
+      "assetName": "SkCoAPI-0.3.0.jar",
+      "jarUrl": "https://github.com/takejohn/SkCoAPI/releases/download/v0.3.0/SkCoAPI-0.3.0.jar",
+      "jarSha256": "db81c216f94e3fbf097fb19de9604473ea86577fdb04b2fba22614495d13f303",
+      "reason": "first generation",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin SkCoAPI did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-181713-v0.3.0.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "SkCoAPI",
+        "version": "0.3.0",
+        "apiVersion": "1.15"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "CoreProtect"
+      ],
+      "warnings": [
+        "SkCoAPI did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "SkCoAPI did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T18:17:13Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    }
+  ]
+}
