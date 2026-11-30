@@ -5,6 +5,34 @@
   "repo": "A248/NPCSk",
   "generations": [
     {
+      "id": "20261130-145832-0.10.0",
+      "release": {
+        "tag": "0.10.0",
+        "name": "Version 0.10.0",
+        "url": "https://github.com/A248/NPCSk/releases/tag/0.10.0",
+        "publishedAt": "2023-01-19T21:17:11Z"
+      },
+      "assetId": 92323558,
+      "assetName": "NPCSK_v0.10.0.jar",
+      "jarUrl": "https://github.com/A248/NPCSk/releases/download/0.10.0/NPCSK_v0.10.0.jar",
+      "jarSha256": "9b13521e72490d74432169fffbc096a6a53556612ebb2ab76153e9b6e6552332",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "MISSING_DEPENDENCY",
+      "errorMessage": "NPCSK requires UniversalRegistryPlugin, absent from deps.json",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "NPCSK",
+        "version": "0.10.0",
+        "apiVersion": ""
+      },
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-11-30T14:58:32Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
+    {
       "id": "20261129-200607-0.10.0",
       "release": {
         "tag": "0.10.0",

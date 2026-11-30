@@ -5,6 +5,42 @@
   "repo": "pqtriick/LabySK",
   "generations": [
     {
+      "id": "20261130-145832-mcv_1.21",
+      "release": {
+        "tag": "mcv_1.21",
+        "name": "LabySK V2.6.3 (For MC 1.21.1)",
+        "url": "https://github.com/pqtriick/LabySK/releases/tag/mcv_1.21",
+        "publishedAt": "2024-09-01T14:11:22Z"
+      },
+      "assetId": 321177717,
+      "assetName": "LabySK-2.6.3.jar",
+      "jarUrl": "https://github.com/pqtriick/LabySK/releases/download/mcv_1.21/LabySK-2.6.3.jar",
+      "jarSha256": "eb1e3c49bce57c8f2f04d0fd98b8eeb9765d214d9e6daea015da08cabd875ff7",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin LabySK did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-145832-mcv_1.21.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "LabySK",
+        "version": "2.6.3",
+        "apiVersion": "1.20"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: Citizens. The syntaxes LabySK only registers when they are installed are missing.",
+        "LabySK did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "LabySK did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T14:58:32Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
+    {
       "id": "20261129-200607-mcv_1.21",
       "release": {
         "tag": "mcv_1.21",

@@ -5,6 +5,41 @@
   "repo": "movingemoji/nAddon",
   "generations": [
     {
+      "id": "20261130-145832-ver1.2.1-2",
+      "release": {
+        "tag": "ver1.2.1-2",
+        "name": "Prefixの文字制限などを解除する実装",
+        "url": "https://github.com/movingemoji/nAddon/releases/tag/ver1.2.1-2",
+        "publishedAt": "2025-03-30T16:17:35Z"
+      },
+      "assetId": 242066929,
+      "assetName": "nAddon-1.2.1.jar",
+      "jarUrl": "https://github.com/movingemoji/nAddon/releases/download/ver1.2.1-2/nAddon-1.2.1.jar",
+      "jarSha256": "5c569972b28a7e618248043ea3c166b77181925172764467d4385f340fa0cefd",
+      "reason": "retry: deps.json changed",
+      "status": "failed",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "errorMessage": "The plugin nAddon did not enable (missing dependency, incompatible server or Skript version?): see the server log",
+      "log": "20261130-145832-ver1.2.1-2.log",
+      "syntaxCount": 0,
+      "plugin": {
+        "name": "nAddon",
+        "version": "1.2.1",
+        "apiVersion": "1.8"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [
+        "nAddon did not load on Minecraft 1.21.11 (TARGET_NOT_ENABLED)",
+        "nAddon did not load on Minecraft 26.3 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-11-30T14:58:32Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "b98c33eabf5fd669"
+    },
+    {
       "id": "20261129-200607-ver1.2.1-2",
       "release": {
         "tag": "ver1.2.1-2",

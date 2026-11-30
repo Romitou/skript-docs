@@ -1,0 +1,195 @@
+[…]
+ervices.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(Unknown Source) ~[?:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readServiceResponse(MinecraftClient.java:130) ~[authlib-10.0.77.jar:?]
+	... 10 more
+[14:53:39 WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[14:53:39 WARN]: Failed to connect
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+	at com.mojang.authlib.services.MinecraftServicesDiscoveryService.getEndpoint(MinecraftServicesDiscoveryService.java:139) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at com.mojang.authlib.services.MinecraftServicesDiscoveryService.getUrl(MinecraftServicesDiscoveryService.java:125) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at com.mojang.authlib.services.MinecraftServicesDiscoveryService.lambda$getServicesKeySet$0(MinecraftServicesDiscoveryService.java:117) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at com.mojang.authlib.services.RetryableFetch$1.run(RetryableFetch.java:40) ~[authlib-10.0.77.jar:26.3-270-98df9e0]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[14:53:39 WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[14:53:39 WARN]: Failed to connect
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+	at com.mojang.authlib.services.MinecraftServicesDiscoveryService.getEndpoint(MinecraftServicesDiscoveryService.java:139) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at com.mojang.authlib.services.MinecraftServicesDiscoveryService.getUrl(MinecraftServicesDiscoveryService.java:125) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at com.mojang.authlib.services.MinecraftServicesDiscoveryService.lambda$getServicesKeySet$0(MinecraftServicesDiscoveryService.java:117) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at com.mojang.authlib.services.RetryableFetch$1.run(RetryableFetch.java:40) ~[authlib-10.0.77.jar:26.3-270-98df9e0]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[14:53:39 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 695.9ms
+[14:53:39 INFO]: Found new data pack paper, loading it automatically
+[14:53:40 INFO]: No existing world data, creating new world
+[14:53:41 INFO]: Loaded 1866 advancements
+[14:53:41 INFO]: Starting minecraft server version 26.3
+[14:53:41 INFO]: Loading properties
+[14:53:41 INFO]: This server is running Paper version 26.3-270-main@98df9e0 (2026-11-29T15:27:09Z) (Implementing API version 26.3.build.270-stable)
+[14:53:41 INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[14:53:41 INFO]: Server Ping Player Sample Count: 12
+[14:53:41 INFO]: Using 4 threads for Netty based IO
+[14:53:41 INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[14:53:41 INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[14:53:41 INFO]: Default game type: SURVIVAL
+[14:53:41 INFO]: Generating keypair
+[14:53:41 INFO]: Starting Minecraft server on 127.0.0.1:25565
+[14:53:42 INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[14:53:42 INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[14:53:42 WARN]: [io.netty.util.internal.MacAddressUtil] Failed to find a usable hardware address from the network interfaces; using random bytes: 40:7c:35:92:ba:96:ae:96
+[14:53:42 INFO]: [Skript] Loading server plugin Skript v2.17.1
+[14:53:42 INFO]: [SkmcSyntaxExporter] Loading server plugin SkmcSyntaxExporter v1.0.0
+[14:53:42 INFO]: [jobssk] Loading server plugin jobssk v1.0.2
+[14:53:42 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:53:42 WARN]: The server will make no attempt to authenticate usernames. Beware.
+[14:53:42 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:53:42 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:53:42 INFO]: Preparing level "world"
+[14:53:42 INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[14:53:43 INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[14:53:43 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[14:53:43 INFO]: Preparing spawn area: 100%
+[14:53:43 INFO]: Prepared spawn area in 1502 ms
+[14:53:43 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[14:53:43 INFO]: Preparing spawn area: 100%
+[14:53:43 INFO]: Prepared spawn area in 544 ms
+[14:53:43 INFO]: Done preparing level "world" (1.722s)
+[14:53:43 INFO]: [Skript] Enabling Skript v2.17.1
+[14:53:44 INFO]: [Skript] You're currently running a custom Skript version. No updates will be automatically installed.
+[14:53:46 INFO]: [Skript] Loaded 5998 aliases in 765ms
+[14:53:46 INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[14:53:46 INFO]: [SkmcSyntaxExporter] Enabling SkmcSyntaxExporter v1.0.0
+[14:53:46 INFO]: [jobssk] Enabling jobssk v1.0.2
+[14:53:46 INFO]: [jobssk] Starting JobsSK...
+[14:53:46 ERROR]: Error occurred while enabling jobssk v1.0.2 (Is it up to date?)
+java.lang.NoClassDefFoundError: com/gamingmesh/jobs/Jobs
+	at addon.jar//io.github.antasianetwork.jobssk.JobsSK.onEnable(JobsSK.java:26) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-26.3.build.270-stable.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:201) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519) ~[paper-api-26.3.build.270-stable.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:616) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:573) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:643) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:343) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1251) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) ~[paper-26.3.jar:26.3-270-98df9e0]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: com.gamingmesh.jobs.Jobs
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:208) ~[paper-api-26.3.build.270-stable.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:175) ~[paper-api-26.3.build.270-stable.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(Unknown Source) ~[?:?]
+	... 12 more
+[14:53:46 INFO]: [jobssk] Disabling jobssk v1.0.2
+[14:53:46 INFO]: [spark] Starting background profiler...
+[14:53:46 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[14:53:46 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:53:46 INFO]: Running delayed init tasks
+[14:53:46 INFO]: [Skript] Loading variables...
+[14:53:46 INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[14:53:46 INFO]: [Skript] All scripts loaded without errors.
+[14:53:46 INFO]: [Skript]     No scripts were found, maybe you should write some ;)
+[14:53:46 INFO]: [Skript] Finished loading.
+[14:53:46 INFO]: [SkmcSyntaxExporter] Wrote /output/export.json
+[14:53:46 INFO]: Done (11.748s)! For help, type "help"
+[14:53:46 INFO]: Stopping server
+[14:53:46 ERROR]: [PaperVersionFetcher] Error while parsing version list
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchMinecraftVersionList(PaperVersionFetcher.java:150) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:74) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[14:53:46 ERROR]: [PaperVersionFetcher] Error while parsing version
+java.net.UnknownHostException: fill.papermc.io
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/java.net.Socket.connect(Unknown Source) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source) ~[?:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.fetchDistanceFromSiteApi(PaperVersionFetcher.java:209) ~[paper-26.3.jar:?]
+	at com.destroystokyo.paper.PaperVersionFetcher.getUpdateStatusStartupMessage(PaperVersionFetcher.java:76) ~[paper-26.3.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[?:?]
+[14:53:46 ERROR]: *** Error obtaining version information! Cannot fetch version info ***
+[14:53:46 INFO]: [SkmcSyntaxExporter] Disabling SkmcSyntaxExporter v1.0.0
+[14:53:46 INFO]: [Skript] Disabling Skript v2.17.1
+[14:53:46 INFO]: Saving players
+[14:53:46 INFO]: Saving worlds
+[14:53:46 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[14:53:46 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[14:53:46 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[14:53:46 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[14:53:46 INFO]: [ChunkHolderManager] Saved 968 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.26s
+[14:53:46 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[14:53:46 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[14:53:46 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:53:46 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[14:53:46 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[14:53:46 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[14:53:46 INFO]: [ChunkHolderManager] Saved 528 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.09s
+[14:53:46 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[14:53:46 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[14:53:46 INFO]: Waiting for all RegionFile I/O tasks to complete...
+[14:53:46 INFO]: All RegionFile I/O tasks to complete
+[14:53:46 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[14:53:46 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
