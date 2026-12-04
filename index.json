@@ -1323,16 +1323,16 @@
       "repo": "ahmadmsaleem/skNetwork",
       "tracked": true,
       "latest": {
-        "generation": "20261129-193350-v1.1.0",
-        "release": "v1.1.0",
-        "file": "addons/sknetwork/20261129-193350-v1.1.0.json",
+        "generation": "20261204-075411-v1.2.0",
+        "release": "v1.2.0",
+        "file": "addons/sknetwork/20261204-075411-v1.2.0.json",
         "syntaxCount": 34,
-        "jarSha256": "f32fbfd8fd69446cdb854b82ede402779eac950273b09e19bd15c64a4fb79491",
-        "generatedAt": "2026-11-29T19:33:50Z"
+        "jarSha256": "535c113262b2cf6289fad79d530aec2bfed9aa3eec768e91ec3e293e219f9ee2",
+        "generatedAt": "2026-12-04T07:54:11Z"
       },
       "last": {
-        "generation": "20261129-193350-v1.1.0",
-        "release": "v1.1.0",
+        "generation": "20261204-075411-v1.2.0",
+        "release": "v1.2.0",
         "status": "succeeded"
       }
     },

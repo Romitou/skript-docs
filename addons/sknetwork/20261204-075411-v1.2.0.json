@@ -1,0 +1,701 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skNetwork",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "network_sync",
+      "name": "On Network Sync",
+      "documented": true,
+      "description": [
+        "Fires on this server once its copy of the network variables is filled in and the proxy is accepting writes.\nIt fires again after every reconnect, so use it to rebuild anything this server owns while it is running. A crash never fires `on quit`, so a cross-server player list keeps everyone who was online when the server died until something clears it.\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "network sync[ed]"
+      ],
+      "examples": [
+        "on network sync:\n\tdelete {?online::%network server name%::*}\n\tloop all players:\n\t\tadd loop-player's name to {?online::%network server name%::*}"
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "network_player_quit",
+      "name": "On Network Player Quit",
+      "documented": true,
+      "description": [
+        "Fires when somebody leaves the network altogether. It fires on every server.\nMoving between two servers does not fire this. The proxy holds a quit back for a moment and turns it into a switch if they turn up on another server, so this only fires once they are really gone.\nA server losing the proxy looks the same as its players leaving, so they quit once the grace is up and join again when it reconnects, without anybody having moved.\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "network player (quit|leave|disconnect)[ed]"
+      ],
+      "examples": [
+        "on network player quit:\n\tdelete {?online::%event-networkplayer%}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "network_player_join",
+      "name": "On Network Player Join",
+      "documented": true,
+      "description": [
+        "Fires when somebody joins the network. It fires on every server, not only the one they landed on.\nThat server also runs its own `on join`, so both fire there. Compare `the new network server` with `network server name` when only the server holding them should act.\nSomebody moving between two servers is a switch, not a quit followed by a join.\nThis is a diff, not a record of arrivals. A proxy restart empties what the proxy knows, so the first report from each backend afterwards reads as a fresh arrival and this fires again for everyone who was already online. One backend reconnecting does the same for its own players. Rebuild state here rather than adding to a running total, or the total counts a restart as a join.\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "network player join[ed]"
+      ],
+      "examples": [
+        "on network player join:\n\tset {?online::%event-networkplayer%} to the new network server"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "network_server_switch",
+      "name": "On Network Server Switch",
+      "documented": true,
+      "description": [
+        "Fires when somebody moves from one server to another. It fires on every server, including the two they moved between.\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "network server switch[ed]"
+      ],
+      "examples": [
+        "on network server switch:\n\tbroadcast \"%event-networkplayer%: %the previous network server% -\u003e %the new network server%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "network_disconnect",
+      "name": "On Network Disconnect",
+      "documented": true,
+      "description": [
+        "Fires on this server when it loses the proxy.\nReads keep working from the copy this server already holds. Writes are refused until it reconnects.\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "network disconnect[ed]"
+      ],
+      "examples": [
+        "on network disconnect:\n\tbroadcast \"Lost the proxy. Balances are read only for now.\""
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "network_variable_change",
+      "name": "On Network Variable Change",
+      "documented": true,
+      "description": [
+        "Fires on every server the moment a network variable changes, including the one that wrote it.\nGive it a name to listen to one branch instead of every write on the network. A `*` is a wildcard, the same as `/sknetproxy dump`.\nThat name is the stored key, not a variable name, so a `%player%` written inside it is never filled in. Match the branch with `*` and read `the changed variable` to find out who it was.\nNothing fires while a snapshot is arriving, so a server joining does not replay the whole map as changes.\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "network variable change [of %text%]"
+      ],
+      "examples": [
+        "on network variable change of \"inbox::*\":\n\tset {_who} to the last element of (the changed variable split at \"::\")\n\tset {_player} to {_who} parsed as offline player\n\tif {_player} is online:\n\t\tsend the new value to {_player}"
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondNetworkSynced",
+      "name": "Network Is Synced",
+      "documented": true,
+      "description": [
+        "Checks whether this server has finished its first sync with the proxy.\nUntil it has, the local copy of the network variables is empty. Every `is not set` check says yes, even for values that other servers can see, and writes are refused.\nGuard anything that reads or writes a network variable on join with this.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "network is synced",
+        "network (is not|isn't) synced"
+      ],
+      "examples": [
+        "on join:\n\tif network is not synced:\n\t\tkick player due to \"The network is still starting up. Try again in a moment.\"\n\t\tstop"
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondAtomicChange",
+      "name": "Atomic Change Outcome",
+      "documented": true,
+      "description": [
+        "Checks what the proxy did with the last `atomically ... and wait` in this trigger.\nThere are three answers, not two. The proxy took the change, the proxy refused it, or the proxy never replied.\nOnly a refusal proves the change did not happen. When no reply comes back, the proxy may have applied the change and lost the answer, so treat that as unknown.\n`failed` covers a refusal and a timeout together. Use it only where you would handle both the same way.\nA trigger that never waited has no answer, so all of these are false.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Atomic-Changes"
+      ],
+      "patterns": [
+        "[the] atomic change (succeeded|was accepted)",
+        "[the] atomic change (failed|was refused)",
+        "[the] atomic change (timed out|went unanswered)",
+        "[the] atomic change (was answered|did not time out)"
+      ],
+      "examples": [
+        "atomically remove 100 from {?coins::%player%} without going below 0 and wait\nif the atomic change succeeded:\n\tsend \"Bought. You have %the atomic result% left.\"\nelse if the atomic change timed out:\n\tsend \"The network is slow right now. Try again in a moment.\"\nelse:\n\tsend \"Not enough: %the atomic error%\""
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondServerOnline",
+      "name": "Network Server Is Online",
+      "documented": true,
+      "description": [
+        "Checks whether a server is connected to the proxy right now.\nA server that is running but has not finished syncing does not count, because nothing sent to it would arrive yet.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "network server[s] %texts% (is|are) online",
+        "network server[s] %texts% (isn't|is not|aren't|are not) online"
+      ],
+      "examples": [
+        "if network server \"survival\" is online:\n\tconnect network player player to \"survival\"\nelse:\n\tsend \"\u0026cSurvival is down.\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondNetworkPlayerOnline",
+      "name": "Network Player Is Online",
+      "documented": true,
+      "description": [
+        "Checks whether somebody is online anywhere on the network, not just on this server.\nAnswered from the player list the proxy pushes, so it stays right while this server holds nobody.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "network player[s] %types.networkplayer% (is|are) online",
+        "network player[s] %types.networkplayer% (isn't|is not|aren't|are not) online"
+      ],
+      "examples": [
+        "if network player \"Notch\" is online:\n\tsend network message \"\u0026aWelcome back.\" to network player \"Notch\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffConnectPlayer",
+      "name": "Connect Network Player",
+      "documented": true,
+      "description": [
+        "Moves a player to another server on the proxy.\nThis is the one thing the proxy has to do itself, so it is the only syntax here that stops working when `players` is off in the proxy config.\nNothing happens if that player is not on the network, or the server name is not one the proxy knows.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "(connect|send) network player[s] %types.networkplayer% to [server] %text%"
+      ],
+      "examples": [
+        "connect network player player to \"survival\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffNetworkActionBar",
+      "name": "Network Action Bar",
+      "documented": true,
+      "description": [
+        "Shows an action bar to a player anywhere on the network.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "send network action[ ]bar %objects% to network player[s] %types.networkplayer%",
+        "send network action[ ]bar %objects% (across|to) [the] [whole] network"
+      ],
+      "examples": [
+        "send network action bar \"\u0026cThe event starts in 10 seconds\" to network players \"Notch\" and \"eult\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffNetworkMessage",
+      "name": "Network Message",
+      "documented": true,
+      "description": [
+        "Sends a message to a player anywhere on the network, whichever server they are on.\nThe message is styled here and rendered there, so colours, hover text and clickable parts all survive the trip.\nA player nobody is holding is skipped. Nothing is queued for someone offline.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "send network message %objects% to network player[s] %types.networkplayer%",
+        "broadcast %objects% (across|to) [the] network"
+      ],
+      "examples": [
+        "send network message \"\u0026aYou were paid 50 coins.\" to network player \"Notch\"",
+        "broadcast \"\u0026e%player% just won the event!\" across the network"
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffServerCommand",
+      "name": "Network Console Command",
+      "documented": true,
+      "description": [
+        "Runs a command on another server's console.\nOff unless `remote-commands` is turned on in the proxy config. Anyone who can write a script on one backend would otherwise have console on every backend, so the proxy refuses and says so in its log.\nLeave the server out to run it everywhere, including here.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "execute [console] command %text% on network server[s] %texts%",
+        "execute [console] command %text% on [the] [whole] network"
+      ],
+      "examples": [
+        "execute command \"save-all\" on network server \"survival\"",
+        "execute command \"whitelist reload\" on the network"
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAtomic",
+      "name": "Atomically Change A Network Variable",
+      "documented": true,
+      "description": [
+        "Changes a network variable on the proxy instead of on this server.\nTwo servers running a plain `add` at the same moment both read the same number, so one of the two adds is lost. The proxy does the sum on the one thread that owns the data, so that cannot happen.\nA plain `remove` is only subtraction and will go past zero without complaining. Use `without going below` whenever you are spending money.\n`set ... if it is not set` is how you hand out a starting balance once for the whole network, no matter which server sees the player first.\nAdd `and wait` to hold the trigger until the proxy replies, then read the outcome with `the atomic change succeeded` and `the atomic result`. Everything after it runs on a later tick, so the usual Skript delay rules apply: you cannot cancel the event past that point, and it does not belong in a function.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Atomic-Changes"
+      ],
+      "patterns": [
+        "atomically add %number% to %objects% [and wait]",
+        "atomically (remove|subtract) %number% from %objects% [and wait]",
+        "atomically set %objects% to %object% if it( is|'s) not set [and wait]",
+        "atomically set %objects% to %object% if it( is|'s) %object% [and wait]",
+        "atomically (remove|subtract|take) %number% from %objects% without going below %number% [and wait]"
+      ],
+      "examples": [
+        "atomically add 50 to {?coins::%player%}\natomically remove 50 from {?coins::%player%}\natomically set {?coins::%player%} to 100 if it is not set\natomically set {?rank::%player%} to \"vip\" if it is \"default\"",
+        "# spending money safely, on any server\natomically remove 250 from {?coins::%player%} without going below 0 and wait\nif the atomic change succeeded:\n\tgive player a diamond\n\tsend \"You have %the atomic result% coins left.\"\nelse:\n\tsend \"Not enough: %the atomic error%\""
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffNetworkTabList",
+      "name": "Network Tab List Header And Footer",
+      "documented": true,
+      "description": [
+        "Sets the tab list header, footer or both for a player anywhere on the network.\nOnly the part you name is changed, so setting a footer leaves the header alone. A player nobody is holding is skipped.\nThe server holding them may set its own afterwards, which replaces this.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "set network tab[ ]list header of network player[s] %types.networkplayer% to %objects%",
+        "set network tab[ ]list footer of network player[s] %types.networkplayer% to %objects%",
+        "set network tab[ ]list header to %objects% and footer to %objects% of network player[s] %types.networkplayer%",
+        "set network tab[ ]list header to %objects% (across|to) [the] network",
+        "set network tab[ ]list footer to %objects% (across|to) [the] network",
+        "set network tab[ ]list header to %objects% and footer to %objects% (across|to) [the] network"
+      ],
+      "examples": [
+        "set network tab list header of network player \"Notch\" to \"\u0026aMy Network\"",
+        "set network tab list header to \"\u0026aMy Network\" and footer to \"\u00267play.example.com\" across the network"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffNetworkSound",
+      "name": "Network Sound",
+      "documented": true,
+      "description": [
+        "Plays a sound to a player anywhere on the network, whichever server they are on.\nThe sound is played at that player's own location, so it follows them rather than coming from a fixed point. A player nobody is holding is skipped.\nNames are the same ones `play sound` takes, so a resource pack sound works if that player's server has the pack.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "play network sound %text% [(at|with) volume %number%] [(and|at|with) pitch %number%] to network player[s] %types.networkplayer%",
+        "play network sound %text% [(at|with) volume %number%] [(and|at|with) pitch %number%] (across|to) [the] network"
+      ],
+      "examples": [
+        "play network sound \"entity.player.levelup\" to network player \"Notch\"",
+        "play network sound \"block.note_block.pling\" with volume 0.5 and pitch 2 across the network"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffNetworkTitle",
+      "name": "Network Title",
+      "documented": true,
+      "description": [
+        "Shows a title to a player anywhere on the network, whichever server they are on.\nThe title is styled here and rendered there, so colours and fonts survive the trip. A player nobody is holding is skipped.\nLeave the times out for Minecraft's own defaults.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "send network title %objects% [with subtitle %objects%] to network player[s] %types.networkplayer% [for %time span%] [with fade[( |-)]in %time span%] [and fade[( |-)]out %time span%]",
+        "send network title %objects% [with subtitle %objects%] (across|to) [the] network [for %time span%] [with fade[( |-)]in %time span%] [and fade[( |-)]out %time span%]"
+      ],
+      "examples": [
+        "send network title \"\u0026aWelcome back\" with subtitle \"\u00267You were away for a while\" to network player \"Notch\"",
+        "send network title \"\u0026cServer restarting\" across the network for 5 seconds with fade in 1 second and fade out 1 second"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprNetworkServers",
+      "name": "Network Servers",
+      "documented": true,
+      "description": [
+        "Every server currently connected to the proxy, by name.\nRead from this server's own copy, so it costs nothing. A server that has lost the proxy reports an empty list rather than a stale one.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] network servers"
+      ],
+      "examples": [
+        "command /servers:\n\ttrigger:\n\t\tsend \"Online: %all network servers%\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprServerName",
+      "name": "Network Server Name",
+      "documented": true,
+      "description": [
+        "The name this server goes by on the network.\nIt is the `server-name` value from this server's skNetwork config, or `server-\u003cport\u003e` when that is left blank.\nOne script can be pushed to every server at once, so this is how a single file can behave differently depending on where it landed.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "network server name",
+        "name of th[e|is] network server"
+      ],
+      "examples": [
+        "on join:\n\tadd player's name to {?online::%network server name%::*}\n\non quit:\n\tremove player's name from {?online::%network server name%::*}"
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprNetworkPing",
+      "name": "Network Ping Motd, Max Players And Player Count",
+      "documented": true,
+      "description": [
+        "What the proxy answers server list pings with, for everyone looking at the network in their server list.\nSetting one sends it to the proxy, which answers every ping from then on without asking any server. Reads come from this server's own copy.\nA value set here outlives a proxy restart. Reset one and the proxy answers that part of the ping exactly as it would without skNetwork.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "[the] network (motd|message of the day)",
+        "[the] network max[imum] players",
+        "[the] network player count"
+      ],
+      "examples": [
+        "on network sync:\n\tset network motd to \"\u0026aMy Network \u00267| \u0026fnow with skyblock\"\n\tset network max players to 500",
+        "every 10 seconds:\n\tset network player count to size of all network players",
+        "command /clearmotd:\n\ttrigger:\n\t\treset network motd"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprAtomicResult",
+      "name": "Atomic Result",
+      "documented": true,
+      "description": [
+        "The value the proxy holds after it took the last `atomically ... and wait`. For an add, that is the new total.\nThe proxy worked this number out itself, so it is right even when the change has not reached this server's own copy yet.\nEmpty when the proxy refused the change, and empty when no reply came back.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Atomic-Changes"
+      ],
+      "patterns": [
+        "[the] atomic result"
+      ],
+      "examples": [
+        "atomically add 50 to {?coins::%player%} and wait\nif the atomic change succeeded:\n\tsend \"You now have %the atomic result% coins.\""
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprAtomicError",
+      "name": "Atomic Error",
+      "documented": true,
+      "description": [
+        "Why the proxy refused the last `atomically ... and wait`, or why no reply came back.\nA refusal reads like `already set`, `current value does not match`, or a message naming the variable that would drop below its floor. Those all mean the change did not happen.\nA timeout instead says that whether it applied is unknown. Use `the atomic change timed out` to tell the two apart rather than reading this text.\nEmpty when the change was taken.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Atomic-Changes"
+      ],
+      "patterns": [
+        "[the] atomic (error|refusal reason)"
+      ],
+      "examples": [
+        "atomically set {?rank::%player%} to \"vip\" if it is \"default\" and wait\nif the atomic change was refused:\n\tsend \"Could not promote: %the atomic error%\""
+      ],
+      "since": [
+        "0.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEventNetworkServer",
+      "name": "Previous / New Network Server",
+      "documented": true,
+      "description": [
+        "Inside `on network player join`, `on network player quit` and `on network server switch`, the servers either side of the move.\nA join has no previous server and a quit has no new one, so the one that does not apply is unset.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "[the] (previous|old|past) network server",
+        "[the] (new|current) network server"
+      ],
+      "examples": [
+        "on network server switch:\n\tbroadcast \"%event-networkplayer% went from %the previous network server% to %the new network server%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprChangedVariable",
+      "name": "Changed Network Variable",
+      "documented": true,
+      "description": [
+        "Inside `on network variable change`, the name that changed and the values either side of the change.\nThe name carries no prefix, because that is how it travels between servers. A delete leaves the new value unset.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Sync-and-Events"
+      ],
+      "patterns": [
+        "[the] changed [network] variable",
+        "[the] new value",
+        "[the] (old|previous) value"
+      ],
+      "examples": [
+        "on network variable change of \"coins::*\":\n\tbroadcast \"%the changed variable% went from %the old value% to %the new value%\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNetworkPlayerDetail",
+      "name": "Network Player Name / UUID",
+      "documented": true,
+      "description": [
+        "The name or the UUID of a network player.\nThe proxy sends names, so a UUID is filled in from this server's own knowledge of that player and is not set for somebody it has never seen.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "[the] name[s] of network player[s] %types.networkplayer%",
+        "[the] (uuid[s]|unique id[s]) of network player[s] %types.networkplayer%"
+      ],
+      "examples": [
+        "set {_who} to network player \"069a79f4-44e9-4726-a5be-fca90e38aaf5\"\nsend \"That UUID belongs to %name of network player {_who}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerServer",
+      "name": "Network Server Of Player",
+      "documented": true,
+      "description": [
+        "Which server a player is on, by name, or nothing when nobody on the network is holding them.\nUse it before moving somebody, so you do not connect them to the server they are already standing on.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "network server of [network] [player[s]] %types.networkplayer%",
+        "%types.networkplayer%'[s] network server"
+      ],
+      "examples": [
+        "command /find \u003ctext\u003e:\n\ttrigger:\n\t\tset {_where} to network server of arg-1\n\t\tif {_where} is set:\n\t\t\tsend \"%arg-1% is on %{_where}%.\"\n\t\telse:\n\t\t\tsend \"%arg-1% is not online.\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprServerMaxPlayers",
+      "name": "Network Server Max Players",
+      "documented": true,
+      "description": [
+        "How many players a server on the network will let in.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "[the] (max[imum] player count|[max[imum]] player limit) of network server %text%"
+      ],
+      "examples": [
+        "if size of network players on \"lobby\" \u003e= max player count of network server \"lobby\":\n\tsend \"\u0026cThe lobby is full.\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprNetworkPlayer",
+      "name": "Network Player",
+      "documented": true,
+      "description": [
+        "Somebody on the network, from a name, a UUID or a real player.\nUsed in a variable name it is spelled the way Skript spells a player, so `{?coins::%network player \"Notch\"%}` is the same key a script on the server holding them writes.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "network player[s] %types.networkplayer%"
+      ],
+      "examples": [
+        "set {_who} to network player \"Notch\"\nsend network message \"\u0026aHello.\" to network player {_who}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Network Player"
+    },
+    {
+      "id": "ExprNetworkPlayerProperty",
+      "name": "Network Player Details",
+      "documented": true,
+      "description": [
+        "The ping, address, display name, locale or playtime of somebody anywhere on the network.\nThe server holding them reports these, and every other server reads its own copy, so none of this waits on the wire.\nOnly what changed is sent, so a ping is at most a few seconds old and moves in steps of 5ms. Playtime counts up on its own between reports.\nNothing is set for somebody nobody is holding.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "[the] ping of network player[s] %types.networkplayer%",
+        "[the] (ip|address|ip address) of network player[s] %types.networkplayer%",
+        "[the] display name of network player[s] %types.networkplayer%",
+        "[the] locale of network player[s] %types.networkplayer%",
+        "[the] play[ ]time of network player[s] %types.networkplayer%"
+      ],
+      "examples": [
+        "on network server switch:\n\tbroadcast \"%event-networkplayer% arrived with a ping of %ping of network player event-networkplayer%ms\"",
+        "on network player join:\n\tif playtime of network player event-networkplayer is less than 10 minutes:\n\t\tbroadcast \"\u0026aWelcome %display name of network player event-networkplayer%!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNetworkPlayers",
+      "name": "Network Players",
+      "documented": true,
+      "description": [
+        "Everyone online across the whole network, or on the servers you name, as network players.\nThis replaces keeping your own list in a variable. The proxy rebuilds it whenever a server joins or leaves, so a server that crashes takes its players with it instead of leaving them listed forever.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] network players (on|of) [server[s]] %texts%",
+        "[(all [[of] the]|the)] network players"
+      ],
+      "examples": [
+        "send \"%size of all network players% online\"",
+        "send \"On the hubs: %network players on \"lobby\" and \"lobby2\"%\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Network Player"
+    },
+    {
+      "id": "ExprServerWhitelist",
+      "name": "Network Server Whitelist",
+      "documented": true,
+      "description": [
+        "The names on another server's whitelist.\nThat server reports its own, so this is the list it will actually enforce, not a copy kept somewhere else.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] whitelisted players of network server %text%"
+      ],
+      "examples": [
+        "set {_allowed::*} to whitelisted players of network server \"survival\"\nif \"%player%\" is not {_allowed::*}:\n\tsend \"\u0026cYou are not whitelisted on survival.\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprServerDetail",
+      "name": "Network Server Details",
+      "documented": true,
+      "description": [
+        "The message of the day or the Minecraft version a server on the network reports.\nEach server reports its own, so this is what that server actually holds rather than what the proxy was configured to expect.\n\nGuide: https://github.com/ahmadmsaleem/skNetwork/wiki/Network-Players"
+      ],
+      "patterns": [
+        "[the] (message of the day|motd) of network server %text%",
+        "[the] version of network server %text%"
+      ],
+      "examples": [
+        "send \"survival runs %version of network server \"survival\"%\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "networkplayer",
+      "name": "Network Player",
+      "documented": true,
+      "description": [
+        "Somebody on the network, wherever they are. Accepts a name, a UUID or a real player.\nReads come from the player list the proxy already pushes to this server, so nothing waits on the wire."
+      ],
+      "patterns": [
+        "network player \"Notch\""
+      ],
+      "examples": [
+        "set {_who} to network player \"Notch\"\nsend \"%{_who}% is on %network server of {_who}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 34,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}
