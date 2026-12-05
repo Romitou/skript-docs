@@ -1,0 +1,253 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkBriggy",
+    "version": "1.8.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondPredicateMatch",
+      "name": "Predicate Match",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stacks/blocks% match[es] (item|block) predicate %predicate%",
+        "%item stacks/blocks% (doesn't|don't|do not) match[es] (item|block) predicate %predicate%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffApplySuggestion",
+      "name": "Apply Suggestion",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply suggestion %text% with tooltip %~object%",
+        "apply suggestion[s] %~objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprArgSuggestions",
+      "name": "Arg Suggestions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "suggestions of arg[ument][s] %texts/numbers%",
+        "suggestions of %texts/numbers% arg[ument][s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprParticleDataParticle",
+      "name": "Particle Data Particle",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] particle type of %particle data%",
+        "%particle data%'[s] particle type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "bukkit particle"
+    },
+    {
+      "id": "ExprRunCommand",
+      "name": "Run Command",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "run command %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprIntegerRange",
+      "name": "Integer Range",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (low|high) range of %int range%",
+        "%int range%'[s] (low|high) range"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprParticleDataDataType",
+      "name": "Particle Data Data Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] data type of %particle data%",
+        "%particle data%'[s] data type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprBrigArg",
+      "name": "Brig Arg",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "brig-arg-%*number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPredicateFilter",
+      "name": "Predicate Filter",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stacks% (that|which) match item[[ ]stack] predicate %predicate%",
+        "%blocks% (that|which) match block predicate %predicate%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecRegisterArg",
+      "name": "Register Arg",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [optional] %*brig arg% arg[ument] [(named|with name)] %text%",
+        "register [optional] %*brig arg% arg[ument] [(named|with name)] %text% (with suggestions|using) %objects%",
+        "register [optional] %*brig arg% arg[ument] [(named|with name)] %text% with [min %number%] [and] [with] [max %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSubCommand",
+      "name": "Sub Command",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[optional] %*brig arg% arg[ument] [(named|with (name|id))] %*text%",
+        "[optional] %*brig arg% arg[ument] [(named|with (name|id))] %*text% (with suggestions|using) %objects%",
+        "[optional] %*brig arg% arg[ument] [(named|with (name|id))] %*text% with [min %number%] [and] [with] [max %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [
+    {
+      "id": "StructBrigCommand",
+      "name": "Brig Command",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "brig[(gy|adier)] command /\u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "StructBrigCommandTree",
+      "name": "Brig Command Tree",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "brig[(gy|adier)] command[ ]tree /\u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [
+    {
+      "id": "intrange",
+      "name": "Integer Range",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "intrange"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "executortype",
+      "name": "Executor Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all, block, console, entity, feedback_forwarding, native, player, proxy, remote"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "particledata",
+      "name": "Particle Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "particledata"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "brigarg",
+      "name": "Brig Argument Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(namespaced[ ]key|mc[ ]key), angle, biome, biome[ ]key, block[ ]data, block[ ]pos, block[ ]predicate, block[ ]state, boolean, command, component, dimension, double, enchant[ment], entities, entity, entity[ ]data, entity[ ]type, float, game[ ]mode, greedy[ ]string, int[eger], int[eger][ ]range, item[ ]type, item[[ ]stack], item[[ ]stack][ ]predicate, lit[eral], loc[ation], loc[ation][ ]2d, long, loot[ ]table, message, nbt, objective, offline[ ]player, particle, player, players, potion[ ]effect[[ ]type], recipe, rotation, skript[ ]color, sound, string, team, text, time, time[ ]span, time[ ]span[ ]period, world"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 17,
+    "ambiguous": 0,
+    "undocumented": 13
+  }
+}

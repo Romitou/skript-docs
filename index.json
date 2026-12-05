@@ -787,16 +787,16 @@
       "repo": "ShaneBeee/SkBriggy",
       "tracked": true,
       "latest": {
-        "generation": "20261130-151617-1.8.0",
-        "release": "1.8.0",
-        "file": "addons/skbriggy/20261130-151617-1.8.0.json",
+        "generation": "20261205-202608-1.8.1",
+        "release": "1.8.1",
+        "file": "addons/skbriggy/20261205-202608-1.8.1.json",
         "syntaxCount": 17,
-        "jarSha256": "39ec972ad97fee4fe0a39b2ef682ad851f5df40c23041ceb213d07191d4d879d",
-        "generatedAt": "2026-11-30T15:16:17Z"
+        "jarSha256": "25761b30ec37ba3f66c4d5b4269d9ee1affce2a2df4d02222844eba332aa951b",
+        "generatedAt": "2026-12-05T20:26:08Z"
       },
       "last": {
-        "generation": "20261130-151617-1.8.0",
-        "release": "1.8.0",
+        "generation": "20261205-202608-1.8.1",
+        "release": "1.8.1",
         "status": "succeeded"
       }
     },

@@ -3,8 +3,48 @@
   "slug": "skbriggy",
   "name": "SkBriggy",
   "repo": "ShaneBeee/SkBriggy",
-  "latest": "20261130-151617-1.8.0",
+  "latest": "20261205-202608-1.8.1",
   "generations": [
+    {
+      "id": "20261205-202608-1.8.1",
+      "release": {
+        "tag": "1.8.1",
+        "name": "Small Update",
+        "url": "https://modrinth.com/plugin/skbriggy/version/TmXPvt5l",
+        "publishedAt": "2026-12-05T16:33:55.818216Z"
+      },
+      "assetId": 0,
+      "assetName": "SkBriggy-1.8.1.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/EU37SyNH/versions/TmXPvt5l/SkBriggy-1.8.1.jar",
+      "jarSha256": "25761b30ec37ba3f66c4d5b4269d9ee1affce2a2df4d02222844eba332aa951b",
+      "reason": "new release",
+      "status": "succeeded",
+      "file": "20261205-202608-1.8.1.json",
+      "changes": "20261205-202608-1.8.1.changes.json",
+      "changeSummary": {
+        "previous": "20261130-151617-1.8.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 17
+      },
+      "syntaxCount": 17,
+      "plugin": {
+        "name": "SkBriggy",
+        "version": "1.8.1",
+        "apiVersion": "1.20.0"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [
+        "SkBee"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-05T20:26:08Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
     {
       "id": "20261130-151617-1.8.0",
       "release": {
