@@ -1905,8 +1905,8 @@
       "tracked": true,
       "latest": null,
       "last": {
-        "generation": "20261130-182628-v1.1.0",
-        "release": "v1.1.0",
+        "generation": "20261209-034539-v1.2.0",
+        "release": "v1.2.0",
         "status": "failed",
         "errorCode": "MISSING_DEPENDENCY"
       }
