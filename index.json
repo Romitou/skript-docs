@@ -889,16 +889,16 @@
       "repo": "ch99q/skdialogs",
       "tracked": true,
       "latest": {
-        "generation": "20261129-191440-v1.2.0",
-        "release": "v1.2.0",
-        "file": "addons/skdialogs/20261129-191440-v1.2.0.json",
+        "generation": "20261216-171005-v1.2.1",
+        "release": "v1.2.1",
+        "file": "addons/skdialogs/20261216-171005-v1.2.1.json",
         "syntaxCount": 14,
-        "jarSha256": "40623c9061bf5ef12678f878b97aff093580c4c7231a50febf5be1a7a2cdf8f1",
-        "generatedAt": "2026-11-29T19:14:40Z"
+        "jarSha256": "98ebf0a916fe62e3a3581c54283cb7b5f657468bd9fc77810f32d84ebb116af4",
+        "generatedAt": "2026-12-16T17:10:05Z"
       },
       "last": {
-        "generation": "20261129-191440-v1.2.0",
-        "release": "v1.2.0",
+        "generation": "20261216-171005-v1.2.1",
+        "release": "v1.2.1",
         "status": "succeeded"
       }
     },
