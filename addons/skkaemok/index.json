@@ -3,8 +3,50 @@
   "slug": "skkaemok",
   "name": "skkaemok",
   "repo": "kkaemok/Skkaemok",
-  "latest": "20261130-151617-1.9",
+  "latest": "20261220-120615-2.0",
   "generations": [
+    {
+      "id": "20261220-120615-2.0",
+      "release": {
+        "tag": "2.0",
+        "name": "2.0",
+        "url": "https://github.com/kkaemok/Skkaemok/releases/tag/2.0",
+        "publishedAt": "2026-12-20T11:47:16Z"
+      },
+      "assetId": 910417592,
+      "assetName": "skkaemok-2.0.jar",
+      "jarUrl": "https://github.com/kkaemok/Skkaemok/releases/download/2.0/skkaemok-2.0.jar",
+      "jarSha256": "5f67fccc61c76071d4b55006f58b6a30cc50b2441c1a77df9e5082476f680f14",
+      "reason": "new release",
+      "status": "succeeded",
+      "file": "20261220-120615-2.0.json",
+      "changes": "20261220-120615-2.0.changes.json",
+      "changeSummary": {
+        "previous": "20261130-151617-1.9",
+        "added": 19,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 17
+      },
+      "syntaxCount": 36,
+      "plugin": {
+        "name": "skkaemok",
+        "version": "2.0",
+        "apiVersion": "1.21.5"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [
+        "LuckPerms",
+        "TAB",
+        "packetevents"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-20T12:06:15Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
     {
       "id": "20261130-151617-1.9",
       "release": {

@@ -1,0 +1,106 @@
+{
+  "formatVersion": 1,
+  "addon": "skkaemok",
+  "generation": "20261220-120615-2.0",
+  "previous": "20261130-151617-1.9",
+  "added": [
+    {
+      "category": "event",
+      "id": "skkaemok_appearance",
+      "name": "On Skkaemok appearance"
+    },
+    {
+      "category": "condition",
+      "id": "CondNametagHidden",
+      "name": "Nametag Hidden"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasNick",
+      "name": "Has Nick"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetForAllViewers",
+      "name": "Reset For All Viewers"
+    },
+    {
+      "category": "effect",
+      "id": "EffNametagVisibility",
+      "name": "Nametag Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffRequestSkin",
+      "name": "Request Skin"
+    },
+    {
+      "category": "effect",
+      "id": "EffAppearance",
+      "name": "Appearance"
+    },
+    {
+      "category": "effect",
+      "id": "EffCopyAppearance",
+      "name": "Copy Appearance"
+    },
+    {
+      "category": "effect",
+      "id": "EffBatchAppearance",
+      "name": "Batch Appearance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAppearancePresets",
+      "name": "Appearance Presets"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAppearanceEventPlayer",
+      "name": "Appearance Event Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAppearanceEventText",
+      "name": "Appearance Event Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinTexture",
+      "name": "Skin Texture"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProfileName",
+      "name": "Profile Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRemainingTime",
+      "name": "Remaining Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNick",
+      "name": "Nick"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlainNick",
+      "name": "Plain Nick"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayersWithNick",
+      "name": "Players With Nick"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChangeResult",
+      "name": "Change Result"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 17
+}

@@ -1202,16 +1202,16 @@
       "repo": "kkaemok/Skkaemok",
       "tracked": true,
       "latest": {
-        "generation": "20261130-151617-1.9",
-        "release": "1.9",
-        "file": "addons/skkaemok/20261130-151617-1.9.json",
-        "syntaxCount": 17,
-        "jarSha256": "5dab20829fba62f18dbf2be84d18523b2a0a5d2a1ba4f6593e0aa770d9d02c64",
-        "generatedAt": "2026-11-30T15:16:17Z"
+        "generation": "20261220-120615-2.0",
+        "release": "2.0",
+        "file": "addons/skkaemok/20261220-120615-2.0.json",
+        "syntaxCount": 36,
+        "jarSha256": "5f67fccc61c76071d4b55006f58b6a30cc50b2441c1a77df9e5082476f680f14",
+        "generatedAt": "2026-12-20T12:06:15Z"
       },
       "last": {
-        "generation": "20261130-151617-1.9",
-        "release": "1.9",
+        "generation": "20261220-120615-2.0",
+        "release": "2.0",
         "status": "succeeded"
       }
     },

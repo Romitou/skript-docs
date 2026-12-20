@@ -1,0 +1,578 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skkaemok",
+    "version": "2.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "skkaemok_appearance",
+      "name": "On Skkaemok appearance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skkaemok] appearance chang(e|ing)",
+        "[skkaemok] appearance changed",
+        "[skkaemok] nametag chang(e|ing)",
+        "[skkaemok] nametag changed",
+        "[skkaemok] chat name chang(e|ing)",
+        "[skkaemok] chat name changed",
+        "[skkaemok] tablist name chang(e|ing)",
+        "[skkaemok] tablist name changed",
+        "[skkaemok] skin chang(e|ing)",
+        "[skkaemok] skin changed",
+        "[skkaemok] nick chang(e|ing)",
+        "[skkaemok] nick changed",
+        "[skkaemok] skin applied",
+        "[skkaemok] skin request fail[ed]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondHasCustomTablistName",
+      "name": "Has Custom Tablist Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% has [a] custom tablist name",
+        "%player% does(n't| not) have [a] custom tablist name",
+        "%player% has [a] custom tablist name for %player%",
+        "%player% does(n't| not) have [a] custom tablist name for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasCustomNametag",
+      "name": "Has Custom Nametag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% has [a] custom nametag",
+        "%player% does(n't| not) have [a] custom nametag",
+        "%player% has [a] custom nametag for %player%",
+        "%player% does(n't| not) have [a] custom nametag for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondNametagHidden",
+      "name": "Nametag Hidden",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player%'s [skkaemok] nametag is hidden (from|for) %player%",
+        "%player%'s [skkaemok] nametag (isn't|is not) hidden (from|for) %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasCustomSkin",
+      "name": "Has Custom Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% has [a] custom skin",
+        "%player% does(n't| not) have [a] custom skin",
+        "%player% has [a] custom skin for %player%",
+        "%player% does(n't| not) have [a] custom skin for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasNick",
+      "name": "Has Nick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%offline players% (has|have) [a] [custom] nick[name] [for %offline player%]",
+        "%offline players% (doesn't|does not|do not|don't) have [a] [custom] nick[name] [for %offline player%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasCustomChatName",
+      "name": "Has Custom Chat Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% has [a] custom chat name",
+        "%player% does(n't| not) have [a] custom chat name",
+        "%player% has [a] custom chat name for %player%",
+        "%player% does(n't| not) have [a] custom chat name for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "ResetTablistNameEffect",
+      "name": "Reset Tablist Name Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset tablist name of %player%",
+        "reset tablist name of %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ResetNametagEffect",
+      "name": "Reset Nametag Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset nametag of %player%",
+        "reset nametag of %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ResetChatNameEffect",
+      "name": "Reset Chat Name Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset chat name of %player%",
+        "reset chat name of %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetForAllViewers",
+      "name": "Reset For All Viewers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset [skkaemok] nick of %offline players% for all viewers",
+        "reset [skkaemok] appearance of %offline players% for all viewers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetChatNameEffect",
+      "name": "Set Chat Name Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set chat name of %player% to %text%",
+        "set chat name of %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetNametagEffect",
+      "name": "Set Nametag Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set nametag of %player% to %text%",
+        "set nametag of %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffNametagVisibility",
+      "name": "Nametag Visibility",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "hide [skkaemok] nametag of %players% (from|for) %players%",
+        "show [skkaemok] nametag of %players% (to|for) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetTablistNameEffect",
+      "name": "Set Tablist Name Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set tablist name of %player% to %text%",
+        "set tablist name of %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ResetSkinEffect",
+      "name": "Reset Skin Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset skin of %player%",
+        "reset skin of %text%",
+        "reset skin of %player% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetSkinEffect",
+      "name": "Set Skin Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set skin of %player% to %player%",
+        "set skin of %text% to %player%",
+        "set skin of %player% to %text%",
+        "set skin of %text% to %text%",
+        "set skin of %player% to url %text%",
+        "set skin of %text% to url %text%",
+        "set skin of %player% for %player% to %player%",
+        "set skin of %player% for %player% to %text%",
+        "set skin of %player% for %player% to url %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRequestSkin",
+      "name": "Request Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "request [skkaemok] skin of %offline player% from username %text%",
+        "request [skkaemok] skin of %offline player% for %offline player% from username %text%",
+        "request [skkaemok] skin of %offline player% from url %text%",
+        "request [skkaemok] skin of %offline player% for %offline player% from url %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAppearance",
+      "name": "Appearance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [skkaemok] nick of %offline players% to %text% for %time span%",
+        "set [skkaemok] nick of %offline players% for %offline player% to %text% for %time span%",
+        "save [skkaemok] appearance of %offline player% as [preset] %text%",
+        "save [skkaemok] appearance of %offline player% for %offline player% as [preset] %text%",
+        "apply [skkaemok] appearance preset %text% to %offline players% [for %time span%]",
+        "apply [skkaemok] appearance preset %text% to %offline players% for viewer %offline player% [for %time span%]",
+        "reset [skkaemok] appearance of %offline players%",
+        "reset [skkaemok] appearance of %offline players% for %offline player%",
+        "delete [skkaemok] appearance preset %text%",
+        "set [skkaemok] nick of %offline players% to %text%",
+        "set [skkaemok] nick of %offline players% for %offline player% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCopyAppearance",
+      "name": "Copy Appearance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "copy [skkaemok] appearance of %offline player% to %offline players% for viewer %offline player% [for %time span%]",
+        "copy [skkaemok] appearance of %offline player% to %offline players% [for %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBatchAppearance",
+      "name": "Batch Appearance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply [skkaemok] appearance to %offline players% with nametag %text%[,] chat %text%[,] tablist %text% [and skin of %player%] [for %time span%]",
+        "apply [skkaemok] appearance to %offline players% for viewer %offline player% with nametag %text%[,] chat %text%[,] tablist %text% [and skin of %player%] [for %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAppearancePresets",
+      "name": "Appearance Presets",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] [skkaemok] appearance presets"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAppearanceEventPlayer",
+      "name": "Appearance Event Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "appearance event (target|player)",
+        "appearance event viewer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprAppearanceEventText",
+      "name": "Appearance Event Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "appearance event old nametag",
+        "appearance event new nametag",
+        "appearance event old chat name",
+        "appearance event new chat name",
+        "appearance event old tablist name",
+        "appearance event new tablist name",
+        "appearance event cause",
+        "appearance event (reason|failure reason)",
+        "appearance event skin source",
+        "appearance event old skin source",
+        "appearance event new skin source",
+        "appearance event old skin texture",
+        "appearance event new skin texture",
+        "appearance event old skin signature",
+        "appearance event new skin signature"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRealName",
+      "name": "Real Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "real name of %player%",
+        "original name of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTablistName",
+      "name": "Tablist Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tablist name of %player%",
+        "tablist name of %player% for %player%",
+        "tablist name of %player% for all players"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSkinTexture",
+      "name": "Skin Texture",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [skkaemok] skin url of %offline player% for %offline player%",
+        "[the] [skkaemok] skin url of %offline player%",
+        "[the] [skkaemok] skin texture of %offline player% for %offline player%",
+        "[the] [skkaemok] skin texture of %offline player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprNametag",
+      "name": "Nametag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "nametag of %player%",
+        "nametag of %player% for %player%",
+        "nametag of %player% for all players"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprProfileName",
+      "name": "Profile Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [skkaemok] profile name of %player% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRemainingTime",
+      "name": "Remaining Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (remaining|left) [skkaemok] nick (time|duration) of %offline player% for %offline player%",
+        "[the] (remaining|left) [skkaemok] nick (time|duration) of %offline player%",
+        "[the] (remaining|left) [skkaemok] appearance (time|duration) of %offline player% for %offline player%",
+        "[the] (remaining|left) [skkaemok] appearance (time|duration) of %offline player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprPlayerByDisplayName",
+      "name": "Player By Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player with nametag %text%",
+        "player with nametag %text% for %player%",
+        "player with tablist name %text%",
+        "player with tablist name %text% for %player%",
+        "player with chat name %text%",
+        "player with chat name %text% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprNick",
+      "name": "Nick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skkaemok] nick of %offline players% for %offline player%",
+        "[skkaemok] nick of %offline players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlainNick",
+      "name": "Plain Nick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (plain|visible) [skkaemok] nick of %offline player% for %offline player%",
+        "[the] (plain|visible) [skkaemok] nick of %offline player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprChatName",
+      "name": "Chat Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chat name of %player%",
+        "chat name of %player% for %player%",
+        "chat name of %player% for all players"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayersWithNick",
+      "name": "Players With Nick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] [skkaemok] players with nick[name] %text% for %player%",
+        "[all] [skkaemok] players with nick[name] %text%",
+        "[skkaemok] player with nick[name] %text% for %player%",
+        "[skkaemok] player with nick[name] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprChangeResult",
+      "name": "Change Result",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[last] skkaemok change (result|status) of %offline player%",
+        "[last] skkaemok change (result|status) of %offline player% for %offline player%",
+        "[last] skkaemok change (reason|message) of %offline player%",
+        "[last] skkaemok change (reason|message) of %offline player% for %offline player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 36,
+    "ambiguous": 0,
+    "undocumented": 36
+  }
+}
