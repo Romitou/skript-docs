@@ -1,0 +1,685 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkLunar",
+    "version": "0.2.0",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "apollo_unregister_player",
+      "name": "On Apollo Unregister Player",
+      "documented": true,
+      "description": [
+        "Called when a player leaves the server with Lunar Client"
+      ],
+      "patterns": [
+        "[lunar|apollo] unregister player",
+        "lunar player quit"
+      ],
+      "examples": [
+        "on lunar player quit:\n\tremove 64 diamonds from player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "apollo_register_player",
+      "name": "On Apollo Register Player",
+      "documented": true,
+      "description": [
+        "Called when a player joins the server with Lunar Client"
+      ],
+      "patterns": [
+        "[lunar|apollo] register player",
+        "lunar player join"
+      ],
+      "examples": [
+        "on lunar player join:\n\tgive 64 diamonds to player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "lunar_transfer_player_reject",
+      "name": "On Lunar Transfer Player Reject",
+      "documented": true,
+      "description": [
+        "Called when a player rejects a transfer request"
+      ],
+      "patterns": [
+        "[lunar|apollo] transfer player (reject|deny)"
+      ],
+      "examples": [
+        "on lunar transfer player reject:\n\tsend \"%player% has rejected the transfer request!\" to console"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "lunar_transfer_player_accept",
+      "name": "On Lunar Transfer Player Accept",
+      "documented": true,
+      "description": [
+        "Called when a player accepts a transfer request"
+      ],
+      "patterns": [
+        "[lunar|apollo] transfer player accept"
+      ],
+      "examples": [
+        "on lunar transfer player accept:\n\tsend \"%player% has accepted the transfer request!\" to console"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsRunningLunar",
+      "name": "Is Using Lunar Client",
+      "documented": true,
+      "description": [
+        "Check if a player is using Lunar Client"
+      ],
+      "patterns": [
+        "%apollo player% (is|(isn't|is not)) running lunar [client]",
+        "%apollo player% (is|(isn't|is not)) (on|using) lunar [client]"
+      ],
+      "examples": [
+        "send \"You are using Lunar Client!\" to player if player is using lunar client"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffResetAllNametags",
+      "name": "Reset All Lunar Nametags",
+      "documented": true,
+      "description": [
+        "Reset all Lunar nametags"
+      ],
+      "patterns": [
+        "reset all [lunar] name[ ]tags"
+      ],
+      "examples": [
+        "reset all lunar nametags"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStaffMods",
+      "name": "Enable/Disable Staff Mods",
+      "documented": true,
+      "description": [
+        "Enable or disable Lunar staff mods for a player"
+      ],
+      "patterns": [
+        "(enable|disable) [the] [lunar] staff mods for %apollo players%"
+      ],
+      "examples": [
+        "enable the lunar staff mods for player",
+        "disable the lunar staff mods for player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetCooldowns",
+      "name": "Reset Cooldowns",
+      "documented": true,
+      "description": [
+        "Reset all of the Lunar cooldowns for a player"
+      ],
+      "patterns": [
+        "reset all [[of] the] [lunar] cooldowns for %apollo players%"
+      ],
+      "examples": [
+        "reset all of the lunar cooldowns for all players"
+      ],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStartStopwatch",
+      "name": "Start Stopwatch",
+      "documented": true,
+      "description": [
+        "Start the Lunar stopwatch for a player"
+      ],
+      "patterns": [
+        "start [the] [lunar] stopwatch for %apollo players%"
+      ],
+      "examples": [
+        "start the lunar stopwatch for player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetStopwatch",
+      "name": "Reset Stopwatch",
+      "documented": true,
+      "description": [
+        "Reset the Lunar stopwatch for a player"
+      ],
+      "patterns": [
+        "reset [the] [lunar] stopwatch for %apollo players%"
+      ],
+      "examples": [
+        "reset the lunar stopwatch for player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStopStopwatch",
+      "name": "Stop Stopwatch",
+      "documented": true,
+      "description": [
+        "Stop the Lunar stopwatch for a player"
+      ],
+      "patterns": [
+        "stop [the] [lunar] stopwatch for %apollo players%"
+      ],
+      "examples": [
+        "stop the lunar stopwatch for player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetNick",
+      "name": "Reset Lunar Nick",
+      "documented": true,
+      "description": [
+        "Reset the nick of a player"
+      ],
+      "patterns": [
+        "reset [the] [lunar] nick of %apollo players%"
+      ],
+      "examples": [
+        "reset the lunar nick of player"
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetBeams",
+      "name": "Reset Beams",
+      "documented": true,
+      "description": [
+        "Reset all beams for a player"
+      ],
+      "patterns": [
+        "reset [all] beams for %apollo players%"
+      ],
+      "examples": [
+        "reset all beams for player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTransferLunarPlayer",
+      "name": "Transfer Lunar Player",
+      "documented": true,
+      "description": [
+        "Transfer a player to another server"
+      ],
+      "patterns": [
+        "lunar transfer [player] %apollo players% to %text%"
+      ],
+      "examples": [
+        "transfer player to \"example.com\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFlipEntity",
+      "name": "Flip Entity",
+      "documented": true,
+      "description": [
+        "Flip an entity for a player"
+      ],
+      "patterns": [
+        "flip %types.apolloentity% for %apollo players%"
+      ],
+      "examples": [
+        "flip target entity for player"
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetRainbowState",
+      "name": "Reset Rainbow State",
+      "documented": true,
+      "description": [
+        "Reset the lunar rainbow state of an entity for a player"
+      ],
+      "patterns": [
+        "reset [the] [lunar] rainbow state of %types.apolloentity% for %apollo players%"
+      ],
+      "examples": [
+        "reset the lunar rainbow state of target entity for player"
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOverrideRainbowState",
+      "name": "Override Rainbow State",
+      "documented": true,
+      "description": [
+        "Override the lunar rainbow state of an entity for a player"
+      ],
+      "patterns": [
+        "override [the] [lunar] rainbow state of %types.apolloentity% for %apollo players%"
+      ],
+      "examples": [
+        "override the lunar rainbow state of target entity for player"
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOverrideNick",
+      "name": "Override Lunar Nick",
+      "documented": true,
+      "description": [
+        "Override the nick of a player"
+      ],
+      "patterns": [
+        "(override|set) [the] nick of %apollo players% to %text%"
+      ],
+      "examples": [
+        "override the nick of player to \"Nerd\""
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveBeam",
+      "name": "Remove Beam",
+      "documented": true,
+      "description": [
+        "Remove a beam from a player"
+      ],
+      "patterns": [
+        "remove [the] beam with id %text% for %apollo players%"
+      ],
+      "examples": [
+        "remove beam with id \"example\" for player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetFlipState",
+      "name": "Reset Flip State",
+      "documented": true,
+      "description": [
+        "Reset the lunar flip state of an entity for a player"
+      ],
+      "patterns": [
+        "reset [the] [lunar] flip state of %types.apolloentity% for %apollo players%"
+      ],
+      "examples": [
+        "reset the lunar flip state of target entity for player"
+      ],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveLiveChatMessage",
+      "name": "Remove Live Chat Message",
+      "documented": true,
+      "description": [
+        "Remove a live chat message from a player"
+      ],
+      "patterns": [
+        "remove live [chat] message with id %integer% (from|for) %apollo players%"
+      ],
+      "examples": [
+        "remove live chat message with id 1 from player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveCooldown",
+      "name": "Remove Cooldown",
+      "documented": true,
+      "description": [
+        "Remove a Lunar cooldown for a player"
+      ],
+      "patterns": [
+        "remove [the] [lunar] cooldown with id %texts% for %apollo players%"
+      ],
+      "examples": [
+        "remove the cooldown with id \"example\" for player"
+      ],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOverrideNametag",
+      "name": "Override Lunar Nametag",
+      "documented": true,
+      "description": [
+        "Override the lunar nametag of a player. Supports multiple nametag lines."
+      ],
+      "patterns": [
+        "(override|set) [the] [lunar] name[ ]tag of %apollo players% (with|to) %texts% [for %apollo players%]"
+      ],
+      "examples": [
+        "set the lunar nametag of player to \"%player%\", \"$%player's money%\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetBodyPart",
+      "name": "Reset Body Part",
+      "documented": true,
+      "description": [
+        "Reset body parts for players"
+      ],
+      "patterns": [
+        "reset %types.bodypart% of %apollo players% for %apollo players%"
+      ],
+      "examples": [
+        "reset all body parts of player for all players"
+      ],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffHideBodyPart",
+      "name": "Hide Body Part",
+      "documented": true,
+      "description": [
+        "Hide body parts from players"
+      ],
+      "patterns": [
+        "hide %types.bodypart% of %apollo players% from %apollo players%"
+      ],
+      "examples": [
+        "hide all body parts of player from all players"
+      ],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisplayLiveChatMessage",
+      "name": "Display Live Chat Message",
+      "documented": true,
+      "description": [
+        "Display a live chat message to a player"
+      ],
+      "patterns": [
+        "(display|show) live [chat] message %text% with id %integer% to %apollo players%"
+      ],
+      "examples": [
+        "loop 5 times",
+        "\tshow live chat message \"%loop-value%\" with id 1 to player",
+        "\twait 1 second"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOverrideColoredFire",
+      "name": "Override Colored Fire",
+      "documented": true,
+      "description": [
+        "Override the colored fire of a player"
+      ],
+      "patterns": [
+        "(override|set) [the] colored fire of %apollo players% to %color% [for %apollo players%]"
+      ],
+      "examples": [
+        "set the colored fire of player to red"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetArmorPiece",
+      "name": "Reset Armor Piece",
+      "documented": true,
+      "description": [
+        "Reset armor pieces for players"
+      ],
+      "patterns": [
+        "reset %types.armorpiece% of %apollo players% for %apollo players%"
+      ],
+      "examples": [
+        "reset all armor pieces of player for all players"
+      ],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffHideArmorPiece",
+      "name": "Hide Armor Piece",
+      "documented": true,
+      "description": [
+        "Hide armor pieces from players"
+      ],
+      "patterns": [
+        "hide %types.armorpiece% of %apollo players% from %apollo players%"
+      ],
+      "examples": [
+        "hide all armor pieces of player from all players"
+      ],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisplayBeam",
+      "name": "Display Beam",
+      "documented": true,
+      "description": [
+        "Display a beam at a location to a player"
+      ],
+      "patterns": [
+        "(create|display) [a] %color% beam at %types.apolloblocklocation% with id %text% to %apollo players%"
+      ],
+      "examples": [
+        "create a red beam at player's location with id \"example\" to player"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisplayCooldown",
+      "name": "Display Cooldown",
+      "documented": true,
+      "description": [
+        "Display a custom Lunar cooldown for a player"
+      ],
+      "patterns": [
+        "display [custom] [lunar] cooldown with id %text% using [item] icon %item stack% for %time span% to %apollo players%",
+        "display [custom] [lunar] cooldown with id %text% using resource [location] %text% of size %number% for %time span% to %apollo players%"
+      ],
+      "examples": [
+        "display custom lunar cooldown with id \"example\" using item icon diamond sword for 5 seconds to player"
+      ],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllBodyPart",
+      "name": "All Body Part",
+      "documented": true,
+      "description": [
+        "Get all body parts"
+      ],
+      "patterns": [
+        "all [of] [the] body parts"
+      ],
+      "examples": [
+        "send \"There are %size of all body parts% body parts!\""
+      ],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Body parts"
+    },
+    {
+      "id": "ExprAllArmorPiece",
+      "name": "All Armor Piece",
+      "documented": true,
+      "description": [
+        "Get all armor pieces"
+      ],
+      "patterns": [
+        "all [of] [the] armor pieces"
+      ],
+      "examples": [
+        "send \"There are %size of all armor pieces% armor pieces!\""
+      ],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Armor pieces"
+    },
+    {
+      "id": "ExprAllLunarPlayers",
+      "name": "All Lunar Players",
+      "documented": true,
+      "description": [
+        "Get all Lunar players"
+      ],
+      "patterns": [
+        "[all] lunar [client] players",
+        "[all] players using lunar [client]"
+      ],
+      "examples": [
+        "send \"There are %size of all lunar players% Lunar players online!\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Apollo Player"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "armorpiece",
+      "name": "Armor pieces",
+      "documented": true,
+      "description": [
+        "Represents the armor pieces"
+      ],
+      "patterns": [
+        "armor_boots, armor_chestplate, armor_helmet, armor_leggings"
+      ],
+      "examples": [],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "bodypart",
+      "name": "Body parts",
+      "documented": true,
+      "description": [
+        "Represents the body parts"
+      ],
+      "patterns": [
+        "body_head, body_left_arm, body_left_leg, body_right_arm, body_right_leg, body_torso"
+      ],
+      "examples": [],
+      "since": [
+        "0.4.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 36,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

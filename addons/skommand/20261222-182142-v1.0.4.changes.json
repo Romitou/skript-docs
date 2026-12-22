@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "addon": "skommand",
+  "generation": "20261222-182142-v1.0.4",
+  "added": [
+    {
+      "category": "structure",
+      "id": "StructBukkitCommand",
+      "name": "Bukkit Command"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

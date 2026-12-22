@@ -1,0 +1,200 @@
+{
+  "formatVersion": 1,
+  "addon": "skemail",
+  "generation": "20261222-182142-2.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "mail_connection_event",
+      "name": "On Mail Connection Event"
+    },
+    {
+      "category": "event",
+      "id": "mail_folder_renamed_event",
+      "name": "On Mail Folder Renamed Event"
+    },
+    {
+      "category": "event",
+      "id": "email_sent_event",
+      "name": "On Email Sent Event"
+    },
+    {
+      "category": "event",
+      "id": "mail_folder_created_event",
+      "name": "On Mail Folder Created Event"
+    },
+    {
+      "category": "event",
+      "id": "mail_folder_deleted_event",
+      "name": "On Mail Folder Deleted Event"
+    },
+    {
+      "category": "event",
+      "id": "mail_disconnection_event",
+      "name": "On Mail Disconnection Event"
+    },
+    {
+      "category": "event",
+      "id": "email_received_event",
+      "name": "On Email Received Event"
+    },
+    {
+      "category": "event",
+      "id": "email_removed_event",
+      "name": "On Email Removed Event"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisconnection",
+      "name": "Disconnection"
+    },
+    {
+      "category": "effect",
+      "id": "EffConnection",
+      "name": "Connection"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendEmail",
+      "name": "Send Email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastEmailCreated",
+      "name": "Last Email Created"
+    },
+    {
+      "category": "expression",
+      "id": "ExprService",
+      "name": "Service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastEmailSent",
+      "name": "Last Email Sent"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmail",
+      "name": "Email expression"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastConnection",
+      "name": "Last Connection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAuthorsOfEmail",
+      "name": "Author/From part of Email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReceiversOfEmail",
+      "name": "Receiver/Recipients of Email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIAddress",
+      "name": "IAddress"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastEmails",
+      "name": "Last Emails"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttachFilesOfEmail",
+      "name": "Attach files of Email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSMTPPortOfService",
+      "name": "SMTP Port of Email Service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNameOfService",
+      "name": "Name of Email Service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSMTPAddressOfService",
+      "name": "SMTP Address of Email Service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBodyOfEmail",
+      "name": "Body of Email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSubjectOfEmail",
+      "name": "Object of Email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSentDateOfEmail",
+      "name": "Sent Date of Email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIMAPPortOfService",
+      "name": "IMAP Port of Email Service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIMAPAddressOfService",
+      "name": "IMAP Address of Email Service"
+    },
+    {
+      "category": "section",
+      "id": "ScopeEmailCreation",
+      "name": "Scope Email Creation"
+    },
+    {
+      "category": "type",
+      "id": "email",
+      "name": "Email"
+    },
+    {
+      "category": "type",
+      "id": "internetaddress",
+      "name": "Internet Address Type"
+    },
+    {
+      "category": "type",
+      "id": "session",
+      "name": "Session Type"
+    },
+    {
+      "category": "type",
+      "id": "address",
+      "name": "Address Type"
+    },
+    {
+      "category": "type",
+      "id": "folder",
+      "name": "Folder Type"
+    },
+    {
+      "category": "type",
+      "id": "recipienttype",
+      "name": "Recipient Type"
+    },
+    {
+      "category": "type",
+      "id": "emailservice",
+      "name": "Email Service"
+    },
+    {
+      "category": "type",
+      "id": "iaddress",
+      "name": "IAddress"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

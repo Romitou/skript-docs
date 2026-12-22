@@ -1,0 +1,80 @@
+{
+  "formatVersion": 1,
+  "addon": "quickshop-skript",
+  "generation": "20261222-182142-dev",
+  "added": [
+    {
+      "category": "event",
+      "id": "animation_event",
+      "name": "On animation event"
+    },
+    {
+      "category": "condition",
+      "id": "IsBuyShop",
+      "name": "Is Buy Shop"
+    },
+    {
+      "category": "condition",
+      "id": "IsQuickShop",
+      "name": "Is Quickshop"
+    },
+    {
+      "category": "condition",
+      "id": "IsSellShop",
+      "name": "Is Sell Shop"
+    },
+    {
+      "category": "condition",
+      "id": "IsShopEmpty",
+      "name": "Is Shop Empty"
+    },
+    {
+      "category": "condition",
+      "id": "IsShopUnlimited",
+      "name": "Is Shop Unlimited"
+    },
+    {
+      "category": "effect",
+      "id": "BuyShopSet",
+      "name": "Buy Shop Set"
+    },
+    {
+      "category": "effect",
+      "id": "PreviewShopItem",
+      "name": "Preview Shop Item"
+    },
+    {
+      "category": "effect",
+      "id": "QuickShopPriceSet",
+      "name": "Set QuickShop price"
+    },
+    {
+      "category": "effect",
+      "id": "RemoveQuickShop",
+      "name": "Remove QuickShop"
+    },
+    {
+      "category": "effect",
+      "id": "SellShopSet",
+      "name": "Sell Shop Set"
+    },
+    {
+      "category": "expression",
+      "id": "QuickShopGet",
+      "name": "get QuickShop"
+    },
+    {
+      "category": "expression",
+      "id": "QuickShopOwnerGet",
+      "name": "get QuickShop owner"
+    },
+    {
+      "category": "expression",
+      "id": "QuickShopPriceGet",
+      "name": "get QuickShop location"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

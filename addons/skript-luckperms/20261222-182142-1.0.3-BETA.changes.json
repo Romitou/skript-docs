@@ -1,0 +1,250 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-luckperms",
+  "generation": "20261222-182142-1.0.3-BETA",
+  "added": [
+    {
+      "category": "event",
+      "id": "track_add_group",
+      "name": "On Track Add Group"
+    },
+    {
+      "category": "event",
+      "id": "user_meta_set",
+      "name": "On User Meta Set"
+    },
+    {
+      "category": "event",
+      "id": "user_lose_group",
+      "name": "On User Lose Group"
+    },
+    {
+      "category": "event",
+      "id": "user_receive_group",
+      "name": "On User Receive Group"
+    },
+    {
+      "category": "event",
+      "id": "track_remove_group",
+      "name": "On Track Remove Group"
+    },
+    {
+      "category": "event",
+      "id": "user_demote",
+      "name": "On User Demote"
+    },
+    {
+      "category": "event",
+      "id": "user_promote",
+      "name": "On User Promote"
+    },
+    {
+      "category": "event",
+      "id": "group_meta_remove",
+      "name": "On Group Meta Remove"
+    },
+    {
+      "category": "event",
+      "id": "user_lose_permission",
+      "name": "On User Lose Permission"
+    },
+    {
+      "category": "event",
+      "id": "user_meta_remove",
+      "name": "On User Meta Remove"
+    },
+    {
+      "category": "event",
+      "id": "group_lose_permission",
+      "name": "On Group Lose Permission"
+    },
+    {
+      "category": "event",
+      "id": "group_meta_set",
+      "name": "On Group Meta Set"
+    },
+    {
+      "category": "event",
+      "id": "group_receive_permission",
+      "name": "On Group Receive Permission"
+    },
+    {
+      "category": "event",
+      "id": "user_receive_permission",
+      "name": "On User Receive Permission"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasGroup",
+      "name": "Has LuckPerms Group"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasPermission",
+      "name": "Has LuckPerms Permission"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteTrack",
+      "name": "Delete Track"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteGroup",
+      "name": "Delete Group"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateTrack",
+      "name": "Create Track"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateGroup",
+      "name": "Create Group"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadPlayer",
+      "name": "Load Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffRevokeGroup",
+      "name": "Revoke Group"
+    },
+    {
+      "category": "effect",
+      "id": "EffQuickLoadPlayer",
+      "name": "Quick Load Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffRevokePermission",
+      "name": "Revoke Permission"
+    },
+    {
+      "category": "effect",
+      "id": "EffDemoteUser",
+      "name": "Demote User"
+    },
+    {
+      "category": "effect",
+      "id": "EffPromoteUser",
+      "name": "Promote User"
+    },
+    {
+      "category": "effect",
+      "id": "EffPermissionMembers",
+      "name": "Permission Members"
+    },
+    {
+      "category": "effect",
+      "id": "EffGroupMembers",
+      "name": "Group Members"
+    },
+    {
+      "category": "effect",
+      "id": "EffGrantGroup",
+      "name": "Grant Group"
+    },
+    {
+      "category": "effect",
+      "id": "EffGrantPermission",
+      "name": "Grant Permission"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllGroups",
+      "name": "All Groups"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllTracks",
+      "name": "All Tracks"
+    },
+    {
+      "category": "expression",
+      "id": "SecChatMetaBuilder",
+      "name": "Chat Node Builder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPrefix",
+      "name": "Prefix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrackGroups",
+      "name": "All Groups In Track"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPermissionsOf",
+      "name": "Permissions Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupsOf",
+      "name": "Groups Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerFromUser",
+      "name": "Player From User"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSuffix",
+      "name": "Suffix"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprPriority",
+      "name": "Priority"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprWeight",
+      "name": "Weight"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprSource",
+      "name": "Source"
+    },
+    {
+      "category": "section",
+      "id": "SecEditGroup",
+      "name": "Edit Group"
+    },
+    {
+      "category": "section",
+      "id": "SecEditUser",
+      "name": "Edit User"
+    },
+    {
+      "category": "type",
+      "id": "luckpermsgroup",
+      "name": "Group"
+    },
+    {
+      "category": "type",
+      "id": "luckpermschatmeta",
+      "name": "Chat Meta"
+    },
+    {
+      "category": "type",
+      "id": "luckpermstrack",
+      "name": "LuckPerms Track"
+    },
+    {
+      "category": "type",
+      "id": "luckpermsuser",
+      "name": "LuckPerms User"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

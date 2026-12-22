@@ -1,0 +1,404 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkriptWEFAWEAddon",
+    "version": "2.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondSchematicExists",
+      "name": "Schematic Exists",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) schematic %text% (exists|(does not|doesn't) exist)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasClipboard",
+      "name": "Has Clipboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% (has|(does not|doesn't) have) [a] (we|fawe) clipboard"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasSelection",
+      "name": "Has Selection",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% (has|(does not|doesn't) have) [a] [valid] (we|fawe) selection"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffUndoRedo",
+      "name": "Undo Redo",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) (undo|redo) [%number% times] for %player%",
+        "(we|fawe) (undo|redo) last [script] (edit|operation) [%number% times]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetBlocks",
+      "name": "Set Blocks",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[we|fawe] set blocks between %location% and %location% to %text%",
+        "(we|fawe) set blocks in %player%'s selection to %text%",
+        "(we|fawe) set block at %location% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWallsAndFaces",
+      "name": "Walls And Faces",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) (make|set|create) (walls|(faces|outline)) between %location% and %location% (to|with|of) %text%",
+        "(we|fawe) (make|set|create) (walls|(faces|outline)) in %player%'s selection (to|with|of) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSelectionOps",
+      "name": "Selection Ops",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) set %player%'s (pos1|pos2) to %location%",
+        "(we|fawe) clear %player%'s selection",
+        "(we|fawe) (expand|contract|shift) %player%'s selection by %number% [blocks] [(to|towards|in direction) %text%]",
+        "(we|fawe) expand %player%'s selection vert[ically]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRegionOps",
+      "name": "Region Ops",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) hollow [out] [region] between %location% and %location% [with thickness %number%] [and pattern %text%]",
+        "(we|fawe) hollow [out] %player%'s selection [with thickness %number%] [and pattern %text%]",
+        "(we|fawe) overlay [blocks] between %location% and %location% with %text%",
+        "(we|fawe) overlay [blocks] in %player%'s selection with %text%",
+        "(we|fawe) center [block] between %location% and %location% (to|with) %text%",
+        "(we|fawe) center [block] in %player%'s selection (to|with) %text%",
+        "(we|fawe) naturalize [region] between %location% and %location%",
+        "(we|fawe) naturalize %player%'s selection"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSaveSchematic",
+      "name": "Save Schematic",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[we|fawe] save schematic %text% between %location% and %location% [with origin %location%] [with entities] [with biomes]",
+        "(we|fawe) save schematic %text% from %player%'s selection [with origin %location%] [with entities] [with biomes]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffClipboardOps",
+      "name": "Clipboard Ops",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) copy between %location% and %location% to %player%'s clipboard [with origin %location%] [with entities] [with biomes]",
+        "(we|fawe) copy %player%'s selection [to clipboard] [with entities] [with biomes]",
+        "(we|fawe) cut %player%'s selection [leaving %text%] [with entities] [with biomes]",
+        "(we|fawe) paste %player%'s clipboard at %location% [without air] [with entities] [with biomes]",
+        "(we|fawe) rotate %player%'s clipboard by %number% [degrees] [around (y|x|z)]",
+        "(we|fawe) flip %player%'s clipboard [(to|towards) %text%]",
+        "(we|fawe) clear %player%'s clipboard"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffReplaceBlocks",
+      "name": "Replace Blocks",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[we|fawe] replace [blocks] %text% between %location% and %location% with %text%",
+        "(we|fawe) replace [blocks] %text% in %player%'s selection with %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPasteSchematic",
+      "name": "Paste Schematic",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[we|fawe] paste schematic %text% at %location% [without air] [with rotation %number%] [with entities] [with biomes] [with mask %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffExecuteWECommand",
+      "name": "Execute WE Command",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) (run|execute) command %text% as %player%",
+        "(we|fawe) (run|execute) command %text% as %player% between %location% and %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWorldUtility",
+      "name": "World Utility",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) drain [area] at %location% with radius %number% [including waterlogged]",
+        "(we|fawe) fix (water|lava) at %location% with radius %number%",
+        "(we|fawe) (simulate snow|snow) at %location% with radius %number% [and height %number%]",
+        "(we|fawe) thaw at %location% with radius %number% [and height %number%]",
+        "(we|fawe) green at %location% with radius %number% [and height %number%] [only normal dirt]",
+        "(we|fawe) (make|generate) forest at %location% with radius %number% [and tree [type] %text%] [and density %number%]",
+        "(we|fawe) (make|generate) forest between %location% and %location% [with tree [type] %text%] [and density %number%]",
+        "(we|fawe) (make|generate) pumpkin[s] [patches] at %location% with radius %number%",
+        "(we|fawe) fill [recursively] at %location% with [pattern] %text%[,] [and] radius %number% [and depth %number%]",
+        "(we|fawe) remove (above|below) at %location% with size %number% [and height %number%]",
+        "(we|fawe) remove near at %location% with [mask] %text% [and] size %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDrawAndGenerate",
+      "name": "Draw And Generate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) draw [hollow] line from %location% to %location% with [pattern] %text% [and thickness %number%]",
+        "(we|fawe) draw [hollow] (spline|curve) through %locations% with [pattern] %text% [and thickness %number%]",
+        "(we|fawe) generate [hollow] shape between %location% and %location% with [pattern] %text% [and] expression %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMoveAndStack",
+      "name": "Move And Stack",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) move [region] between %location% and %location% by %number% [blocks] (to|towards|in direction) %text% [leaving %text%] [ignoring air]",
+        "(we|fawe) move %player%'s selection by %number% [blocks] [(to|towards|in direction) %text%] [leaving %text%] [ignoring air]",
+        "(we|fawe) stack [region] between %location% and %location% %number% times (to|towards|in direction) %text% [ignoring air]",
+        "(we|fawe) stack %player%'s selection %number% times [(to|towards|in direction) %text%] [ignoring air]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTerrainOps",
+      "name": "Terrain Ops",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) smooth [terrain] between %location% and %location% [%number% times] [with mask %text%]",
+        "(we|fawe) smooth [terrain] in %player%'s selection [%number% times] [with mask %text%]",
+        "(we|fawe) regen[erate] [region] between %location% and %location%",
+        "(we|fawe) regen[erate] %player%'s selection",
+        "(we|fawe) deform [region] between %location% and %location% with [expression] %text%",
+        "(we|fawe) deform %player%'s selection with [expression] %text%",
+        "(we|fawe) set biome between %location% and %location% to %text%",
+        "(we|fawe) set biome in %player%'s selection to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShapes",
+      "name": "Shapes",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) (make|create|generate) [hollow] cyl[inder] at %location% with [pattern] %text% [and] radius %number% [and height %number%]",
+        "(we|fawe) (make|create|generate) [hollow] cyl[inder] at %location% with [pattern] %text% [and] radius %number%, %number% [and height %number%]",
+        "(we|fawe) (make|create|generate) [hollow] sphere at %location% with [pattern] %text% [and] radius %number%",
+        "(we|fawe) (make|create|generate) [hollow] sphere at %location% with [pattern] %text% [and] radius %number%, %number%, %number%",
+        "(we|fawe) (make|create|generate) [hollow] pyramid at %location% with [pattern] %text% [and] size %number%",
+        "(we|fawe) (make|create|generate) [hollow] cone at %location% with [pattern] %text% [and] radius %number% [and] height %number% [and thickness %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllSchematics",
+      "name": "All Schematics",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] (we|fawe) schematics"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLastAffected",
+      "name": "Last Affected",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] last (we|fawe) (affected|changed) block[s] [count]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprBiomeAt",
+      "name": "Biome At",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (we|fawe) biome at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSelectionPos",
+      "name": "Selection Pos",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (we|fawe) (pos1|pos2) of %player%",
+        "%player%'s (we|fawe) (pos1|pos2)",
+        "[the] (we|fawe) selection (min|max|center) [point] of %player%",
+        "%player%'s (we|fawe) selection (min|max|center) [point]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprSchematicInfo",
+      "name": "Schematic Info",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (we|fawe) schematic %text% (width|height|length|volume)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprSelectionVolume",
+      "name": "Selection Volume",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (we|fawe) selection (volume|area|width|height|length) of %player%",
+        "%player%'s (we|fawe) selection (volume|area|width|height|length)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprBlockDistribution",
+      "name": "Block Distribution",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (we|fawe) [block] distribution between %location% and %location%",
+        "[the] (we|fawe) [block] distribution in %player%'s selection"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBlockCount",
+      "name": "Block Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(we|fawe) count [of] [blocks] %text% between %location% and %location%",
+        "(we|fawe) count [of] [blocks] %text% in %player%'s selection"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 26,
+    "ambiguous": 0,
+    "undocumented": 26
+  }
+}

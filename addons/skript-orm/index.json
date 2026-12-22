@@ -1,0 +1,56 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-orm",
+  "name": "skript-orm",
+  "repo": "heyhey123-git/skript-orm",
+  "latest": "20261222-182142-v1.4.2",
+  "generations": [
+    {
+      "id": "20261222-182142-v1.4.2",
+      "release": {
+        "tag": "v1.4.2",
+        "name": "v1.4.2",
+        "url": "https://github.com/heyhey123-git/skript-orm/releases/tag/v1.4.2",
+        "publishedAt": "2026-10-04T16:03:40Z"
+      },
+      "assetId": 610143594,
+      "assetName": "skriptorm-1.4.2.jar",
+      "jarUrl": "https://github.com/heyhey123-git/skript-orm/releases/download/v1.4.2/skriptorm-1.4.2.jar",
+      "jarSha256": "3b1e6b69186f9178282d70db83ae09c18540cdc926b16e0b2eeb1383b2fac09e",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261222-182142-v1.4.2.json",
+      "changes": "20261222-182142-v1.4.2.changes.json",
+      "changeSummary": {
+        "added": 35,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 35,
+      "plugin": {
+        "name": "skript-orm",
+        "version": "1.4.2",
+        "apiVersion": "26.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "SkBee"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 3 libraries from plugin.yml (org.mariadb.jdbc:mariadb-java-client:3.4.4, org.postgresql:postgresql:42.7.11, org.mongodb:mongodb-driver-sync:5.6.1)."
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    }
+  ]
+}

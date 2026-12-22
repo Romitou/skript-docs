@@ -1,0 +1,105 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-traincarts",
+  "generation": "20261222-182142-v1.2.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "traincarts_sign_trigger",
+      "name": "On TrainCarts Sign Trigger"
+    },
+    {
+      "category": "condition",
+      "id": "CondEventSignPowered",
+      "name": "Event Sign Powered"
+    },
+    {
+      "category": "condition",
+      "id": "CondEventTrainEmpty",
+      "name": "Event Train Empty"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopEventTrain",
+      "name": "Stop Event Train"
+    },
+    {
+      "category": "effect",
+      "id": "EffReverseEventTrain",
+      "name": "Reverse Event Train"
+    },
+    {
+      "category": "effect",
+      "id": "EffDestroyEventTrain",
+      "name": "Destroy Event Train"
+    },
+    {
+      "category": "effect",
+      "id": "EffEjectEventPassengers",
+      "name": "Eject Event Passengers"
+    },
+    {
+      "category": "effect",
+      "id": "EffLaunchEventTrain",
+      "name": "Launch Event Train"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrainSignAction",
+      "name": "Train Sign Action"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrainSignData",
+      "name": "Train Sign Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventCart",
+      "name": "Event Cart"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventSign",
+      "name": "Event Sign"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrainSignLocation",
+      "name": "Train Sign Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrainSignType",
+      "name": "Train Sign Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventRail",
+      "name": "Event Rail"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrainPassengers",
+      "name": "Train Passengers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrainSignTrigger",
+      "name": "Train Sign Trigger"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventTrain",
+      "name": "Event Train"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrainSignLine",
+      "name": "Train Sign Line"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

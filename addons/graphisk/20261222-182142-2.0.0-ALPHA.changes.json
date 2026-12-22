@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "addon": "graphisk",
+  "generation": "20261222-182142-2.0.0-ALPHA",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondDeleted",
+      "name": "Hologram is deleted"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsVisible",
+      "name": "Hologram Visible"
+    },
+    {
+      "category": "effect",
+      "id": "EffAppendItemLine",
+      "name": "Hologram append item line"
+    },
+    {
+      "category": "effect",
+      "id": "EffAppendTextLine",
+      "name": "Hologram append text line"
+    },
+    {
+      "category": "effect",
+      "id": "EffClearLines",
+      "name": "Clear hologram lines"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeleport",
+      "name": "Teleport Hologram"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterHologram",
+      "name": "Unregister hologram"
+    },
+    {
+      "category": "effect",
+      "id": "SetHologramGlobalVisibility",
+      "name": "Hologram visible default"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHologram",
+      "name": "Create hologram"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHologramLine",
+      "name": "Hologram Line"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHolograms",
+      "name": "All Holograms"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHologramLocation",
+      "name": "Hologram Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHologramName",
+      "name": "Hologram Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHologramVisibility",
+      "name": "Hologram viewers"
+    },
+    {
+      "category": "type",
+      "id": "hologram",
+      "name": "Holograms"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,65 @@
+{
+  "formatVersion": 1,
+  "slug": "zulfbungee",
+  "name": "ZulfBungee",
+  "repo": "Zulfen/ZulfBungee",
+  "latest": "20261222-182142-v0.9.8",
+  "generations": [
+    {
+      "id": "20261222-182142-v0.9.8",
+      "release": {
+        "tag": "v0.9.8",
+        "name": "Release v0.9.8",
+        "url": "https://github.com/Zulfen/ZulfBungee/releases/tag/v0.9.8",
+        "publishedAt": "2023-08-05T16:02:35Z"
+      },
+      "assetId": 120232870,
+      "assetName": "ZulfBungee.jar",
+      "jarUrl": "https://github.com/Zulfen/ZulfBungee/releases/download/v0.9.8/ZulfBungee.jar",
+      "jarSha256": "6778009748214481f33852fc19f5f8ba450182c7bd5f08af3d20cdcd39f3e0b8",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261222-182142-v0.9.8.json",
+      "changes": "20261222-182142-v0.9.8.changes.json",
+      "changeSummary": {
+        "added": 32,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 32,
+      "plugin": {
+        "name": "ZulfBungee",
+        "version": "0.9.8",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+      "minecraft": "1.21.11",
+      "skript": "2.14.3",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3"
+        }
+      ],
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [
+        "ZulfBungee did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "ZulfBungee did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    }
+  ]
+}

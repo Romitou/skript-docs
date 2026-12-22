@@ -1,0 +1,175 @@
+{
+  "formatVersion": 1,
+  "addon": "skriptmail",
+  "generation": "20261222-182142-1.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "email_receive",
+      "name": "On Email Receive"
+    },
+    {
+      "category": "effect",
+      "id": "EvtEmailReceivedEffDelete",
+      "name": "Delete email message"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterService",
+      "name": "Unregister email service"
+    },
+    {
+      "category": "effect",
+      "id": "EvtEmailReceivedEffMark",
+      "name": "Mark email as read/unread"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterService",
+      "name": "Register new email service"
+    },
+    {
+      "category": "effect",
+      "id": "EvtEmailReceivedEffAnswer",
+      "name": "Answer with email"
+    },
+    {
+      "category": "effect",
+      "id": "EvtEmailReceivedEffMove",
+      "name": "Move email from folder to folder"
+    },
+    {
+      "category": "effect",
+      "id": "EffTransmitEmail",
+      "name": "Send email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInbox",
+      "name": "Inbox Emails"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedEmail",
+      "name": "Event-Email (On Email Received)"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedMessage",
+      "name": "Event-Message (On Email Received)"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedRecipient",
+      "name": "Event-Recipient (On Email Received)"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedID",
+      "name": "Service id (On Email Received)"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedDate",
+      "name": "Event-Received Date (On Email Received)"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailSender",
+      "name": "Event-Sender(On Email Received)"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedSubject",
+      "name": "Event-Subject (On Email Received)"
+    },
+    {
+      "category": "expression",
+      "id": "account",
+      "name": "Configured email account/s"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTemplates",
+      "name": "Configured Email Templates"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmail",
+      "name": "Create/Make new email form"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountAuth",
+      "name": "Authentication of Account"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountPort",
+      "name": "Port of Account"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailSubject",
+      "name": "Subject of Email"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailRecipient",
+      "name": "Recipient/s of Email"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountStartTLS",
+      "name": "Starttls fields of Account"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountType",
+      "name": "type of Account service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProperties",
+      "name": "Template/Body of Email"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountHost",
+      "name": "Host of Account"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountId",
+      "name": "Id of Account"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountAddress",
+      "name": "Address of Account"
+    },
+    {
+      "category": "type",
+      "id": "emailaccount",
+      "name": "email account"
+    },
+    {
+      "category": "type",
+      "id": "emailservice",
+      "name": "Email Services"
+    },
+    {
+      "category": "type",
+      "id": "email",
+      "name": "email"
+    },
+    {
+      "category": "type",
+      "id": "emailmessage",
+      "name": "Email Message"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

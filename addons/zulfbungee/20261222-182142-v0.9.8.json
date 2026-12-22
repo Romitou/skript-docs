@@ -1,0 +1,461 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "ZulfBungee",
+    "version": "0.9.8",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "proxy_player_kick",
+      "name": "On Proxy Player Kick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|bungeecord|bungee|velocity) player kick"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "proxy_player_switch_server",
+      "name": "On Proxy Player Switch Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity)] player switch server"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "proxy_player_connect",
+      "name": "On Proxy Player Connect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|bungeecord|bungee|velocity) player connect"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "proxy_player_disconnect",
+      "name": "On Proxy Player Disconnect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|bungeecord|bungee|velocity) player disconnect"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "server_message",
+      "name": "On Server Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(bungeecord|bungee|proxy|velocity)] server message [(titled|called)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsProxyPlayerOnline",
+      "name": "Proxy Player Online",
+      "documented": true,
+      "description": [
+        "Checks if a proxy player is online on the network."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity)] [player] %types.proxyplayer% (is|is(n't| not)) online"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsServerOnline",
+      "name": "Proxy Server Online",
+      "documented": true,
+      "description": [
+        "Checks if a proxy server is online on the network."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity)] [server] %types.proxyserver% (is|is(n't| not)) online"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasProxyPlayerPermission",
+      "name": "Proxy Player Has Permission",
+      "documented": true,
+      "description": [
+        "Checks if a proxy player has a permission. Keep in mind, this asks the proxy if the player has the permission, so make sure there is a permission manager on the proxy!"
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity) [player]] %types.proxyplayer% (has|have) [the] permission[s] %texts%",
+        "[(proxy|bungeecord|bungee|velocity) [player]] %types.proxyplayer% (doesn't|does not|do not|don't) have [the] permission[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffProxyBroadcast",
+      "name": "Broadcast",
+      "documented": true,
+      "description": [
+        "Broadcasts a message."
+      ],
+      "patterns": [
+        "(proxy|bungeecord|bungee|velocity) broadcast [the [message]] %text% [(on|to) %types.proxyserver%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlayerSendMessage",
+      "name": "Send Proxy Player message",
+      "documented": true,
+      "description": [
+        "Sends proxy player(s) a message."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity) [player]] (message|send|tell) [(proxy|bungeecord|bungee|velocity) [players]] %types.proxyplayer% [the message] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlayerChangeServer",
+      "name": "Send Proxy Player to Proxy Server",
+      "documented": true,
+      "description": [
+        "Sends a proxy player to another given proxy server."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity)] (send|transfer) [(proxy|bungeecord|bungee|velocity) [player[s]]] %types.proxyplayer% to [(proxy|bungeecord|bungee|velocity) [server[s]]] %types.proxyserver%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffProxyPlayerKick",
+      "name": "Kick Proxy Player",
+      "documented": true,
+      "description": [
+        "Kicks a proxy player from the network."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity) [player]] kick [(proxy|bungeecord|bungee|velocity) [player]] %types.proxyplayer% [(by reason of|because [of]|on account of|due to|with [reason]) %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffProxyServerExecute",
+      "name": "Proxy Server Execute Command",
+      "documented": true,
+      "description": [
+        "Makes a proxy server execute a command. Keep in mind, it's been executed from the console and has full permissions!"
+      ],
+      "patterns": [
+        "make [[(proxy|bungeecord|bungee|velocity)] server[s]] %types.proxyserver% (execute|run) [[the] command] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffProxyPlayerExecute",
+      "name": "Proxy Player Execute Command",
+      "documented": true,
+      "description": [
+        "Makes a proxy player execute a command (on the Spigot server)"
+      ],
+      "patterns": [
+        "make [(proxy|bungeecord|bungee|velocity) player[s]] %types.proxyplayer% (execute|run) [[the] command] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffServerSendMessage",
+      "name": "Proxy Server receive message",
+      "documented": true,
+      "description": [
+        "When a proxy server receives a message."
+      ],
+      "patterns": [
+        "[send] [a] [[(proxy|bungeecord|bungee|velocity)] [server]] message [(proxy|bungeecord|bungee|velocity) [server[s]]] [to] %types.proxyserver% [(the message|[with] [the] data)] %objects% (named|called|[with] title[d]) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprSecNetworkVariable",
+      "name": "Sec Network Variable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the [(retrieved|loaded)]] [(proxy|network|bungeecord|bungee|velocity)] variable"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprCurrentProxyServer",
+      "name": "Current Proxy Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "this [script's] (server|client|proxy server)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Server"
+    },
+    {
+      "id": "ExprServerMessageData",
+      "name": "Server Message Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(event-data|[the] [message] data)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPreviousServer",
+      "name": "Previous Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(event-previousserver|[the] previous server)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Server"
+    },
+    {
+      "id": "ExprProxyServers",
+      "name": "Proxy Servers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(all [[of] the]|the)] [online] [(proxy|bungeecord|bungee|velocity)] servers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Server"
+    },
+    {
+      "id": "ExprNetworkVariable",
+      "name": "Network Variable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|network|bungeecord|bungee|velocity) variable %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprProxyServerPlayers",
+      "name": "Proxy Server Players",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(all [[of] the]|the)] (bungeecord|bungee|proxy|velocity) players [on [server] %types.proxyserver%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Player"
+    },
+    {
+      "id": "ExprProxyPlayerVirtualHost",
+      "name": "Proxy Player Virtual Host",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] virtual host of %types.proxyplayer%",
+        "%types.proxyplayer%'[s] virtual host"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprProxyPlayerUUID",
+      "name": "Proxy Player UUID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] UUID of %types.proxyplayer%",
+        "%types.proxyplayer%'[s] UUID"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerServer",
+      "name": "Player Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(current|connected)] server of %types.proxyplayer%",
+        "%types.proxyplayer%'[s] [(current|connected)] server"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Server"
+    },
+    {
+      "id": "ExprProxyPlayerIP",
+      "name": "Proxy Player IP",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] IP of %types.proxyplayer%",
+        "%types.proxyplayer%'[s] IP"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprProxyServerName",
+      "name": "Proxy Server Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] name of %types.proxyserver%",
+        "%types.proxyserver%'[s] name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprProxyServerMaxPlayers",
+      "name": "Proxy Server Max Players",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (player limit|max[imum] player count) of %types.proxyserver%",
+        "%types.proxyserver%'[s] (player limit|max[imum] player count)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecNetworkVariable",
+      "name": "Network Variable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(using|load|get|with) (proxy|network|bungeecord|bungee|velocity) variable %objects% [[and] do]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "proxyplayer",
+      "name": "Proxy Player",
+      "documented": true,
+      "description": [
+        "Represents a player on the Bungeecord network."
+      ],
+      "patterns": [
+        "proxyplayer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "proxyserver",
+      "name": "Proxy Server",
+      "documented": true,
+      "description": [
+        "Represents a network variable."
+      ],
+      "patterns": [
+        "proxyserver"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "networkvariable",
+      "name": "Network Variable",
+      "documented": true,
+      "description": [
+        "Represents a network variable."
+      ],
+      "patterns": [
+        "networkvariable"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 32,
+    "ambiguous": 0,
+    "undocumented": 19
+  }
+}

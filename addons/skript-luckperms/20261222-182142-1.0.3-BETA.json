@@ -1,0 +1,911 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-LuckPerms",
+    "version": "1.0.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "track_add_group",
+      "name": "On Track Add Group",
+      "documented": true,
+      "description": [
+        "Called when a group is added to a track.\nOnly called when a group is added not removed for that case use `on track remove group`\n\n`event-group` = The group being added to the track.\n`event-track` = The track the group is being added to."
+      ],
+      "patterns": [
+        "[luckperm[s]] track add group"
+      ],
+      "examples": [
+        "on track add group:\n\tbroadcast \"%event-group% was just added to %event-track%!\""
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "user_meta_set",
+      "name": "On User Meta Set",
+      "documented": true,
+      "description": [
+        "Called when the meta of a user is set.\nOnly called when meta is SET not unset etc for that case use `user meta remove`\n\n`event-key` = The key e.g. \"prefix\" or \"suffix\"\n`event-value` = The result that key was set to."
+      ],
+      "patterns": [
+        "[luckperm[s]] user meta set"
+      ],
+      "examples": [
+        "on user meta set:\n\tset {_m} to formatted event-value\n\tevent-key is \"prefix\"\n\tsend \"Your prefix has been updated: %{_m}%\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "user_lose_group",
+      "name": "On User Lose Group",
+      "documented": true,
+      "description": [
+        "Called when a user loses a group.\n\n`event-group` = The group the user lost."
+      ],
+      "patterns": [
+        "[luckperm[s]] user lose group"
+      ],
+      "examples": [
+        "on user lose group:\n\tsend \"You just lost %event-group% ;o\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "user_receive_group",
+      "name": "On User Receive Group",
+      "documented": true,
+      "description": [
+        "Called when a user receives a group.\nIf the group duration is infinite %event-timespan% will return 0 seconds.\n\n`event-group` = The group the user received.\n`event-timespan` = The duration the user will have the group for."
+      ],
+      "patterns": [
+        "[luckperm[s]] user receive group"
+      ],
+      "examples": [
+        "on user receive group:\n\tsend \"You just received %event-group% for %event-timespan%!\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "track_remove_group",
+      "name": "On Track Remove Group",
+      "documented": true,
+      "description": [
+        "Called when a group is remove from a track.\nOnly called when a group is removed not added for that case use `on track add group`\n\n`event-group` = The group being removed from the track.\n`event-track` = The track the group is being removed from."
+      ],
+      "patterns": [
+        "[luckperm[s]] track remove group"
+      ],
+      "examples": [
+        "on track remove group:\n\tbroadcast \"%event-group% was just removed from %event-track%!\""
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "user_demote",
+      "name": "On User Demote",
+      "documented": true,
+      "description": [
+        "Called when a group of a player is updated via a demotion on a.\n\n`event-group` = The group the user was demoted to.\n`past event-group` = The group the user had on the track.\n`event-track` = The track that the demotion happened on."
+      ],
+      "patterns": [
+        "[luckperm[s]] user demote[d]"
+      ],
+      "examples": [
+        "on user demote:\n\tbroadcast \"Wow! %player% got demoted from %previous event-group% on track %event-track%!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "user_promote",
+      "name": "On User Promote",
+      "documented": true,
+      "description": [
+        "Called when a group of a player is updated via a promotion on a track (/lp user notch promote staff)\")\nDo note that %past event-group% will be unset if player didn't previously have a group on that track.\n\n`event-group` = The group the user was promoted to.\n`past event-group` = The group the user previously had on the track."
+      ],
+      "patterns": [
+        "[luckperm[s]] user promote[d]"
+      ],
+      "examples": [
+        "on user promoted:\n\tbroadcast \"Wow! %player% got promoted to %event-group% (previous group was %past event-group% along track %event-track%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "group_meta_remove",
+      "name": "On Group Meta Remove",
+      "documented": true,
+      "description": [
+        "Called when the meta of a group is removed.\nOnly called when meta is REMOVED not set/added to for that case use `group meta set`\n\n`event-key` = The key e.g. \"prefix\" or \"suffix\"\n`event-value` = The result that key was set to.\n`event-group` = The group that lost said meta."
+      ],
+      "patterns": [
+        "[luckperm[s]] group meta remove"
+      ],
+      "examples": [
+        "on group meta remove:\n\tset {_m} to formatted event-value\n\tevent-key is \"prefix\"\n\tbroadcast \"%event-group% no longer has prefix %{_m}%\u003cwhite\u003e!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "user_lose_permission",
+      "name": "On User Lose Permission",
+      "documented": true,
+      "description": [
+        "Called when a user loses a permission.\n\n`event-permission` = The permission the user lost."
+      ],
+      "patterns": [
+        "[luckperm[s]] user lose perm[ission]"
+      ],
+      "examples": [
+        "on user lose permission:\n\tsend \"You just lost %event-permission%!\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "user_meta_remove",
+      "name": "On User Meta Remove",
+      "documented": true,
+      "description": [
+        "Called when the meta of a user is removed.\nNote: This event may be called multiple times if you clear a meta.\n\n`event-key` = The key e.g. \"prefix\" or \"suffix\"\n`event-value` = The result that key was set to."
+      ],
+      "patterns": [
+        "[luckperm[s]] user meta remove"
+      ],
+      "examples": [
+        "on user meta remove:\n\tset {_m} to formatted event-value\n\tevent-key is \"prefix\"\n\tsend \"You lost the prefix %{_m}%\u003creset\u003e!\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "group_lose_permission",
+      "name": "On Group Lose Permission",
+      "documented": true,
+      "description": [
+        "Called when a group loses a permission.\n\n`event-permission` = The permission that was removed.\n`event-group` = The group that lost the permission."
+      ],
+      "patterns": [
+        "[luckperm[s]] group lose perm[ission]"
+      ],
+      "examples": [
+        "on group lose permission:\n\tbroadcast \"Wow! %event-group% just lost permission %event-permission%!\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "group_meta_set",
+      "name": "On Group Meta Set",
+      "documented": true,
+      "description": [
+        "Called when the meta of a group is set.\nOnly called when meta is SET not unset etc for that case use `group meta remove`\n\n`event-key` = The key e.g. \"prefix\" or \"suffix\"\n`event-value` = The result that key was set to.\n`event-group` = The group that received the meta."
+      ],
+      "patterns": [
+        "[luckperm[s]] group meta set"
+      ],
+      "examples": [
+        "on group meta set:\n\tset {_m} to formatted event-value\n\tevent-key is \"prefix\"\n\tbroadcast \"%event-group%'s prefix has been updated: %{_m}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "group_receive_permission",
+      "name": "On Group Receive Permission",
+      "documented": true,
+      "description": [
+        "Called when a group receives a permission.\nIf the permission duration is infinite %event-timespan% will return 0 seconds.\n\n`event-permission` = The permission the group received.\n`event-group` = The group that received the permission.\n`event-timespan` = The duration the group will have the permission for."
+      ],
+      "patterns": [
+        "[luckperm[s]] group receive perm[ission]"
+      ],
+      "examples": [
+        "on group receive permission:\n\tbroadcast \"Wow! %event-group% just got permission %event-permission%!\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "user_receive_permission",
+      "name": "On User Receive Permission",
+      "documented": true,
+      "description": [
+        "Called when a user receives a permission.\nIf the permission duration is infinite %event-timespan% will return 0 seconds.\n\n`event-permission` = The permission that the user received.\n`event-timespan` = The duration the user will have the permission for."
+      ],
+      "patterns": [
+        "[luckperm[s]] user receive perm[ission]"
+      ],
+      "examples": [
+        "on user receive permission:\n\tsend \"You just got the permission %event-permission% for %event-timespan%\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondHasGroup",
+      "name": "Has LuckPerms Group",
+      "documented": true,
+      "description": [
+        "Returns whether a user has/doesn't have a group.\nThis is different from Skript's has group condition as with `user` this supports offline players."
+      ],
+      "patterns": [
+        "%luckperms user% has luckperm[s] group %luckperms group%",
+        "%luckperms user% (doesn't|does not) have luckperm[s] group %luckperms group%"
+      ],
+      "examples": [
+        "function hasGroup(p: player,group: string) :: boolean:\n    set {_lp} to luckperms user from {_p}\n    if {_lp} has luckperms group {_group}:\n        return true\n    else:\n        return false"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasPermission",
+      "name": "Has LuckPerms Permission",
+      "documented": true,
+      "description": [
+        "Returns whether a user has/doesn't have a permission.\nThis is different from Skript's has permission condition as with `user` this supports offline players."
+      ],
+      "patterns": [
+        "%luckperms user% has luckperm[s] perm[ission] %text%",
+        "%luckperms user% (doesn't|does not) have luckperm[s] perm[ission] %text%"
+      ],
+      "examples": [
+        "function hasPerm(p: player,perm: string) :: boolean:\n    set {_lp} to luckperms user from {_p}\n    if {_lp} has luckperms permission {_perm}:\n        return true\n    else:\n        return false"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffDeleteTrack",
+      "name": "Delete Track",
+      "documented": true,
+      "description": [
+        "Deletes a luckperms track."
+      ],
+      "patterns": [
+        "delete luckperm[s] track %luckperms track%"
+      ],
+      "examples": [
+        "function example(name: string):\n    delete luckperms track named {_name}"
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteGroup",
+      "name": "Delete Group",
+      "documented": true,
+      "description": [
+        "Deletes a luckperms group."
+      ],
+      "patterns": [
+        "delete luckperm[s] group %luckperms group%"
+      ],
+      "examples": [
+        "function example(name: string):\n    delete luckperms group named {_name}"
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateTrack",
+      "name": "Create Track",
+      "documented": true,
+      "description": [
+        "Creates a new luckperms track and then loads it into memory."
+      ],
+      "patterns": [
+        "create [new] luckperm[s] track (with name|named) %text%"
+      ],
+      "examples": [
+        "function example(name: string):\n    create new luckperms track named {_name}"
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateGroup",
+      "name": "Create Group",
+      "documented": true,
+      "description": [
+        "Creates a new luckperms group and then loads it into memory."
+      ],
+      "patterns": [
+        "create [new] luckperm[s] group (with name|named) %text%"
+      ],
+      "examples": [
+        "function example(name: string):\n    create new luckperms group named {_name}"
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLoadPlayer",
+      "name": "Load Player",
+      "documented": true,
+      "description": [
+        "Loads a LuckPerms user.\nThis is required for basically everything relating to users."
+      ],
+      "patterns": [
+        "set %~objects% to luckperm[s] user [from] %offline player%"
+      ],
+      "examples": [
+        "function example(p: offlineplayer):\n    set {_lp} to luckperms user from {_p}\n    broadcast \"%{_p}% has %size of groups of {_lp}% groups!\""
+      ],
+      "since": [
+        "1.0, 1.0.2 (pattern change)"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRevokeGroup",
+      "name": "Revoke Group",
+      "documented": true,
+      "description": [
+        "Removes a group from a user."
+      ],
+      "patterns": [
+        "(revoke|remove) luckperm[s] group [%luckperms group%] [from %luckperms user%]"
+      ],
+      "examples": [
+        "function example(p: offlineplayer,group: string):\n    set {_lp} to luckperms user from {_p}\n    edit user {_lp}:\n        revoke luckperms group {_group}\n    send \"You just lost group %{_group}% ;c\" to {_p}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffQuickLoadPlayer",
+      "name": "Quick Load Player",
+      "documented": true,
+      "description": [
+        "Quickly gets a luckperms user from memory.\nThis is used for cases when you need instant returns and the user is online.\nFor offline players or online \u0026 offline players support use `EffLoadPlayer`\nThis may not return the most up to date version of the user's LuckPerms data."
+      ],
+      "patterns": [
+        "set %~objects% to quick luckperm[s] user [from] %player%"
+      ],
+      "examples": [
+        "function example(p: offlineplayer):\n    set {_m} to quick luckperms user from {_p}\n    broadcast \"%{_p}% has %size of groups of {_lp}% groups!\""
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRevokePermission",
+      "name": "Revoke Permission",
+      "documented": true,
+      "description": [
+        "Removes a permission from a user."
+      ],
+      "patterns": [
+        "(revoke|remove) [luckperm[s]] perm[ission] %text% [from %luckperms user%]"
+      ],
+      "examples": [
+        "function example(p: offlineplayer,perm: string):\n    set {_lp} to luckperms user from {_p}\n    edit user {_lp}:\n        revoke permission {_perm}\n    send \"You just lost permission %{_perm}% ;c\" to {_p}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDemoteUser",
+      "name": "Demote User",
+      "documented": true,
+      "description": [
+        "Demotes a user along a track.\nIf the user is not on the track nothing will happen."
+      ],
+      "patterns": [
+        "demote user [%luckperms user%] (along|on) track %luckperms track%"
+      ],
+      "examples": [
+        "function example(p: offlineplayer,track: string):\n    set {_lp} to luckperms user from {_p}\n    edit user {_lp}:\n        demote user {_lp} along track {_track}\n    if {_p} is online:\n        send \"You were demoted on track %{_track}%!\" to {_p}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPromoteUser",
+      "name": "Promote User",
+      "documented": true,
+      "description": [
+        "Promotes a user along a track.\nIf the user is not on the track or is at end of track, nothing will happen."
+      ],
+      "patterns": [
+        "promote user [%luckperms user%] (along|on) track %luckperms track%"
+      ],
+      "examples": [
+        "function example(p: offlineplayer,track: string):\n    set {_lp} to luckperms user from {_p}\n    edit user {_lp}:\n        promote user {_lp} along track {_track}\n    if {_p} is online:\n        send \"You were promoted on track %{_track}%!\" to {_p}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPermissionMembers",
+      "name": "Permission Members",
+      "documented": true,
+      "description": [
+        "Returns a list of UUIDS of users who have the specified permission.\nShould be relatively fast depending on how many users have said permission."
+      ],
+      "patterns": [
+        "set %~objects% to (all|all of the) [luckperm[s]] (users|players) with perm[ission] %text%"
+      ],
+      "examples": [
+        "function search():\n    get the users with perm \"example\" and store it in {_lp::*}\n    set {_lp::*} to all luckperms users with permission \"example\"\n    send \"%size of {_lp::*}% have 'example' permission!\" to all ops"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGroupMembers",
+      "name": "Group Members",
+      "documented": true,
+      "description": [
+        "Returns a list of UUIDS of users who have the specified group.\nShould be relatively fast depending on how many users have a group."
+      ],
+      "patterns": [
+        "(fetch|get) [the] [luckperm[s]] (members|players) (of|in) group %luckperms group% and store (it|the result) in %~objects%"
+      ],
+      "examples": [
+        "function search():\n    get the members of group \"example\" and store it in {_lp::*}\n    send \"%size of {_lp::*}% have 'example' group!\" to all ops"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGrantGroup",
+      "name": "Grant Group",
+      "documented": true,
+      "description": [
+        "Adds a group to a user."
+      ],
+      "patterns": [
+        "(grant|add) luckperm[s] group %luckperms group% [to %luckperms user%] [for %time span%]"
+      ],
+      "examples": [
+        "function example(p: offlineplayer,group: string,duration: timespan=0 seconds):\n    set {_lp} to luckperms user from {_p}\n    if {_duration} is not 0 seconds:\n        edit user {_lp}:\n            grant luckperms group {_group} for {_duration}\n        send \"You just got %{_group}% group for %{_duration}%!\" to {_p}\n    else:\n        edit user {_lp}:\n            grant luckperms group {_group}\n            send \"You just got %{_group}% permission!\" to {_p}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGrantPermission",
+      "name": "Grant Permission",
+      "documented": true,
+      "description": [
+        "Adds a permission to a user."
+      ],
+      "patterns": [
+        "(grant|add) [luckperm[s]] perm[ission] %text% [to %luckperms user%] [for %time span%]"
+      ],
+      "examples": [
+        "function example(p: offlineplayer,perm: string,duration: timespan=0 seconds):\n    set {_lp} to luckperms user from {_p}\n    if {_duration} is not 0 seconds:\n        edit user {_lp}:\n            grant permission {_perm} for {_duration}\n        send \"You just got %{_perm}% permission for %{_duration}%!\" to {_p}\n    else:\n        edit user {_lp}:\n            grant permission {_perm}\n            send \"You just got %{_perm}% permission!\" to {_p}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllGroups",
+      "name": "All Groups",
+      "documented": true,
+      "description": [
+        "returns a list of all groups."
+      ],
+      "patterns": [
+        "all [of the] luckperm[s] groups"
+      ],
+      "examples": [
+        "command /getallgroups:\n    trigger:\n         send all of the luckperms groups to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAllTracks",
+      "name": "All Tracks",
+      "documented": true,
+      "description": [
+        "returns a list of all tracks."
+      ],
+      "patterns": [
+        "all [of the] luckperm[s] tracks"
+      ],
+      "examples": [
+        "command /getalltracks:\n    trigger:\n         send all of the luckperms tracks to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "SecChatMetaBuilder",
+      "name": "Chat Node Builder",
+      "documented": true,
+      "description": [
+        "Creates a builder for a prefix/suffix.\nYou can add said prefix/suffix to a user or a group via the prefix or suffix expression."
+      ],
+      "patterns": [
+        "a [new] (prefix|suffix) builder"
+      ],
+      "examples": [
+        "command /test:\n    trigger:\n        set {_lp} to luckperms user from player\n        set {_m} to a new suffix builder:\n            value: \"NERD\"\n            priority: 5\n            duration: 1 week\n        add {_m} to suffixes of {_lp}",
+        "command /test:\n    trigger:\n        set {_lp} to luckperms user from player\n        set {_m} to a new prefix builder:\n            value: \"\u003cred\u003eADMIN\"\n            priority: 255\n            duration: 1 hour\n        add {_m} to prefixes of {_lp}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chat Meta"
+    },
+    {
+      "id": "ExprPrefix",
+      "name": "Prefix",
+      "documented": true,
+      "description": [
+        "Returns the primary prefix of a user/group.\nIf `prefixes` is used it will return a sorted list of all prefixes of the user/group.\nUse `priority of..` to get priority of a prefix."
+      ],
+      "patterns": [
+        "[the] [luckperm[s]] prefix[es] of group %luckperms group%",
+        "[the] [luckperm[s]] prefix[es] of user %luckperms user%"
+      ],
+      "examples": [
+        "function get(p: offlineplayer):\n    set {_lp} to luckperms user from {_p}\n    set {_prefix} to formatted luckperms prefix of user {_lp}\n    set {_prefixes::*} to luckperms prefixes of user {_lp}\n    if {_p} is online:\n         send \"Your prefix: %{_prefix}%\" to {_p}\n         send \"You have %size of {_prefixes::*}% prefixes!\" to {_p}\n         loop {_prefixes::*}:\n              set {_prefix} to formatted loop-value\n              send \"Priority: %priority of loop-value% Prefix: %{_prefix}%\" to {_p}",
+        "function get(group: string):\n    set {_prefix} to formatted luckperms prefix of group {_group}\n    set {_prefixes::*} to luckperms prefixes of group {_group}\n    broadcast \"%{_group}%'s primary prefix: %{_prefix}%\"\n    broadcast \"Amount of all prefixes: %size of {_prefixes::*}%x\"\n    broadcast \"All:\"\n         loop {_prefixes::*}:\n              set {_prefix} to formatted loop-value\n              broadcast \"Priority: %priority of loop-value% Prefix: %{_prefix}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chat Meta"
+    },
+    {
+      "id": "ExprTrackGroups",
+      "name": "All Groups In Track",
+      "documented": true,
+      "description": [
+        "Returns a list of groups in the specified track."
+      ],
+      "patterns": [
+        "all [of the] [luckperm[s]] groups (of|in) track %luckperms track%"
+      ],
+      "examples": [
+        "command /getgroupsintrack:\n    trigger:\n         send \"Showing list of groups in track  'example'\" to player\n         loop all of the groups in track \"example\":\n             send name of loop-value to player"
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPermissionsOf",
+      "name": "Permissions Of",
+      "documented": true,
+      "description": [
+        "Represents the permissions of a user."
+      ],
+      "patterns": [
+        "[luckperm[s]] (perms|permissions) of %luckperms users%",
+        "%luckperms users%'s luckperm[s] (perms|permissions)"
+      ],
+      "examples": [
+        "function example(p: offlineplayer):\n    set {_lp} to luckperms user from {_p}\n    broadcast \"%{_p}% has %size of luckperms permissions of {_lp}% permissions!%\n    broadcast \"their permissions: %luckperms permissions of {_lp}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGroupsOf",
+      "name": "Groups Of",
+      "documented": true,
+      "description": [
+        "Represents the groups of a user.\nThis expression will require `luckperms` in it until Skript deprecates their `groups of`."
+      ],
+      "patterns": [
+        "luckperm[s] groups of %luckperms users%",
+        "%luckperms users%'s luckperm[s] groups"
+      ],
+      "examples": [
+        "function example(p: offlineplayer):\n    set {_lp} to luckperms user from {_p}\n    broadcast \"%{_p}% has %size of luckperms groups of {_lp}% groups!\"\n    broadcast \"their groups: %luckperm groups of {_lp}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerFromUser",
+      "name": "Player From User",
+      "documented": true,
+      "description": [
+        "Returns an offline player from a luckperms user."
+      ],
+      "patterns": [
+        "[offline]player from [luckperm[s]] user %luckperms user%"
+      ],
+      "examples": [
+        "function example(user: luckpermsuser):\n    broadcast player from user {_user}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprSuffix",
+      "name": "Suffix",
+      "documented": true,
+      "description": [
+        "Returns the primary suffix of a user/group.\nIf `suffixes` is used it will return a sorted list of all suffixes of the user/group.\nUse `priority of..` to get priority of a suffix."
+      ],
+      "patterns": [
+        "[the] [luckperm[s]] suffix[es] of group %luckperms group%",
+        "[the] [luckperm[s]] suffix[es] of user %luckperms user%"
+      ],
+      "examples": [
+        "function get(p: offlineplayer):\n    set {_lp} to luckperms user from {_p}\n    set {_suffix} to formatted luckperms suffix of {_lp}\n    set {_suffixes::*} to luckperms suffixes of {_lp}\n    if {_p} is online:\n         send \"Your suffix: %{_suffix}%\" to {_p}\n         send \"You have %size of {_suffixes::*}% suffixes!\" to {_p}\n         loop {_suffixes::*}:\n              set {_suffix} to formatted loop-value\n              send \"Priority: %priority of loop-value% Suffix: %{_suffix}%\" to {_p}",
+        "function get(group: string):\n    set {_prefix} to formatted luckperms prefix of {_group}\n    set {_prefixes::*} to luckperms prefixes of {_group}\n    broadcast \"%{_group}%'s primary prefix: %{_prefix}%\"\n    broadcast \"Amount of all prefixes: %size of {_prefixes::*}%x\"\n    broadcast \"All:\"\n    loop {_prefixes::*}:\n        set {_prefix} to formatted loop-value\n        broadcast \"Priority: %priority of loop-value% Prefix: %{_prefix}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chat Meta"
+    },
+    {
+      "id": "PropExprPriority",
+      "name": "Priority",
+      "documented": true,
+      "description": [
+        "Represents the priority of something."
+      ],
+      "patterns": [
+        "[the] priority of %objects%",
+        "%objects%'[s] priority"
+      ],
+      "examples": [
+        "set {_m} to the priority of {_chatmeta}"
+      ],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "PropExprWeight",
+      "name": "Weight",
+      "documented": true,
+      "description": [
+        "Represents the weight of something."
+      ],
+      "patterns": [
+        "[the] weight of %objects%",
+        "%objects%'[s] weight"
+      ],
+      "examples": [
+        "set the weight of {_mygroup} to 5"
+      ],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "PropExprSource",
+      "name": "Source",
+      "documented": true,
+      "description": [
+        "Represents the source of something."
+      ],
+      "patterns": [
+        "[the] source of %objects%",
+        "%objects%'[s] source"
+      ],
+      "examples": [
+        "set {_m} to the source of {_chatmeta}"
+      ],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecEditGroup",
+      "name": "Edit Group",
+      "documented": true,
+      "description": [
+        "Creates a section that allows you to modify the properties of the provided group.\nAfter the code in the section has finished the group will be saved asynchronously."
+      ],
+      "patterns": [
+        "edit [the] group %text%"
+      ],
+      "examples": [
+        "edit group \"example\":\n    add 5 to group weight"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecEditUser",
+      "name": "Edit User",
+      "documented": true,
+      "description": [
+        "Creates a section that allows you to modify the properties of the provided user.\nAfter the code in the section has finished the user will be saved asynchronously."
+      ],
+      "patterns": [
+        "edit [the] user %luckperms user%"
+      ],
+      "examples": [
+        "    edit user {_lp}:\n        grant permission \"mypermission\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "luckpermsgroup",
+      "name": "Group",
+      "documented": true,
+      "description": [
+        "Represents a LuckPerms group."
+      ],
+      "patterns": [
+        "luckpermsgroup"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "luckpermschatmeta",
+      "name": "Chat Meta",
+      "documented": true,
+      "description": [
+        "Represents a LuckPerms chat meta."
+      ],
+      "patterns": [
+        "luckpermschatmeta"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "luckpermstrack",
+      "name": "LuckPerms Track",
+      "documented": true,
+      "description": [
+        "A LuckPerms track."
+      ],
+      "patterns": [
+        "luckpermstrack"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "luckpermsuser",
+      "name": "LuckPerms User",
+      "documented": true,
+      "description": [
+        "A LuckPerms user."
+      ],
+      "patterns": [
+        "luckpermsuser"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 48,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

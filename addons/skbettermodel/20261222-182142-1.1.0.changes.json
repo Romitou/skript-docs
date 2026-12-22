@@ -1,0 +1,220 @@
+{
+  "formatVersion": 1,
+  "addon": "skbettermodel",
+  "generation": "20261222-182142-1.1.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "bettermodel_model_despawn_at_player_event",
+      "name": "On bettermodel model despawn at player event"
+    },
+    {
+      "category": "event",
+      "id": "bettermodel_entity_tracker_show_event",
+      "name": "On bettermodel entity tracker show event"
+    },
+    {
+      "category": "event",
+      "id": "bettermodel_reload_start_event",
+      "name": "On bettermodel reload start event"
+    },
+    {
+      "category": "event",
+      "id": "bettermodel_reload_end_event",
+      "name": "On bettermodel reload end event"
+    },
+    {
+      "category": "event",
+      "id": "bettermodel_dummy_tracker_create",
+      "name": "On bettermodel dummy tracker create"
+    },
+    {
+      "category": "event",
+      "id": "bettermodel_entity_tracker_hide_event",
+      "name": "On bettermodel entity tracker hide event"
+    },
+    {
+      "category": "event",
+      "id": "bettermodel_entity_tracker_create",
+      "name": "On bettermodel entity tracker create"
+    },
+    {
+      "category": "event",
+      "id": "bettermodel_model_spawn_at_player_event",
+      "name": "On bettermodel model spawn at player event"
+    },
+    {
+      "category": "effect",
+      "id": "EffDespawnTracker",
+      "name": "Despawn Tracker"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisguise",
+      "name": "Disguise"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopAnimation",
+      "name": "Stop Animation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllModelRenderers",
+      "name": "All Model Renderers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastEntityTracker",
+      "name": "Last Entity Tracker"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerLimb",
+      "name": "Player Limb"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAffectedBones",
+      "name": "Affected Bones"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllEntityTrackers",
+      "name": "All Entity Trackers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveAnimation",
+      "name": "Active Animation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModelAnimations",
+      "name": "Model Animations"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityTrackerOf",
+      "name": "Entity Tracker Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrackerBones",
+      "name": "Tracker Bones"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoneByName",
+      "name": "Bone By Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModifierEnd",
+      "name": "Modifier End"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrackerScale",
+      "name": "Tracker Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoneName",
+      "name": "Bone Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModifierStart",
+      "name": "Modifier Start"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModifierSpeed",
+      "name": "Modifier Speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrackerViewRange",
+      "name": "Tracker View Range"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnimationLength",
+      "name": "Animation Length"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnimationName",
+      "name": "Animation Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoneEnchanted",
+      "name": "Bone Enchanted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrackerGlow",
+      "name": "Tracker Glow"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoneScale",
+      "name": "Bone Scale"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateEntityTracker",
+      "name": "Create Entity Tracker"
+    },
+    {
+      "category": "section",
+      "id": "EffSecCreateTracker",
+      "name": "Sec Create Tracker"
+    },
+    {
+      "category": "section",
+      "id": "EffSecPlayAnimation",
+      "name": "Sec Play Animation"
+    },
+    {
+      "category": "type",
+      "id": "animationmodifier",
+      "name": "Animation Modifier"
+    },
+    {
+      "category": "type",
+      "id": "modifier",
+      "name": "Animation Modifier Builder"
+    },
+    {
+      "category": "type",
+      "id": "entitytracker",
+      "name": "Entity Tracker"
+    },
+    {
+      "category": "type",
+      "id": "modelrenderer",
+      "name": "Model Renderer"
+    },
+    {
+      "category": "type",
+      "id": "animation",
+      "name": "Blueprint Animation"
+    },
+    {
+      "category": "type",
+      "id": "renderedbone",
+      "name": "Rendered Bone"
+    },
+    {
+      "category": "type",
+      "id": "runninganimation",
+      "name": "Running Animation"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

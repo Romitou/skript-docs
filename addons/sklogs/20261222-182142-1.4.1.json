@@ -1,0 +1,136 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkLogs",
+    "version": "1.4.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "log",
+      "name": "On Log",
+      "documented": true,
+      "description": [
+        "This is called when a message is sent in console. Note that using broadcast on the on log event will infinitely loop."
+      ],
+      "patterns": [
+        "[console] log"
+      ],
+      "examples": [
+        "on log:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffLogMessage",
+      "name": "Log Message",
+      "documented": true,
+      "description": [
+        "Logs a message with the given log level. The last pattern uses 'info' level."
+      ],
+      "patterns": [
+        "(print|send|log) %texts% with [the|a] severity [of] %types.loglevel% to [the] console"
+      ],
+      "examples": [
+        "log \"test\" with a severity of warning to the console"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastLogMessage",
+      "name": "Last Logged Message",
+      "documented": true,
+      "description": [
+        "Returns the last logged message"
+      ],
+      "patterns": [
+        "[the] last log[ged] message"
+      ],
+      "examples": [
+        "set {_message} to the last logged message"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLogMessage",
+      "name": "Logged Message",
+      "documented": true,
+      "description": [
+        "Returns the logged message in a log event."
+      ],
+      "patterns": [
+        "[the] log[ged] message"
+      ],
+      "examples": [
+        "set {_message} to the logged message"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLogLevel",
+      "name": "Log Level",
+      "documented": true,
+      "description": [
+        "Returns the level of the message in a log event."
+      ],
+      "patterns": [
+        "[the] log [message] level"
+      ],
+      "examples": [
+        "if the log level is error:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Log Level"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "loglevel",
+      "name": "Log Level",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "info, warning, error, fatal, trace, debug, all"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 6,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

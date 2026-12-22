@@ -1,0 +1,310 @@
+{
+  "formatVersion": 1,
+  "addon": "skdragon",
+  "generation": "20261222-182142-v0.17-alex-MC1.18-hack-4",
+  "added": [
+    {
+      "category": "event",
+      "id": "emote_start",
+      "name": "On emote start"
+    },
+    {
+      "category": "event",
+      "id": "emote_stop",
+      "name": "On emote stop"
+    },
+    {
+      "category": "condition",
+      "id": "CondUsingEmote",
+      "name": "Using Emote"
+    },
+    {
+      "category": "effect",
+      "id": "EffBetaTest1",
+      "name": "Beta Test1"
+    },
+    {
+      "category": "effect",
+      "id": "EffBetaTest2",
+      "name": "Beta Test2"
+    },
+    {
+      "category": "effect",
+      "id": "EffBetaTest3",
+      "name": "Beta Test3"
+    },
+    {
+      "category": "effect",
+      "id": "EffBetaTest4",
+      "name": "Beta Test4"
+    },
+    {
+      "category": "effect",
+      "id": "EffBetaTest5",
+      "name": "Beta Test5"
+    },
+    {
+      "category": "effect",
+      "id": "EffBetaTest7",
+      "name": "Beta Test7"
+    },
+    {
+      "category": "effect",
+      "id": "EffBetaTest8",
+      "name": "Beta Test8"
+    },
+    {
+      "category": "effect",
+      "id": "EffLightning",
+      "name": "Lightning"
+    },
+    {
+      "category": "effect",
+      "id": "EffColorImage2",
+      "name": "Color Image2"
+    },
+    {
+      "category": "effect",
+      "id": "EffEmoteCustom",
+      "name": "Emote Custom"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendPlayersTint",
+      "name": "Send Players Tint"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnParticleDirectionColor",
+      "name": "Spawn Particle Direction Color"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlanet",
+      "name": "Planet"
+    },
+    {
+      "category": "effect",
+      "id": "EffAtom",
+      "name": "Atom"
+    },
+    {
+      "category": "effect",
+      "id": "EffComplexCircle",
+      "name": "Complex Circle"
+    },
+    {
+      "category": "effect",
+      "id": "EffDot",
+      "name": "Dot"
+    },
+    {
+      "category": "effect",
+      "id": "EffLine",
+      "name": "Line"
+    },
+    {
+      "category": "effect",
+      "id": "EffRings",
+      "name": "Rings"
+    },
+    {
+      "category": "effect",
+      "id": "EffSphere",
+      "name": "Sphere"
+    },
+    {
+      "category": "effect",
+      "id": "EffCylinder",
+      "name": "Cylinder"
+    },
+    {
+      "category": "effect",
+      "id": "EffItemFountain",
+      "name": "Item Fountain"
+    },
+    {
+      "category": "effect",
+      "id": "EffComplexSpiral",
+      "name": "Complex Spiral"
+    },
+    {
+      "category": "effect",
+      "id": "EffNyanCat",
+      "name": "Nyan Cat"
+    },
+    {
+      "category": "effect",
+      "id": "EffCape",
+      "name": "Cape"
+    },
+    {
+      "category": "effect",
+      "id": "EffBand",
+      "name": "Band"
+    },
+    {
+      "category": "effect",
+      "id": "EffHeart",
+      "name": "Heart"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpircle",
+      "name": "Spircle"
+    },
+    {
+      "category": "effect",
+      "id": "EffDot2",
+      "name": "Dot2"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnParticleDirectionMat",
+      "name": "Spawn Particle Direction Mat"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnParticleDirectionMadness",
+      "name": "Spawn Particle Direction Madness"
+    },
+    {
+      "category": "effect",
+      "id": "EffEmoteCustomReload",
+      "name": "Emote Custom Reload"
+    },
+    {
+      "category": "effect",
+      "id": "EffWings69",
+      "name": "Wings69"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisco",
+      "name": "Disco"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopEffectID",
+      "name": "Stop Effect ID"
+    },
+    {
+      "category": "effect",
+      "id": "EffEmoteType",
+      "name": "Emote Type"
+    },
+    {
+      "category": "effect",
+      "id": "EffWings",
+      "name": "Wings"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveTint",
+      "name": "Remove Tint"
+    },
+    {
+      "category": "effect",
+      "id": "EffArc",
+      "name": "Arc"
+    },
+    {
+      "category": "effect",
+      "id": "EffColorImage",
+      "name": "Color Image"
+    },
+    {
+      "category": "effect",
+      "id": "EffWarpRings",
+      "name": "Warp Rings"
+    },
+    {
+      "category": "effect",
+      "id": "EffText",
+      "name": "Text"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopEmote",
+      "name": "Stop Emote"
+    },
+    {
+      "category": "effect",
+      "id": "EffSimpleHalo",
+      "name": "Simple Halo"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnParticleColor",
+      "name": "Spawn Particle Color"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnParticleDirection",
+      "name": "Spawn Particle Direction"
+    },
+    {
+      "category": "effect",
+      "id": "EffDemoMode",
+      "name": "Demo Mode"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopAllEffects",
+      "name": "Stop All Effects"
+    },
+    {
+      "category": "effect",
+      "id": "EffBreath",
+      "name": "Breath"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnParticleMaterial",
+      "name": "Spawn Particle Material"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllEmoteEffects",
+      "name": "All Emote Effects"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFontNames",
+      "name": "Font Names"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSupportedParticles",
+      "name": "Supported Particles"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIDNames",
+      "name": "ID Names"
+    },
+    {
+      "category": "type",
+      "id": "particlename",
+      "name": "particlename"
+    },
+    {
+      "category": "type",
+      "id": "plane",
+      "name": "plane"
+    },
+    {
+      "category": "type",
+      "id": "emotetype",
+      "name": "emotetype"
+    },
+    {
+      "category": "type",
+      "id": "fontstyle",
+      "name": "fontstyle"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

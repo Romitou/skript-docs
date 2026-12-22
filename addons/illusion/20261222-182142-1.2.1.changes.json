@@ -1,0 +1,805 @@
+{
+  "formatVersion": 1,
+  "addon": "illusion",
+  "generation": "20261222-182142-1.2.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "screen_right_click",
+      "name": "On Screen Right Click"
+    },
+    {
+      "category": "event",
+      "id": "screen_mouse",
+      "name": "On Screen Mouse"
+    },
+    {
+      "category": "event",
+      "id": "screen_keyboard",
+      "name": "On Screen Keyboard"
+    },
+    {
+      "category": "event",
+      "id": "screen_scroll",
+      "name": "On Screen Scroll"
+    },
+    {
+      "category": "event",
+      "id": "screen_hover",
+      "name": "On Screen Hover"
+    },
+    {
+      "category": "event",
+      "id": "screen_left_click",
+      "name": "On Screen Left Click"
+    },
+    {
+      "category": "effect",
+      "id": "EjectChairEffect",
+      "name": "Eject Chair Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterShapeEffect",
+      "name": "Set Particle Emitter Shape Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EnableScreenInputEffect",
+      "name": "Enable Screen Input Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ClearTessellatorEffect",
+      "name": "Clear Tessellator Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyPipelineRenderEffect",
+      "name": "Destroy Pipeline Render Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyParticleEmitterEffect",
+      "name": "Destroy Particle Emitter Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyChairEffect",
+      "name": "Destroy Chair Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ReleaseScreenInputEffect",
+      "name": "Release Screen Input Effect"
+    },
+    {
+      "category": "effect",
+      "id": "CenterMeshEffect",
+      "name": "Center Mesh Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ClearPipelineEffect",
+      "name": "Clear Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "MirrorMeshEffect",
+      "name": "Mirror Mesh Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ClearScreenPixelsEffect",
+      "name": "Clear Screen Pixels Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyTessellatorRenderEffect",
+      "name": "Destroy Tessellator Render Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetScreenShapeEffect",
+      "name": "Set Screen Shape Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyScreenMonitorEffect",
+      "name": "Destroy Screen Monitor Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DestroySceneEffect",
+      "name": "Destroy Scene Effect"
+    },
+    {
+      "category": "effect",
+      "id": "RemoveModelEffect",
+      "name": "Remove Model Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DisableScreenInputEffect",
+      "name": "Disable Screen Input Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetScreenCurvatureEffect",
+      "name": "Set Screen Curvature Effect"
+    },
+    {
+      "category": "effect",
+      "id": "UpdateSceneEffect",
+      "name": "Update Scene Effect"
+    },
+    {
+      "category": "effect",
+      "id": "RenderTessellatorEffect",
+      "name": "Render Tessellator Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SubmitPipelineEffect",
+      "name": "Submit Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetChairHeightEffect",
+      "name": "Set Chair Height Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetShaderEffect",
+      "name": "Set Shader Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetSceneResolutionEffect",
+      "name": "Set Scene Resolution Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SpawnParticleEmitterEffect",
+      "name": "Spawn Particle Emitter Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ColorMeshEffect",
+      "name": "Color Mesh Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetPipelineResolutionEffect",
+      "name": "Set Pipeline Resolution Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SitChairEffect",
+      "name": "Sit Chair Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetTessellatorResolutionEffect",
+      "name": "Set Tessellator Resolution Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetTessellatorShaderEffect",
+      "name": "Set Tessellator Shader Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterLifetimeEffect",
+      "name": "Set Particle Emitter Lifetime Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterColorEffect",
+      "name": "Set Particle Emitter Color Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterGravityEffect",
+      "name": "Set Particle Emitter Gravity Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetMeshShaderEffect",
+      "name": "Set Mesh Shader Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetScreenAllPixelsEffect",
+      "name": "Set Screen All Pixels Effect"
+    },
+    {
+      "category": "effect",
+      "id": "UpdateTessellatorRenderEffect",
+      "name": "Update Tessellator Render Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterSpreadEffect",
+      "name": "Set Particle Emitter Spread Effect"
+    },
+    {
+      "category": "effect",
+      "id": "CaptureScreenInputEffect",
+      "name": "Capture Screen Input Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetTessellatorPositionEffect",
+      "name": "Set Tessellator Position Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetPipelineWorldEffect",
+      "name": "Set Pipeline World Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetPipelineShaderEffect",
+      "name": "Set Pipeline Shader Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterSizeEffect",
+      "name": "Set Particle Emitter Size Effect"
+    },
+    {
+      "category": "effect",
+      "id": "BurstParticleEmitterEffect",
+      "name": "Burst Particle Emitter Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterRateEffect",
+      "name": "Set Particle Emitter Rate Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SpawnChairEffect",
+      "name": "Spawn Chair Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterEndColorEffect",
+      "name": "Set Particle Emitter End Color Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetResolutionEffect",
+      "name": "Set Resolution Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetScreenPixelSizeEffect",
+      "name": "Set Screen Pixel Size Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetPipelinePositionEffect",
+      "name": "Set Pipeline Position Effect"
+    },
+    {
+      "category": "effect",
+      "id": "UpdatePipelineEffect",
+      "name": "Update Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetSceneShaderEffect",
+      "name": "Set Scene Shader Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetSceneScaleEffect",
+      "name": "Set Scene Scale Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetTessellatorScaleEffect",
+      "name": "Set Tessellator Scale Effect"
+    },
+    {
+      "category": "effect",
+      "id": "RenderSceneEffect",
+      "name": "Render Scene Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SpawnModelEffect",
+      "name": "Spawn Model Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ScaleModelEffect",
+      "name": "Scale Model Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetScreenResolutionEffect",
+      "name": "Set Screen Resolution Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterShapeSizeEffect",
+      "name": "Set Particle Emitter Shape Size Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SendScreenKeyboardEffect",
+      "name": "Send Screen Keyboard Effect"
+    },
+    {
+      "category": "effect",
+      "id": "MoveModelEffect",
+      "name": "Move Model Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawArrowPipelineEffect",
+      "name": "Draw Arrow Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SpawnScreenMonitorEffect",
+      "name": "Spawn Screen Monitor Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawBoxPipelineEffect",
+      "name": "Draw Box Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawBoxWireframePipelineEffect",
+      "name": "Draw Box Wireframe Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawCirclePipelineEffect",
+      "name": "Draw Circle Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawLinePipelineEffect",
+      "name": "Draw Line Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawCylinderPipelineEffect",
+      "name": "Draw Cylinder Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawSpherePipelineEffect",
+      "name": "Draw Sphere Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawGridPipelineEffect",
+      "name": "Draw Grid Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetScreenPixelEffect",
+      "name": "Set Screen Pixel Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SendScreenMouseEffect",
+      "name": "Send Screen Mouse Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetSceneRotationEffect",
+      "name": "Set Scene Rotation Effect"
+    },
+    {
+      "category": "effect",
+      "id": "RotateMeshVerticesEffect",
+      "name": "Rotate Mesh Vertices Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetMeshPositionEffect",
+      "name": "Set Mesh Position Effect"
+    },
+    {
+      "category": "effect",
+      "id": "ScaleMeshVerticesEffect",
+      "name": "Scale Mesh Vertices Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetTessellatorRotationEffect",
+      "name": "Set Tessellator Rotation Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetScenePositionEffect",
+      "name": "Set Scene Position Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetChairExitDirectionEffect",
+      "name": "Set Chair Exit Direction Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetParticleEmitterPositionEffect",
+      "name": "Set Particle Emitter Position Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetScreenRotationEffect",
+      "name": "Set Screen Rotation Effect"
+    },
+    {
+      "category": "effect",
+      "id": "TranslateMeshEffect",
+      "name": "Translate Mesh Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetMeshRotationEffect",
+      "name": "Set Mesh Rotation Effect"
+    },
+    {
+      "category": "effect",
+      "id": "SetScreenPositionEffect",
+      "name": "Set Screen Position Effect"
+    },
+    {
+      "category": "effect",
+      "id": "RotateModelEffect",
+      "name": "Rotate Model Effect"
+    },
+    {
+      "category": "effect",
+      "id": "AddTriangleEffect",
+      "name": "Add Triangle Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawTrianglePipelineEffect",
+      "name": "Draw Triangle Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "AddTriangleToMeshEffect",
+      "name": "Add Triangle To Mesh Effect"
+    },
+    {
+      "category": "effect",
+      "id": "AddQuadEffect",
+      "name": "Add Quad Effect"
+    },
+    {
+      "category": "effect",
+      "id": "DrawQuadPipelineEffect",
+      "name": "Draw Quad Pipeline Effect"
+    },
+    {
+      "category": "effect",
+      "id": "AddQuadToMeshEffect",
+      "name": "Add Quad To Mesh Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewScreenMonitor",
+      "name": "New Screen Monitor"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewRenderPipeline",
+      "name": "New Render Pipeline"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewIndexBuffer",
+      "name": "New Index Buffer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewTessellator",
+      "name": "New Tessellator"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModelIds",
+      "name": "Model Ids"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewScene",
+      "name": "New Scene"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewChair",
+      "name": "New Chair"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewParticleEmitter",
+      "name": "New Particle Emitter"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAvailableModels",
+      "name": "Available Models"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewVertexBuffer",
+      "name": "New Vertex Buffer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCubeMesh",
+      "name": "Cube Mesh"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAddMeshToScene",
+      "name": "Add Mesh To Scene"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIcosphereMesh",
+      "name": "Icosphere Mesh"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPyramidMesh",
+      "name": "Pyramid Mesh"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaneMesh",
+      "name": "Plane Mesh"
+    },
+    {
+      "category": "expression",
+      "id": "ExprConeMesh",
+      "name": "Cone Mesh"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCylinderMesh",
+      "name": "Cylinder Mesh"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSphereMesh",
+      "name": "Sphere Mesh"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStarMesh",
+      "name": "Star Mesh"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTorusMesh",
+      "name": "Torus Mesh"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScreenMonitorCurvature",
+      "name": "Screen Monitor Curvature"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModelScale",
+      "name": "Model Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleEmitterRate",
+      "name": "Particle Emitter Rate"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPipelineTriangleCount",
+      "name": "Pipeline Triangle Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleEmitterActive",
+      "name": "Particle Emitter Active"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModelName",
+      "name": "Model Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModelLocation",
+      "name": "Model Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChairLocation",
+      "name": "Chair Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSceneScale",
+      "name": "Scene Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScreenMonitorActive",
+      "name": "Screen Monitor Active"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTessellatorPosition",
+      "name": "Tessellator Position"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMeshPosition",
+      "name": "Mesh Position"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScreenMonitorInputEnabled",
+      "name": "Screen Monitor Input Enabled"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMeshTriangleCount",
+      "name": "Mesh Triangle Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPipelineVertexCount",
+      "name": "Pipeline Vertex Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScreenMonitorShape",
+      "name": "Screen Monitor Shape"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScenePosition",
+      "name": "Scene Position"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChairHeight",
+      "name": "Chair Height"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIndexBufferCount",
+      "name": "Index Buffer Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTessellatorResolution",
+      "name": "Tessellator Resolution"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPipelineIndexCount",
+      "name": "Pipeline Index Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVertexBufferCount",
+      "name": "Vertex Buffer Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleEmitterLifetime",
+      "name": "Particle Emitter Lifetime"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTessellatorScale",
+      "name": "Tessellator Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSceneResolution",
+      "name": "Scene Resolution"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScreenMonitorResolution",
+      "name": "Screen Monitor Resolution"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScreenMonitorPosition",
+      "name": "Screen Monitor Position"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScreenMonitorPixelSize",
+      "name": "Screen Monitor Pixel Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModelResolution",
+      "name": "Model Resolution"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChairIsActive",
+      "name": "Chair Is Active"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChairSitter",
+      "name": "Chair Sitter"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSceneNodeCount",
+      "name": "Scene Node Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScreenPixel",
+      "name": "Screen Pixel"
+    },
+    {
+      "category": "type",
+      "id": "tessellator",
+      "name": "Illusion Tessellator"
+    },
+    {
+      "category": "type",
+      "id": "mesh",
+      "name": "Illusion Mesh"
+    },
+    {
+      "category": "type",
+      "id": "scene",
+      "name": "Illusion Scene"
+    },
+    {
+      "category": "type",
+      "id": "renderpipeline",
+      "name": "Illusion Render Pipeline"
+    },
+    {
+      "category": "type",
+      "id": "vertexbuffer",
+      "name": "Illusion Vertex Buffer"
+    },
+    {
+      "category": "type",
+      "id": "indexbuffer",
+      "name": "Illusion Index Buffer"
+    },
+    {
+      "category": "type",
+      "id": "screenmonitor",
+      "name": "Illusion Screen Monitor"
+    },
+    {
+      "category": "type",
+      "id": "particleemitter",
+      "name": "Illusion Particle Emitter"
+    },
+    {
+      "category": "type",
+      "id": "chair",
+      "name": "Illusion Chair"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

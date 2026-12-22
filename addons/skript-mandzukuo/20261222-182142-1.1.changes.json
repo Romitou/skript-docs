@@ -1,0 +1,120 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-mandzukuo",
+  "generation": "20261222-182142-1.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "tab_complete",
+      "name": "On Tab Complete"
+    },
+    {
+      "category": "condition",
+      "id": "CondMandzuPapiAvailable",
+      "name": "Mandzu Papi Available"
+    },
+    {
+      "category": "condition",
+      "id": "CondCustomPlaceholderRegistered",
+      "name": "Custom Placeholder Registered"
+    },
+    {
+      "category": "condition",
+      "id": "CondYmlExists",
+      "name": "Yml Exists"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterCustomPlaceholder",
+      "name": "Unregister Custom Placeholder"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateYml",
+      "name": "Create Yml"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetTabCompletions",
+      "name": "Set Tab Completions"
+    },
+    {
+      "category": "effect",
+      "id": "EffClearPlayerPlaceholder",
+      "name": "Clear Player Placeholder"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterCustomPlaceholder",
+      "name": "Register Custom Placeholder"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteYmlValue",
+      "name": "Delete Yml Value"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetGhostBlock",
+      "name": "Reset Ghost Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetYmlValue",
+      "name": "Set Yml Value"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetCustomPlaceholder",
+      "name": "Set Custom Placeholder"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowGhostBlock",
+      "name": "Show Ghost Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprYmlValue",
+      "name": "Yml Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTabBuffer",
+      "name": "Tab Buffer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTabArgumentNumber",
+      "name": "Tab Argument Number"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTabCompletions",
+      "name": "Tab Completions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTabCommand",
+      "name": "Tab Command"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParsedMandzuPlaceholders",
+      "name": "Parsed Mandzu Placeholders"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMandzuPlaceholder",
+      "name": "Mandzu Placeholder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomPlaceholderValue",
+      "name": "Custom Placeholder Value"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

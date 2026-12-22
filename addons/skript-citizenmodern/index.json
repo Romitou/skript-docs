@@ -3,7 +3,55 @@
   "slug": "skript-citizenmodern",
   "name": "Skript-CitizenModern",
   "repo": "finder1793/Skript-CitizenModern",
+  "latest": "20261222-182142-1.0.0",
   "generations": [
+    {
+      "id": "20261222-182142-1.0.0",
+      "release": {
+        "tag": "1.0.0",
+        "name": "initial",
+        "url": "https://github.com/finder1793/Skript-CitizenModern/releases/tag/1.0.0",
+        "publishedAt": "2025-03-01T20:27:26Z"
+      },
+      "assetId": 233737582,
+      "assetName": "Skript-CitizenModern-1.0-SNAPSHOT.jar",
+      "jarUrl": "https://github.com/finder1793/Skript-CitizenModern/releases/download/1.0.0/Skript-CitizenModern-1.0-SNAPSHOT.jar",
+      "jarSha256": "8467e9c2888f9fb294c769cc7fcf1c2295a3da19e54ac644e1ad94750ebf9203",
+      "reason": "retry: fallback images changed",
+      "status": "succeeded",
+      "file": "20261222-182142-1.0.0.json",
+      "changes": "20261222-182142-1.0.0.changes.json",
+      "changeSummary": {
+        "added": 16,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 16,
+      "plugin": {
+        "name": "Skript-CitizenModern",
+        "version": "1",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "Citizens"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 4 libraries from plugin.yml (ch.ethz.globis.phtree:phtree:2.8.2, org.joml:joml:1.10.9, it.unimi.dsi:fastutil:8.5.16, team.unnamed:mocha:3.0.0)."
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-182628-1.0.0",
       "release": {

@@ -1,0 +1,95 @@
+{
+  "formatVersion": 1,
+  "addon": "notesk",
+  "generation": "20261222-182142-v1.3.2",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondNoteblockAPISongExists",
+      "name": "song exists"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopNbsBroadcast",
+      "name": "stop broadcast song"
+    },
+    {
+      "category": "effect",
+      "id": "EffResumeNbs",
+      "name": "resume song"
+    },
+    {
+      "category": "effect",
+      "id": "EffPauseNbs",
+      "name": "pause song"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopNbs",
+      "name": "stop song"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetVolume",
+      "name": "set volume"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetFadeDuration",
+      "name": "set fade duration"
+    },
+    {
+      "category": "effect",
+      "id": "EffBroadcastNbs",
+      "name": "broadcast song"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayNbs",
+      "name": "play song"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayNbsInRadius",
+      "name": "play song in radius"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetSongSpeed",
+      "name": "get song speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetVolume",
+      "name": "get volume"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetSongAuthor",
+      "name": "get song author"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetSongTitleOfSongOfPlayer",
+      "name": "get song title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetSongAuthorOfSongOfPlayer",
+      "name": "get song author"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetFadeDuration",
+      "name": "get fade duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetSongLengthOfSongOfPlayer",
+      "name": "get song length"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

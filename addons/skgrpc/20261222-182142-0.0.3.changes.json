@@ -1,0 +1,275 @@
+{
+  "formatVersion": 1,
+  "addon": "skgrpc",
+  "generation": "20261222-182142-0.0.3",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondMetadataKeyIsSet",
+      "name": "gRPC Metadata Key Is Set"
+    },
+    {
+      "category": "effect",
+      "id": "EffReturnGrpcResponse",
+      "name": "Return gRPC Response"
+    },
+    {
+      "category": "effect",
+      "id": "EffReturnCallCredentialsResult",
+      "name": "gRPC Return Call Credentials Result"
+    },
+    {
+      "category": "effect",
+      "id": "EffShutdownChannel",
+      "name": "Shutdown gRPC Channel"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartServer",
+      "name": "Start gRPC Server"
+    },
+    {
+      "category": "effect",
+      "id": "EffShutdownServer",
+      "name": "Shutdown gRPC Server"
+    },
+    {
+      "category": "effect",
+      "id": "EffAttachToClientCall",
+      "name": "Attach to gRPC Client Call"
+    },
+    {
+      "category": "effect",
+      "id": "EffAttachToServerCall",
+      "name": "Attach to gRPC Server Call"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloseServerCall",
+      "name": "Close gRPC Server Call"
+    },
+    {
+      "category": "effect",
+      "id": "EffCompleteStream",
+      "name": "Complete gRPC Stream"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendStreamMessage",
+      "name": "Send gRPC Stream Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCurrentContext",
+      "name": "Current gRPC Context"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerInterceptor",
+      "name": "gRPC Server Interceptor"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInsecureChannelCredentials",
+      "name": "Insecure gRPC Channel Credentials"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCallOptions",
+      "name": "gRPC Call Options"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientInterceptor",
+      "name": "gRPC Client Interceptor"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMetadata",
+      "name": "New gRPC Metadata"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCallCredentials",
+      "name": "gRPC Call Credentials"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewChannel",
+      "name": "New gRPC Channel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInsecureServerCredentials",
+      "name": "Insecure gRPC Server Credentials"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMetadataKeys",
+      "name": "gRPC Metadata Keys"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTlsChannelCredentials",
+      "name": "TLS gRPC Channel Credentials"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewServer",
+      "name": "New gRPC Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTlsServerCredentials",
+      "name": "TLS gRPC Server Credentials"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGrpcStatus",
+      "name": "gRPC Status"
+    },
+    {
+      "category": "expression",
+      "id": "ExprContextKeyValue",
+      "name": "gRPC Context Key Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMetadataValue",
+      "name": "gRPC Metadata Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewContextKey",
+      "name": "New gRPC Context Key"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAsyncRpcStream",
+      "name": "Async gRPC Request Stream"
+    },
+    {
+      "category": "expression",
+      "id": "ExprContextWithKeyValue",
+      "name": "gRPC Context With Key Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRpcResponse",
+      "name": "gRPC Response"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGrpcStatusCode",
+      "name": "gRPC Status Code"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGrpcStatusDescription",
+      "name": "gRPC Status Description"
+    },
+    {
+      "category": "section",
+      "id": "SecRpcHandler",
+      "name": "gRPC Handler"
+    },
+    {
+      "category": "section",
+      "id": "SecAsyncRpc",
+      "name": "Async gRPC Request"
+    },
+    {
+      "category": "type",
+      "id": "grpcchannel",
+      "name": "gRPC Channel"
+    },
+    {
+      "category": "type",
+      "id": "grpcchannelcredentials",
+      "name": "gRPC Channel Credentials"
+    },
+    {
+      "category": "type",
+      "id": "grpccalloptions",
+      "name": "gRPC Call Options"
+    },
+    {
+      "category": "type",
+      "id": "grpccallcredentials",
+      "name": "gRPC Call Credentials"
+    },
+    {
+      "category": "type",
+      "id": "grpcclientinterceptor",
+      "name": "gRPC Client Interceptor"
+    },
+    {
+      "category": "type",
+      "id": "grpcmethoddescriptor",
+      "name": "gRPC Method Descriptor"
+    },
+    {
+      "category": "type",
+      "id": "grpcrequestinfo",
+      "name": "gRPC Request Info"
+    },
+    {
+      "category": "type",
+      "id": "grpcstream",
+      "name": "gRPC Stream"
+    },
+    {
+      "category": "type",
+      "id": "grpcstatus",
+      "name": "gRPC Status"
+    },
+    {
+      "category": "type",
+      "id": "grpcstatuscode",
+      "name": "gRPC Status Code"
+    },
+    {
+      "category": "type",
+      "id": "grpccontext",
+      "name": "gRPC Context"
+    },
+    {
+      "category": "type",
+      "id": "grpccontextkey",
+      "name": "gRPC Context Key"
+    },
+    {
+      "category": "type",
+      "id": "grpcmetadata",
+      "name": "gRPC Metadata"
+    },
+    {
+      "category": "type",
+      "id": "grpcmetadatakey",
+      "name": "gRPC Metadata Key"
+    },
+    {
+      "category": "type",
+      "id": "grpcserver",
+      "name": "gRPC Server"
+    },
+    {
+      "category": "type",
+      "id": "grpcservercredentials",
+      "name": "gRPC Server Credentials"
+    },
+    {
+      "category": "type",
+      "id": "grpcserverinterceptor",
+      "name": "gRPC Server Interceptor"
+    },
+    {
+      "category": "type",
+      "id": "grpcservercall",
+      "name": "gRPC Server Call"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

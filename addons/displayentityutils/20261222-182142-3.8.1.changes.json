@@ -1,0 +1,735 @@
+{
+  "formatVersion": 1,
+  "addon": "displayentityutils",
+  "generation": "20261222-182142-3.8.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "group_spawned",
+      "name": "On Group Spawned"
+    },
+    {
+      "category": "event",
+      "id": "interaction_click",
+      "name": "On Interaction Click"
+    },
+    {
+      "category": "event",
+      "id": "packet_group_destroyed",
+      "name": "On Packet Group Destroyed"
+    },
+    {
+      "category": "event",
+      "id": "animation_frame_start",
+      "name": "On Animation Frame Start"
+    },
+    {
+      "category": "event",
+      "id": "animation_camera_start",
+      "name": "On Animation Camera Start"
+    },
+    {
+      "category": "event",
+      "id": "group_ride_entity",
+      "name": "On Group Ride Entity"
+    },
+    {
+      "category": "event",
+      "id": "animation_camera_remove_player",
+      "name": "On Animation Camera Remove Player"
+    },
+    {
+      "category": "event",
+      "id": "animation_start",
+      "name": "On Animation Start"
+    },
+    {
+      "category": "event",
+      "id": "animation_complete",
+      "name": "On Animation Complete"
+    },
+    {
+      "category": "event",
+      "id": "bdengine_api_converted",
+      "name": "On BDEngine API Converted"
+    },
+    {
+      "category": "event",
+      "id": "pre_packet_group_created",
+      "name": "On Pre Packet Group Created"
+    },
+    {
+      "category": "event",
+      "id": "pre_item_place_group_event",
+      "name": "On Pre Item Place Group Event"
+    },
+    {
+      "category": "event",
+      "id": "packet_animation_frame_end",
+      "name": "On Packet Animation Frame End"
+    },
+    {
+      "category": "event",
+      "id": "animation_loop_start",
+      "name": "On Animation Loop Start"
+    },
+    {
+      "category": "event",
+      "id": "group_registered",
+      "name": "On Group Registered"
+    },
+    {
+      "category": "event",
+      "id": "pre_group_spawned",
+      "name": "On Pre Group Spawned"
+    },
+    {
+      "category": "event",
+      "id": "pre_interaction_click",
+      "name": "On Pre Interaction Click"
+    },
+    {
+      "category": "event",
+      "id": "chunk_register_group",
+      "name": "On Chunk Register Group"
+    },
+    {
+      "category": "event",
+      "id": "packet_group_send",
+      "name": "On Packet Group Send"
+    },
+    {
+      "category": "event",
+      "id": "animation_frame_end",
+      "name": "On Animation Frame End"
+    },
+    {
+      "category": "event",
+      "id": "packet_animation_complete",
+      "name": "On Packet Animation Complete"
+    },
+    {
+      "category": "event",
+      "id": "packet_animation_frame_start",
+      "name": "On Packet Animation Frame Start"
+    },
+    {
+      "category": "event",
+      "id": "bdengine_datapack_converted",
+      "name": "On BDEngine Datapack Converted"
+    },
+    {
+      "category": "event",
+      "id": "packet_animation_start",
+      "name": "On Packet Animation Start"
+    },
+    {
+      "category": "event",
+      "id": "entity_ride_group",
+      "name": "On Entity Ride Group"
+    },
+    {
+      "category": "event",
+      "id": "group_unregistered",
+      "name": "On Group Unregistered"
+    },
+    {
+      "category": "event",
+      "id": "packet_animation_loop_start",
+      "name": "On Packet Animation Loop Start"
+    },
+    {
+      "category": "event",
+      "id": "animation_camera_stop",
+      "name": "On Animation Camera Stop"
+    },
+    {
+      "category": "event",
+      "id": "item_place_group_event",
+      "name": "On Item Place Group Event"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasTag",
+      "name": "Has Tag"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveGroupIsRegistered",
+      "name": "Active Group - Is Registered"
+    },
+    {
+      "category": "condition",
+      "id": "CondInteractionIsResponsive",
+      "name": "Interaction Part - Is Responsive"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveGroupIsAnimating",
+      "name": "Active Group - Is Animating"
+    },
+    {
+      "category": "condition",
+      "id": "CondInteractionHasCommands",
+      "name": "Interaction Part - Has Commands"
+    },
+    {
+      "category": "condition",
+      "id": "CondSpawnedGroupIsInLoadedChunk",
+      "name": "Spawned Group - Is In Loaded Chunk"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInAnimationCamera",
+      "name": "Is In Animation Camera?"
+    },
+    {
+      "category": "condition",
+      "id": "CondTextDisplaySeeThrough",
+      "name": "Text Display Part - Visible Through Blocks"
+    },
+    {
+      "category": "condition",
+      "id": "CondTextDisplayIsShadowed",
+      "name": "Text Display Part - Has Shadows"
+    },
+    {
+      "category": "condition",
+      "id": "CondPartIsMaster",
+      "name": "Active Part - Is Master/Parent"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAnimatorLooping",
+      "name": "DisplayAnimator - Is Looping"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveGroupIsVisibleByDefault",
+      "name": "Active Group - Is Visible By Default"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveIsPacketBased",
+      "name": "Is Fake / Packet Based"
+    },
+    {
+      "category": "condition",
+      "id": "CondInteractionCommandType",
+      "name": "Interaction Command Type"
+    },
+    {
+      "category": "condition",
+      "id": "CondPartIsDisplayPart",
+      "name": "Active Part - Is Display Type"
+    },
+    {
+      "category": "condition",
+      "id": "CondSpawnedGroupIsSpawned",
+      "name": "Spawned Group - Is Spawned"
+    },
+    {
+      "category": "condition",
+      "id": "CondSpawnedGroupIsPersistent",
+      "name": "Active Group - Is Persistent"
+    },
+    {
+      "category": "condition",
+      "id": "CondValidTag",
+      "name": "Valid Tag"
+    },
+    {
+      "category": "condition",
+      "id": "CondSpawnedGroupAllowsPersistenceOverride",
+      "name": "Spawned Group - Allows Persistence Override"
+    },
+    {
+      "category": "condition",
+      "id": "CondPartHasTag",
+      "name": "Active Part - Has Part Tag"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveGroupAnimatorIsActive",
+      "name": "DisplayAnimator - Is Animating"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerCanSeeActive",
+      "name": "Active Group/Part - Can See"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnedGroupUnregisterOverride",
+      "name": "Override Group Unregister Despawn"
+    },
+    {
+      "category": "effect",
+      "id": "EffTextDisplayShadow",
+      "name": "Text Display Part - Shadow"
+    },
+    {
+      "category": "effect",
+      "id": "EffInteractionResponsive",
+      "name": "Interaction Part - Responsiveness"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupStopAnimationCamera",
+      "name": "Animation - Stop Camera"
+    },
+    {
+      "category": "effect",
+      "id": "EffTextDisplaySeeThrough",
+      "name": "Text Display Part - Visible Through Blocks"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupRespectStop",
+      "name": "Active Group - Stop Respecting Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffPacketGroupAutoShow",
+      "name": "Packet Group Autoshow/Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffPacketGroupPersistentUpdate",
+      "name": "Update Persistent Packet Group"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupStopAllAnimations",
+      "name": "Animation - Stop All"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupDismount",
+      "name": "Active Group - Dismount"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupPersistence",
+      "name": "Active Group - Persistence"
+    },
+    {
+      "category": "effect",
+      "id": "EffPartSelectionResetRefreshRemove",
+      "name": "Part Filter - Reset/Refresh/Remove"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupUnregister",
+      "name": "Active Group - Unregister"
+    },
+    {
+      "category": "effect",
+      "id": "EffActivePlayerVisibility",
+      "name": "Active Group/Part/Filter - Show/Hide"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnedGroupMerge",
+      "name": "Merge Spawned Groups"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerStopAllPacketAnimations",
+      "name": "Animations - Stop for Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffActivePartTag",
+      "name": "Active Part - Part Tag"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupTeleport",
+      "name": "Active Group - Teleport"
+    },
+    {
+      "category": "effect",
+      "id": "EffPartSelectionFilterPartTypes",
+      "name": "Part Filter - Filter Part/Entity Types"
+    },
+    {
+      "category": "effect",
+      "id": "EffPartFilterItemsBlocks",
+      "name": "Part Filter - Filter Items/Blocks"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupStopAnimation",
+      "name": "Animation - Stop"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupClone",
+      "name": "Active Group - Clone"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupRideEntity",
+      "name": "Active Group - Ride"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveTranslate",
+      "name": "Translate"
+    },
+    {
+      "category": "effect",
+      "id": "EffPartSelectionFilterTags",
+      "name": "Part Filter - Filter Part Tags"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveRotate",
+      "name": "Rotate/Pivot"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupPlayAnimation",
+      "name": "Animation - Play"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGlow",
+      "name": "Glow"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupRespectEntity",
+      "name": "Active Group - Respect Entity Direction"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupScale",
+      "name": "Active Group - Scale"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupSetFrame",
+      "name": "Active Group - Show Animation Frame"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupPlayAnimationCamera",
+      "name": "Animation - Play Camera"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySpawnedGroupPassengers",
+      "name": "Group Passengers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextDisplayOpacity",
+      "name": "Text Display Part - Opacity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemDisplayItem",
+      "name": "Item Display Part - Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTag",
+      "name": "Get/Set Tag"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartEntityId",
+      "name": "Active Part - Entity Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayAnimator",
+      "name": "Display Animator"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSelectedPart",
+      "name": "Player's Selected Part"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartType",
+      "name": "Active Part - Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSavedFromLoadMethod",
+      "name": "Get Group/Animation From Storage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveTeleportDuration",
+      "name": "Teleport Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartsFromActive",
+      "name": "Active Parts of Group / Part Filter"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartTags",
+      "name": "Active Part - Part Tags"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextDisplayLineWidth",
+      "name": "Text Display Part - Line Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInteractionDimensions",
+      "name": "Interaction Part - Height/Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartUUID",
+      "name": "Active Part - Part UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveViewRange",
+      "name": "View Range"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextDisplayText",
+      "name": "Text Display Part - Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupRideOffset",
+      "name": "Active Group - Ride Offset"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockDisplayBlock",
+      "name": "Block Display Part - Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveInterpolation",
+      "name": "Interpolation Duration/Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPersistentPacketGroupId",
+      "name": "Persistent Packet Group Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartTransLocation",
+      "name": "Active Part / Entity - Translated Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFramePointsFromFrame",
+      "name": "Frame Points"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGetGroup",
+      "name": "Active Group From Part/Filter/Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveDirection",
+      "name": "Direction (Pitch, Yaw, Pivot)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartMasterFromGroup",
+      "name": "Active Group - Master/Part Part"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSelectedAnimation",
+      "name": "Player's Selected Animation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupLocation",
+      "name": "Active Group - Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveRotation",
+      "name": "Active Group/Part - Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupFromPlaced",
+      "name": "Active Group From Placed Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveBillboard",
+      "name": "Billboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupCreatePartFilter",
+      "name": "Active Group - Part Filter"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnedPartAsEntity",
+      "name": "Entity of Active Part"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPersistentPacketGroupFromId",
+      "name": "Persistent Packet Group From Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGlowColor",
+      "name": "Glow Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemDisplayTransform",
+      "name": "Item Display Part - Transform"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupToSaved",
+      "name": "Active Group - Save"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnimatorAnimation",
+      "name": "Animation of Display Animator"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSelectedGroup",
+      "name": "Player's Selected Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnedPartOfEntity",
+      "name": "Active Part of Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFramePointFromFrame",
+      "name": "Frame Point"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnedGroupNearLocation",
+      "name": "Spawned Group Near Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFramePointRelativeLocation",
+      "name": "Frame Point - Relative Location"
+    },
+    {
+      "category": "section",
+      "id": "SecSpawnGroup",
+      "name": "Active Group - Spawn"
+    },
+    {
+      "category": "section",
+      "id": "EffBDEModelToSpawned",
+      "name": "BDEngine Model - Spawn from File"
+    },
+    {
+      "category": "type",
+      "id": "spawnedgroup",
+      "name": "Spawned Group"
+    },
+    {
+      "category": "type",
+      "id": "packetgroup",
+      "name": "Packet Group"
+    },
+    {
+      "category": "type",
+      "id": "savedgroup",
+      "name": "Saved Group"
+    },
+    {
+      "category": "type",
+      "id": "spawnedpart",
+      "name": "Spawned Part"
+    },
+    {
+      "category": "type",
+      "id": "packetpart",
+      "name": "Packet Part"
+    },
+    {
+      "category": "type",
+      "id": "partfilter",
+      "name": "Part Filter"
+    },
+    {
+      "category": "type",
+      "id": "displayanimator",
+      "name": "DisplayAnimator"
+    },
+    {
+      "category": "type",
+      "id": "deuanimation",
+      "name": "Animation"
+    },
+    {
+      "category": "type",
+      "id": "deuanimationframe",
+      "name": "Animation Frame"
+    },
+    {
+      "category": "type",
+      "id": "framepoint",
+      "name": "Frame Point"
+    },
+    {
+      "category": "type",
+      "id": "frameid",
+      "name": "Frame Id"
+    },
+    {
+      "category": "type",
+      "id": "interactioncommand",
+      "name": "Interaction Command"
+    },
+    {
+      "category": "type",
+      "id": "parttype",
+      "name": "Part Type"
+    },
+    {
+      "category": "type",
+      "id": "interactionclicktype",
+      "name": "Interaction Click Type"
+    },
+    {
+      "category": "type",
+      "id": "groupspawnreason",
+      "name": "Group Spawn Reason"
+    },
+    {
+      "category": "type",
+      "id": "activegroup",
+      "name": "Active Group"
+    },
+    {
+      "category": "type",
+      "id": "activepart",
+      "name": "Active Part"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

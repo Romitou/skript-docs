@@ -1,0 +1,1501 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkQuery",
+    "version": "4.4.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "vehicle_collide_with_block",
+      "name": "On Vehicle Collide With Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "vehicle (block collide|collide with block)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "script_options_header",
+      "name": "Script Options Header",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "script options"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sheep_dye",
+      "name": "On Sheep Dye",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "sheep dye"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "close_inventory",
+      "name": "On Close Inventory",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "inventory [window] close"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "enchant-2",
+      "name": "On Enchant",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "enchant"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "vehicle_collide_with_entity",
+      "name": "On Vehicle Collide With Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "vehicle (entity collide|collide with entity)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "book_editing",
+      "name": "On Book Editing",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[book] edit"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "item_projectile_hit",
+      "name": "On Item Projectile Hit",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "item [projectile] hit"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "generic_move",
+      "name": "On Generic Move",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "any move[ment]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "inventory_click",
+      "name": "On Inventory Click",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "inventory click"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "server_ping",
+      "name": "On Server Ping",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[server] [list] ping"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "flight_toggle-2",
+      "name": "On Flight Toggle",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] toggl(e|ing) (flight|fly)",
+        "[player] (flight|fly) toggl(e|ing)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "falling_block_land",
+      "name": "On Falling Block Land",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block land"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "tab_complete",
+      "name": "Tab Complete",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tab complet(er|ion) [for [command]] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "lambda_when",
+      "name": "Lambda when",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "when %predicate% [[with] limit[(ing|er)] %boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsPrime",
+      "name": "Is Prime",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "%numbers% (is|are) [a] prime [number]",
+        "%numbers% (isn't|is not|aren't|are not) [a] prime [number]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondMidi",
+      "name": "Midi is playing",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "midi [ids] %texts% (are|is) playing",
+        "midi [ids] %texts% (are|is)(n't| not) playing"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsBlock",
+      "name": "Is Block",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "%item type% is [a] block",
+        "%item type% (isn't|is not) [a] block"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBoolean",
+      "name": "Boolean",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%*booleans (yes/no)%",
+        "not %*booleans (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsDivisible",
+      "name": "Is Divisible",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "%numbers% (is|are) divisible by %number%",
+        "%number% (isn't|is not|aren't|are not) divisible by %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileExistance",
+      "name": "File existance",
+      "documented": true,
+      "description": [
+        "Checks whether or not a file at the defined path(s) exist."
+      ],
+      "patterns": [
+        "file %text% [does] exist[s]",
+        "file %text% (doesn't|does not) exist[s]",
+        "existance of [file] %text% is %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondWithinBorder",
+      "name": "Within Border",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "%locations% is [with]in [world[ ]border[s]] %world border%",
+        "%locations% (isn't|is not) [with]in [world[ ]border[s]] %world border%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffOptionDeveloperMode",
+      "name": "Developer Mode Option",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "$ developer mode"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOptionThread",
+      "name": "Safely Execute Thread",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "$ thread"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEscape",
+      "name": "Escape Lines",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "escape %number% [(level[s]|line[s])]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSQLUpdate",
+      "name": "SQL Update",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "update %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMIDIStop",
+      "name": "Stop MIDI",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "stop midi[s] [[with] id] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTrail",
+      "name": "Trail Projectile",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "trail projectile with %particles%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShowCredits",
+      "name": "Show Credits",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "display credits to %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEvaluateEffect",
+      "name": "Evaluate Input Effect",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "evaluate %text/markup%",
+        "^%markup%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetBlock",
+      "name": "Set Block Without Updates",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "set %blocks% to %item type% with no [block] updates"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBlockFall",
+      "name": "Spawn Falling Block",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "spawn falling block of %item type% at %locations%",
+        "spawn damaging falling block of %item type% at %locations%",
+        "spawn undroppable falling block of %item type% at %locations%",
+        "spawn damaging undroppable falling block of %item type% at %locations%",
+        "spawn undroppable damaging falling block of %item type% at %locations%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffExecuteLambda",
+      "name": "Execute Lambda",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(do|execute) [%number% time[s]] %lambda%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTexture",
+      "name": "Texture",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send [(resource|texture)] pack from %text% to %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTame",
+      "name": "Tame",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tame %entities% to %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeserializeInventory",
+      "name": "Restore Inventory",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "restore %inventories% (to|from) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMakeSleep",
+      "name": "Make Sleep",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "(make|force) %player% [to] sleep at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMakeSay",
+      "name": "Make Say",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "(make|force) %players% say %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLeash",
+      "name": "Leash Entities",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "make %entities% (leash|lead) %living entities%",
+        "(leash|lead) %living entities% to %entities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffHoming",
+      "name": "Entity Homing",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "make %entity% home towards %location%",
+        "make %entities% home towards %location% normally"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMakeDamage",
+      "name": "Make Damage",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "(make|force) %living entities% [to] damage %living entities% by %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShootItemProjectile",
+      "name": "Shoot Item Projectile",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %living entities% shoot [an] item projectile [of] %item type% [at speed %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMIDI",
+      "name": "Play MIDI",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "play midi [from] %text% (for|to) %players% [at [tempo] %number%] [with id %text%]",
+        "play midi from (website|link) %text% (for|to) %players% [at [tempo] %number%] [with id %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFormatSlot",
+      "name": "Format Inventory Slot",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "format slot %number% of %players% with %item stack% to close then run %text/lambda%",
+        "format slot %number% of %players% with %item stack% to run %text/lambda%",
+        "format slot %number% of %players% with %item stack% to close",
+        "format slot %number% of %players% with %item stack% to (be|act) unstealable",
+        "unformat slot %number% of %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOptionSQLURL",
+      "name": "SQL URL Option",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "$ db url \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOptionSQLInit",
+      "name": "Preinit Driver Option",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "$ init \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOptionSQLPool",
+      "name": "Option SQL Pool",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "$ pool \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOptionSQLPassword",
+      "name": "SQL Password Option",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "$ db password \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffOptionSQLUsername",
+      "name": "SQL Username Option",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "$ db username \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffClientSign",
+      "name": "Client Sign",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "make %players% see lines of %blocks% as %text%, %text%, %text%( and|,) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprNull",
+      "name": "Null",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "null"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprInventoryName",
+      "name": "Inventory Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "inventory (title|name)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprFormerLocation",
+      "name": "Former Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (past|former) move[ment] [location]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprEnchantLevel",
+      "name": "Enchant Level",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] enchant[(ing|ment)] level"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprMessageFormat",
+      "name": "Message Format",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "message format"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTabCompletions",
+      "name": "Tab Completions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[tab] (completions|suggestions)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprArt",
+      "name": "Art",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [displayed] art of %entities%",
+        "%entities%'[s] [displayed] art"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "art"
+    },
+    {
+      "id": "ExprInventorySerials",
+      "name": "Inventory Serials",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] serialized contents of %inventory%",
+        "%inventory%'[s] serialized contents"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprImageLocal",
+      "name": "Image Local",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [buffered[ ]]image stored as %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprInput",
+      "name": "Input",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%*type% input"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprArrowCrit",
+      "name": "Arrow Crit",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] critical arrow (state|ability|mode) of %entities%",
+        "%entities%'[s] critical arrow (state|ability|mode)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprBorderWarningTime",
+      "name": "Border Warning Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [world[ ]border[s]] warning time of %world border%",
+        "%world border%'[s] [world[ ]border[s]] warning time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprRomanNumeralTo",
+      "name": "Roman Numeral To",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] roman num(ber|eral) of %numbers%",
+        "%numbers%'[s] roman num(ber|eral)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBorderDamageBuffer",
+      "name": "Border Damage Buffer",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [world[ ]border[s]] [damage] buffer of %world border%",
+        "%world border%'[s] [world[ ]border[s]] [damage] buffer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprTileEntities",
+      "name": "Tile Entities",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] tile entities of %chunks%",
+        "%chunks%'[s] tile entities"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprTntSource",
+      "name": "Tnt Source",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (primer|fuse lighting piece of shit) of %entities%",
+        "%entities%'[s] (primer|fuse lighting piece of shit)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprPluginVersion",
+      "name": "Plugin Version",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] version of %text%",
+        "%text%'[s] version"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPrimer",
+      "name": "Primer",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (primer|fuse lighting piece of shit) of %entities%",
+        "%entities%'[s] (primer|fuse lighting piece of shit)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprBorderWarningDistance",
+      "name": "Border Warning Distance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [world[ ]border[s]] warning distance of %world border%",
+        "%world border%'[s] [world[ ]border[s]] warning distance"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBlastRadius",
+      "name": "Blast Radius",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (blast|explosion) (radius|size|yield) of %entities%",
+        "%entities%'[s] (blast|explosion) (radius|size|yield)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprOpenInventory",
+      "name": "Open Inventory",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (current|open) inventory of %player%",
+        "%player%'[s] (current|open) inventory"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Inventory"
+    },
+    {
+      "id": "ExprVillagerJob",
+      "name": "Villager Job",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] villager (profession|job) of %entities%",
+        "%entities%'[s] villager (profession|job)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Villager Profession"
+    },
+    {
+      "id": "ExprTimeAbs",
+      "name": "Time Abs",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] time of %players%",
+        "%players%'[s] time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Time"
+    },
+    {
+      "id": "ExprBorderCenter",
+      "name": "Border Center",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [world[ ]border[s]] center of %world border%",
+        "%world border%'[s] [world[ ]border[s]] center"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprHealthScale",
+      "name": "Health Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] scaled health of %players%",
+        "%players%'[s] scaled health"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprLandBoats",
+      "name": "Land Boats",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] land boat (state|mode|ability) of %entities%",
+        "%entities%'[s] land boat (state|mode|ability)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprTameOwner",
+      "name": "Tame Owner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (tamer|[pet] owner) of %entities%",
+        "%entities%'[s] (tamer|[pet] owner)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprImageURL",
+      "name": "Image URL",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [buffered[ ]]image from [url] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprBorderDamageAmount",
+      "name": "Border Damage Amount",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [world[ ]border[s]] damage [amount] of %world border%",
+        "%world border%'[s] [world[ ]border[s]] damage [amount]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSQLQuery",
+      "name": "SQL Query",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "result of query %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Query Result"
+    },
+    {
+      "id": "ExprHealthScaleMode",
+      "name": "Health Scale Mode",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] scaled health (state|ability|mode) of %players%",
+        "%players%'[s] scaled health (state|ability|mode)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprIncendiaryExplosion",
+      "name": "Incendiary Explosion",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (blast|explosion) fire (state|ability|mode) of %entities%",
+        "%entities%'[s] (blast|explosion) fire (state|ability|mode)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprBorder",
+      "name": "Border",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] world[ ]border[s] of %worlds%",
+        "%worlds%'[s] world[ ]border[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "World Border"
+    },
+    {
+      "id": "ExprCheck",
+      "name": "Check",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "check[ed] %predicate%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprLoadedChunks",
+      "name": "Loaded Chunks",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] loaded chunks of %worlds%",
+        "%worlds%'[s] loaded chunks"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "ExprURLText",
+      "name": "URL Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "text from [url] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRomanNumeralFrom",
+      "name": "Roman Numeral From",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] arabic num(ber|eral) of %texts%",
+        "%texts%'[s] arabic num(ber|eral)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSerial",
+      "name": "Serial",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] serialized inventory of %player%",
+        "%player%'[s] serialized inventory"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprNthPrime",
+      "name": "Nth Prime",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%number%(st|nd|rd|th) prime"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprNotBoolean",
+      "name": "Not Boolean",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(!|not )%boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprGlowingItemStack",
+      "name": "Glowing Item Stack",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skquery] glowing %item stacks%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprTabCompleteArgument",
+      "name": "Tab Complete Argument",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "arg[ument] at %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprKeyString",
+      "name": "Key String",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "random %number% (char|long|length) string from [charset] %markup%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCharacterIndex",
+      "name": "Character Index",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "char[acter][s] [at ] [index][ ] %numbers% (within|of) %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRadix",
+      "name": "Radix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "radix %number% of %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprComplicatedMath",
+      "name": "Complicated Math",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "sin[e] %number%",
+        "cos[ine] %number%",
+        "tan[gent] %number%",
+        "arc sin[e] %number%",
+        "arc cos[ine] %number%",
+        "arc tan[gent] %number%",
+        "hyperbolic sin[e] %number%",
+        "hyperbolic cos[ine] %number%",
+        "hyperbolic tan[gent] %number%",
+        "[natural ]log[arithm] %number%",
+        "base(-| )10 log[arithm] %number%",
+        "signum %number%",
+        "(sqrt|square root)[ of] %number%",
+        "(%number% factorial|%number%!)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBorderSize",
+      "name": "Border Size",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(size|diameter) of world[ ]border[s] %world border% [over [a [(time|period) of]] %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprTimeRel",
+      "name": "Time Rel",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(relative|player) time of %player% [with relative %boolean (yes/no)%]",
+        "%player%'s (relative|player) time [with relative %boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Time"
+    },
+    {
+      "id": "ExprSQLQueryObjects",
+      "name": "SQL Query Objects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "objects in column %text% from %query result%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprModulus",
+      "name": "Modulus",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%number% mod %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprYaml",
+      "name": "Yaml",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "yaml (value|nodes with keys|nodes|list) %text% from [file] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprComparisons",
+      "name": "Comparisons",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%object%[ ]===[ ]%object%",
+        "%object%[ ]==[ ]%object%",
+        "%object%[ ]\\\u003e[ ]%object%",
+        "%object%[ ]\\\u003c[ ]%object%",
+        "%object%[ ]\\\u003e=[ ]%object%",
+        "%object%[ ]\\\u003c=[ ]%object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprBlankInventories",
+      "name": "Blank Inventories",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "inventory of %inventory type%",
+        "chest with %number% row[s]",
+        "chest with %number% row[s] named %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Inventory"
+    },
+    {
+      "id": "ExprDirectionFromTo",
+      "name": "Direction From To",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "direction from %location% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Direction"
+    },
+    {
+      "id": "ExprLambdaConcatenate",
+      "name": "Lambda Concatenate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%lambda%-\\\u003e%lambda%",
+        "%predicate%-\\\u003e%predicate%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprArrayValue",
+      "name": "Array Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "index %number% of %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprIIf",
+      "name": "I If",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%boolean (yes/no)%[ ]%object%[ ]\\:[ ]%object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprRegexMatches",
+      "name": "Regex Matches",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "groups %number% of %text% matched (to|with|against) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBlockInChunk",
+      "name": "Block In Chunk",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] block at %number%, %number%, %number% in [chunk] %chunk%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    }
+  ],
+  "sections": [
+    {
+      "id": "EffBranch",
+      "name": "Branch",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "branch %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "queryresult",
+      "name": "Query Result",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "queryresult"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 111,
+    "ambiguous": 10,
+    "undocumented": 82
+  }
+}

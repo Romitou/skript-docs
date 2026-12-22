@@ -1,0 +1,520 @@
+{
+  "formatVersion": 1,
+  "addon": "tuske",
+  "generation": "20261222-182142-1.8.2",
+  "added": [
+    {
+      "category": "event",
+      "id": "anvil_rename",
+      "name": "On Anvil Rename"
+    },
+    {
+      "category": "event",
+      "id": "anvil_combine",
+      "name": "On Anvil Combine"
+    },
+    {
+      "category": "event",
+      "id": "inventory_move",
+      "name": "On Inventory move"
+    },
+    {
+      "category": "event",
+      "id": "inventory_drag",
+      "name": "On Inventory drag"
+    },
+    {
+      "category": "event",
+      "id": "gui_click",
+      "name": "On GUI click"
+    },
+    {
+      "category": "event",
+      "id": "spawner_spawn",
+      "name": "On Spawner spawn"
+    },
+    {
+      "category": "event",
+      "id": "item_damage",
+      "name": "On Item damage"
+    },
+    {
+      "category": "event",
+      "id": "item_craft",
+      "name": "On Item craft"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanEat",
+      "name": "Can Eat"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasCustom",
+      "name": "Has Custom"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasGravity",
+      "name": "Has Gravity"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAgeable",
+      "name": "Is Ageable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBlockType",
+      "name": "Is Block Type"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsMobType",
+      "name": "Is Mob Type"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsTameable",
+      "name": "Is Tameable"
+    },
+    {
+      "category": "condition",
+      "id": "CondRegexMatch",
+      "name": "Regex Match"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasGUI",
+      "name": "Has GUI"
+    },
+    {
+      "category": "condition",
+      "id": "EffCreateGUI",
+      "name": "Create a GUI"
+    },
+    {
+      "category": "condition",
+      "id": "EffFormatGUI",
+      "name": "Format GUI"
+    },
+    {
+      "category": "condition",
+      "id": "EffMakeGUI",
+      "name": "Make GUI"
+    },
+    {
+      "category": "condition",
+      "id": "EffOnCloseGUI",
+      "name": "Close GUI"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterEnchantment",
+      "name": "Register Enchantment"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterEnchantment",
+      "name": "Unregister Enchantment"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelDrop",
+      "name": "Cancel Drops"
+    },
+    {
+      "category": "effect",
+      "id": "EffEjectRecord",
+      "name": "Eject Record"
+    },
+    {
+      "category": "effect",
+      "id": "EffEvaluate",
+      "name": "Evaluate"
+    },
+    {
+      "category": "effect",
+      "id": "EffEvaluateFunction",
+      "name": "Evaluate Function"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecutePermission",
+      "name": "Command with Permission"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeDrop",
+      "name": "Make Drop"
+    },
+    {
+      "category": "effect",
+      "id": "EffPushBlock",
+      "name": "Push Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterPermission",
+      "name": "Register Permission"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterRecipe",
+      "name": "Register Recipe"
+    },
+    {
+      "category": "effect",
+      "id": "EffSaveData",
+      "name": "Save Data"
+    },
+    {
+      "category": "effect",
+      "id": "EffGuiProperties",
+      "name": "Gui Properties"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnformatGUI",
+      "name": "Unformat GUI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAcceptedItems",
+      "name": "Accepted Items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCEConflicts",
+      "name": "CE Conflicts"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnabled",
+      "name": "Enabled"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemCustomEnchant",
+      "name": "Item Custom Enchant"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLevelOfCustomEnchant",
+      "name": "Level Of Custom Enchant"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllCommand",
+      "name": "All commands"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandInfo",
+      "name": "Command Info"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDraggedItem",
+      "name": "Dragged Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDraggedSlots",
+      "name": "Dragged Slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDroppedExp",
+      "name": "Dropped Exp"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDropsOfBlock",
+      "name": "Drops Of Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEvaluateFunction",
+      "name": "Evaluate Function"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHighiestBlock",
+      "name": "Highiest Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventoryMoveInv",
+      "name": "Inventory Move Inv"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventoryMoveSlot",
+      "name": "Inventory Move Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemDamage",
+      "name": "Item Damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListPaged",
+      "name": "List Paged"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParseRegexError",
+      "name": "Regex Error"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSplitCharacter",
+      "name": "Split Characters"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUUIDOfflinePlayer",
+      "name": "Offline Player from UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUI",
+      "name": "Last GUI/GUI from id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUIValue",
+      "name": "GUI Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVirtualInv",
+      "name": "Virtual Inv"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllRecipes",
+      "name": "All Recipes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipeFromItems",
+      "name": "Recipe From Items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexRandom",
+      "name": "Regex Random"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexReplace",
+      "name": "Regex Replace"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexSplit",
+      "name": "Regex Split"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAlphabetOrder",
+      "name": "Alphabetical Order"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKnowledgeBook",
+      "name": "Knowledge Book"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllCustomEnchants",
+      "name": "All Custom Enchants"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoreName",
+      "name": "Lore Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxLevel",
+      "name": "Max Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRarity",
+      "name": "Rarity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCatType",
+      "name": "Cat Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExpOf",
+      "name": "Exp Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFirstLogin",
+      "name": "First Login"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseColor",
+      "name": "Horse Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseStyle",
+      "name": "Horse Style"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJukeboxRecord",
+      "name": "Jukebox Record"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLanguage",
+      "name": "Language"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastAttacker",
+      "name": "Last Attacker"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastColor",
+      "name": "Last Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastDamage",
+      "name": "Last Damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastDamageCause",
+      "name": "Last Damage Cause"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastLogin",
+      "name": "Last Login"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLeatherColor",
+      "name": "Leather Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocalNameOf",
+      "name": "Local Name Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxDurability",
+      "name": "Max Durability"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOfflineData",
+      "name": "Player Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOnlineTime",
+      "name": "Online Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRabbitType",
+      "name": "Rabbit Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRGBColor",
+      "name": "RGB Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFurnaceRecipeLevel",
+      "name": "Furnace Recipe Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemsOfRecipe",
+      "name": "Items Of Recipe"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKnowledgesOfItem",
+      "name": "Knowledge Recipes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipeID",
+      "name": "Recipe ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipeOwner",
+      "name": "Recipe Owner"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecipesOf",
+      "name": "Recipes Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResultOfRecipe",
+      "name": "Result Of Recipe"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeOfRecipe",
+      "name": "Shape Of Recipe"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexPattern",
+      "name": "Regex Pattern"
+    },
+    {
+      "category": "type",
+      "id": "slottype",
+      "name": "Slot Type"
+    },
+    {
+      "category": "type",
+      "id": "recipe",
+      "name": "Recipe"
+    },
+    {
+      "category": "type",
+      "id": "regex",
+      "name": "Regex"
+    },
+    {
+      "category": "type",
+      "id": "customenchantment",
+      "name": "Custom Enchantment"
+    },
+    {
+      "category": "type",
+      "id": "guiinventory",
+      "name": "GUI"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

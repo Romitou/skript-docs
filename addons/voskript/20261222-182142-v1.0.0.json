@@ -1,0 +1,97 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "VoSkript",
+    "version": "1.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "voice_phrase_detected",
+      "name": "On Voice Phrase Detected",
+      "documented": true,
+      "description": [
+        "Fires when a voice phrase is recognized by Vosk for a player."
+      ],
+      "patterns": [
+        "voice phrase [detected]"
+      ],
+      "examples": [
+        "on voice phrase detected:",
+        "\tbroadcast \"%player% said: %event-string%\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [
+        "SimpleVoiceChat"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "id": "HasVoice",
+      "name": "Has Voice",
+      "documented": true,
+      "description": [
+        "Checks if one or more players are currently connected and using the voice module."
+      ],
+      "patterns": [
+        "%players% (has|have) voice",
+        "%players% (hasn't|haven't|do[es] not have|do[es]n't have) voice"
+      ],
+      "examples": [
+        "if player has voice:",
+        "\tsend \"You are using voice chat!\"",
+        "if all players have voice:",
+        "\tsend \"Everyone is on voice chat.\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "SimpleVoiceChat"
+      ]
+    }
+  ],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "VoiceRules",
+      "name": "Voice Rules",
+      "documented": true,
+      "description": [
+        "Gets, sets, adds or removes voice recognition rules (phrases) for a specific player."
+      ],
+      "patterns": [
+        "voice rules of %player%",
+        "%player%'[s] voice rules"
+      ],
+      "examples": [
+        "set voice rules of player to \"hello\", \"help\" and \"stop\"",
+        "add \"jump\" to voice rules of player",
+        "clear voice rules of player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "SimpleVoiceChat"
+      ],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 3,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

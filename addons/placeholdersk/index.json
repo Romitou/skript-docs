@@ -3,7 +3,74 @@
   "slug": "placeholdersk",
   "name": "PlaceholderSK",
   "repo": "szumielxd/PlaceholderSK",
+  "latest": "20261222-182142-v1.5.0",
   "generations": [
+    {
+      "id": "20261222-182142-v1.5.0",
+      "release": {
+        "tag": "v1.5.0",
+        "name": "Knowledge is power",
+        "url": "https://github.com/szumielxd/PlaceholderSK/releases/tag/v1.5.0",
+        "publishedAt": "2025-04-17T21:51:43Z"
+      },
+      "assetId": 247332247,
+      "assetName": "PlaceholderSK-1.5.0.jar",
+      "jarUrl": "https://github.com/szumielxd/PlaceholderSK/releases/download/v1.5.0/PlaceholderSK-1.5.0.jar",
+      "jarSha256": "78e2baace7cbe1fd10ec49e15c0e14563ec14a0305af20293255530d38e770db",
+      "reason": "retry: fallback images changed",
+      "status": "succeeded",
+      "file": "20261222-182142-v1.5.0.json",
+      "changes": "20261222-182142-v1.5.0.changes.json",
+      "changeSummary": {
+        "added": 6,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 6,
+      "plugin": {
+        "name": "PlaceholderSK",
+        "version": "1.5.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7",
+      "minecraft": "1.20.4",
+      "skript": "2.8.7",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7"
+        }
+      ],
+      "dependencies": [
+        "PlaceholderAPI"
+      ],
+      "warnings": [
+        "PlaceholderSK did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "PlaceholderSK did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "PlaceholderSK did not work on Minecraft 1.21.11 with Skript 2.14.3 (TARGET_NOT_ENABLED)",
+        "PlaceholderSK did not work on Minecraft 1.21.4 with Skript 2.10.2 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-180749-v1.5.0",
       "release": {

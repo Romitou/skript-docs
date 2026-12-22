@@ -3,7 +3,74 @@
   "slug": "skologram",
   "name": "Skologram",
   "repo": "keishispl/skologram",
+  "latest": "20261222-182142-1.1",
   "generations": [
+    {
+      "id": "20261222-182142-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "Skologram 1.1",
+        "url": "https://modrinth.com/plugin/skologram/version/WTiXCQ3F",
+        "publishedAt": "2024-07-20T14:26:02.227737Z"
+      },
+      "assetId": 0,
+      "assetName": "Skologram-1.1.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/OcszaQLN/versions/WTiXCQ3F/Skologram-1.1.jar",
+      "jarSha256": "b5f18e7a299060eea0a3ab1ea96b3e6c62524e604df735e686d2568827f31dba",
+      "reason": "retry: fallback images changed",
+      "status": "succeeded",
+      "file": "20261222-182142-1.1.json",
+      "changes": "20261222-182142-1.1.changes.json",
+      "changeSummary": {
+        "added": 27,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 27,
+      "plugin": {
+        "name": "Skologram",
+        "version": "1.1",
+        "apiVersion": "1.20"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7",
+      "minecraft": "1.20.4",
+      "skript": "2.8.7",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7"
+        }
+      ],
+      "dependencies": [
+        "DecentHolograms"
+      ],
+      "warnings": [
+        "Skologram did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "Skologram did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "Skologram did not work on Minecraft 1.21.11 with Skript 2.14.3 (TARGET_NOT_ENABLED)",
+        "Skologram did not work on Minecraft 1.21.4 with Skript 2.10.2 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-181713-1.1",
       "release": {

@@ -1,0 +1,53 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Schema-Validator",
+    "version": "1.4.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffValidateData",
+      "name": "Validate Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "validate yaml %text% using schema %text%",
+        "validate json %text% using schema %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastValidationErrors",
+      "name": "Last Validation Errors",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "last schema validation errors"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 2,
+    "ambiguous": 0,
+    "undocumented": 2
+  }
+}

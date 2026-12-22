@@ -1,0 +1,140 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-pk",
+  "generation": "20261222-182142-v1.5",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondIsTempBlock",
+      "name": "Is Temp Block"
+    },
+    {
+      "category": "condition",
+      "id": "CondPresetExists",
+      "name": "Check Bending Preset Existence"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopAbility",
+      "name": "Stop Ability"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeletePreset",
+      "name": "Delete Preset"
+    },
+    {
+      "category": "effect",
+      "id": "EffBindPreset",
+      "name": "Bind Preset"
+    },
+    {
+      "category": "effect",
+      "id": "EffToggleBending",
+      "name": "Toggle Player's Bending"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartAbility",
+      "name": "Start Ability"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetAbilityLocation",
+      "name": "Set Ability Location"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetCooldown",
+      "name": "Reset Cooldown"
+    },
+    {
+      "category": "effect",
+      "id": "EffRevertTempBlock",
+      "name": "Revert Temp Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffClearAbility",
+      "name": "Clear ProjectKorra Ability Binding"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateTempBlock",
+      "name": "Create Temp Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffBindAbility",
+      "name": "Bind ProjectKorra Ability"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreatePreset",
+      "name": "Create Preset"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetCooldown",
+      "name": "Set Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprElementOfAbility",
+      "name": "Get Bending Element of Ability"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllPresets",
+      "name": "Get All Bending Presets"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundAbilities",
+      "name": "Get All Bound Bending Abilities"
+    },
+    {
+      "category": "expression",
+      "id": "ExprToggledBending",
+      "name": "Bending Status"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPresetAbilities",
+      "name": "Preset Abilities"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundAbility",
+      "name": "Bound Ability"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerCooldownNames",
+      "name": "Active Cooldown Names"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerCooldownTimespan",
+      "name": "Remaining Cooldown Timespan"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBendableBlocks",
+      "name": "Bendable Blocks"
+    },
+    {
+      "category": "structure",
+      "id": "StructAbility",
+      "name": "Ability"
+    },
+    {
+      "category": "type",
+      "id": "skriptability",
+      "name": "Generated Ability"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

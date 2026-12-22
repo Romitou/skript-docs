@@ -1,0 +1,255 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-CitizenModern",
+    "version": "1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondIsNavigating",
+      "name": "Citizen Is Navigating",
+      "documented": true,
+      "description": [
+        "Checks if a citizen NPC is currently navigating to a target."
+      ],
+      "patterns": [
+        "citizen [with id] %integer% is [currently] navigating",
+        "citizen [with id] %integer% (isn't|is not) [currently] navigating"
+      ],
+      "examples": [
+        "if citizen with id 3 is navigating:",
+        "  send \"NPC is on the move!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCitizenIsSpawned",
+      "name": "Citizen Is Spawned",
+      "documented": true,
+      "description": [
+        "Checks if a citizen NPC is currently spawned in the world."
+      ],
+      "patterns": [
+        "citizen [with id] %integer% is spawned",
+        "citizen [with id] %integer% (isn't|is not) spawned"
+      ],
+      "examples": [
+        "if citizen with id 5 is spawned:",
+        "  send \"Citizen 5 is active in the world!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondEntityIsCitizen",
+      "name": "Entity Is Citizen",
+      "documented": true,
+      "description": [
+        "Checks if an entity is a Citizens NPC."
+      ],
+      "patterns": [
+        "%entity% is [a] citizen",
+        "%entity% (isn't|is not) [a] citizen"
+      ],
+      "examples": [
+        "if target entity is a citizen:",
+        "  send \"You're looking at an NPC!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffDespawn",
+      "name": "Despawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "despawn citizen with id %integer%",
+        "respawn citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetPathfindLocation",
+      "name": "Set Pathfind Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make citizen with id %integer% (pathfind|walk|move) to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnCitizen",
+      "name": "Spawn Citizen",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn citizen with id %integer% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllCitizens",
+      "name": "All Citizens",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all citizens"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLastSpawnedNPC",
+      "name": "Last Spawned NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "last spawned npc"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprCitizenID",
+      "name": "Citizen ID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "id of citizen from entity %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprHeldItem",
+      "name": "Held Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "held item of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprCitizenEntity",
+      "name": "Citizen Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprCitizenName",
+      "name": "Citizen Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "name of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCitizenProtection",
+      "name": "Citizen Protection",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "protection of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCitizenType",
+      "name": "Citizen Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "type of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprCitizenFromEntity",
+      "name": "Citizen From Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "citizen from entity %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNPCName",
+      "name": "NPC Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "npc name of id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 16,
+    "ambiguous": 0,
+    "undocumented": 13
+  }
+}

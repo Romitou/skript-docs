@@ -1,0 +1,755 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skDragon",
+    "version": "0.17-alex-MC1.18-hack-4",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [
+    {
+      "id": "emote_start",
+      "name": "On emote start",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "emote start"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "emote_stop",
+      "name": "On emote stop",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "emote stop"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondUsingEmote",
+      "name": "Using Emote",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[entity] %entity% (is using|has) [an] emote"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffBetaTest1",
+      "name": "Beta Test1",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "drawBetaTest1 particle %particlename%, player %player%, id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBetaTest2",
+      "name": "Beta Test2",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "drawBetaTest2 player %player%, id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBetaTest3",
+      "name": "Beta Test3",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "drawBetaTest3 player %player%, id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBetaTest4",
+      "name": "Beta Test4",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "drawBetaTest4 player %player%, id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBetaTest5",
+      "name": "Beta Test5",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "drawBetaTest5 player %player% at %location%, id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBetaTest7",
+      "name": "Beta Test7",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "drawBetaTest7 player %player%, id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBetaTest8",
+      "name": "Beta Test8",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "drawBetaTest6 at %location%, id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLightning",
+      "name": "Lightning",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] start new lightning effect with id name %text% at %objects% with particle %particlename%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%][, axis %number%, %number%, %number%], radius %number%, density %number%[, isClientside %players%][, r[ainbow]M[ode] %boolean (yes/no)%], visibleRange %number%[, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffColorImage2",
+      "name": "Color Image2",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawImage2 file %text%, center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, randomRotation %boolean (yes/no)%,[ plane] %text%], pixelStepX %number%, pixelStepY %number%, scale %number%, visibleRange %number%[, xR[otation] %number%, yR[otation] %number%, zR[otation] %number%][, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEmoteCustom",
+      "name": "Emote Custom",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] custom emote %text% on %entity%[with [frame] delay %number%][ [and] repeat[ing] %number% [time[s]]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendPlayersTint",
+      "name": "Send Players Tint",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] send[ red] tint to %players%[ with fadeTime %number%, intensity %number% and damageMode %boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnParticleDirectionColor",
+      "name": "Spawn Particle Direction Color",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw %number% (shade|red|green|blue|rainbow|full)[ scale %number%] colo[u]red directional (blockdust|itemcrack) particle[s] at %objects% with direction %vector% and speed %number%[, offset %number%, %number%, %number%][, dest[ination] %object%[ with] arrival[ after] %number%[ ticks]][, id %text%][, visibleTo %players%][, visibleRange %number%][, pulseDelay %number%][, keepFor %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlanet",
+      "name": "Planet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawPlanet particle1 %text%[[, material] %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], particle2 %text%[[, material] %item stack%][, speed2 %number%][, ([offset]XYZ2|RGB2) %number%, %number%, %number%][, trans[ition] ([offset]XYZ2|RGB2) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%][, rotation %boolean (yes/no)%,[ plane] %text%, rot[ation]Speed %number%][, orbit %boolean (yes/no)%, orbit[al]Radius %number%, orbit[al]Step %number%[, xR[otation] %number%, yR[otation] %number%, zR[otation] %number%]], radius %number%, density %number%, precision %number%, bumpHeight %number%, visibleRange %number%[, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAtom",
+      "name": "Atom",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawAtom particle1 %text%[[, material] %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], particle2 %text%[[, material] %item stack%][, speed2 %number%][, ([offset]XYZ2|RGB2) %number%, %number%, %number%][, trans[ition] ([offset]XYZ2|RGB2) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], innerPCount %number%, innerRadius %number%, outerPCount %number%, orbitCount %number%, start %number%, visibleRange %number%, rot[ation] %number%[, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffComplexCircle",
+      "name": "Complex Circle",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw[Complex]Circle particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], randomRotation %boolean (yes/no)%, radius %number%, density %number%, start %number%, visibleRange %number%[, xR[otation] %number%, yR[otation] %number%, zR[otation] %number%][, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDot",
+      "name": "Dot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawDot [count %number%,] particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %objects%[, id %text%][, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], visibleRange %number%[, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%][, keepFor %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLine",
+      "name": "Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawLine particle %particlename%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%[, target %object%], id %text%[, onlyFor %players%][, r[ainbow]M[ode] %boolean (yes/no)%][, solid %boolean (yes/no)%][, density %number%][, length %number%][, zigZag count %number%, height %number%], visibleRange %number%[, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRings",
+      "name": "Rings",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawRings particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], randomRotation %boolean (yes/no)%, animated %boolean (yes/no)%, radius %number%, ringCount %number%, ringDensity %number%, visibleRange %number%[, rot[ation]XYZ %number%, %number%, %number%][, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSphere",
+      "name": "Sphere",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawSphere[ style] %number%, particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], radius %number%, density %number%, visibleRange %number%[, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCylinder",
+      "name": "Cylinder",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawCylinder particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], randomRotation %boolean (yes/no)%, isSolid %boolean (yes/no)%, radius %number%, density %number%, height %number%, sideRatio %number%, visibleRange %number%[, xR[otation] %number%, yR[otation] %number%, zR[otation] %number%][, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffItemFountain",
+      "name": "Item Fountain",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawItemFountain %item stack%, style %number%, center %object%, id %text%, itemTime %time span%, yVelocity %number%, radius %number%, density %number%[, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffComplexSpiral",
+      "name": "Complex Spiral",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw[Complex]Spiral particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], clockwise %boolean (yes/no)%, scan %boolean (yes/no)%, radius %number%, density %number%, height %number%, effectMod %number%, start %number%, visibleRange %number%[, xR[otation] %number%, yR[otation] %number%, zR[otation] %number%][, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffNyanCat",
+      "name": "Nyan Cat",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawNyanCat center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%], visibleRange %number%[, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCape",
+      "name": "Cape",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawCape file %text%, center %object%, id %text%[, isClientside %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%][, dyn[amic]Mode %boolean (yes/no)%][, scale %number%][, backDis[tance] %number%][, gravity %number%], visibleRange %number%[, pulseDelay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBand",
+      "name": "Band",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawBand particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], visibleRange %number%[, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffHeart",
+      "name": "Heart",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawHeart particle %particlename%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], ySpin %number%, width %number%, height %number%, innerSpike %number%, compress %number%, density %number%, visibleRange %number%[, rot[ation]XYZ %number%, %number%, %number%][, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpircle",
+      "name": "Spircle",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawSpircle %number% %particlename% particle[s] [rotating] at %objects% with id %text%, %number% point[s], density %number%, radius %number% and speed %number%[, offset %number%, %number%, %number%][, rotate %number%, %number%, %number%][, dest[ination] %object%[ with] arrival[ after] %number%[ ticks]][, visibleTo %players%][, visibleRange %number%][, loop delay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDot2",
+      "name": "Dot2",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawDot[ count %number%,] particle %particlename%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%][, colo[u]rOffset %number%, %number%, %number%], center %objects%[, id %text%][, isClientside %players%][, r[ainbow]M[ode] %boolean (yes/no)%][, randomColor %boolean (yes/no)%], visibleRange %number%[, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%][, keepFor %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnParticleDirectionMat",
+      "name": "Spawn Particle Direction Mat",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw %number% directional (blockdust|itemcrack) particle[s] made of %item stack% at %objects% with direction %vector% and speed %number%[, offset %number%, %number%, %number%][, dest[ination] %object%[ with] arrival[ after] %number%[ ticks]][, id %text%][, visibleTo %players%][, visibleRange %number%][, pulseDelay %number%][, keepFor %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnParticleDirectionMadness",
+      "name": "Spawn Particle Direction Madness",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw %number% style %number% (redstone|mobspell|mobspellambient) particle[s] at %objects% with direction %vector%, speed %number% and RGB %number%, %number%, %number%[, offset %number%, %number%, %number%][, id %text%][, r[ainbow]M[ode] %boolean (yes/no)%][, randomColor %boolean (yes/no)%][, visibleTo %players%][, visibleRange %number%][, pulseDelay %number%][, keepFor %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEmoteCustomReload",
+      "name": "Emote Custom Reload",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] reload custom emotes"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWings69",
+      "name": "Wings69",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawWings69 particle1 %text%[[, material] %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], particle2 %text%[[, material] %item stack%][, speed2 %number%][, ([offset]XYZ2|RGB2) %number%, %number%, %number%][, trans[ition] ([offset]XYZ2|RGB2) %number%, %number%, %number%], particle3 %text%[[, material] %item stack%][, speed3 %number%][, ([offset]XYZ3|RGB3) %number%, %number%, %number%][, trans[ition] ([offset]XYZ3|RGB3) %number%, %number%, %number%], particle4 %text%[[, material] %item stack%][, speed4 %number%][, ([offset]XYZ4|RGB4) %number%, %number%, %number%][, trans[ition] ([offset]XYZ4|RGB4) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%][, flapSpeed %number%, flapRange %number%], angle %number%, height %number%, space %number%, visibleRange %number%[, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisco",
+      "name": "Disco",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawDisco style %number%, particle %particlename%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], particle2 %particlename%[, material2 %item stack%][, speed2 %number%][, ([offset]XYZ2|RGB2) %number%, %number%, %number%][, trans[ition] ([offset]XYZ2|RGB2) %number%, %number%, %number%], center %object%, id %text%[, onlyFor %players%][, r[ainbow]M[ode] %boolean (yes/no)%], maxLines %number%, lineLength %number%, sphereRadius %number%, sphereDensity %number%, lineDensity %number%, visibleRange %number%[, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStopEffectID",
+      "name": "Stop Effect ID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] stopEffect[ id] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEmoteType",
+      "name": "Emote Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] emote %emotetype% on %entity% [with [frame] delay %number%] [[and] repeat[ing] %number% [time[s]]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWings",
+      "name": "Wings",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawWings[ style] %number%, particle1 %text%[[, material] %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], particle2 %text%[[, material] %item stack%][, speed2 %number%][, ([offset]XYZ2|RGB2) %number%, %number%, %number%][, trans[ition] ([offset]XYZ2|RGB2) %number%, %number%, %number%], particle3 %text%[[, material] %item stack%][, speed3 %number%][, ([offset]XYZ3|RGB3) %number%, %number%, %number%][, trans[ition] ([offset]XYZ3|RGB3) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%][, flapSpeed %number%, flapRange %number%], angle %number%, height %number%, space %number%, visibleRange %number%[, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveTint",
+      "name": "Remove Tint",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] remove[ red] tint from %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffArc",
+      "name": "Arc",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawArc particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, target %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], density %number%, height %number%, p[itch]M[ultiplier] %number%, visibleRange %number%[, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, dis[placement]X2 %number%, dis[placement]Y2 %number%, dis[placement]Z2 %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffColorImage",
+      "name": "Color Image",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawImage file %text%, center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, randomRotation %boolean (yes/no)%,[ plane] %text%], pixelStepX %number%, pixelStepY %number%, scale %number%, visibleRange %number%[, xR[otation] %number%, yR[otation] %number%, zR[otation] %number%][, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWarpRings",
+      "name": "Warp Rings",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawWarpRings style %number%, particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], scan %boolean (yes/no)%, height %number%, radius %number%, ringCount %number%, ringDensity %number%, visibleRange %number%[, rot[ation]XYZ %number%, %number%, %number%][, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%][, keepFor %time span%[, repeat %number%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffText",
+      "name": "Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] drawText %text%, particle %particlename%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, (only[ ]for|visible[ ]to) %players%][, r[ainbow]M[ode] %boolean (yes/no)%][, autoFace %boolean (yes/no)%][, invert %boolean (yes/no)%][, f[ont]Name %text%, f[ont]Style %fontstyle%, f[ont]Size %number%], scale %number%, visibleRange %number%[, rot[ation]XYZ %number%, %number%, %number%][, dis[placement]XYZ %number%, %number%, %number%][, pulseDelay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStopEmote",
+      "name": "Stop Emote",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] stop emote %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSimpleHalo",
+      "name": "Simple Halo",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw[Simple]Halo particle %text%[[, material] %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%][, solid %boolean (yes/no)%][, density %number%], visibleRange %number%[, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnParticleColor",
+      "name": "Spawn Particle Color",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw %number% colo[u]red (redstone|mobspell|mobspellambient) particle[s] at %objects% with RGB %number%, %number%, %number%[, offset %number%, %number%, %number%][, id %text%][, r[ainbow]M[ode] %boolean (yes/no)%][, randomColor %boolean (yes/no)%][, visibleTo %players%][, visibleRange %number%][, pulseDelay %number%][, keepFor %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnParticleDirection",
+      "name": "Spawn Particle Direction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw %number% %particlename% particle[s] at %objects% with direction %vector% and speed %number%[, offset %number%, %number%, %number%][, dest[ination] %object%[ with] arrival[ after] %number%[ ticks]][, id %text%][, visible[ ]to %players%][, visible[ ]range %number%][, [pulse][ ]delay %number%][, keep[ ][for] %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDemoMode",
+      "name": "Demo Mode",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] send[ fake] trial packet to %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStopAllEffects",
+      "name": "Stop All Effects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] stop all particle effects"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBreath",
+      "name": "Breath",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw[Dragon]Breath particle %text%[, material %item stack%][, speed %number%][, ([offset]XYZ|RGB) %number%, %number%, %number%][, trans[ition] ([offset]XYZ|RGB) %number%, %number%, %number%], center %object%, id %text%[, isSingle %boolean (yes/no)%, %player%][, r[ainbow]M[ode] %boolean (yes/no)%], arcPitch %number%, arcCount %number%, arcDensity %number%, arcSteps %number%, arcLength %number%, visibleRange %number%[, dis[placement]X %number%, dis[placement]Y %number%, dis[placement]Z %number%][, tps %number%, second %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnParticleMaterial",
+      "name": "Spawn Particle Material",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] draw %number% (blockcrack|blockdust|itemcrack|fallingdust)[ material]  particle[s] made of %item stack% at %objects%[, speed %number%][, offset %number%, %number%, %number%][, id %text%][, visibleTo %players%][, visibleRange %number%][, pulseDelay %number%][, keepFor %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllEmoteEffects",
+      "name": "All Emote Effects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] all emote effects"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFontNames",
+      "name": "Font Names",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] [all ][system ]font names"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprSupportedParticles",
+      "name": "Supported Particles",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] [all ]supported particle(s| names)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprIDNames",
+      "name": "ID Names",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skDragon] [all ][particle effect ]id names"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "particlename",
+      "name": "particlename",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "particlename"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "plane",
+      "name": "plane",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "plane"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "emotetype",
+      "name": "emotetype",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "emotetype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "fontstyle",
+      "name": "fontstyle",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fontstyle"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 60,
+    "ambiguous": 0,
+    "undocumented": 56
+  }
+}

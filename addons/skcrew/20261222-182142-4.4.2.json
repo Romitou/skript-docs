@@ -1,0 +1,2397 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skcrew",
+    "version": "4.4.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "inventorydrag",
+      "name": "On InventoryDrag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "inventory drag"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "on_filedirectory_change",
+      "name": "On On File/Directory Change",
+      "documented": true,
+      "description": [
+        "Triggers when files/directories are changed"
+      ],
+      "patterns": [
+        "[on] (file|dir[ectory]) creation[s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%",
+        "[on] (file|dir[ectory]) modify[ication][s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%",
+        "[on] (file|dir[ectory]) deletion[s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%",
+        "[on] (file|dir[ectory]) overflow[s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%",
+        "[on] every (file|dir[ectory]) change[s] (at|for) [[the] (file[s]|dir[ector(y|ies)]|paths)] %texts%"
+      ],
+      "examples": [
+        "on file creation at \"plugins/Skript/scripts\":\n\tbroadcast \"New script added!\"",
+        "on file modification at \"config.yml\":\n\tbroadcast \"Config modified!\"",
+        "on any file event at \"logs\":\n\tbroadcast \"Something changed in logs!\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondExists",
+      "name": "Files - File or Directory Exists",
+      "documented": true,
+      "description": [
+        "Checks if the given file or directory exists on disk."
+      ],
+      "patterns": [
+        "%types.path% [(is|does)] exist[s]",
+        "%types.path% (is|does)(n't| not) exist[s]"
+      ],
+      "examples": [
+        "on load:",
+        "    if file \"plugins/eula.txt\" exists:",
+        "        broadcast \"EULA found!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsExecutable",
+      "name": "Files - Is Executable",
+      "documented": true,
+      "description": [
+        "Check if the file is executable."
+      ],
+      "patterns": [
+        "%types.path% is executable",
+        "%types.path% is(n't| not) executable"
+      ],
+      "examples": [
+        "on load:",
+        "    if file \"path/to/file.txt\" is executable:",
+        "        broadcast \"File is executable!\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsHidden",
+      "name": "Files - Is Hidden",
+      "documented": true,
+      "description": [
+        "Check if the file is hidden."
+      ],
+      "patterns": [
+        "%types.path% is hidden",
+        "%types.path% is(n't| not) hidden"
+      ],
+      "examples": [
+        "on load:",
+        "    if file \"path/to/file.txt\" is hidden:",
+        "        broadcast \"File is hidden!\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsDirectory",
+      "name": "Files - Is Directory",
+      "documented": true,
+      "description": [
+        "Checks if the given file is a directory."
+      ],
+      "patterns": [
+        "%types.path% is directory",
+        "%types.path% is(n't| not) directory"
+      ],
+      "examples": [
+        "on load:",
+        "    if file \"plugins\" is directory:",
+        "        broadcast \"The plugins folder is a directory!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasGUI",
+      "name": "GUI - Player has gui",
+      "documented": true,
+      "description": [
+        "Check if player has opened gui"
+      ],
+      "patterns": [
+        "%players% (has|have) a gui [open]",
+        "%players% do[es](n't| not) have a gui [open]"
+      ],
+      "examples": [
+        "if player has gui:",
+        "\tbroadcast \"yes\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsEmpty",
+      "name": "Files - Is Empty",
+      "documented": true,
+      "description": [
+        "Checks if the file is empty."
+      ],
+      "patterns": [
+        "%types.path% is empty",
+        "%types.path% is(n't| not) empty"
+      ],
+      "examples": [
+        "on load:",
+        "    if file \"path/to/file.txt\" is empty:",
+        "        broadcast \"File is empty!\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondChunkLoaded",
+      "name": "World - Chunk is loaded",
+      "documented": true,
+      "description": [
+        "Check if chunk loaded"
+      ],
+      "patterns": [
+        "%chunk% [(does|is)] load[ed]",
+        "%chunk% (does|is)(n't| not) load[ed]"
+      ],
+      "examples": [
+        "command /test:",
+        "\tbroadcast \"%chunk at player is loaded%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsSystem",
+      "name": "Files - Is System File",
+      "documented": true,
+      "description": [
+        "Checks if the given file is a system file."
+      ],
+      "patterns": [
+        "%types.path% is [a] system file",
+        "%types.path% is(n't| not) [a] system file"
+      ],
+      "examples": [
+        "on load:",
+        "    if file \"plugins/system_file.txt\" is system file:",
+        "        broadcast \"File is a system file!\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsReadable",
+      "name": "Files - Is Readable",
+      "documented": true,
+      "description": [
+        "Check if the file is readable."
+      ],
+      "patterns": [
+        "%types.path% is readable",
+        "%types.path% is(n't| not) readable"
+      ],
+      "examples": [
+        "on load:",
+        "    if file \"path/to/file.txt\" is readable:",
+        "        broadcast \"File is readable!\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsFile",
+      "name": "Files - Is File",
+      "documented": true,
+      "description": [
+        "Checks if the given file is a regular file (not a directory or symlink)."
+      ],
+      "patterns": [
+        "%types.path% is [a] file",
+        "%types.path% is(n't| not) [a] file"
+      ],
+      "examples": [
+        "on load:",
+        "    if file \"plugins/eula.txt\" is a file:",
+        "        broadcast \"EULA is a file!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondWorldExists",
+      "name": "World - World exists",
+      "documented": true,
+      "description": [
+        "Check if world exists"
+      ],
+      "patterns": [
+        "world %text% [(does|is)] (exist[s]|available)",
+        "world %text% (does|is)(n't| not) (exist[s]|available)"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"%world \"world\" is exists%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondFileIsWritable",
+      "name": "Files - is File Writable",
+      "documented": true,
+      "description": [
+        "Check if the file is writable."
+      ],
+      "patterns": [
+        "%types.path% is writable",
+        "%types.path% is(n't| not) writable"
+      ],
+      "examples": [
+        "on load:",
+        "    if file \"path/to/file.txt\" is writable:",
+        "        broadcast \"File is writable!\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondRegexMatched",
+      "name": "StringUtils - Regex is matched",
+      "documented": true,
+      "description": [
+        "Check text is matched to regular expression"
+      ],
+      "patterns": [
+        "%text% [(does|is)] regex match(es|ed) %text%",
+        "%text% (does|is)(n't| not) regex match(es|ed) %text%"
+      ],
+      "examples": [
+        "if \"1361\" is regex matches \"1..1\":",
+        "\tbroadcast \"yes\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCancelGUIClose",
+      "name": "GUI - Cancel close",
+      "documented": true,
+      "description": [
+        "Cancel or uncancel gui close",
+        "Its cancel close inventory event",
+        "Can be used only in gui close section"
+      ],
+      "patterns": [
+        "cancel [the] gui clos(e|ing)",
+        "uncancel [the] gui close(e|ing)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLoadChunk",
+      "name": "World - Load chunk",
+      "documented": true,
+      "description": [
+        "Load specifed chunk"
+      ],
+      "patterns": [
+        "load %chunk%",
+        "load %chunk% without gen[erate]"
+      ],
+      "examples": [
+        "on load:",
+        "\tload (chunk at spawn point of world(\"world\")"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEvalnode",
+      "name": "interpret - Evalnode",
+      "documented": true,
+      "description": [
+        "Run code block from text"
+      ],
+      "patterns": [
+        "evalnode %texts%"
+      ],
+      "examples": [
+        "on load:",
+        "\tevalnode \"if 1 is 2:\",\"  broadcast \"\"yes\"\"\"\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteWorld",
+      "name": "World - Delete world",
+      "documented": true,
+      "description": [
+        "Delete world by world type or world name"
+      ],
+      "patterns": [
+        "delete world %world/text%"
+      ],
+      "examples": [
+        "command /deleteworld \u003ctext\u003e:",
+        "\ttrigger:",
+        "\t\tdelete world arg-1"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnloadWorld",
+      "name": "World - Unload world",
+      "documented": true,
+      "description": [
+        "Unload specifed world"
+      ],
+      "patterns": [
+        "unload [world] %world%",
+        "unload [world] %world% without save"
+      ],
+      "examples": [
+        "on disconnect:",
+        "\tunload player's world"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSaveMap",
+      "name": "Save Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "save map %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLoadWorld",
+      "name": "World - Load world",
+      "documented": true,
+      "description": [
+        "Load world by name"
+      ],
+      "patterns": [
+        "load world %text%"
+      ],
+      "examples": [
+        "command /loadworld \u003ctext\u003e:",
+        "\ttrigger:",
+        "\t\tload world arg-1"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnloadChunk",
+      "name": "World - Unload chunk",
+      "documented": true,
+      "description": [
+        "Unload specifed chunk"
+      ],
+      "patterns": [
+        "unload [chunk] %chunk%",
+        "unload [chunk] %chunk% without save"
+      ],
+      "examples": [
+        "on disconnect:",
+        "\tunload (chunk at player)"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRunSystemCommand",
+      "name": "Runtime - Run system cmd",
+      "documented": true,
+      "description": [
+        "This effect allow you to run commands on your's machine"
+      ],
+      "patterns": [
+        "[execute] [the] system command %texts%",
+        "(let|make) system execute [[the] command] %texts%"
+      ],
+      "examples": [
+        "on load:",
+        "\tmake system execute \"calc.exe\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEvaluate",
+      "name": "interpret - evaluate",
+      "documented": true,
+      "description": [
+        "Run code line from text",
+        "This is faster than evalnode, but less functional"
+      ],
+      "patterns": [
+        "eval[uate] %texts%"
+      ],
+      "examples": [
+        "on load:",
+        "\tevaluate \"broadcast \"\"yes\"\"\"\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDuplicateWorld",
+      "name": "World - Copy world",
+      "documented": true,
+      "description": [
+        "Copy world by name or world instance"
+      ],
+      "patterns": [
+        "(copy|duplicate) world %text% [(with|using)] name[d] %text%"
+      ],
+      "examples": [
+        "on load:",
+        "\tcopy world \"world\" named \"backupworld\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDrawImage",
+      "name": "Draw Image",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw image %text% on [[the] map] %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRunAsOp",
+      "name": "Permissions - execute as op",
+      "documented": true,
+      "description": [
+        "Make sender execute command with operator privilegies"
+      ],
+      "patterns": [
+        "[execute] [the] command %texts% [by %command senders%] as op",
+        "[execute] [the] %command senders% command %texts% as op",
+        "(let|make) %command senders% execute [[the] command] %texts% as op"
+      ],
+      "examples": [
+        "command /sudo \u003ctext\u003e:",
+        "\ttrigger:",
+        "\t\tmake sender execute command arg-1 as op"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDelete",
+      "name": "Files - Delete File",
+      "documented": true,
+      "description": [
+        "Deletes the specified file or directory if it exists. Supports sync and async execution."
+      ],
+      "patterns": [
+        "[%types.synctype% ]delete %types.path%"
+      ],
+      "examples": [
+        "async delete file \"plugins/Skript/oldFile.txt\"",
+        "sync delete directory \"plugins/Skript/oldDir\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGiveOrDrop",
+      "name": "Other - Give or drop",
+      "documented": true,
+      "description": [
+        "Give exp or items to player if he has space, else drop items near"
+      ],
+      "patterns": [
+        "give or drop %item types/experience points% to %players%"
+      ],
+      "examples": [
+        "command /drop:",
+        "\ttrigger:",
+        "\t\tgive or drop (999 of dirt, 1234 of stone) to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMove",
+      "name": "Files - Move File or Directory",
+      "documented": true,
+      "description": [
+        "Moves a file or directory to a new location. If the destination exists, it will be overwritten."
+      ],
+      "patterns": [
+        "[%types.synctype% ]move %types.path% to %types.path%"
+      ],
+      "examples": [
+        "async move file async \"plugins/Skript/oldFile.txt\" to \"plugins/Skript/newFile.txt\"",
+        "async move directory sync \"plugins/Skript/oldDir\" to \"plugins/Skript/newDir\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRename",
+      "name": "Files - Rename File or Directory",
+      "documented": true,
+      "description": [
+        "Renames a file or directory within the same directory. You only need to specify the new name."
+      ],
+      "patterns": [
+        "[%types.synctype% ]rename %types.path% to %text%"
+      ],
+      "examples": [
+        "async rename file \"plugins/Skript/old.txt\" to \"new.txt\"",
+        "sync rename directory \"plugins/Skript/olddir\" to \"newdir\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreate",
+      "name": "Files - Create File or Directory",
+      "documented": true,
+      "description": [
+        "Creates a file or directory at the specified path. If content is provided, creates a file with the given content. Supports sync and async execution."
+      ],
+      "patterns": [
+        "[%types.synctype% ]create %types.path% [with content %text%]"
+      ],
+      "examples": [
+        "async create file \"plugins/Skript/newFile.txt\" with content \"Hello, world!\"",
+        "sync create directory \"plugins/Skript/newDir\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCopy",
+      "name": "Files - Copy File or Directory",
+      "documented": true,
+      "description": [
+        "Copies a file or directory from one path to another. Supports sync and async execution."
+      ],
+      "patterns": [
+        "[%types.synctype% ]copy %types.path% to %types.path%"
+      ],
+      "examples": [
+        "async copy path \"plugins/Skript/original.txt\" to path \"plugins/Skript/backup.txt\"",
+        "sync copy path \"plugins/Skript/dir\" to path \"plugins/Skript/dir-copy\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDownload",
+      "name": "Files - Download File",
+      "documented": true,
+      "description": [
+        "Downloads a file from the given URL and stores it at the specified path. Supports sync and async execution."
+      ],
+      "patterns": [
+        "[%types.synctype% ]download file from[ url ]%text% (and store it in|to) %types.path%"
+      ],
+      "examples": [
+        "async download file from \"https://example.com/file.zip\" to path \"plugins/Skript/file.zip\"",
+        "sync download file from \"https://example.com/icon.png\" and store it to path \"plugins/Skript/icon.png\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnzip",
+      "name": "Files - Unzip",
+      "documented": true,
+      "description": [
+        "Unzips an archive to a target directory."
+      ],
+      "patterns": [
+        "[%types.synctype% ]unzip %types.path% to %types.path%"
+      ],
+      "examples": [
+        "async unzip file \"plugins/Skript/data.zip\" to \"plugins/Skript/data/\"",
+        "sync unzip file \"archive.zip\" to \"outputDir\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffZip",
+      "name": "Files - Zip",
+      "documented": true,
+      "description": [
+        "Creates a .zip archive from a file or directory."
+      ],
+      "patterns": [
+        "[%types.synctype% ]zip %types.path% to %types.path%"
+      ],
+      "examples": [
+        "async zip directory \"plugins/Skript/data\" to \"plugins/Skript/data.zip\"",
+        "sync zip file \"some.txt\" to \"archive.zip\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDamageWithArmor",
+      "name": "Damage with Armor and Potions",
+      "documented": true,
+      "description": [
+        "Applies damage to a living entity with armor and potions considered. Only works in Minecraft 1.9+"
+      ],
+      "patterns": [
+        "damage %entity% with armor[ and potions] by %number% [heart[s]] [using [(type|cause)] %types.damagetypecategory%]"
+      ],
+      "examples": [
+        "damage player with armor and potions by 10 using fire",
+        "damage {_e} with armor by {_d} using type projectile"
+      ],
+      "since": [
+        "4.1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAsyncExecuteStatement",
+      "name": "SQL - Async execute statement",
+      "documented": true,
+      "description": [
+        "Executes statement in sql database",
+        "(cannot return values if used in functions, but not affect server performance)"
+      ],
+      "patterns": [
+        "[async[hronously]] execute %text% [with [(data|(param[eter][s]))] %objects%] (in|on) %types.datasource% [and store [[the] (output|result)[s]] (to|in) [the] [var[iable]] %objects%]"
+      ],
+      "examples": [
+        "on load:",
+        "\texecute \"select nick from accounts\" and store in {_d::*}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSyncExecuteStatement",
+      "name": "SQL - Sync execute statement",
+      "documented": true,
+      "description": [
+        "Executes statement in sql database",
+        "(return values if used in functions, but can affect server performance)"
+      ],
+      "patterns": [
+        "sync[hronously] execute %text% [with [(data|(param[eter][s]))] %objects%] (in|on) %types.datasource% [and store [[the] (output|result)[s]] (to|in) [the] [var[iable]] %objects%]"
+      ],
+      "examples": [
+        "on load:",
+        "\tsync execute \"select nick from accounts\" and store in {_d::*}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffsyncRequest",
+      "name": "Requests - Sync request to url",
+      "documented": true,
+      "description": [
+        "Executes request to url",
+        "(can return values if used in functions, but affect server performance)"
+      ],
+      "patterns": [
+        "sync[hronously] request [%text%] to [url] %text% [with header[s] %types.requestproperty%] [(and|with) body %text%] [and store [[the] (body|result) in %object%] [and] [code in %object%]]"
+      ],
+      "examples": [
+        "on load:",
+        "\tsync request \"GET\" to url \"https://crewpvp.xyz\" and store the result in {_data} and code in {_code}"
+      ],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateWorld",
+      "name": "World - Create world with optional parameters",
+      "documented": true,
+      "description": [
+        "Create a world with specified name, dimension, seed, type, generator, and whether structures should be generated."
+      ],
+      "patterns": [
+        "create world %text%[ with ][[,] dimension %types.worlddimension%][[,] seed %text%][[,] type %types.typeofworld%][[,] generator %text%][[,] structures %boolean (yes/no)%]"
+      ],
+      "examples": [
+        "command /createworld \u003ctext\u003e:",
+        "\ttrigger:",
+        "\t\tcreate world arg-1 with dimension normal, seed \"1234\", type normal, generator \"VoidGenerator\", structures false"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAsyncRequest",
+      "name": "Requests - Async request to url",
+      "documented": true,
+      "description": [
+        "Executes request to url",
+        "(cannot return values if used in functions, but not affect server performance)"
+      ],
+      "patterns": [
+        "[async[hronously]] request [%text%] to [url] %text% [with header[s] %types.requestproperty%] [(and|with) body %text%] [and store [[the] (body|result) in %object%] [and] [code in %object%]]"
+      ],
+      "examples": [
+        "on load:",
+        "\tasync request \"GET\" to url \"https://crewpvp.xyz\" and store the result in {_data} and code in {_code}"
+      ],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDrawPixel",
+      "name": "Draw Pixel",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw pixel [at] %number%(,[ ]| )%number% [with colo[u]r] %number%(,[ ]| )%number%(,[ ]| )%number%[(,[ ]| )%number%] on [map] %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDrawCircle",
+      "name": "Draw Circle",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw circle at %number%(,[ ]| )%number% with radius %number% [with colo[u]r] %number%(,[ ]| )%number%(,[ ]| )%number%[(,[ ]| )%number%] on [map] %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDrawLine",
+      "name": "Draw Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw line (from|between) %number%(,[ ]| )%number% [to] %number%(,[ ]| )%number% [with colo[u]r] %number%(,[ ]| )%number%(,[ ]| )%number%[(,[ ]| )%number%] on [map] %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDrawPixels",
+      "name": "Draw Pixels",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw pixels (from|between) %number%(,[ ]| )%number% [to] %number%(,[ ]| )%number% [with colo[u]r] %number%(,[ ]| )%number%(,[ ]| )%number%[(,[ ]| )%number%] on [map] %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDrawText",
+      "name": "Draw Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw text %text% [at] %number%(,[ ]| )%number% [with font %text%] [with size %number%] [with colo[u]r] %number%(,[ ]| )%number%(,[ ]| )%number%[(,[ ]| )%number%] on [map] %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBezierCurve",
+      "name": "Bezier Curve",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw bezier curve (from|between) %number%(,[ ]| )%number% [to] %number%(,[ ]| )%number% [[with] control points] %number%(,[ ]| )%number% [and] %number%(,[ ]| )%number% [with colo[u]r] %number%(,[ ]| )%number%(,[ ]| )%number%[(,[ ]| )%number%] on [map] %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprProcessorCores",
+      "name": "Runtime - Amount of processor cores and threads",
+      "documented": true,
+      "description": [
+        "Return amount of physical cores and threads on the machine"
+      ],
+      "patterns": [
+        "[amount of] processor['s] cores",
+        "[amount of] processor['s] threads"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"Сores: %amount of processor cores%\"",
+        "\tbroadcast \"Threads: %amount of processor threads%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprDrawingMap",
+      "name": "Drawing Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[new|empty] drawing map"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "map"
+    },
+    {
+      "id": "ExprUsedSysMemory",
+      "name": "Runtime - Used system memory",
+      "documented": true,
+      "description": [
+        "Return currently used bytes of allocated memory of system"
+      ],
+      "patterns": [
+        "[skcrew] [the] system['s] used memory",
+        "[skcrew] used memory of system"
+      ],
+      "examples": [],
+      "since": [
+        "4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprProcessorName",
+      "name": "Runtime - Processor Name",
+      "documented": true,
+      "description": [
+        "Returns the name of the processor running the server"
+      ],
+      "patterns": [
+        "processor['s] name",
+        "name of processor"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"Processor name: %processor's name%\""
+      ],
+      "since": [
+        "4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMainWorld",
+      "name": "World - Main world",
+      "documented": true,
+      "description": [
+        "Return main world of server"
+      ],
+      "patterns": [
+        "main[ ]world"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast name of main world"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "World"
+    },
+    {
+      "id": "ExprNumber",
+      "name": "Number",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "0(x|X)\u003c[A-Fa-f0-9]+\u003e",
+        "0(b|B)\u003c[0-1]+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprChangedSlots",
+      "name": "Other - Changed slots",
+      "documented": true,
+      "description": [
+        "Changed slots indexes in inventory drag event"
+      ],
+      "patterns": [
+        "changed slot[s]",
+        "event[-]slots"
+      ],
+      "examples": [
+        "on inventory drag:",
+        "\tbroadcast \"%event-slots%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprNewItems",
+      "name": "Other - Added items",
+      "documented": true,
+      "description": [
+        "Added items in inventory drag event"
+      ],
+      "patterns": [
+        "new items",
+        "added items"
+      ],
+      "examples": [
+        "on inventory drag:",
+        "\tbroadcast \"%added items%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprServerUptime",
+      "name": "Runtime - Server uptime",
+      "documented": true,
+      "description": [
+        "Return timespan with server working time"
+      ],
+      "patterns": [
+        "[the] uptime of server",
+        "[the] server['s] uptime"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"%uptime of server%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprMaxMemory",
+      "name": "Runtime - Max memory",
+      "documented": true,
+      "description": [
+        "Return allocated memory of jvm in bytes"
+      ],
+      "patterns": [
+        "[skcrew] [the] server['s] max memory",
+        "[skcrew] max memory of server"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"%max memory/(1024*1024)%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMaxSysMemory",
+      "name": "Runtime - Max memory of system",
+      "documented": true,
+      "description": [
+        "Return allocated memory of system in bytes"
+      ],
+      "patterns": [
+        "[skcrew] [the] system['s] max memory",
+        "[skcrew] max memory of system"
+      ],
+      "examples": [],
+      "since": [
+        "4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprLastGUI",
+      "name": "GUI - Last created GUI",
+      "documented": true,
+      "description": [
+        "It is used to return the last created/edited gui"
+      ],
+      "patterns": [
+        "[the] last[ly] [(created|edited)] gui"
+      ],
+      "examples": [
+        "open the last created gui for player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "GUI"
+    },
+    {
+      "id": "ExprSystemLoad",
+      "name": "Runtime - Average CPU load",
+      "documented": true,
+      "description": [
+        "Return average CPU load"
+      ],
+      "patterns": [
+        "[the] (system|cpu)['s] [average] load",
+        "[average] load of (system|cpu)"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"%average load of system%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMaxSwapMemory",
+      "name": "Runtime - Max Swap Memory",
+      "documented": true,
+      "description": [
+        "Returns the total swap memory of the system in bytes"
+      ],
+      "patterns": [
+        "[skcrew] [the] system['s] max swap memory",
+        "[skcrew] max swap memory of system"
+      ],
+      "examples": [],
+      "since": [
+        "4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprUsedSwapMemory",
+      "name": "Runtime - Used Swap Memory",
+      "documented": true,
+      "description": [
+        "Returns the currently used swap memory of the system in bytes"
+      ],
+      "patterns": [
+        "[skcrew] [the] system['s] used swap memory",
+        "[skcrew] used swap memory of system"
+      ],
+      "examples": [],
+      "since": [
+        "4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprRamInfo",
+      "name": "Runtime - RAM Type and Speed",
+      "documented": true,
+      "description": [
+        "Returns the type and speed (MHz) of the RAM modules"
+      ],
+      "patterns": [
+        "ram info"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"RAM info: %ram info%\""
+      ],
+      "since": [
+        "4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprUsedMemory",
+      "name": "Runtime - Used memory",
+      "documented": true,
+      "description": [
+        "Return currently used bytes of allocated memory of jvm"
+      ],
+      "patterns": [
+        "[skcrew] [the] server['s] used memory",
+        "[skcrew] used memory of server"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"%used memory of server%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprProcessLoad",
+      "name": "Runtime - Average CPU load from this server",
+      "documented": true,
+      "description": [
+        "Return Average CPU load from this server"
+      ],
+      "patterns": [
+        "[the] process['s] [average] load",
+        "[average] load of process"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"%average load of process%\""
+      ],
+      "since": [
+        "3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprGUIValues",
+      "name": "GUI - GUI Values",
+      "documented": true,
+      "description": [
+        "Different utility values for a GUI. Some are available in vanilla Skript. Not all values are available for the GUI close section."
+      ],
+      "patterns": [
+        "[the] gui(-| )slot",
+        "[the] gui(-| )raw(-| )slot",
+        "[the] gui(-| )hotbar(-| )slot",
+        "[the] gui(-| )inventory",
+        "[the] gui(-| )inventory(-| )action",
+        "[the] gui(-| )click(-| )(type|action)",
+        "[the] gui(-| )cursor[(-| )item]",
+        "[the] gui[(-| )(clicked|current)](-| )item",
+        "[the] gui(-| )slot(-| )type",
+        "[the] gui(-| )player",
+        "[the] gui(-| )(viewer|player)s",
+        "[the] gui(-| )slot(-| )id",
+        "[the] gui"
+      ],
+      "examples": [
+        "create a gui with chest inventory with 2 rows:",
+        "\tmake gui 10 with water bucket:",
+        "\t\tset the clicked-item to lava bucket"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNextGUISlot",
+      "name": "GUI - Next GUI Slot",
+      "documented": true,
+      "description": [
+        "An expression that returns the number/character of the next open slot in a GUI."
+      ],
+      "patterns": [
+        "%types.guiinventory%'[s] next gui slot[s]",
+        "[the] next gui slot[s] of %types.guiinventory%",
+        "[the] next gui slot"
+      ],
+      "examples": [
+        "make the next gui slot with dirt named \"Slot: %the next gui slot%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprListFilesInDirectory",
+      "name": "Files - List Files in Directory",
+      "documented": true,
+      "description": [
+        "Returns a list of files in a directory."
+      ],
+      "patterns": [
+        "[all] files in %types.path%"
+      ],
+      "examples": [
+        "set {_files::*} to files in directory \"plugins/\"",
+        "broadcast \"Files: %{_files::*}\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPixelOfMap",
+      "name": "Pixel Of Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pixel %number%(,[ ]| )%number% of %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprReverseString",
+      "name": "StringUtils - Reverse text",
+      "documented": true,
+      "description": [
+        "Mirror text"
+      ],
+      "patterns": [
+        "(reverse[d]|backward(s|ed)) [(string|text)] %text%"
+      ],
+      "examples": [
+        "set {_text} to reversed \"321\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSize",
+      "name": "Files - File or Directory Size",
+      "documented": true,
+      "description": [
+        "Returns the size of the file. If it's a directory, returns the total size of all files inside the directory."
+      ],
+      "patterns": [
+        "size of %types.path%",
+        "%types.path%['s] size"
+      ],
+      "examples": [
+        "set {_size} to size of file \"path/to/file_or_directory\"",
+        "broadcast \"Size: %{_size}% bytes\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPlayerVersion",
+      "name": "Via - Player version",
+      "documented": true,
+      "description": [
+        "Get version of player"
+      ],
+      "patterns": [
+        "[the] version of %player%",
+        "%player%'s version"
+      ],
+      "examples": [
+        "\tbroadcast version of player"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [
+        "ViaVersion"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprUnaryComplement",
+      "name": "Bitwise - Unary complement",
+      "documented": true,
+      "description": [
+        "Unary complement of number"
+      ],
+      "patterns": [
+        "\\~[ ]%number%"
+      ],
+      "examples": [
+        "on load:",
+        "\tset {_num} to ~5"
+      ],
+      "since": [
+        "3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprEntitiesOfChunk",
+      "name": "World - Entities in chunk",
+      "documented": true,
+      "description": [
+        "Get all entities in specifed chunk"
+      ],
+      "patterns": [
+        "entit(y|ies) (of|in) %chunk%",
+        "%chunk%'s entit(y|ies)"
+      ],
+      "examples": [
+        "command /mobs:",
+        "\ttrigger:",
+        "\t\tsend \"%amount of entities in player's chunk%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprCreationTime",
+      "name": "Files - Creation Time",
+      "documented": true,
+      "description": [
+        "Returns the creation time of a file or directory."
+      ],
+      "patterns": [
+        "creation time of %types.path%",
+        "%types.path%'s creation time"
+      ],
+      "examples": [
+        "set {_date} to creation time of file \"plugins/example.txt\"",
+        "broadcast \"Created: %{_date}%\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprLastAccessTime",
+      "name": "Files - Last Access Time",
+      "documented": true,
+      "description": [
+        "Returns the last access time of a file or directory."
+      ],
+      "patterns": [
+        "last access time of %types.path%",
+        "%types.path%['s] last access time"
+      ],
+      "examples": [
+        "set {_date} to last access time of path \"plugins/example.txt\"",
+        "broadcast \"Accessed: %{_date}%\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprLastModifiedTime",
+      "name": "Files - Last Modified Time",
+      "documented": true,
+      "description": [
+        "Returns the last modified time of a file or directory."
+      ],
+      "patterns": [
+        "last modified time of %types.path%",
+        "%types.path%['s] last modified time"
+      ],
+      "examples": [
+        "set {_date} to last modified time of path \"plugins/example.txt\"",
+        "broadcast \"Modified: %{_date}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprLoadedChunks",
+      "name": "World - Loaded chunks",
+      "documented": true,
+      "description": [
+        "Get all loaded chunks"
+      ],
+      "patterns": [
+        "[all [[of] the]] loaded chunks (in|at|of) %world%",
+        "%world%'s [all [[of] the]] loaded chunks"
+      ],
+      "examples": [
+        "on load:",
+        "\tbroadcast \"%amount of loaded chunk in world(\"world\")%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "ExprDiskSpace",
+      "name": "Files - Disk Space Info",
+      "documented": true,
+      "description": [
+        "Returns total or usable disk space (in bytes) for the drive where path is located."
+      ],
+      "patterns": [
+        "total space of %types.path%",
+        "usable space of %types.path%"
+      ],
+      "examples": [
+        "set {_total} to total space of path \"plugins/Skript\"",
+        "set {_free} to usable space of path \"plugins/Skript\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprParent",
+      "name": "Files - Parent Path",
+      "documented": true,
+      "description": [
+        "Returns or changes the parent directory of the path."
+      ],
+      "patterns": [
+        "parent of %types.path%",
+        "%types.path%['s] parent"
+      ],
+      "examples": [
+        "set {_parent} to parent of path \"plugins/Skript/config.sk\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprFileContents",
+      "name": "Files - File Contents",
+      "documented": true,
+      "description": [
+        "Returns or sets the contents of a file."
+      ],
+      "patterns": [
+        "content[s] of %types.path%",
+        "%types.path%['s] content[s]"
+      ],
+      "examples": [
+        "set {_text} to contents of file \"file.txt\"",
+        "set contents of file \"file.txt\" to \"hello world\"",
+        "broadcast {_text}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMapFromItem",
+      "name": "Map From Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[drawing] map (by|with) id %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "map"
+    },
+    {
+      "id": "ExprFileExtension",
+      "name": "Files - File Extension",
+      "documented": true,
+      "description": [
+        "Returns or sets the extension of a file."
+      ],
+      "patterns": [
+        "extension of %types.path%",
+        "%types.path%['s] extension"
+      ],
+      "examples": [
+        "set {_ext} to extension of path \"plugins/eula.txt\"",
+        "set extension of path \"plugins/eula.txt\" to \"md\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerPermissions",
+      "name": "Permissions - player's permissions",
+      "documented": true,
+      "description": [
+        "Add, remove, player's permissions"
+      ],
+      "patterns": [
+        "%player%'s perm[ission][s]",
+        "perm[ission][s] of %player%"
+      ],
+      "examples": [
+        "on join:",
+        "\tadd \"some.permission\" to player's perms"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprItemFromMap",
+      "name": "Item From Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] map item (from|of) %types.map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprAbsolutePath",
+      "name": "Files - Absolute Path",
+      "documented": true,
+      "description": [
+        "Returns the absolute path."
+      ],
+      "patterns": [
+        "absolute path of %types.path%",
+        "%types.path%'s absolute path"
+      ],
+      "examples": [
+        "broadcast absolute path of dir \"plugins/Skript\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerProtocol",
+      "name": "Via - Player protocol",
+      "documented": true,
+      "description": [
+        "Get protocol of player"
+      ],
+      "patterns": [
+        "[the] protocol of %player%",
+        "%player%'s protocol"
+      ],
+      "examples": [
+        "\tbroadcast \"%protocol of player%\""
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [
+        "ViaVersion"
+      ],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprName",
+      "name": "Files - Name of Path",
+      "documented": true,
+      "description": [
+        "Returns or changes the name of a file or directory (without parent directories)."
+      ],
+      "patterns": [
+        "name of %types.path%",
+        "%types.path%['s] name"
+      ],
+      "examples": [
+        "broadcast name of path \"plugins/Skript/config.sk\"",
+        "set name of file \"plugins/Skript/config.sk\" to \"new.sk\""
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprFile",
+      "name": "File",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (file[s]|dir[ector(y|ies)]) [path] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Path"
+    },
+    {
+      "id": "ExprMapFromItem-2",
+      "name": "Map From Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[drawing] map (of|from) item %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "map"
+    },
+    {
+      "id": "ExprWorldBorderSize",
+      "name": "World - Size of world border",
+      "documented": true,
+      "description": [
+        "Get or set size of world border"
+      ],
+      "patterns": [
+        "[world[ ]]border size of %world% [for %time span%]",
+        "%world%'s [world[ ]]border size [for %time span%]",
+        "[the] size of %world%'s [world[ ]]border [for %time span%]"
+      ],
+      "examples": [
+        "on load:",
+        "\tset border size of world(\"world\") to 256"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprRegexSplit",
+      "name": "StringUtils - Regex split",
+      "documented": true,
+      "description": [
+        "Split text using regular expression"
+      ],
+      "patterns": [
+        "regex split %text% at %text%"
+      ],
+      "examples": [
+        "set {_text::*} to regex split \"123123123123\" at \".3\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprXOR",
+      "name": "Bitwise - XOR",
+      "documented": true,
+      "description": [
+        "XOR with two numbers"
+      ],
+      "patterns": [
+        "%number%[ ]\\^\\^[ ]%number%"
+      ],
+      "examples": [
+        "on load:",
+        "\tset {_num} to 5^^5"
+      ],
+      "since": [
+        "3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprLinesFromFile",
+      "name": "Files - Line(s) from File",
+      "documented": true,
+      "description": [
+        "Gets or sets a specific line or all lines from a file."
+      ],
+      "patterns": [
+        "[the] line %number% (from|of|in) %types.path%",
+        "[all] [the] lines (from|of|in) %types.path%"
+      ],
+      "examples": [
+        "broadcast line 3 of file \"plugins/Skript/example.txt\"",
+        "set line 2 of file \"plugins/Skript/example.txt\" to \"New text\"",
+        "broadcast all lines from file \"plugins/Skript/example.txt\"",
+        "set all lines of file \"plugins/Skript/example.txt\" to {_lines::*}"
+      ],
+      "since": [
+        "4.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLogical",
+      "name": "Bitwise - Logical",
+      "documented": true,
+      "description": [
+        "Some logical operations like OR, AND, XOR"
+      ],
+      "patterns": [
+        "%boolean (yes/no)%[ ]\\|\\|[ ]%boolean (yes/no)%",
+        "%boolean (yes/no)%[ ]\\\u0026\\\u0026[ ]%boolean (yes/no)%",
+        "%number%[ ]\\|[ ]%number%",
+        "%number%[ ]\\\u0026[ ]%number%"
+      ],
+      "examples": [
+        "on load:",
+        "\tset {_num} to true | false",
+        "\tset {_num} to false \u0026 false",
+        "\tset {_num} to 2 | 3",
+        "\tset {_num} to 3 \u0026 3",
+        "\tset {_num} to 4 ^ 4"
+      ],
+      "since": [
+        "3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprSplitEveryNumber",
+      "name": "StringUtils - Split text",
+      "documented": true,
+      "description": [
+        "Split text every number of symbols"
+      ],
+      "patterns": [
+        "%text% split [(by|at)] every %integer% (symbol|char[acter])[s]",
+        "split %text% [(by|at)] every %integer% (symbol|char[acter])[s]"
+      ],
+      "examples": [
+        "set {_text::*} to \"123123123123\" split every 3 symbols"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprShift",
+      "name": "Bitwise - Shift",
+      "documented": true,
+      "description": [
+        "Left, right and unsigned right shift operations"
+      ],
+      "patterns": [
+        "%number%[ ]\\\u003e\\\u003e[ ]%number%",
+        "%number%[ ]\\\u003c\\\u003c[ ]%number%",
+        "%number%[ ]\\\u003e\\\u003e\\\u003e[ ]%number%"
+      ],
+      "examples": [
+        "on load:",
+        "\tset {_num} to 2 \u003e\u003e 2",
+        "\tset {_num} to 2 \u003e\u003e\u003e 2",
+        "\tset {_num} to 2 \u003c\u003c 2"
+      ],
+      "since": [
+        "3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprWorldChunk",
+      "name": "World - Chunk",
+      "documented": true,
+      "description": [
+        "Get chunk by his coordinates"
+      ],
+      "patterns": [
+        "chunk [at] %number%[ ],[ ]%number% (in|at) %world%"
+      ],
+      "examples": [
+        "on load:",
+        "\tset {_chunk} to chunk at 16, 16 in world(\"world\")"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "ExprDataSource",
+      "name": "SQL - Database",
+      "documented": true,
+      "description": [
+        "Return database for execute statements"
+      ],
+      "patterns": [
+        "[the] data(base|[ ]source) [(of|at)] %text% [with [a] [max[imum]] [connection] life[ ]time of %time span%] [(with|and) driver [class] [name] %text%]"
+      ],
+      "examples": [
+        "on load:",
+        "\tset {database} to database \"mysql://IP:3306/DATABASE?user=USERNAME\u0026password=PASSWORD\u0026useSSL=false\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "datasource"
+    },
+    {
+      "id": "ExprRegexReplace",
+      "name": "StringUtils - Regex replace",
+      "documented": true,
+      "description": [
+        "Replace text using regular expression"
+      ],
+      "patterns": [
+        "regex replace %text% with %text% in %text%"
+      ],
+      "examples": [
+        "set {_text} to regex replace \"3.*\" with \"\" in \"123123123123\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRegexGroup",
+      "name": "StringUtils - Regex match",
+      "documented": true,
+      "description": [
+        "Get matched group using regular expression in text"
+      ],
+      "patterns": [
+        "regex group[s] %integer% of %text% matched to %text%"
+      ],
+      "examples": [
+        "set {_group::*} to regex group 1 of \"123123123123\" matched to \"123\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRequestProperty",
+      "name": "Requests - Request Property",
+      "documented": true,
+      "description": [
+        "Used for making headers of request"
+      ],
+      "patterns": [
+        "request (header|property) %text% %text%"
+      ],
+      "examples": [
+        "set {_headers} to request header \"auth\" \"keycode\""
+      ],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": [],
+      "returnType": "requestproperty"
+    },
+    {
+      "id": "ExprGUI",
+      "name": "GUI - GUI of Player",
+      "documented": true,
+      "description": [
+        "The GUI that the player currently has open"
+      ],
+      "patterns": [
+        "[the] gui of %players%",
+        "%players%'[s] gui"
+      ],
+      "examples": [
+        "edit the player's gui:",
+        "\tmake gui 1 with dirt named \"Edited Slot\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "GUI"
+    },
+    {
+      "id": "ExprGUIProperties",
+      "name": "GUI - GUI Properties",
+      "documented": true,
+      "description": [
+        "Different properties of the GUI. They can be modified."
+      ],
+      "patterns": [
+        "[the] gui(-| )(name[s]|(size[s]|rows)|shape[s]|lock(-| )status[es]) of %types.guiinventory%",
+        "%types.guiinventory%'[s] gui(-| )(name[s]|(size[s]|rows)|shape[s]|lock(-| )status[es])"
+      ],
+      "examples": [
+        "edit gui last gui:",
+        "\tset the gui-name to \"New GUI Name!\"",
+        "\tset the gui-size to 3 # Sets the number of rows to 3 (if possible)",
+        "\tset the gui-shape to \"xxxxxxxxx\", \"x-------x\", and \"xxxxxxxxx\"",
+        "\tset the gui-lock-status to false # Players can take items from this GUI now"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprForceLoadedChunk",
+      "name": "World - Force loaded chunk",
+      "documented": true,
+      "description": [
+        "Stop chunk to unloading"
+      ],
+      "patterns": [
+        "[the] force load[ed] of %chunk%",
+        "%chunk%'[s] force load[ed]"
+      ],
+      "examples": [
+        "command /chunkforceload:",
+        "\ttrigger:",
+        "\t\tif force load of chunk at player is true:",
+        "\t\t\tset force load of chunk at player to false",
+        "\t\telse:",
+        "\t\t\tset force load of chunk at player to true"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprWorldBorderCenter",
+      "name": "World - Center of world border",
+      "documented": true,
+      "description": [
+        "Get or set center location of world border"
+      ],
+      "patterns": [
+        "[the] [world] border center of %world%",
+        "%world%'[s] [world] border center"
+      ],
+      "examples": [
+        "on load:",
+        "\tset border center of world(\"world\") to spawn point of world(\"world\")"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprRequestPropertyKey",
+      "name": "Requests - Key of request property",
+      "documented": true,
+      "description": [
+        "Return key of request property"
+      ],
+      "patterns": [
+        "[the] key of %types.requestproperty%",
+        "%types.requestproperty%'[s] key"
+      ],
+      "examples": [
+        "on load:",
+        "\tset {_key} to {_property}'s key"
+      ],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRequestPropertyValue",
+      "name": "Requests - Value of request property",
+      "documented": true,
+      "description": [
+        "Return value of request property"
+      ],
+      "patterns": [
+        "[the] value of %types.requestproperty%",
+        "%types.requestproperty%'[s] value"
+      ],
+      "examples": [
+        "on load:",
+        "\tset {_value} to {_property}'s value"
+      ],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecGUIOpenClose",
+      "name": "GUI - GUI Slot section",
+      "documented": true,
+      "description": [
+        "Set or clear GUI slots."
+      ],
+      "patterns": [
+        "run (when|while) (open[ing]|clos(e|ing)) [[the] gui]",
+        "run (when|while) [the] gui (opens|closes)",
+        "run on gui (open[ing]|clos(e|ing))"
+      ],
+      "examples": [
+        "create a gui with chest inventory with 3 rows named \"My GUI\"",
+        "\tmake gui next gui with dirt # Formats the next available GUI slot with dirt. Doesn't do anything when clicked on.",
+        "\tmake gui 10 with water bucket:",
+        "\t\t#code here is run when the gui slot is clicked",
+        "\tunformat gui 10 # Removes the GUI item at slot 10",
+        "\tunformat the next gui # Removes the GUI item at the slot before the next available slot."
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecCreateGUI",
+      "name": "GUI - Create / Edit GUI",
+      "documented": true,
+      "description": [
+        "The base of creating and editing GUIs."
+      ],
+      "patterns": [
+        "create [a] [new] gui with %inventory% [(and|with) ([re]move[e]able|stealable) items] [(and|with) shape %texts%]",
+        "(change|edit) [gui] %types.guiinventory%"
+      ],
+      "examples": [
+        "create a gui with chest inventory with 3 rows named \"My GUI\"",
+        "edit gui last gui:",
+        "\tset the gui-inventory-name to \"New GUI Name!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecMakeGUI",
+      "name": "GUI - Make GUI",
+      "documented": true,
+      "description": [
+        "A section that will run when the user click the slot. This section is optional."
+      ],
+      "patterns": [
+        "(make|format) [the] next gui [slot] (with|to) [([re]mov[e]able|stealable)] %item type%",
+        "(make|format) gui [slot[s]] %texts/numbers% (with|to) [([re]mov[e]able|stealable)] %item type%",
+        "(un(make|format)|remove) [the] next gui [slot]",
+        "(un(make|format)|remove) gui [slot[s]] %texts/numbers%",
+        "(un(make|format)|remove) all [[of] the] gui [slots]"
+      ],
+      "examples": [
+        "create a gui with chest inventory with 3 rows named \"My GUI\":",
+        "\tmake gui slot 1 with stone named \"Click for hello world!\":",
+        "\t\tsend \"Hello world!\" to gui-player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "synctype",
+      "name": "Async/sync",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "synctype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "path",
+      "name": "Path",
+      "documented": true,
+      "description": [
+        "Path"
+      ],
+      "patterns": [
+        "path"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "guiinventory",
+      "name": "GUI",
+      "documented": true,
+      "description": [
+        "Represents a skript-gui GUI"
+      ],
+      "patterns": [
+        "guiinventory"
+      ],
+      "examples": [
+        "See the GUI creation section."
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "slottype",
+      "name": "Slot Types",
+      "documented": true,
+      "description": [
+        "Represents the slot type in an Inventory Click Event."
+      ],
+      "patterns": [
+        "slottype"
+      ],
+      "examples": [
+        "quickbar slot types, outside slot types, result slot types, fuel slot types, crafting slot types, armor slot types, container slot types"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "map",
+      "name": "map",
+      "documented": true,
+      "description": [
+        "respresents Map class (com.lotzy.skcrew.spigot.maps.Map)"
+      ],
+      "patterns": [
+        "map"
+      ],
+      "examples": [],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "damagetypecategory",
+      "name": "Category of Damage Type",
+      "documented": true,
+      "description": [
+        "A category of damage type: fire, explosion, fall, projectile, or environmental."
+      ],
+      "patterns": [
+        "damagetypecategory"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "requestproperty",
+      "name": "requestproperty",
+      "documented": true,
+      "description": [
+        "Represents a request property (com.lotzy.skcrew.spigot.requests.RequestProperty class)"
+      ],
+      "patterns": [
+        "requestproperty"
+      ],
+      "examples": [
+        "set {_pr} to request property \"key\" \"value\"."
+      ],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "datasource",
+      "name": "datasource",
+      "documented": true,
+      "description": [
+        "Represents datasource (com.zaxxer.hikari.HikariDataSource class)"
+      ],
+      "patterns": [
+        "datasource"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "typeofworld",
+      "name": "World Type",
+      "documented": true,
+      "description": [
+        "Represents different types of worlds: NORMAL, FLAT, LARGE_BIOMES, AMPLIFIED, etc."
+      ],
+      "patterns": [
+        "typeofworld"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "worlddimension",
+      "name": "World Dimension",
+      "documented": true,
+      "description": [
+        "Represents different world dimensions: NORMAL, NETHER, THE_END."
+      ],
+      "patterns": [
+        "worlddimension"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 123,
+    "ambiguous": 0,
+    "undocumented": 16
+  }
+}

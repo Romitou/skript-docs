@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-frame",
+  "generation": "20261222-182142-v1.0",
+  "previous": "20261130-081437-v1.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffMapDraw",
+      "name": "Draw image on map"
+    },
+    {
+      "category": "expression",
+      "id": "ExprColorMC",
+      "name": "MC color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprColorMCID",
+      "name": "MC color ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprColorMCPalette",
+      "name": "MC colors palette"
+    },
+    {
+      "category": "expression",
+      "id": "ExprImageMC",
+      "name": "Image to mc image"
+    },
+    {
+      "category": "expression",
+      "id": "ExprImageMCByte",
+      "name": "Image to mc palette ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprImageURL",
+      "name": "Image URL"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMap",
+      "name": "New map item"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 7
+}

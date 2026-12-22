@@ -1,0 +1,200 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkProtobuf",
+    "version": "0.0.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondIsFieldSet",
+      "name": "Protobuf Message Field Is Set",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "proto[buf] [message] field[s] %texts% (is|are) set in %types.protobufmessageorbuilder%",
+        "proto[buf] [message] field[s] %texts% (isn't|is not|aren't|are not) set in %types.protobufmessageorbuilder%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffModifyField",
+      "name": "Modify Protobuf Message Builder Field",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "set proto[buf] [message] field %text% (in|of) %types.protobufmessagebuilder% to %objects%",
+        "add %objects% to proto[buf] [message] field %text% (in|of) %types.protobufmessagebuilder%",
+        "clear proto[buf] [message] field %text% (in|of) %types.protobufmessagebuilder%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprDefaultInstance",
+      "name": "Protobuf Message Default Instance",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "default instance of proto[buf] [message] %*text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Protobuf Message"
+    },
+    {
+      "id": "ExprMessageFromBuilder",
+      "name": "Protobuf Message From Builder",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "proto[buf] [message] from [builder] %types.protobufmessagebuilder%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Protobuf Message"
+    },
+    {
+      "id": "ExprPackAny",
+      "name": "Pack Protobuf Any",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "%types.protobufmessage% packed as proto[buf] any"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Protobuf Any"
+    },
+    {
+      "id": "ExprBuilderFromMessage",
+      "name": "Builder From Protobuf Message",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "builder from proto[buf] [message] %types.protobufmessage%",
+        "%types.protobufmessage% as proto[buf] [message] builder"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Protobuf Message Builder"
+    },
+    {
+      "id": "ExprMessageBuilder",
+      "name": "Protobuf Message Builder",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[new] builder for proto[buf] [message] %*text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Protobuf Message Builder"
+    },
+    {
+      "id": "ExprFieldValue",
+      "name": "Protobuf Message Field Value",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "value[s] of proto[buf] [message] field %text% in %types.protobufmessageorbuilder%",
+        "proto[buf] [message] field %text%'s value[s] in %types.protobufmessageorbuilder%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprUnpackAny",
+      "name": "Unpack Protobuf Any",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "%types.protobufany% unpacked as proto[buf] [message] %*text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Protobuf Message"
+    },
+    {
+      "id": "ExprBuilderForField",
+      "name": "Builder For Protobuf Message Field",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[new] builder for proto[buf] field %text% (in|of) %types.protobufmessagebuilder%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Protobuf Message Builder"
+    },
+    {
+      "id": "ExprMessageFromJson",
+      "name": "Protobuf Message From Json",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "%text% [parsed] as proto[buf] [message] %*text%",
+        "proto[buf] [message] %*text% from json %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Protobuf Message"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "protobufenumvalue",
+      "name": "Protobuf Enum Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "protobufenumvalue"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "protobufmessage",
+      "name": "Protobuf Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "protobufmessage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 13,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

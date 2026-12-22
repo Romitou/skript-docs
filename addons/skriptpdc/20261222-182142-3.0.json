@@ -1,0 +1,66 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkriptPDC-API",
+    "version": "3.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffClearPDC",
+      "name": "Clear PDC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear [all] pdc (of|from) %objects%",
+        "(remove|delete) pdc tag[s] %texts% (of|from) %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllPDCTags",
+      "name": "All PDC Tags",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] [the] pdc tag[s] of %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPDC",
+      "name": "PDC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pdc tag %text% of %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 3,
+    "ambiguous": 0,
+    "undocumented": 3
+  }
+}

@@ -1,0 +1,2679 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkWhy",
+    "version": "1.5.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "[api]_api_request",
+      "name": "On [API] API Request",
+      "documented": true,
+      "description": [
+        "Fires when the built-in HTTP/HTTPS server receives a valid API request.",
+        "Event value: 'event-apirequest' (the request, which can be answered with the 'reply to' effect)."
+      ],
+      "patterns": [
+        "api request"
+      ],
+      "examples": [
+        "on api request:",
+        "\tset {_req} to event-apirequest",
+        "\treply to {_req} with \"Hello!\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "keywords": [
+        "api",
+        "http",
+        "request"
+      ]
+    },
+    {
+      "id": "block_change_packet",
+      "name": "On Block Change Packet",
+      "documented": true,
+      "description": [
+        "Fires whenever a block update packet is sent to a player (block placed or broken, natural updates, or a fake block sent with 'make player see block as ...'). Cancelling removes the block from the packet, so only cancel it after checking the block. The event is asynchronous when the packet is sent off the main thread.",
+        "Event values: 'event-player' (the receiver), 'event-location', 'event-blockdata' (the block data sent in the packet) and 'event-block' (the real block currently at the location, not what the packet sends). This event can be cancelled."
+      ],
+      "patterns": [
+        "block change packet"
+      ],
+      "examples": [
+        "on block change packet:",
+        "\tif event-blockdata is stone[]:",
+        "\t\tcancel event"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [
+        "packetevents"
+      ],
+      "keywords": [
+        "packet",
+        "block",
+        "fake block"
+      ],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "NavigationHasRealEntity",
+      "name": "[Navigation] Has Real Entity",
+      "documented": true,
+      "description": [
+        "Checks if one or more fakes navigations are using real entities."
+      ],
+      "patterns": [
+        "%navigation% (has|have) [a] real entit(y|ies)",
+        "%navigation% (has|have)(n't| not) [a] real entit(y|ies)",
+        "%navigation% (do|does)(n't| not) have [a] real entit(y|ies)"
+      ],
+      "examples": [
+        "if {_navigation} has a real entity:",
+        "\tsend \"This is a real entity!\"",
+        "if {_fakes::*} don't have real entities:",
+        "\tsend \"None of the fake navigations are real entities.\""
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "SendUpdate",
+      "name": "[Fake Display] Send Metadata Update",
+      "documented": true,
+      "description": [
+        "Forces a metadata packet update for a display group or a cosmetic, pushing the latest state to all relevant players."
+      ],
+      "patterns": [
+        "send update %display group/cosmetique%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_cosmetique} to a new cosmetique for player",
+        "# Send a metadata update for a display group",
+        "send update {_group}",
+        "# Send a metadata update for a cosmetic",
+        "send update {_cosmetique}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "DeleteChunkPath",
+      "name": "[ChunkPath] Delete Chunk Path",
+      "documented": true,
+      "description": [
+        "Deletes the chunk path record of one or more chunks (from memory and from the world's chunk path database), if any. Does nothing for chunks that were never registered."
+      ],
+      "patterns": [
+        "delete [the] chunk path [record] of %chunks%"
+      ],
+      "examples": [
+        "delete chunk path of target block's chunk",
+        "delete chunk path record of player's chunk",
+        "# 'all chunks within ... and ...' comes from SkBee",
+        "delete chunk path of (all chunks within location(0, 0, 0, world \"world\") and location(100, 0, 100, world \"world\"))"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "Mirror",
+      "name": "[Fake Display] Mirror Transformation",
+      "documented": true,
+      "description": [
+        "Applies a mirror (axis flip) transformation to one or more display entities or display groups. Axes can be combined freely: X, Y, Z, XY, XZ, YZ, or XYZ."
+      ],
+      "patterns": [
+        "mirror %display data/display group% [on [axis|axes]] (x|y|z|xy|yx|xz|zx|yz|zy|xyz|xzy|yxz|yzx|zxy|zyx)"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "# Mirror a group on a single axis",
+        "mirror {_group} on axis x",
+        "# Mirror a display entity on two axes",
+        "mirror {_display} on axes xz",
+        "# Mirror multiple targets on all axes",
+        "mirror {_group} on axes xyz"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "DestroyLongNavigation",
+      "name": "[Long Navigation] Destroy Navigation",
+      "documented": true,
+      "description": [
+        "Destroys one or more long navigation instances, removing them from the global tick registry. Once destroyed, the navigating object stops moving, a real entity gets its AI and gravity back, and the navigation will no longer be ticked. Always destroy long navigation instances when they are no longer needed to avoid memory leaks."
+      ],
+      "patterns": [
+        "(destroy|unregister) long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "set {_longnav} to a new long navigation with entity target entity speed 0.2",
+        "destroy long navigation {_longnav}",
+        "unregister long navigation {_longnavs::*}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "DestroyGroup",
+      "name": "[Fake Display] Destroy Display Group",
+      "documented": true,
+      "description": [
+        "Destroys one or more fake display entity groups, removing them from all targeted players via packets."
+      ],
+      "patterns": [
+        "destroy [display] group %display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "# Destroy a single group",
+        "destroy display group {_group}",
+        "# Destroy multiple groups at once",
+        "destroy group {_groups::*}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "DestroyCosmetique",
+      "name": "[Fake Display] Destroy Cosmetic",
+      "documented": true,
+      "description": [
+        "Fully destroys one or more cosmetics and removes them from all targeted players. Calls the internal delete method on each cosmetic object."
+      ],
+      "patterns": [
+        "destroy [cosmetique] %cosmetique%"
+      ],
+      "examples": [
+        "set {_cosmetique} to a new cosmetique for player",
+        "# Destroy a single cosmetic",
+        "destroy cosmetique {_cosmetique}",
+        "# Destroy a list of cosmetics",
+        "destroy cosmetique {_cosmetiques::*}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "DestroyNavigation",
+      "name": "[Navigation] Destroy Navigation",
+      "documented": true,
+      "description": [
+        "Destroys one or more navigation instances, removing them from the global tick registry. Once destroyed, the navigating object stops moving and its tick() method will no longer be called. Always destroy navigation instances when they are no longer needed to avoid memory leaks."
+      ],
+      "patterns": [
+        "(destroy|unregister) [fake] navigation %navigation%"
+      ],
+      "examples": [
+        "set {_fake} to a new fake navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player type \"WALK\"",
+        "# Destroy a single instance",
+        "destroy fake navigation {_fake}",
+        "# Destroy multiple instances at once",
+        "unregister fake navigation {_fakes::*}"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecretHide",
+      "name": "Secretly Hide Entity",
+      "documented": true,
+      "description": [
+        "Hides one or more entities for one or more players using Bukkit's native visibility system (Player#hideEntity), but without sending the entity destroy packet. The entity remains visible client-side in its last known state until the player reconnects, receiving no further updates (position, metadata, etc). Since this relies on Bukkit's native system, it stays compatible with other effects that hide or reveal entities. Use Skript's built-in 'reveal %entity% for %player%' effect to undo this. As the entity is already hidden, you have to reveal and re-hide it to make is invisible for real. It will also became totally invisible if the player unload it."
+      ],
+      "patterns": [
+        "secretly hide %entities% for %players%"
+      ],
+      "examples": [
+        "secretly hide target entity for player",
+        "secretly hide all zombies within 10 blocks of player for all players"
+      ],
+      "since": [
+        "1.3.1"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "RegisterChunkPath",
+      "name": "[ChunkPath] Register Chunk Path",
+      "documented": true,
+      "description": [
+        "Analyzes one or more chunks and (re)registers their chunk path records (their gates to neighboring chunks) in the world's chunk path database. Unlike a normal lookup, this always re-runs the analysis and overwrites any record already saved for those chunks. The chunk must already be generated on disk (never generates it). Requires one or more path cost rules (built via 'a new path cost rule'): there are no default rules, and without any rule a warning is logged and nothing is registered. A rule without any block or tag is the default rule, applied to every block no other rule covers; without one, such blocks are not walkable. Crossing a gate between two chunks costs 0. The terrain is read from the world's region files on disk, not from the loaded chunks: blocks changed since the chunk was last saved are not seen until the world is saved. This can be a heavy operation on the calling thread — avoid registering many chunks at once from the main thread."
+      ],
+      "patterns": [
+        "register [the] chunk path [record] of %chunks% [using rules %types.pathcostrule%]"
+      ],
+      "examples": [
+        "set {_rule} to a new path cost rule with cost 1",
+        "add stone and cobblestone to blocks of path cost rule {_rule}",
+        "register chunk path of target block's chunk using rules {_rule}",
+        "register chunk path of player's chunk using rules {_rule}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetCosmetiqueTailRotation",
+      "name": "[Fake Display] Set Cosmetic Tail Rotation",
+      "documented": true,
+      "description": [
+        "Sets the rest rotations for all segments of a cosmetic's tail by providing a list of Quaternionf values. Each quaternion corresponds to one tail segment, iterated in depth-first order (DFS)."
+      ],
+      "patterns": [
+        "set tail rotation of %cosmetique% to %quaternions%"
+      ],
+      "examples": [
+        "set {_cosmetique} to a new cosmetique for player",
+        "# Apply a list of quaternion rotations to the tail segments",
+        "set tail rotation of {_cosmetique} to {_quaternions::*}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "SecretReveal",
+      "name": "Secretly Reveal Entity",
+      "documented": true,
+      "description": [
+        "Re-adds one or more entities to the list of entities visible/tracked for one or more players (via Bukkit's native Player#showEntity), removing them from the secretly-hidden state, but without informing the client in any way: the spawn packet Bukkit would normally send as a side effect of showEntity is silently swallowed. Meant to be used on entities that were previously hidden with 'secretly hide %entities% for %players%': since the client never received a destroy packet, it still displays the entity in its last known (frozen) state, so a spawn packet would be redundant or would visually reset it. After this effect, the player resumes receiving normal updates (position, metadata, etc) for the entity, seamlessly continuing from where the client left off."
+      ],
+      "patterns": [
+        "secretly reveal %entities% for %players%"
+      ],
+      "examples": [
+        "secretly hide target entity for player",
+        "wait 5 seconds",
+        "secretly reveal target entity for player"
+      ],
+      "since": [
+        "1.3.1"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "SecretDestroy",
+      "name": "Secretly Destroy Entity",
+      "documented": true,
+      "description": [
+        "Sends a fake entity destroy packet to one or more players for one or more entities (or raw entity IDs), without touching Bukkit's native visibility system and without informing the server in any way. Intended to be used either on entities that were previously hidden with 'secretly hide' (to make them disappear from the client after their state has already been frozen), or on entity IDs that do not correspond to any real entity (fake/spoofed IDs), since sending a destroy packet for a non-existent entity has no effect on the server and is a safe way to clean up client-side ghosts. Using this on a real, currently tracked and visible entity isn't a good idea."
+      ],
+      "patterns": [
+        "secretly destroy %objects% for %players%"
+      ],
+      "examples": [
+        "secretly destroy target entity for player",
+        "secretly destroy all zombies within 10 blocks of player for all players",
+        "secretly destroy 145 for player # raw entity id"
+      ],
+      "since": [
+        "1.3.1"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "DeleteCosmetiquePart",
+      "name": "[Fake Display] Delete Cosmetic Part",
+      "documented": true,
+      "description": [
+        "Removes a specific part (hat, back, or tail) from a cosmetic. The hat pattern supports an optional slot identifier to remove only a specific hat layer."
+      ],
+      "patterns": [
+        "(delete|remove) [the] hat of %cosmetique% [(in [slot] %text%)]",
+        "(delete|remove) [the] back of %cosmetique%",
+        "(delete|remove) [the] tail of %cosmetique%"
+      ],
+      "examples": [
+        "set {_cosmetique} to a new cosmetique for player",
+        "# Remove a specific hat in a given slot",
+        "delete the hat of {_cosmetique} in slot \"wings\"",
+        "# Remove all hats at once",
+        "remove the hat of {_cosmetique}",
+        "# Remove the back part",
+        "delete the back of {_cosmetique}",
+        "# Remove the tail part",
+        "remove the tail of {_cosmetique}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "SendAdvancementNotification",
+      "name": "Send Advancement Notification",
+      "documented": true,
+      "description": [
+        "Sends a task, goal, or challenge advancement toast to players using packets only. The advancement is hidden from advancement tabs and never produces a chat message."
+      ],
+      "patterns": [
+        "send task notification with item %item stack% title %text% to %players%",
+        "send goal notification with item %item stack% title %text% to %players%",
+        "send challenge notification with item %item stack% title %text% to %players%"
+      ],
+      "examples": [
+        "send task notification with item {_custom item} title \"A notification\" to all players",
+        "send challenge notification with item {_challenge icon} title \"\u003cgold\u003eChallenge complete!\" to player"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "SetGroupDirection",
+      "name": "[Fake Display] Set Group Direction",
+      "documented": true,
+      "description": [
+        "Orients a display group toward a specific direction by setting its yaw and pitch values directly."
+      ],
+      "patterns": [
+        "set (direction|yaw and pitch) of %display group% to %number% [and] %number%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "# Set direction using explicit yaw and pitch angles",
+        "set direction of {_group} to 90 and 45",
+        "# Using the 'yaw and pitch' alias",
+        "set yaw and pitch of {_group} to 180 and 0"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "ReplyToRequest",
+      "name": "[API] Reply To Request",
+      "documented": true,
+      "description": [
+        "Sends an HTTP response to an API request. Optionally specify a status code (default 200)."
+      ],
+      "patterns": [
+        "reply to %api request% with %text%",
+        "reply to %api request% with code %number% and %text%"
+      ],
+      "examples": [
+        "on api request:",
+        "\treply to event-apirequest with \"hello\"",
+        "on api request:",
+        "\treply to event-apirequest with code 404 and \"not found\"",
+        "on api request:",
+        "\tset {_body} to \"{\"\"ok\"\": true}\"",
+        "\treply to event-apirequest with {_body}"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "MountGroup",
+      "name": "[Fake Display] Mount Group",
+      "documented": true,
+      "description": [
+        "Mounts or dismounts fake display groups or cosmetics onto entities or virtual entity IDs. Supports four patterns: simple self-mount, mount on a real entity, mount on a virtual ID at a location, and packet-based mount/dismount for specific players."
+      ],
+      "patterns": [
+        "make fake %display group/cosmetique% mount",
+        "make fake %display group% mount on %entity%",
+        "make fake %display group% mount on %integer% at %location%",
+        "make fake %entities/integers% [dis]mount on %entity/integer% for %players%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_cosmetique} to a new cosmetique for player",
+        "# Pattern 0: make a cosmetic or group self-mount",
+        "make fake {_cosmetique} mount",
+        "make fake {_group} mount",
+        "# Pattern 1: mount a group onto a real entity",
+        "make fake {_group} mount on player",
+        "# Pattern 2: mount a group onto a virtual entity ID at a location",
+        "make fake {_group} mount on 12345 at location of player",
+        "# Pattern 3: packet-based mount for specific players",
+        "make fake {_group} mount on player for all players",
+        "# Pattern 3: packet-based dismount for specific players",
+        "make fake {_group} dismount on player for player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "SetGroupRotation",
+      "name": "[Fake Display] Set Group Rotation",
+      "documented": true,
+      "description": [
+        "Sets the full 3D rotation of a display group using Euler angles (X, Y, Z in degrees). Internally converts to a quaternion using JOML's rotationXYZ method."
+      ],
+      "patterns": [
+        "set group rotation of %display group% to %number%[,] %number%[,] %number%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "# Set rotation with pitch, yaw and roll in degrees",
+        "set group rotation of {_group} to 90, 45, 0"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "SetCosmetiquePart",
+      "name": "[Fake Display] Set Cosmetic Part",
+      "documented": true,
+      "description": [
+        "Sets or replaces a specific part of a cosmetic: a hat (linked to a display group, a slot name, and rotation flags), a back (linked to a display group and a type string), or a tail (linked to a tail node)."
+      ],
+      "patterns": [
+        "set hat of %cosmetique% to %display group% in [slot] %text% with [[vertical] rot[ation]] %boolean (yes/no)%[[,] [and] [[horizontal] rot[ation]]] %boolean (yes/no)%",
+        "set back of %cosmetique% to %display group% [with type] %text%",
+        "set tail of %cosmetique% to %tail part%"
+      ],
+      "examples": [
+        "set {_cosmetique} to a new cosmetique for player",
+        "set {_group} to a new fake display group at player",
+        "set {_tailpart} to a new tailpart from {_group} with offset vector(0, 1, 0)",
+        "# Pattern 0: set a hat with slot and rotation options",
+        "set hat of {_cosmetique} to {_group} in slot \"halo\" with vertical rotation true, and horizontal rotation false",
+        "# Pattern 1: set the back part with a type identifier",
+        "set back of {_cosmetique} to {_group} with type \"wings\"",
+        "# Pattern 2: set the tail part using a tail node",
+        "set tail of {_cosmetique} to {_tailpart}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "PreviousLastFormat",
+      "name": "Previous Last Format",
+      "documented": true,
+      "description": [
+        "In a 'replace regex ... with code' section, the MiniMessage tags (colors and decorations) that are active at the end of the text placed before the current match, replacements already made included.",
+        "Add it after '\u003creset\u003e' at the end of a replacement to give the following text the format it had before the match. Click, hover and insertion are not included. Empty when no format is active."
+      ],
+      "patterns": [
+        "[the] previous last format"
+      ],
+      "examples": [
+        "replace regex \"@\\w+\" in {_text} with code:",
+        "\tset replaced text to \"\u003caqua\u003e%matched text%\u003creset\u003e%previous last format%\""
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "GenerateId",
+      "name": "Generate ID",
+      "documented": true,
+      "description": [
+        "Generates a random unique identifier (ID)."
+      ],
+      "patterns": [
+        "[generate|a|an] [new] entity id"
+      ],
+      "examples": [
+        "set {_id} to a new entity id",
+        "send \"Your new code is: %{_id}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "MatchedText",
+      "name": "Matched Text",
+      "documented": true,
+      "description": [
+        "The text matched by the regex in the current iteration of a 'replace regex ... with code' section. Cannot be changed."
+      ],
+      "patterns": [
+        "[the] matched text"
+      ],
+      "examples": [
+        "replace regex \"\\d+\" in {_text} with code:",
+        "\tbroadcast \"found number: %matched text%\""
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ReplacedText",
+      "name": "Replaced Text",
+      "documented": true,
+      "description": [
+        "The text that will replace the current match at the end of the iteration of a 'replace regex ... with code' section.",
+        "Defaults to the matched text. Can be set, deleted (removes the match) or reset (back to the matched text)."
+      ],
+      "patterns": [
+        "[the] replaced text"
+      ],
+      "examples": [
+        "replace regex \"[aeiou]\" in {_text} with code:",
+        "\tset replaced text to \"*\"",
+        "replace regex \"\\s+\" in {_text} with code:",
+        "\tdelete replaced text"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "RequestContent",
+      "name": "[API] Request Content",
+      "documented": true,
+      "description": [
+        "Gets the method, path, query string, or body of an API request."
+      ],
+      "patterns": [
+        "method of %api request%",
+        "path of %api request%",
+        "query of %api request%",
+        "body of %api request%"
+      ],
+      "examples": [
+        "on api request:",
+        "\tset {_req} to event-apirequest",
+        "\tset {_method} to method of {_req}",
+        "\tset {_path}   to path of {_req}",
+        "\tset {_query}  to query of {_req}",
+        "\tset {_body}   to body of {_req}",
+        "\tif {_method} is \"GET\":",
+        "\t\treply to {_req} with \"{\\\"ok\\\": true}\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "DisplayNumber",
+      "name": "[Fake Display] Display Numeric Properties",
+      "documented": true,
+      "description": [
+        "Gets or sets numeric properties of display entities, including interpolation start, interpolation duration, and teleportation duration. Targets can be one or more displays or a display group."
+      ],
+      "patterns": [
+        "[the] fake display glow [color] of %display data/display group%",
+        "[the] fake display shadow radius of %display data/display group%",
+        "[the] fake display shadow strength of %display data/display group%",
+        "[the] fake display view range of %display data/display group%",
+        "[the] fake display billboard [mode] of %display data/display group%",
+        "[the] fake display display mode of %display data/display group%",
+        "[the] fake display text alignment of %display data/display group%",
+        "[the] fake display line width of %display data/display group%",
+        "[the] fake display brightness of %display data/display group%",
+        "[the] fake display interpolation start [delay] of %display data/display group%",
+        "[the] fake display interpolation duration of %display data/display group%",
+        "[the] fake display teleportation duration of %display data/display group%"
+      ],
+      "examples": [
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "set {_group} to a new fake display group at player from {_display}",
+        "# A group target applies to each display it contains",
+        "set fake display interpolation duration of {_group} to 5",
+        "set fake display glow of {_display} to 16711680",
+        "set fake display brightness of {_display} to 12",
+        "delete fake display brightness of {_display} # Restore world lighting",
+        "set fake display interpolation start of {_display} to 0",
+        "set fake display interpolation duration of {_display} to 5",
+        "set fake display teleportation duration of {_display} to 2",
+        "set fake display shadow radius of {_display} to 0.5",
+        "set fake display shadow strength of {_display} to 1.0",
+        "set fake display view range of {_display} to 64",
+        "set fake display billboard of {_display} to 0",
+        "set fake display display mode of {_display} to 5",
+        "set fake display text alignment of {_display} to 0",
+        "set fake display line width of {_display} to 200",
+        "set fake display interpolation start of {_display} to 0",
+        "set fake display interpolation duration of {_display} to 5",
+        "set fake display teleportation duration of {_display} to 2"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "PathCostRuleCreate",
+      "name": "[ChunkPath] Path Cost Rule Creation",
+      "documented": true,
+      "description": [
+        "Creates a new, empty path cost rule (no blocks/tags yet), optionally with an initial cost (0 if omitted; a whole number, decimals are rounded). A rule left without any block or tag is the default rule: its cost applies to every block no other rule covers (without it, those blocks are not walkable). Populate it with 'blocks of path cost rule %pathcostrules%' and 'tags of path cost rule %pathcostrules%', then pass one or more rules to 'register chunk path of %chunk% using rules %pathcostrules%'."
+      ],
+      "patterns": [
+        "a new path cost rule [with cost %number%]"
+      ],
+      "examples": [
+        "set {_rule} to a new path cost rule with cost 1",
+        "add stone and cobblestone to blocks of path cost rule {_rule}",
+        "add minecraft tag \"leaves\" to tags of path cost rule {_rule}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "[ChunkPath] Path Cost Rule"
+    },
+    {
+      "id": "ChunkPathLocations",
+      "name": "[ChunkPath] Locations",
+      "documented": true,
+      "description": [
+        "Returns block locations extracted from one or more chunk path records, in a form native to Skript (a list of locations): the representative point of every gate, every single border block belonging to a gate, or only the representative points of gates still considered dead ends. Read-only. Records whose world is no longer loaded are silently skipped."
+      ],
+      "patterns": [
+        "gate locations of chunk path %chunk path record%",
+        "border block locations of chunk path %chunk path record%",
+        "dead end gate locations of chunk path %chunk path record%"
+      ],
+      "examples": [
+        "set {_record} to chunk path record of target block's chunk",
+        "if {_record} is set:",
+        "\tloop gate locations of chunk path {_record}:",
+        "\t\tbroadcast \"gate at %loop-value%\"",
+        "\tset {_border::*} to border block locations of chunk path {_record}",
+        "\tset {_deadends::*} to dead end gate locations of chunk path {_record}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "NavigationEntity",
+      "name": "[Navigation] Entity",
+      "documented": true,
+      "description": [
+        "Returns the real Bukkit entity attached to a navigation object. Returns nothing if the fake navigation was created from a numeric ID rather than a real entity."
+      ],
+      "patterns": [
+        "entity of navigation %navigation%",
+        "navigation %navigation%'s entity"
+      ],
+      "examples": [
+        "set {_navigation} to a new navigation with entity target entity type \"WALK\"",
+        "# Get the entity using the 'entity of' syntax",
+        "set {_entity} to entity of navigation {_navigation}",
+        "# Get the entity using the possessive syntax",
+        "set {_entity} to navigation {_navigation}'s entity"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "DisplayBlockData",
+      "name": "[Fake Display] Display Block Data",
+      "documented": true,
+      "description": [
+        "Gets or sets the block data of block displays. Targets can be one or more displays or a display group."
+      ],
+      "patterns": [
+        "[the] fake display block[ ]data of %display data/display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "# Read the block data",
+        "set {_data} to fake display block data of {_display}",
+        "# Change the displayed block",
+        "set fake display blockdata of {_display} to stone"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "GroupDisplays",
+      "name": "[Fake Display] Group Displays",
+      "documented": true,
+      "description": [
+        "Gets, adds, or removes the display entities contained in a display group. Supports add, remove, remove all and delete/reset (clears the group)."
+      ],
+      "patterns": [
+        "[the] displays of %display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "# Add a display to the group",
+        "add {_display} to displays of {_group}",
+        "# Remove a specific display from the group",
+        "remove {_display} from displays of {_group}",
+        "# Remove every occurrence of some displays",
+        "remove all {_display} from displays of {_group}",
+        "# Clear all displays from the group",
+        "delete displays of {_group}",
+        "# Read the current displays",
+        "set {_displays::*} to displays of {_group}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "[Fake Display] Display Data"
+    },
+    {
+      "id": "TrackedEntities",
+      "name": "Tracked Entities",
+      "documented": true,
+      "description": [
+        "Gets a list of all entities currently being tracked (seen) by a specific player."
+      ],
+      "patterns": [
+        "[all] [the] [entities] tracked by %player%"
+      ],
+      "examples": [
+        "set {_entities::*} to entities tracked by player",
+        "kill all entities tracked by {_player}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "NavigationNumber",
+      "name": "[Navigation] Numeric Properties",
+      "documented": true,
+      "description": [
+        "Gets or sets numeric properties of a navigation object: movement speed, pause duration in ticks, or the numeric entity ID (read-only)."
+      ],
+      "patterns": [
+        "[fake] speed of navigation %navigation%",
+        "[fake] pause ticks of navigation %navigation%",
+        "[fake] entity id of navigation %navigation%"
+      ],
+      "examples": [
+        "set {_navigation} to a new fake navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player type \"WALK\"",
+        "# Read and update movement speed",
+        "set {_speed} to speed of navigation {_navigation}",
+        "set speed of navigation {_navigation} to 0.3",
+        "# Read and update the pause duration",
+        "set {_pause} to pause ticks of navigation {_navigation}",
+        "set pause ticks of navigation {_navigation} to 20",
+        "# Read the numeric entity ID (read-only)",
+        "set {_id} to entity id of navigation {_navigation}"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "NavigationType",
+      "name": "[Navigation] Pathfinding Type",
+      "documented": true,
+      "description": [
+        "Gets or sets the movement type of a navigation object as a string. Valid values are WALK, FLY, and SWIM. Invalid values are silently ignored and the type remains unchanged."
+      ],
+      "patterns": [
+        "pathfinding type of navigation %navigation%"
+      ],
+      "examples": [
+        "set {_navigation} to a new navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player type \"WALK\"",
+        "# Read the current pathfinding type",
+        "set {_type} to pathfinding type of navigation {_navigation}",
+        "# Change to flying movement",
+        "set pathfinding type of navigation {_navigation} to \"FLY\"",
+        "# Change to swimming movement",
+        "set pathfinding type of navigation {_navigation} to \"SWIM\""
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "PathCostRuleTags",
+      "name": "[ChunkPath] Path Cost Rule Tags",
+      "documented": true,
+      "description": [
+        "Gets, sets, adds to, removes from, or clears the list of block tags matched by a path cost rule (e.g. 'minecraft tag \"leaves\"' — the \"minecraft\" namespace is assumed unless one is given). One or several tags can be given at once to 'add', 'remove' and 'set'. Tags that no longer resolve to a known block tag are simply ignored when the rule is used, never an error. 'delete' and 'reset' both empty the list; the rule's cost itself is untouched by either."
+      ],
+      "patterns": [
+        "tags of path cost rule %types.pathcostrule%"
+      ],
+      "examples": [
+        "set {_rule} to a new path cost rule with cost 8",
+        "add minecraft tag \"leaves\" to tags of path cost rule {_rule}",
+        "add minecraft tag \"leaves\" and minecraft tag \"logs\" to tags of path cost rule {_rule}",
+        "remove minecraft tag \"leaves\" and minecraft tag \"logs\" from tags of path cost rule {_rule}",
+        "set tags of path cost rule {_rule} to minecraft tag \"leaves\" and minecraft tag \"logs\"",
+        "delete tags of path cost rule {_rule}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Minecraft Tag"
+    },
+    {
+      "id": "FutureDirection",
+      "name": "Future Direction",
+      "documented": true,
+      "description": [
+        "Calculates the future direction or position of an entity based on its current velocity."
+      ],
+      "patterns": [
+        "[the] predicted yaw of %player%",
+        "[the] predicted pitch of %player%"
+      ],
+      "examples": [
+        "set {_yaw} to the predicted yaw of player",
+        "set {_pitch} to the predicted pitch of player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ChunkPathChunk",
+      "name": "[ChunkPath] Chunk",
+      "documented": true,
+      "description": [
+        "Returns the actual chunk a chunk path record was computed for. Read-only. May load the chunk if it isn't currently loaded. Returns nothing if that world is no longer loaded."
+      ],
+      "patterns": [
+        "chunk of chunk path %chunk path record%"
+      ],
+      "examples": [
+        "set {_record} to chunk path record of target block's chunk",
+        "if {_record} is set:",
+        "\tbroadcast \"chunk: %chunk of chunk path {_record}%\""
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "CosmetiqueTail",
+      "name": "[Fake Display] Cosmetic Tail Physics",
+      "documented": true,
+      "description": [
+        "Gets or sets any numeric physics or motion parameter of a cosmetic tail. All 19 parameters are individually accessible: rigidity, damping, velocity smoothing, velocity influences (forward/lateral/vertical/yaw), max deflection angle, depth deflection factor, impulse influences (forward/lateral/vertical), undulation amplitudes (x/y/z), undulation frequency and propagation, and random motion amplitude and frequency. The tail must exist first: create it with 'set tail of %cosmetique% to %tailpart%'. Without a tail, setting a parameter does nothing and reading one gives 0."
+      ],
+      "patterns": [
+        "tail rigidity of %cosmetique%",
+        "tail damping of %cosmetique%",
+        "tail velocity smoothing of %cosmetique%",
+        "tail velocity [influence] forward of %cosmetique%",
+        "tail velocity [influence] lateral of %cosmetique%",
+        "tail velocity [influence] vertical of %cosmetique%",
+        "tail velocity [influence] yaw of %cosmetique%",
+        "tail max deflection angle of %cosmetique%",
+        "tail depth deflection factor of %cosmetique%",
+        "tail impulse [influence] forward of %cosmetique%",
+        "tail impulse [influence] lateral of %cosmetique%",
+        "tail impulse [influence] vertical of %cosmetique%",
+        "tail undulation [amplitude] x of %cosmetique%",
+        "tail undulation [amplitude] y of %cosmetique%",
+        "tail undulation [amplitude] z of %cosmetique%",
+        "tail undulation frequency of %cosmetique%",
+        "tail undulation propagation of %cosmetique%",
+        "tail random [amplitude] of %cosmetique%",
+        "tail random frequency of %cosmetique%"
+      ],
+      "examples": [
+        "set {_cosmetique} to a new cosmetique for player with hats false back false and tail true",
+        "set {_group} to a new fake display group at player",
+        "set {_root} to a new tailpart from {_group} with offset vector(0, 1, 0)",
+        "set tail of {_cosmetique} to {_root}",
+        "set tail rigidity of {_cosmetique} to 0.8",
+        "set tail damping of {_cosmetique} to 0.3",
+        "set tail velocity smoothing of {_cosmetique} to 0.5",
+        "set tail velocity forward of {_cosmetique} to 1.0",
+        "set tail velocity lateral of {_cosmetique} to 0.6",
+        "set tail velocity vertical of {_cosmetique} to 0.4",
+        "set tail velocity yaw of {_cosmetique} to 0.9",
+        "set tail max deflection angle of {_cosmetique} to 45",
+        "set tail depth deflection factor of {_cosmetique} to 1.2",
+        "set tail impulse forward of {_cosmetique} to 0.7",
+        "set tail impulse lateral of {_cosmetique} to 0.5",
+        "set tail impulse vertical of {_cosmetique} to 0.3",
+        "set tail undulation x of {_cosmetique} to 0.1",
+        "set tail undulation y of {_cosmetique} to 0.2",
+        "set tail undulation z of {_cosmetique} to 0.0",
+        "set tail undulation frequency of {_cosmetique} to 2.0",
+        "set tail undulation propagation of {_cosmetique} to 0.5",
+        "set tail random of {_cosmetique} to 0.05",
+        "set tail random frequency of {_cosmetique} to 1.5"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ChunkPathLinkedChunks",
+      "name": "[ChunkPath] Linked Chunks",
+      "documented": true,
+      "description": [
+        "Returns every neighboring chunk connected to at least one gate of a chunk path record (i.e. chunks reachable from it according to the chunk-to-chunk analysis), as a list of chunks. Read-only. May load those chunks if they aren't currently loaded. Records whose world is no longer loaded are silently skipped."
+      ],
+      "patterns": [
+        "linked chunks of chunk path %chunk path record%"
+      ],
+      "examples": [
+        "set {_record} to chunk path record of target block's chunk",
+        "if {_record} is set:",
+        "\tloop linked chunks of chunk path {_record}:",
+        "\t\tbroadcast \"linked to %loop-value%\""
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "LongNavigationLocation",
+      "name": "[Long Navigation] Locations",
+      "documented": true,
+      "description": [
+        "Gets or sets the start location, end location (destination), or current location of a long navigation object. Setting the start or end location (re)computes the chunk-gate route, from the position the entity really is at (so changing the end while it walks does not send it back to its start); setting the current location teleports the underlying entity (or virtual position) directly, like 'location of navigation' (except for a player: a navigation never moves a player, so setting its current location does nothing)."
+      ],
+      "patterns": [
+        "start location of long navigation %types.longnavigation%",
+        "(end location|destination) of long navigation %types.longnavigation%",
+        "[current] location of long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "set {_longnav} to a new long navigation with entity target entity speed 0.2",
+        "set start location of long navigation {_longnav} to location of player",
+        "set end location of long navigation {_longnav} to location(500, 64, 500, world \"world\")",
+        "set {_here} to current location of long navigation {_longnav}",
+        "set {_dest} to end location of long navigation {_longnav}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "DisplayScale",
+      "name": "[Fake Display] Display Scale / Translation",
+      "documented": true,
+      "description": [
+        "Gets or sets the scale vector or translation offset of fake display entities. Scale controls the size on each axis; translation offsets the display relative to its anchor point. Targets can be one or more displays or a display group."
+      ],
+      "patterns": [
+        "[the] fake display scale of %display data/display group%",
+        "[the] fake display translation of %display data/display group%"
+      ],
+      "examples": [
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "set {_group} to a new fake display group at player from {_display}",
+        "# Read the current scale",
+        "set {_scale} to fake display scale of {_display}",
+        "# Set the scale to double on all axes",
+        "set fake display scale of {_display} to vector(2, 2, 2)",
+        "set fake display scale of {_group} to vector(2, 2, 2)",
+        "# Read the current translation offset",
+        "set {_offset} to fake display translation of {_display}",
+        "# Shift the display upward by 1 block",
+        "set fake display translation of {_display} to vector(0, 1, 0)"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Vector"
+    },
+    {
+      "id": "NavigationLocation",
+      "name": "[Navigation] Location / Destination",
+      "documented": true,
+      "description": [
+        "Gets or sets the current location or the movement destination of a navigation object."
+      ],
+      "patterns": [
+        "[fake] location of navigation %navigation%",
+        "[fake] destination of navigation %navigation%"
+      ],
+      "examples": [
+        "set {_navigation} to a new fake navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player type \"WALK\"",
+        "# Read the current location",
+        "set {_loc} to location of navigation {_navigation}",
+        "# Teleport the fake entity to a new position",
+        "set location of navigation {_navigation} to location of player",
+        "# Read the current destination",
+        "set {_dest} to destination of navigation {_navigation}",
+        "# Update the movement target",
+        "set destination of navigation {_navigation} to location(100, 64, 200, world \"world\")"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "LongNavigationPlayers",
+      "name": "[Long Navigation] Viewers",
+      "documented": true,
+      "description": [
+        "Gets, adds, removes, or replaces the list of players who can see the (virtual) entity of a long navigation. Only relevant for long navigations created from a numeric ID rather than a real entity."
+      ],
+      "patterns": [
+        "viewers of long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "set {_longnav} to a new long navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player",
+        "set {_players::*} to viewers of long navigation {_longnav}",
+        "add player to viewers of long navigation {_longnav}",
+        "remove player from viewers of long navigation {_longnav}",
+        "set viewers of long navigation {_longnav} to all players",
+        "delete viewers of long navigation {_longnav}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Player"
+    },
+    {
+      "id": "PathCostRuleCost",
+      "name": "[ChunkPath] Path Cost Rule Cost",
+      "documented": true,
+      "description": [
+        "Gets or sets the movement cost applied by a path cost rule when one of its blocks/tags matches. The cost is a whole number: a decimal value is rounded to the nearest integer (2.5 gives 3). Unlike the rule's blocks/tags lists, this does not support 'add', 'remove', 'delete', or 'reset' — only get and set."
+      ],
+      "patterns": [
+        "cost of path cost rule %types.pathcostrule%"
+      ],
+      "examples": [
+        "set {_rule} to a new path cost rule",
+        "set cost of path cost rule {_rule} to 1",
+        "broadcast \"cost: %cost of path cost rule {_rule}%\""
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "DisplayFromReal",
+      "name": "[Fake Display] Display From Real Entity",
+      "documented": true,
+      "description": [
+        "Converts a real Bukkit display entity (BlockDisplay, ItemDisplay, or TextDisplay) into a fake DisplayData object that can be used in display groups and cosmetics."
+      ],
+      "patterns": [
+        "[a] [fake] display from %entity%"
+      ],
+      "examples": [
+        "# Convert a real display entity into fake display data",
+        "set {_display} to a fake display from target entity",
+        "# Use the resulting display data in a group",
+        "set {_group} to a new fake display group at player from {_display}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "[Fake Display] Display Data"
+    },
+    {
+      "id": "AnyBookContent",
+      "name": "Content of Any Book",
+      "documented": true,
+      "description": [
+        "The pages of a book, whether it is signed (written book) or unsigned (book and quill).",
+        "Skript's own 'content of book' no longer works on unsigned books because they store their pages in a different item tag.",
+        "Returns one text component per page. Text given to set/add goes through Skript's text parser (\u003cred\u003e, \u003c#ff8800\u003e, \u0026a...).",
+        "Not a book: nothing is returned and nothing is changed. Supports set, add, delete and reset."
+      ],
+      "patterns": [
+        "[the] content of any book of %item types%"
+      ],
+      "examples": [
+        "set {_pages::*} to content of any book of player's tool",
+        "add \"\u003cgreen\u003ePage 2\" to content of any book of player's tool",
+        "set content of any book of {_book} to \"first page\" and \"second page\"",
+        "reset content of any book of player's tool"
+      ],
+      "since": [
+        "1.6.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text Component"
+    },
+    {
+      "id": "LongNavigationForceChunks",
+      "name": "[Long Navigation] Force Chunk Loading",
+      "documented": true,
+      "description": [
+        "Whether a long navigation may have chunks loaded for it (false by default). False: no chunk is ever loaded for it. A walk whose next chunk is not loaded waits for it, and 'blocks of long navigation' stops before the first unloaded chunk. True: a walk that waits for terrain asks for the chunks it needs (loaded asynchronously, never generated), and 'blocks of long navigation' reads the part of the path that is in unloaded chunks from the region files, without loading those chunks (so an entity or a player does not have to go through them first). Changing it discards the path already computed for 'blocks of long navigation'."
+      ],
+      "patterns": [
+        "force chunk loading of long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "set {_longnav} to a new long navigation with entity target entity speed 0.2",
+        "set force chunk loading of long navigation {_longnav} to true",
+        "set {_forced} to force chunk loading of long navigation {_longnav}",
+        "reset force chunk loading of long navigation {_longnav}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "LongNavigationStatus",
+      "name": "[Long Navigation] Status",
+      "documented": true,
+      "description": [
+        "Returns the current status of a long navigation, as lowercase text: \"idle\" (no route yet), \"following\" (walking toward the current waypoint), \"stuck\" (local pathfinding failed, retrying periodically), \"waiting_for_chunk\" (the terrain toward the next waypoint isn't loaded: it never gets loaded by the search, the entity waits and then jumps ahead to the first loaded part of the route), \"arrived\", or \"failed_no_path\" (the chunk-gate route couldn't be computed: a chunk of the way is not registered, or the start or end isn't walkable — see the console for why). A navigation that gets no closer to its current waypoint for 5 seconds recomputes the way, then moves on to the waypoint. Read-only."
+      ],
+      "patterns": [
+        "status of long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "if status of long navigation {_longnav} is \"arrived\":",
+        "\tbroadcast \"reached the destination!\"",
+        "if status of long navigation {_longnav} is \"failed_no_path\":",
+        "\tbroadcast \"no route found, check the console\""
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "DisplayText",
+      "name": "[Fake Display] Display Text Content",
+      "documented": true,
+      "description": [
+        "Gets, sets, or appends to the text content of text displays. Targets can be one or more displays or a display group. Supports SET and ADD change modes. Colors use the Skript tags (\u003cred\u003e, \u003c#ff8800\u003e, \u003cbold\u003e...); the legacy \u0026a codes still work."
+      ],
+      "patterns": [
+        "[the] fake display text [content] of %display data/display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "set {_group} to a new fake display group at player from {_display}",
+        "# Set the displayed text",
+        "set fake display text of {_display} to \"\u003cgreen\u003eHello world!\"",
+        "set fake display text of {_group} to \"\u003cgreen\u003eHello group!\"",
+        "# Append text to the existing content",
+        "add \" \u003caqua\u003e(extra)\" to fake display text content of {_display}",
+        "# Read the current text",
+        "set {_text} to the fake display text of {_display}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "LongNavigationRules",
+      "name": "[Long Navigation] Path Cost Rules",
+      "documented": true,
+      "description": [
+        "Gets, sets, adds to, removes from, or clears the path cost rules a long navigation uses to walk. A rule without any block or tag is the default rule (its cost applies to every block no other rule covers); a block covered by no rule is not walkable. There are no default rules: a navigation without any rule logs a warning and does nothing (it never walks). The getter returns copies: change a rule through 'cost of path cost rule' / 'blocks of path cost rule' then 'set' it back. 'remove' matches rules by content (same blocks, tags and cost); 'delete' and 'reset' remove all the rules (the navigation stops working), and so does a set/remove that leaves the list empty. A change recomputes the current path of the navigation. Only the walking is affected: the route between chunks keeps the costs of the chunk path records."
+      ],
+      "patterns": [
+        "path cost rules of long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "set {_road} to a new path cost rule with cost 1",
+        "add stone bricks to blocks of path cost rule {_road}",
+        "set {_other} to a new path cost rule with cost 5",
+        "set path cost rules of long navigation {_longnav} to {_road} and {_other}",
+        "add {_road} to path cost rules of long navigation {_longnav}",
+        "remove {_road} from path cost rules of long navigation {_longnav}",
+        "set {_rules::*} to path cost rules of long navigation {_longnav}",
+        "delete path cost rules of long navigation {_longnav}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "[ChunkPath] Path Cost Rule"
+    },
+    {
+      "id": "ChunkPathOf",
+      "name": "[ChunkPath] Chunk Path Record",
+      "documented": true,
+      "description": [
+        "Returns the chunk path record already registered for a chunk (its analyzed gates), or nothing if that chunk has never been registered. Never triggers an analysis by itself — use 'register chunk path of %chunk%' for that."
+      ],
+      "patterns": [
+        "chunk path [record] of %chunk%"
+      ],
+      "examples": [
+        "set {_record} to chunk path record of target block's chunk",
+        "if {_record} is not set:",
+        "\tregister chunk path of target block's chunk",
+        "\tset {_record} to chunk path record of target block's chunk"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "[ChunkPath] Chunk Path Record"
+    },
+    {
+      "id": "ChunkPathWorld",
+      "name": "[ChunkPath] World",
+      "documented": true,
+      "description": [
+        "Returns the world a chunk path record belongs to. Read-only. Returns nothing if that world is no longer loaded."
+      ],
+      "patterns": [
+        "world of chunk path %chunk path record%"
+      ],
+      "examples": [
+        "set {_record} to chunk path record of target block's chunk",
+        "if {_record} is set:",
+        "\tbroadcast \"world: %world of chunk path {_record}%\""
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "World"
+    },
+    {
+      "id": "GroupLocation",
+      "name": "[Fake Display] Group Location",
+      "documented": true,
+      "description": [
+        "Gets or sets the current location of a fake display group. Setting the location will teleport the group to the new position."
+      ],
+      "patterns": [
+        "[the] group location of %display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "# Read the group's current location",
+        "set {_loc} to group location of {_group}",
+        "# Teleport the group to a new location",
+        "set group location of {_group} to location of player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Location"
+    },
+    {
+      "id": "DisplayItem",
+      "name": "[Fake Display] Display Item",
+      "documented": true,
+      "description": [
+        "Gets or sets the item displayed by item displays. Targets can be one or more displays or a display group. Accepts ItemType or ItemStack on set."
+      ],
+      "patterns": [
+        "[the] fake display item[[ ]stack] of %display data/display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "# Read the current item",
+        "set {_item} to fake display item of {_display}",
+        "# Change the displayed item",
+        "set fake display item of {_display} to diamond sword",
+        "# Change using item stack expression",
+        "set fake display itemstack of {_display} to stone"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "DisplayColor",
+      "name": "[Fake Display] Display Background Color",
+      "documented": true,
+      "description": [
+        "Gets or sets the background color of a text display entity using Skript's color type. Alpha is preserved. Targets can be one or more displays or a display group."
+      ],
+      "patterns": [
+        "[the] fake display background [color] of %display data/display group%"
+      ],
+      "examples": [
+        "set {_display} to a new fake text display:",
+        "    text: \"Hello\"",
+        "set fake display background color of {_display} to lime",
+        "set {_color} to the fake display background color of {_display}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Color"
+    },
+    {
+      "id": "LongNavigationNumber",
+      "name": "[Long Navigation] Numeric Properties",
+      "documented": true,
+      "description": [
+        "Gets or sets numeric properties of a long navigation object: movement speed (blocks walked per tick), pause duration in ticks, the numeric entity ID (read-only), or the number of forced teleports (read-only). Pause ticks is -1 on a new navigation, which means paused indefinitely: set it to 0 to make the navigation walk, or to a positive number to wait that many ticks first. While paused the entity is left alone (vanilla AI and gravity); when the navigation restarts, the position of the entity is checked again: if it left its path a little, it walks back onto it, and if it is far away the route is recomputed. The forced teleports counter is the number of times a walk had to be cut short by moving the entity (stuck without progress, or chunks that never loaded): it stays 0 on a healthy walk."
+      ],
+      "patterns": [
+        "speed of long navigation %types.longnavigation%",
+        "pause ticks of long navigation %types.longnavigation%",
+        "entity id of long navigation %types.longnavigation%",
+        "forced teleports of long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "set {_longnav} to a new long navigation with entity target entity speed 0.2",
+        "set {_speed} to speed of long navigation {_longnav}",
+        "set speed of long navigation {_longnav} to 0.3",
+        "set pause ticks of long navigation {_longnav} to 0",
+        "set {_id} to entity id of long navigation {_longnav}",
+        "set {_teleports} to forced teleports of long navigation {_longnav}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "EntityTrackers",
+      "name": "Entity Trackers",
+      "documented": true,
+      "description": [
+        "Gets a list of all players who are currently tracking (seeing) a specific entity."
+      ],
+      "patterns": [
+        "[all] [the] trackers of %entity%"
+      ],
+      "examples": [
+        "set {_trackers::*} to trackers of target entity",
+        "broadcast \"This entity is seen by %size of {_trackers::*}% players.\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "CosmetiqueSelfVisibility",
+      "name": "[Fake Display] Cosmetic Self Visibility",
+      "documented": true,
+      "description": [
+        "Gets or sets whether the player wearing the cosmetic can see their own hat, back, or tail parts. Useful for hiding first-person overlapping cosmetics like masks or helmets."
+      ],
+      "patterns": [
+        "[the] (hat[s]|back|tail) visibility (in|of) %cosmetique%"
+      ],
+      "examples": [
+        "set {_cosmetique} to a new cosmetique for player with hats true back true and tail true",
+        "# Hide the hat from the wearer's own view",
+        "set hats visibility of {_cosmetique} to false",
+        "# Show the back part to the wearer",
+        "set back visibility in {_cosmetique} to true",
+        "# Read the current tail visibility",
+        "set {_visible} to the tail visibility of {_cosmetique}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "LongNavigationDoors",
+      "name": "[Long Navigation] Can Open Doors",
+      "documented": true,
+      "description": [
+        "Whether the entity of a long navigation can open the doors on its way (true by default). Only real doors are concerned: the entity opens a wooden (or copper) door just before walking through it and closes it behind itself. Iron doors, fence gates and trapdoors are never opened. When it cannot open doors, or meets a door it cannot open, the entity walks around it if there is a way. The chunk path recorder always considers doors as passable."
+      ],
+      "patterns": [
+        "can open doors of long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "set {_longnav} to a new long navigation with entity target entity speed 0.2",
+        "set can open doors of long navigation {_longnav} to false",
+        "set {_can} to can open doors of long navigation {_longnav}",
+        "reset can open doors of long navigation {_longnav}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "LongNavigationEntity",
+      "name": "[Long Navigation] Entity",
+      "documented": true,
+      "description": [
+        "Returns the real Bukkit entity attached to a long navigation object. Returns nothing if the long navigation was created from a numeric ID rather than a real entity."
+      ],
+      "patterns": [
+        "entity of long navigation %types.longnavigation%",
+        "long navigation %types.longnavigation%'s entity"
+      ],
+      "examples": [
+        "set {_longnav} to a new long navigation with entity target entity speed 0.2",
+        "set {_entity} to entity of long navigation {_longnav}",
+        "set {_entity} to long navigation {_longnav}'s entity"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "GroupTransformation",
+      "name": "[Fake Display] Group Transformation",
+      "documented": true,
+      "description": [
+        "Gets or sets the center, translation, rotation, or scale of a display group. Center and translation return a Vector; rotation returns a Quaternionf; scale returns a Number."
+      ],
+      "patterns": [
+        "[the] group center of %display group%",
+        "[the] group translation of %display group%",
+        "[the] group rotation of %display group%",
+        "[the] group scale of %display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "# Get and set the group center (pivot point)",
+        "set {_center} to group center of {_group}",
+        "set group center of {_group} to vector(0, 1, 0)",
+        "# Get and set the translation offset",
+        "set {_translation} to group translation of {_group}",
+        "set group translation of {_group} to vector(0, 0.5, 0)",
+        "# Get and set the rotation quaternion",
+        "set {_rotation} to group rotation of {_group}",
+        "set group rotation of {_group} to {_quaternion}",
+        "# Get and set the uniform scale factor",
+        "set {_scale} to group scale of {_group}",
+        "set group scale of {_group} to 2"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Object"
+    },
+    {
+      "id": "LongNavigationCostSmoothing",
+      "name": "[Long Navigation] Cost Smoothing",
+      "documented": true,
+      "description": [
+        "Size in blocks under which a patch of blocks that costs more than its surroundings is ignored by the walk of a long navigation (4 by default). The path cost rules describe the large scale (a road, a field, a plaza); at a small scale the entity prefers Minecraft's own movement costs, so it walks straight over a grass block in the middle of a dirt path instead of going around it. A wide area (a road, a field) keeps its cost. The value is rounded to a whole number of blocks; 0 applies the cost rules block by block. Resetting gives back the default. Only the walk between the chunk gates is concerned: the route through the chunks is still decided with the cost rules alone."
+      ],
+      "patterns": [
+        "cost smoothing of long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "set {_longnav} to a new long navigation with entity target entity speed 0.2 using rules {_rules::*}",
+        "set cost smoothing of long navigation {_longnav} to 5",
+        "set cost smoothing of long navigation {_longnav} to 0",
+        "reset cost smoothing of long navigation {_longnav}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "BodyYaw",
+      "name": "Body Yaw",
+      "documented": true,
+      "description": [
+        "Gets the body yaw rotation of a player (read-only)."
+      ],
+      "patterns": [
+        "[the] body yaw of %player%",
+        "%player%'s body yaw"
+      ],
+      "examples": [
+        "set {_yaw} to the body yaw of player",
+        "broadcast \"Your body yaw is %body yaw of player%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "DisplayRotation",
+      "name": "[Fake Display] Display Rotation",
+      "documented": true,
+      "description": [
+        "Gets or sets the left or right rotation quaternion of fake display entities. Both rotations are represented as Quat4 objects and affect how the display is oriented in the world. Targets can be one or more displays or a display group."
+      ],
+      "patterns": [
+        "[the] fake display left rotation of %display data/display group%",
+        "[the] fake display right rotation of %display data/display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "# Read the left rotation",
+        "set {_leftRot} to fake display left rotation of {_display}",
+        "# Read the right rotation",
+        "set {_rightRot} to fake display right rotation of {_display}",
+        "# Set a new left rotation",
+        "set fake display left rotation of {_display} to {_quaternion}",
+        "# Set a new right rotation",
+        "set fake display right rotation of {_display} to {_quaternion}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Quaternion"
+    },
+    {
+      "id": "DisplayBoolean",
+      "name": "[Fake Display] Display See Through",
+      "documented": true,
+      "description": [
+        "Gets or sets the see-through property of text displays. When true, the text is visible through blocks. Targets can be one or more displays or a display group."
+      ],
+      "patterns": [
+        "[the] fake display see[ ]through of %display data/display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "# Read the see-through state",
+        "set {_visible} to fake display see through of {_display}",
+        "# Make the text visible through walls",
+        "set fake display seethrough of {_display} to true"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "DisplayId",
+      "name": "[Fake Display] Display Entity ID / UUID",
+      "documented": true,
+      "description": [
+        "Returns the numeric entity ID or the UUID string of fake display entities. The entity ID is used for packet operations; the UUID is used for persistent identification. Targets can be one or more displays or a display group."
+      ],
+      "patterns": [
+        "[the] fake display entity id of %display data%",
+        "[the] fake display entity uuid of %display data%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "# Get the numeric entity ID",
+        "set {_id} to fake display entity id of {_display}",
+        "# Get the UUID string",
+        "set {_uuid} to fake display entity uuid of {_display}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Object"
+    },
+    {
+      "id": "ChunkPathNumber",
+      "name": "[ChunkPath] Numeric Properties",
+      "documented": true,
+      "description": [
+        "Gets numeric properties of a chunk path record: its chunk X/Z coordinates, or its gate count. Read-only."
+      ],
+      "patterns": [
+        "chunk x of chunk path %chunk path record%",
+        "chunk z of chunk path %chunk path record%",
+        "gate count of chunk path %chunk path record%"
+      ],
+      "examples": [
+        "set {_record} to chunk path record of target block's chunk",
+        "if {_record} is set:",
+        "\tbroadcast \"chunk (%chunk x of chunk path {_record}%, %chunk z of chunk path {_record}%) has %gate count of chunk path {_record}% gate(s)\""
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "CosmetiqueScale",
+      "name": "[Fake Display] Cosmetic Scale",
+      "documented": true,
+      "description": [
+        "Gets or sets the uniform scale factor of a cosmetic. The scale is applied to all parts of the cosmetic (hats, back, tail)."
+      ],
+      "patterns": [
+        "[the] [cosmetic|cosmetique] scale of %cosmetique%"
+      ],
+      "examples": [
+        "set {_cosmetique} to a new cosmetique for player",
+        "# Read the current scale",
+        "set {_scale} to cosmetic scale of {_cosmetique}",
+        "# Set the cosmetic to half size",
+        "set cosmetique scale of {_cosmetique} to 0.5",
+        "# Double the size",
+        "set the cosmetic scale of {_cosmetique} to 2"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "NavigationPlayers",
+      "name": "[Navigation] Viewers",
+      "documented": true,
+      "description": [
+        "Gets, adds, removes, or replaces the list of players who can see the (fake) entity fake navigating. Supports set, add, remove and delete/reset (clears the viewers) with one player or a list of players."
+      ],
+      "patterns": [
+        "[fake] viewers of navigation %navigation%"
+      ],
+      "examples": [
+        "set {_fake} to a new fake navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player type \"WALK\"",
+        "# Read the current viewer list",
+        "set {_players::*} to viewers of navigation {_fake}",
+        "# Add a player to the viewer list",
+        "add player to viewers of navigation {_fake}",
+        "# Remove a player from the viewer list",
+        "remove player from viewers of navigation {_fake}",
+        "# Replace the entire viewer list",
+        "set viewers of navigation {_fake} to all players",
+        "# Remove every viewer",
+        "delete viewers of navigation {_fake}"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Player"
+    },
+    {
+      "id": "MatchedGroup",
+      "name": "Matched Group",
+      "documented": true,
+      "description": [
+        "A capture group (by index or by name) of the current match in a 'replace regex ... with code' section. Group 0 is the whole matched text. Cannot be changed."
+      ],
+      "patterns": [
+        "[the] matched group %number%",
+        "[the] matched group named %text%"
+      ],
+      "examples": [
+        "replace regex \"(\\w+)@(\\w+)\" in {_text} with code:",
+        "\tset replaced text to \"%matched group 2%@%matched group 1%\"",
+        "replace regex \"(?\u003ckey\u003e\\w+)=(?\u003cvalue\u003e\\w+)\" in {_text} with code:",
+        "\tset replaced text to matched group named \"value\""
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EntityId",
+      "name": "Entity ID",
+      "documented": true,
+      "description": [
+        "Gets the ID of a specific entity."
+      ],
+      "patterns": [
+        "entity id of %entity%"
+      ],
+      "examples": [
+        "set {_id} to entity ID of target"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "NavigationVector",
+      "name": "[Navigation] Hitbox",
+      "documented": true,
+      "description": [
+        "Gets or sets the hitbox vector of a navigation object. The vector defines the collision size used during pathfinding (X = width, Y = height, Z = depth)."
+      ],
+      "patterns": [
+        "hitbox of navigation %navigation%"
+      ],
+      "examples": [
+        "set {_navigation} to a new navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player type \"WALK\"",
+        "# Read the current hitbox",
+        "set {_hitbox} to hitbox of navigation {_navigation}",
+        "# Resize the hitbox to match a smaller entity",
+        "set hitbox of navigation {_navigation} to vector(0.4, 0.9, 0.4)",
+        "# Resize the hitbox to match a larger entity",
+        "set hitbox of navigation {_navigation} to vector(1.2, 2.4, 1.2)"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    },
+    {
+      "id": "GroupPlayers",
+      "name": "[Fake Display] Group Viewers",
+      "documented": true,
+      "description": [
+        "Gets, sets, adds, or removes the players who can see a display group or a cosmetic. Supports set, add, remove, remove all and delete/reset (clears the viewers)."
+      ],
+      "patterns": [
+        "[the] group viewers of %display group/cosmetique%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_cosmetique} to a new cosmetique for player",
+        "# Add a viewer to a group",
+        "add player to group viewers of {_group}",
+        "add {-players::*} to group viewers of {_group}",
+        "# Remove a viewer from a cosmetic",
+        "remove player from group viewers of {_cosmetique}",
+        "# Replace all viewers of a group with a single player",
+        "set group viewers of {_group} to player",
+        "set group viewers of {_group} to {-players::*}",
+        "# Clear all viewers",
+        "delete group viewers of {_cosmetique}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Player"
+    },
+    {
+      "id": "ChunkPathAllOf",
+      "name": "[ChunkPath] All Chunk Paths",
+      "documented": true,
+      "description": [
+        "Returns every chunk path record already registered for a world, read directly from its database. Never triggers an analysis by itself — use 'register chunk path of %chunk%' for that. Returns nothing if no chunk has ever been registered for that world."
+      ],
+      "patterns": [
+        "all chunk path[s] [record[s]] of %world%"
+      ],
+      "examples": [
+        "loop all chunk path records of world \"world\":",
+        "\tbroadcast \"%loop-value%\""
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "[ChunkPath] Chunk Path Record"
+    },
+    {
+      "id": "CloneDisplays",
+      "name": "[Fake Display] Clone Displays",
+      "documented": true,
+      "description": [
+        "Clones one or more display datas or display groups, optionally applying a mirror transformation on one or more axes during cloning. Without an axis, produces an exact copy."
+      ],
+      "patterns": [
+        "[fake] [display[s]] clone of %display data/display group%",
+        "[fake] [display[s]] clone (x|y|z|xy|yx|xz|zx|yz|zy|xyz|xzy|yxz|yzx|zxy|zyx) of %display data/display group%"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "# Clone a display without mirroring",
+        "set {_clone} to fake display clone of {_display}",
+        "# Clone a group without mirroring",
+        "set {_groupClone} to display clone of {_group}",
+        "# Clone and mirror on X axis",
+        "set {_mirrorX} to fake display clone x of {_display}",
+        "# Clone and mirror on Y axis",
+        "set {_mirrorY} to display clone y of {_group}",
+        "# Clone and mirror on XY axes",
+        "set {_mirrorXY} to fake display clone xy of {_display}",
+        "# Clone and mirror on all axes",
+        "set {_mirrorXYZ} to display clone xyz of {_group}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "Object"
+    },
+    {
+      "id": "PathCostRuleBlocks",
+      "name": "[ChunkPath] Path Cost Rule Blocks",
+      "documented": true,
+      "description": [
+        "Gets, sets, adds to, removes from, or clears the list of exact blocks matched by a path cost rule (the rule's cost applies to a chunk position when its floor block is one of these blocks, or tagged by one of its tags). 'set'/'add'/'remove' accept a material, a physical block, an item stack, or an item type — all of them are converted to (and stored as) a plain material, exactly like before. Giving an item that can't exist as a placed block (e.g. a snowball) logs a console warning since it will then never match a chunk's floor block. 'delete' and 'reset' both empty the list; the rule's cost itself is untouched by either."
+      ],
+      "patterns": [
+        "blocks of path cost rule %types.pathcostrule%"
+      ],
+      "examples": [
+        "set {_rule} to a new path cost rule with cost 1",
+        "add stone and cobblestone to blocks of path cost rule {_rule}",
+        "add target block to blocks of path cost rule {_rule}",
+        "add player's tool to blocks of path cost rule {_rule}",
+        "remove cobblestone from blocks of path cost rule {_rule}",
+        "set blocks of path cost rule {_rule} to stone and deepslate",
+        "delete blocks of path cost rule {_rule}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "material"
+    },
+    {
+      "id": "LongNavigationBlocks",
+      "name": "[Long Navigation] Path Blocks",
+      "documented": true,
+      "description": [
+        "The cells a long navigation goes through from where its entity stands now, as a list of locations (the middle of the block the feet are in), nearest first: the next N of them, or all of them up to the end location. Nothing moves: this is how the path of a player is obtained, because a long navigation made with a player never drives it (no teleport, no gravity change), it only answers this expression; it works for any other long navigation too, even paused. The end location and the path cost rules must be set (see 'end location of' and 'using rules'). Only what is missing is computed at each call: the route between chunks is kept while the entity stays in the chunks it goes through, the cells already passed are dropped, a position a little off the path is brought back onto it by one small search, and asking for more cells only searches the part after the ones already known. A part in a loaded chunk is searched like a real walk would. A part in an unloaded chunk is read from the region file (the chunk is not loaded) when 'force chunk loading of long navigation' is true; when it is false, the list stops before the first unloaded chunk. The list is empty when the entity has arrived, when there is no route or when the end location is unset."
+      ],
+      "patterns": [
+        "[the] next %integer% blocks of long navigation %types.longnavigation%",
+        "all [the] blocks of long navigation %types.longnavigation%"
+      ],
+      "examples": [
+        "set {_rule} to a new path cost rule with cost 1",
+        "set {_longnav} to a new long navigation with entity player using rules {_rule}",
+        "set end location of long navigation {_longnav} to location(120.5, 70, 40.5, world \"world\")",
+        "set force chunk loading of long navigation {_longnav} to true",
+        "# the next 20 cells of the way, e.g. to show them to the player",
+        "loop next 20 blocks of long navigation {_longnav}:",
+        "\tbroadcast \"next cell: %loop-value%\"",
+        "set {_all::*} to all blocks of long navigation {_longnav}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "SplitRegex",
+      "name": "Split with Regex",
+      "documented": true,
+      "description": [
+        "Splits a text around every match of a regular expression (Java regex syntax) and returns the result as a list.",
+        "Unlike a classic split, the list KEEPS the matched separators: it alternates the text found before each match and the match itself, and always ends with the text left after the last match: [text 1, match 1, text 2, match 2, ..., last text].",
+        "So with n matches the list has 2n + 1 elements; odd indexes (1, 3, 5...) are the text parts and even indexes (2, 4, 6...) are the separators. A text part is an empty text when two matches are adjacent or when the text starts/ends with a match.",
+        "When the regex matches nothing the list only contains the whole text. An invalid regex gives a Skript warning and no value."
+      ],
+      "patterns": [
+        "split %text% at regex %text%"
+      ],
+      "examples": [
+        "# \"apple,banana;orange\" -\u003e apple , banana ; orange",
+        "set {_parts::*} to split \"apple,banana;orange\" at regex \"[,;]\"",
+        "broadcast \"%{_parts::1}%\" # apple",
+        "broadcast \"%{_parts::2}%\" # , (the separator)",
+        "broadcast \"%{_parts::3}%\" # banana",
+        "# keep only the text parts (odd indexes)",
+        "loop {_parts::*}:",
+        "\tif mod(loop-index parsed as integer, 2) is 1:",
+        "\t\tbroadcast loop-value",
+        "# no match: the list only contains the whole text",
+        "set {_parts::*} to split \"abc\" at regex \"\\d\"",
+        "# {_parts::*} = \"abc\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "GatePathLocations",
+      "name": "[ChunkPath] Gate Path Locations",
+      "documented": true,
+      "description": [
+        "Computes the shortest chunk-to-chunk gate path between two locations and returns the representative location of every gate crossed along the way, in order (start -\u003e end). Reuses only chunk path records already known/analyzed for the crossed chunks: a gate leading to a chunk that was never registered is treated as a dead end and ignored, it never triggers a chunk analysis by itself. Requires path cost rules ('using rules'): there are no default rules, without any a warning is logged and nothing is returned. Returns nothing if the two locations aren't in the same world, if either isn't on/near practicable ground, or if no path could be found."
+      ],
+      "patterns": [
+        "gate path locations (from|between) %location% (to|and) %location% [using rules %types.pathcostrule%]"
+      ],
+      "examples": [
+        "set {_rule} to a new path cost rule with cost 5",
+        "loop gate path locations from {_start} to {_end} using rules {_rule}:",
+        "\tbroadcast \"gate at %loop-value%\""
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "GroupCreate",
+      "name": "[Fake Display] Create Display Group",
+      "documented": true,
+      "description": [
+        "Creates a new fake display group anchored at a location or attached to an entity. Optionally takes a list of display datas to populate the group with, and a list of players who will see it. Both are optional and can be combined freely."
+      ],
+      "patterns": [
+        "[a] [new] [fake] display group at %location/entity% [(from %display data%)] [(with %players%)]"
+      ],
+      "examples": [
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "# Pattern: group at a location with no displays and no viewers",
+        "set {_group} to a new fake display group at location of player",
+        "# Pattern: group attached to an entity",
+        "set {_group} to a new fake display group at player",
+        "# Pattern: group at a location, pre-populated with displays",
+        "set {_group} to a new fake display group at location of player from {_display}",
+        "# Pattern: group at a location with specific viewers",
+        "set {_group} to a new fake display group at location of player with all players",
+        "# Pattern: group with both displays and specific viewers",
+        "set {_group} to a new fake display group at location of player from {_display} with player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "[Fake Display] Display Group"
+    },
+    {
+      "id": "TailPartCreate",
+      "name": "[Fake Display] Create Tail Part",
+      "documented": true,
+      "description": [
+        "Creates a new tail node linked to a display group with a positional offset. Optionally connects it to a parent tail node to build a chain. If no parent is provided, the node becomes the root of a new tail structure."
+      ],
+      "patterns": [
+        "[a] [new] tail[ ]part from %display group% with offset %vector% [[,] [connected] to parent %tail part%]"
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "# Create a root tail node (no parent)",
+        "set {_root} to a new tailpart from {_group} with offset vector(0, 1, 0)",
+        "# Create a child node connected to the root",
+        "set {_child} to a new tailpart from {_group} with offset vector(0, 0.5, 0) connected to parent {_root}",
+        "# Create a grandchild node",
+        "set {_grandchild} to a new tailpart from {_group} with offset vector(0, 0.3, 0) connected to parent {_child}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "[Fake Display] Tail Part"
+    },
+    {
+      "id": "CosmetiqueCreate",
+      "name": "[Fake Display] Create Cosmetic",
+      "documented": true,
+      "description": [
+        "Creates a new cosmetic data object attached to an entity or player. When targeting a player, three booleans choose whether the hat, back, and tail are also visible to the player himself (they do not create the parts: use 'set hat/back/tail of'). Non-player entities always have all three slots disabled."
+      ],
+      "patterns": [
+        "[a] [new] cosmetique for %entity%",
+        "[a] [new] cosmetique for %player% with [hat[s]] %boolean (yes/no)%[,] [back] %boolean (yes/no)%[[,] [and]] [tail] %boolean (yes/no)%"
+      ],
+      "examples": [
+        "# Pattern 0: create a cosmetic for a non-player entity",
+        "set {_cosmetique} to a new cosmetique for target entity",
+        "# Pattern 1: create a cosmetic for a player with all slots enabled",
+        "set {_cosmetique} to a new cosmetique for player with hats true, back true, and tail true",
+        "# Pattern 1: create a cosmetic with only the hat slot enabled",
+        "set {_cosmetique} to a new cosmetique for player with hats true back false, and tail false"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ],
+      "returnType": "[Fake Display] Cosmetique"
+    },
+    {
+      "id": "NavigationCreate",
+      "name": "[Navigation] Creation",
+      "documented": true,
+      "description": [
+        "Creates a new navigation object. Can be created from a numeric entity ID or a real entity. Requires a hitbox vector (width/height), a starting location, and a movement type string (WALK, FLY, SWIM). Speed and a viewer list are both optional. Note the the navigation will not start until you set the pause time."
+      ],
+      "patterns": [
+        "[a] [new] [fake] navigation with id %number% hitbox %vector% location %location% type %text% [speed %number%] [with players %players%]",
+        "[a] [new] [fake] navigation with entity %entity% type %text% [speed %number%]"
+      ],
+      "examples": [
+        "# Pattern 0: create from a numeric ID",
+        "set {_navigation} to a new navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player type \"WALK\"",
+        "# Pattern 0: with optional speed and players",
+        "set {_navigation} to a new navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player type \"WALK\" speed 0.2 with players all players",
+        "# Pattern 1: create from a real entity",
+        "set {_navigation} to a new navigation with entity target entity type \"FLY\"",
+        "# Pattern 1: with optional speed",
+        "set {_navigation} to a new navigation with entity target entity type \"SWIM\" speed 0.15"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "[Navigation] Type"
+    },
+    {
+      "id": "LongNavigationCreate",
+      "name": "[Long Navigation] Creation",
+      "documented": true,
+      "description": [
+        "Creates a new long-distance navigation object. Can be created from a numeric entity ID or a real entity. Requires a hitbox vector (width/height) and a starting location for the virtual pattern; only a speed is optional. Unlike a normal navigation, there is no movement type: long navigations are always ground-based. A new long navigation is paused: it only starts walking once an end location is set AND its pause ticks are set to 0 (see 'end location of' and 'pause ticks of'). The speed is the distance walked per tick in blocks (default 0.1, so 2 blocks per second). While a real entity is being driven, its AI and gravity are switched off; they are given back when it arrives, when no route exists, or when the navigation is destroyed. The optional 'using rules' takes path cost rules for the walking itself: a rule without block or tag is the default rule, and a block covered by no rule is not walkable. There are no default rules: without any rule the navigation logs a warning and does nothing when it should start. The route between chunks keeps the costs of the chunk path records (see 'register chunk path'). Change them later with 'path cost rules of long navigation'. A navigation made with a player as the entity never drives it (no teleport, no gravity change, no pause, no speed): it only answers 'blocks of long navigation', to get the path ahead of the player."
+      ],
+      "patterns": [
+        "[a] [new] long navigation with id %number% hitbox %vector% location %location% [speed %number%] [with players %players%] [using rules %types.pathcostrule%]",
+        "[a] [new] long navigation with entity %entity% [speed %number%] [using rules %types.pathcostrule%]"
+      ],
+      "examples": [
+        "# Pattern 0: create from a numeric ID",
+        "set {_longnav} to a new long navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player",
+        "# Pattern 1: create from a real entity, with path cost rules (required to walk):",
+        "# roads are cheap, everything else costs 5, water edges are not walkable",
+        "set {_road} to a new path cost rule with cost 1",
+        "add stone bricks to blocks of path cost rule {_road}",
+        "set {_other} to a new path cost rule with cost 5",
+        "set {_longnav} to a new long navigation with entity target entity speed 0.2 using rules {_road} and {_other}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "[Long Navigation] Type"
+    }
+  ],
+  "sections": [
+    {
+      "id": "CreateTextSection",
+      "name": "[Fake Display] Create Fake Text Display",
+      "documented": true,
+      "description": [
+        "Creates a new fake text display entity using a configuration section. Accepted keys: text (String), seethrough/see_through/through (Boolean), alignment/align/textalignment (center/left/right or 0/1/2), background/backgroundcolor/bgcolor (Color or #RRGGBB/#AARRGGBB hex string; 8-digit hex includes alpha), linewidth/width/line_width (Number), scale/translation (Vector or Number), rotation/leftrotation/rightrotation (Quaternionf), glow (int RGB), brightness (integer from 0 to 15), shadow/shadowradius/radius, strength/shadowstrength, range/viewrange, billboard (0–3), interpolation/interpolationduration, interpolationstart/interpolationdelay, teleportation/teleportationduration (Number)."
+      ],
+      "patterns": [
+        "set %~objects% to [a] [new] [fake] text display"
+      ],
+      "examples": [
+        "set {_display} to a new fake text display:",
+        "    text: \"\u003cgreen\u003eHello world!\"",
+        "    seethrough: true",
+        "    alignment: center",
+        "    # a color (background: white) or a hex text: \"#RRGGBB\" / \"#AARRGGBB\" (semi-transparent green below)",
+        "    background: \"#8000FF00\"",
+        "    linewidth: 200",
+        "    scale: vector(1, 1, 1)",
+        "    translation: vector(0, 0.5, 0)",
+        "    billboard: 3",
+        "    glow: 0",
+        "    brightness: 12",
+        "    shadow: 0.5",
+        "    strength: 1",
+        "    range: 64",
+        "    interpolation: 5",
+        "    interpolationstart: 0",
+        "    rotation: {_quaternion}",
+        "    rightrotation: {_quaternion}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "CreateItemSection",
+      "name": "[Fake Display] Create Fake Item Display",
+      "documented": true,
+      "description": [
+        "Creates a new fake item display entity using a configuration section. Accepted keys: item/itemstack/material (ItemType, ItemStack, or Material), head (String — sets item to PLAYER_HEAD and applies the skin value; mutually exclusive with item), mode/displaymode (none/thirdperson_lefthand/thirdperson_righthand/firstperson_lefthand/firstperson_righthand/head/gui/ground/fixed, or 0–8), scale/translation (Vector or Number), rotation/leftrotation/rightrotation (Quaternionf), glow (int RGB), brightness (integer from 0 to 15), shadow/shadowradius/radius, strength/shadowstrength, range/viewrange, billboard (0–3), interpolation/interpolationduration, interpolationstart/interpolationdelay, teleportation/teleportationduration (Number)."
+      ],
+      "patterns": [
+        "set %~objects% to [a] [new] [fake] item display"
+      ],
+      "examples": [
+        "# Create a basic item display showing dirt",
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "    scale: vector(1, 1, 1)",
+        "    translation: vector(0, 0.5, 0)",
+        "    billboard: 0",
+        "    glow: 0",
+        "    brightness: 12",
+        "    shadow: 0.5",
+        "    strength: 1",
+        "    range: 64",
+        "    interpolation: 5",
+        "    interpolationstart: 0",
+        "    mode: head",
+        "# Create a player head display using a skin value",
+        "set {_display} to a new fake item display:",
+        "    head: eyJ0ZXh0dXJlcy...",
+        "    scale: vector(1, 1, 1)",
+        "    mode: gui"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "CreateBlockSection",
+      "name": "[Fake Display] Create Fake Block Display",
+      "documented": true,
+      "description": [
+        "Creates a new fake block display entity using a configuration section. Accepted keys: block (ItemType, ItemStack, BlockData, Material, or String block data), scale/translation (Vector or Number), rotation/leftrotation/rightrotation (Quaternionf), glow (int RGB), brightness (integer from 0 to 15), shadow/shadowradius/radius, strength/shadowstrength, range/viewrange, billboard (0–3), interpolation/interpolationduration, interpolationstart/interpolationdelay, teleportation/teleportationduration (Number)."
+      ],
+      "patterns": [
+        "set %~objects% to [a] [new] [fake] block display"
+      ],
+      "examples": [
+        "set {_display} to a new fake block display:",
+        "    block: stone",
+        "    scale: vector(1, 1, 1)",
+        "    translation: vector(0, 0, 0)",
+        "    billboard: 0",
+        "    glow: 0",
+        "    brightness: 12",
+        "    shadow: 0.5",
+        "    strength: 1",
+        "    range: 64",
+        "    interpolation: 5",
+        "    interpolationstart: 0",
+        "    rotation: {_quaternion}",
+        "    rightrotation: {_quaternion}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "PacketEvents"
+      ]
+    },
+    {
+      "id": "ReplaceRegexSection",
+      "name": "Replace with Regex (Section)",
+      "documented": true,
+      "description": [
+        "Runs the section once for each occurrence of the regex(es) in each of the given texts.",
+        "Inside the section, 'matched text' contains the text matched by the regex and 'replaced text' (defaults to the matched text) can be changed: at the end of each iteration, the matched zone is replaced by it.",
+        "'matched group %integer%' and 'matched group named %string%' give access to the regex capture groups.",
+        "When several regexes are given, they are applied one after the other on the result of the previous one.",
+        "Behaves like a loop: 'continue' goes to the next occurrence and 'exit loop' stops the section (the replacements already made are kept)."
+      ],
+      "patterns": [
+        "replace [all] regex %texts% in %texts% with code"
+      ],
+      "examples": [
+        "set {_text} to \"I have 3 apples and 12 pears\"",
+        "replace regex \"\\d+\" in {_text} with code:",
+        "\tset replaced text to \"%matched text parsed as integer * 2%\"",
+        "# {_text} = \"I have 6 apples and 24 pears\"",
+        "replace regex \"\u003c(\\w+)\u003e\" in {_messages::*} with code:",
+        "\tif matched group 1 is \"player\":",
+        "\t\tset replaced text to name of player",
+        "\telse:",
+        "\t\tdelete replaced text"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "cosmetique",
+      "name": "[Fake Display] Cosmetique",
+      "documented": true,
+      "description": [
+        "A cosmetic object that groups hat, back, and tail parts for a specific entity or player. All parts share a common mount and scale. Cannot be parsed from text."
+      ],
+      "patterns": [
+        "Created via 'a new cosmetique for %entity%' or 'a new cosmetique for %player% with hats %boolean (yes/no)% back %boolean (yes/no)% and tail %boolean (yes/no)%'."
+      ],
+      "examples": [
+        "set {_cosmetique} to a new cosmetique for player",
+        "set {_cosmetique} to a new cosmetique for player with hats true back true and tail true",
+        "set cosmetique scale of {_cosmetique} to 1.5",
+        "add player to viewers of {_cosmetique}",
+        "destroy cosmetique {_cosmetique}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "blockdisplay",
+      "name": "[Fake Display] Block Display",
+      "documented": true,
+      "description": [
+        "A fake display entity that renders a block. Supports all common display properties (scale, translation, rotations, glow, brightness, shadow, view range, billboard) plus a block data string that defines which block is shown. Fully serializable for persistent storage in Skript variables."
+      ],
+      "patterns": [
+        "Created via 'set %objects% to a new fake block display'."
+      ],
+      "examples": [
+        "set {_display} to a new fake block display:",
+        "    block: stone",
+        "    scale: vector(1, 1, 1)",
+        "    brightness: 12",
+        "    shadow: 0.5",
+        "set fake display block data of {_display} to oak_log[axis=x]",
+        "set fake display scale of {_display} to vector(2, 2, 2)"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "itemdisplay",
+      "name": "[Fake Display] Item Display",
+      "documented": true,
+      "description": [
+        "A fake display entity that renders an item or block item model. Supports all common display properties (scale, translation, rotations, glow, brightness, shadow, view range, billboard) plus an item stack identifier and a display mode (none/thirdperson/firstperson/head/gui/ground/fixed). Also supports player head skin values via the 'head' key. Fully serializable for persistent storage in Skript variables."
+      ],
+      "patterns": [
+        "Created via 'set %objects% to a new fake item display'."
+      ],
+      "examples": [
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "    scale: vector(1, 1, 1)",
+        "    brightness: 12",
+        "    mode: head",
+        "set fake display item of {_display} to diamond sword",
+        "set fake display display mode of {_display} to 5"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "textdisplay",
+      "name": "[Fake Display] Text Display",
+      "documented": true,
+      "description": [
+        "A fake display entity that renders formatted text. Supports all common display properties (scale, translation, rotations, glow, brightness, shadow, view range, billboard) plus text content, background color (Skript color), text alignment (center/left/right), line width, and see-through mode. Fully serializable for persistent storage in Skript variables."
+      ],
+      "patterns": [
+        "Created via 'set %objects% to a new fake text display'."
+      ],
+      "examples": [
+        "set {_display} to a new fake text display:",
+        "    text: \"\u003cgreen\u003eHello world!\"",
+        "    seethrough: true",
+        "    alignment: center",
+        "    # background accepts a color (white) or a hex text: \"#RRGGBB\" or \"#AARRGGBB\" (semi-transparent green here)",
+        "    background: \"#8000FF00\"",
+        "    linewidth: 200",
+        "    brightness: 12",
+        "set fake display text of {_display} to \"\u003cred\u003eUpdated!\"",
+        "set fake display see through of {_display} to false",
+        "set fake display background color of {_display} to red"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "displaygroup",
+      "name": "[Fake Display] Display Group",
+      "documented": true,
+      "description": [
+        "A group of fake display entities (item, block, or text displays) that share a common location or attached entity, and are sent to specific players via packets. Supports transformation, rotation, mirroring, mounting, and viewer management. Can be serialized and restored across reloads when attached to a location."
+      ],
+      "patterns": [
+        "Created via 'a new fake display group at %location/entity%', optionally with displays and players."
+      ],
+      "examples": [
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "set {_group} to a new fake display group at player from {_display} with all players",
+        "set group scale of {_group} to 2",
+        "set group location of {_group} to location of player",
+        "add player to viewers of {_group}",
+        "mirror {_group} on axes xyz",
+        "destroy display group {_group}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "tailpart",
+      "name": "[Fake Display] Tail Part",
+      "documented": true,
+      "description": [
+        "Represents a single segment (node) in an animated tail structure. Nodes are chained together from a root node outward; each node references a display group and a positional offset. Cannot be parsed from text and is not persistently serializable."
+      ],
+      "patterns": [
+        "Created via 'a new tailpart from %display group% with offset %vector%', optionally connected to a parent tail part."
+      ],
+      "examples": [
+        "set {_group} to a new fake display group at player",
+        "set {_root} to a new tailpart from {_group} with offset vector(0, 1, 0)",
+        "set {_child} to a new tailpart from {_group} with offset vector(0, 0.5, 0) connected to parent {_root}",
+        "set tail of {_cosmetique} to {_root}",
+        "set tail rotation of {_cosmetique} to {_quaternions::*}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "navigation",
+      "name": "[Navigation] Type",
+      "documented": true,
+      "description": [
+        "A virtual pathfinding entity controlled via packets (for fake entities) or the Bukkit API (for real entities). Computes an A* path toward a destination each tick, supporting multiple movement types: WALK, WALK_WATER, SWIM, FLY, FLY_GROUND, CLIMB, and NONE. When created from a real entity, movement is applied directly via teleport without requiring PacketEvents. When created from a numeric ID, PacketEvents is required to send movement packets to viewers."
+      ],
+      "patterns": [
+        "Created via 'a new fake navigation with id %number% ...' or 'a new navigation with entity %entity% ...'."
+      ],
+      "examples": [
+        "# Create from a numeric ID (requires PacketEvents)",
+        "set {_navigation} to a new fake navigation with id 12345 hitbox vector(0.6, 1.8, 0.6) location location of player type \"WALK\" speed 0.2 with players all players",
+        "# Create from a real entity (works without PacketEvents)",
+        "set {_navigation} to a new navigation with entity target entity type \"FLY\"",
+        "set destination of navigation {_navigation} to location(100, 64, 200, world \"world\")",
+        "set speed of navigation {_navigation} to 0.3",
+        "set pause ticks of navigation {_navigation} to 20",
+        "set pathfinding type of navigation {_navigation} to \"SWIM\"",
+        "set hitbox of navigation {_navigation} to vector(0.4, 0.9, 0.4)",
+        "add player to viewers of navigation {_navigation}"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "apirequest",
+      "name": "[API] API Request",
+      "documented": true,
+      "description": [
+        "Represents an incoming HTTP or HTTPS request received by the built-in API server. Exposes the method, path, query string, and body. Use 'reply to %apirequest% with %string%' to send a response."
+      ],
+      "patterns": [
+        "Obtained via 'event-apirequest' inside an 'on api request' event."
+      ],
+      "examples": [
+        "on api request:",
+        "\tset {_req} to event-apirequest",
+        "\tif method of {_req} is \"GET\":",
+        "\t\treply to {_req} with \"{\\\"ok\\\": true}\"",
+        "\telse:",
+        "\t\treply to {_req} with code 405 and \"{\\\"error\\\": \\\"method not allowed\\\"}\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "chunkpathrecord",
+      "name": "[ChunkPath] Chunk Path Record",
+      "documented": true,
+      "description": [
+        "Represents the chunk-to-chunk pathfinding record of an analyzed chunk: the world it belongs to and the gates (connections to neighboring chunks) computed for it. Obtained via 'chunk path [record] of %chunk%', which returns nothing if the chunk was never registered."
+      ],
+      "patterns": [
+        "Obtained via 'chunk path [record] of %chunk%'."
+      ],
+      "examples": [
+        "set {_record} to chunk path record of target block's chunk",
+        "if {_record} is set:",
+        "\tbroadcast \"%{_record}%\""
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "pathcostrule",
+      "name": "[ChunkPath] Path Cost Rule",
+      "documented": true,
+      "description": [
+        "A single pathfinding cost rule: a set of blocks and/or block tags that, when matched, apply a given movement cost. A rule without any block or tag is the default rule (blocks covered by no rule are not walkable without it). Used to build a custom rule set passed to 'register chunk path of %chunk%'."
+      ],
+      "patterns": [
+        "Created via 'a new path cost rule [with cost %number%]', then populated via the blocks/tags list expressions."
+      ],
+      "examples": [
+        "set {_rule} to a new path cost rule with cost 1",
+        "add stone and cobblestone to blocks of path cost rule {_rule}",
+        "add minecraft tag \"leaves\" to tags of path cost rule {_rule}",
+        "register chunk path of target block's chunk using rules {_rule}"
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "longnavigation",
+      "name": "[Long Navigation] Type",
+      "documented": true,
+      "description": [
+        "A long-distance, cost-rule aware pathfinding session — the long-distance counterpart to the 'navigation' type. Computes a coarse chunk-gate route between a start and an end location (using registered chunk path records and the path cost rules given to the navigation, which has no default rules), then walks the real terrain toward that route waypoint by waypoint, recalculating short segments as needed instead of precomputing the whole distant path at once. Chunks that are not loaded are never loaded by the search: the entity waits for them, then jumps ahead to the first loaded part of the route. A real entity is removed from its navigation when it dies or its chunk unloads; a navigation is not saved in variables across restarts. Like a normal navigation, it can be created from a numeric ID (virtual entity, requires PacketEvents to send movement packets to viewers) or a real entity (moved via teleport)."
+      ],
+      "patterns": [
+        "Created via 'a new long fake navigation with id %number% ...' or 'a new long navigation with entity %entity% ...'."
+      ],
+      "examples": [
+        "set {_longnav} to a new long navigation with entity target entity speed 0.25",
+        "set start location of long navigation {_longnav} to location of player",
+        "set end location of long navigation {_longnav} to location(500, 64, 500, world \"world\")",
+        "set pause ticks of long navigation {_longnav} to 0",
+        "send {_longnav} # full debug dump: status, start/end/current position, gate route, wait state..."
+      ],
+      "since": [
+        "1.5.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "displaydata",
+      "name": "[Fake Display] Display Data",
+      "documented": true,
+      "description": [
+        "Base type representing a fake display entity. Can be a block, item, or text display. Cannot be parsed from text — instances are created via the dedicated section syntax for each subtype."
+      ],
+      "patterns": [
+        "Created via 'set %objects% to a new fake block/item/text display'."
+      ],
+      "examples": [
+        "set {_display} to a new fake item display:",
+        "    item: dirt",
+        "set {_id} to fake display entity id of {_display}",
+        "set {_uuid} to fake display entity uuid of {_display}",
+        "set fake display scale of {_display} to vector(2, 2, 2)",
+        "set fake display translation of {_display} to vector(0, 1, 0)"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 102,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

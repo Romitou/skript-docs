@@ -1,0 +1,140 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-worldedit-fawe-addon",
+  "generation": "20261222-182142-2.0.0",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondSchematicExists",
+      "name": "Schematic Exists"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasClipboard",
+      "name": "Has Clipboard"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasSelection",
+      "name": "Has Selection"
+    },
+    {
+      "category": "effect",
+      "id": "EffUndoRedo",
+      "name": "Undo Redo"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetBlocks",
+      "name": "Set Blocks"
+    },
+    {
+      "category": "effect",
+      "id": "EffWallsAndFaces",
+      "name": "Walls And Faces"
+    },
+    {
+      "category": "effect",
+      "id": "EffSelectionOps",
+      "name": "Selection Ops"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegionOps",
+      "name": "Region Ops"
+    },
+    {
+      "category": "effect",
+      "id": "EffSaveSchematic",
+      "name": "Save Schematic"
+    },
+    {
+      "category": "effect",
+      "id": "EffClipboardOps",
+      "name": "Clipboard Ops"
+    },
+    {
+      "category": "effect",
+      "id": "EffReplaceBlocks",
+      "name": "Replace Blocks"
+    },
+    {
+      "category": "effect",
+      "id": "EffPasteSchematic",
+      "name": "Paste Schematic"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteWECommand",
+      "name": "Execute WE Command"
+    },
+    {
+      "category": "effect",
+      "id": "EffWorldUtility",
+      "name": "World Utility"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawAndGenerate",
+      "name": "Draw And Generate"
+    },
+    {
+      "category": "effect",
+      "id": "EffMoveAndStack",
+      "name": "Move And Stack"
+    },
+    {
+      "category": "effect",
+      "id": "EffTerrainOps",
+      "name": "Terrain Ops"
+    },
+    {
+      "category": "effect",
+      "id": "EffShapes",
+      "name": "Shapes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllSchematics",
+      "name": "All Schematics"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastAffected",
+      "name": "Last Affected"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBiomeAt",
+      "name": "Biome At"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSelectionPos",
+      "name": "Selection Pos"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSchematicInfo",
+      "name": "Schematic Info"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSelectionVolume",
+      "name": "Selection Volume"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockDistribution",
+      "name": "Block Distribution"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockCount",
+      "name": "Block Count"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

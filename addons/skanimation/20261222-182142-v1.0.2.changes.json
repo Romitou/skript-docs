@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "addon": "skanimation",
+  "generation": "20261222-182142-v1.0.2",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffApplyAnimation",
+      "name": "Apply Animation"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnimateEntity",
+      "name": "Animate ArmorStand"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllAnimations",
+      "name": "All Animations"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnimation",
+      "name": "Animation from id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandRotation",
+      "name": "ArmorStand Pose"
+    },
+    {
+      "category": "structure",
+      "id": "StructAnimation",
+      "name": "Create Animation"
+    },
+    {
+      "category": "type",
+      "id": "armorstandpose",
+      "name": "Armor Stand Poses"
+    },
+    {
+      "category": "type",
+      "id": "animation",
+      "name": "Animation"
+    },
+    {
+      "category": "type",
+      "id": "rotation",
+      "name": "Rotations"
+    },
+    {
+      "category": "function",
+      "id": "rotation_function",
+      "name": "rotation"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,1343 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkJade",
+    "version": "1.4.3",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [
+    {
+      "id": "async_prelogin",
+      "name": "On Async PreLogin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[async] [player] pre( |-)login"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "real_time",
+      "name": "On real time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(at|when it([']s| is)) %times% (((in|of) [the] real world|irl)|GMT)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondBlockConnected",
+      "name": "Block Connected",
+      "documented": false,
+      "description": [
+        "Makes player break a block."
+      ],
+      "patterns": [
+        "%block% is (connected to|exposed to|touching) %item type%"
+      ],
+      "examples": [
+        "make player break event-block"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBoolean",
+      "name": "Boolean",
+      "documented": true,
+      "description": [
+        "Shortens statements such as true = true to just true."
+      ],
+      "patterns": [
+        "%booleans (yes/no)%"
+      ],
+      "examples": [
+        "if true:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCanBreak",
+      "name": "Can Break Block",
+      "documented": true,
+      "description": [
+        "Checks if an item type can break a block."
+      ],
+      "patterns": [
+        "%item type% can((not|[']t)|) break %block%"
+      ],
+      "examples": [
+        "if player's tool can break player's target block:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCanSee",
+      "name": "Can See",
+      "documented": true,
+      "description": [
+        "Checks if a living entity can see another living entity."
+      ],
+      "patterns": [
+        "%entity% can see %entity%",
+        "%entity% can([']t|not) see %entity%"
+      ],
+      "examples": [
+        "if player can see loop-player:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsInWorldBorder",
+      "name": "Within World Border",
+      "documented": true,
+      "description": [
+        "Checks if the given location is within the world border."
+      ],
+      "patterns": [
+        "%locations% (is|are) (within|inside) [the] world[(-| )]border",
+        "%locations% (isn't|is not|aren't|are not) (within|inside) [the] world[(-| )]border"
+      ],
+      "examples": [
+        "if {_futureLocation} is not inside the world border:",
+        "\tcancel event",
+        "\tsend \"You cannot teleport outside the world border!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsSlimeChunk",
+      "name": "Slime Chunk",
+      "documented": true,
+      "description": [
+        "Checks if a chunk is a slime chunk."
+      ],
+      "patterns": [
+        "%chunks% (is|are) slime(y|chunk)",
+        "%chunks% (isn't|is not|aren't|are not) slime(y|chunk)"
+      ],
+      "examples": [
+        "if {_chunk} is a slime chunk:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsWet",
+      "name": "Is Wet",
+      "documented": true,
+      "description": [
+        "Checks if a player (1.1.0) or an entity (1.3.2) is in any type of liquid."
+      ],
+      "patterns": [
+        "%player% is((n[']t| not)|) [standing] in water"
+      ],
+      "examples": [
+        "if player is wet:"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [
+        "Paper for anything but is in water."
+      ]
+    },
+    {
+      "id": "CondLocIsWithin",
+      "name": "Location is Within",
+      "documented": true,
+      "description": [
+        "Checks if a location is between two locations"
+      ],
+      "patterns": [
+        "%locations% (is|are) within [[the] location] %location% and [[the] location] %location%",
+        "%locations% (isn't|is not|aren't|are not) within [[the] location] %location% and [[the] location] %location%"
+      ],
+      "examples": [
+        "if player's location is within arg-1's location and arg-2's location:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondMultiple",
+      "name": "Multiple Conditions",
+      "documented": true,
+      "description": [
+        "Allows you to use multiple conditions."
+      ],
+      "patterns": [
+        "\u003c.+\u003e \u0026\u0026 \u003c.+\u003e",
+        "\u003c.+\u003e \\|\\| \u003c.+\u003e"
+      ],
+      "examples": [
+        "if attacker is online \u0026\u0026 victim is online:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffBreakBlock",
+      "name": "Break Block",
+      "documented": false,
+      "description": [
+        "Makes player break a block."
+      ],
+      "patterns": [
+        "make %player% (mine|break) [the] [block [at]] %block/location%"
+      ],
+      "examples": [
+        "make player break event-block"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [
+        "1.17+"
+      ]
+    },
+    {
+      "id": "EffDropTool",
+      "name": "Drop Item",
+      "documented": true,
+      "description": [
+        "Makes the player drop one of their current item, or their inventory."
+      ],
+      "patterns": [
+        "make %players% drop ([their] [current] item|all [the] items in [their] hand|their [(whole|entire)] inv[entory])"
+      ],
+      "examples": [
+        "make event-player drop their current item"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEvaluate",
+      "name": "Evaluate Effect",
+      "documented": true,
+      "description": [
+        "Execute a Skript effect from a string."
+      ],
+      "patterns": [
+        "(eval[uate]|execute) %texts%"
+      ],
+      "examples": [
+        "evaluate \"set player's flight mode to true\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffForceSleep",
+      "name": "Force Sleep",
+      "documented": true,
+      "description": [
+        "Forces a player to sleep at a location as long as there is a bed at that location."
+      ],
+      "patterns": [
+        "(force|make) %players% [to] sleep at %location%"
+      ],
+      "examples": [
+        "force event-player to sleep at {%player's uuid%::permabed}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffForceWake",
+      "name": "Force Wake",
+      "documented": true,
+      "description": [
+        "Forces a player to wake up if they are sleeping."
+      ],
+      "patterns": [
+        "(force|make) %players% [to] wake[ ]up [(and set spawn[[ ]point])]"
+      ],
+      "examples": [
+        "force {_p} to wake up and set spawn point"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLasagna",
+      "name": "Lasagna",
+      "documented": true,
+      "description": [
+        "Lasagna."
+      ],
+      "patterns": [
+        "(lasagna|an Italian dish made of stacked layers of thin flat pasta alternating with fillings and other vegetables, cheese and seasonings and spices)"
+      ],
+      "examples": [
+        "lasagna"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRefreshChunks",
+      "name": "Refresh Chunks",
+      "documented": true,
+      "description": [
+        "Refeshes the chunks given asynchronously."
+      ],
+      "patterns": [
+        "(reload|refresh) [the] [chunk[s]] %chunks%"
+      ],
+      "examples": [
+        "refresh the chunk at arg-1"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetLoginResult",
+      "name": "Set Login Result",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [event( |-)]login[( |-)]result to %text% with message %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWorldBorderReset",
+      "name": "Reset World Border",
+      "documented": true,
+      "description": [
+        "Resets the world border of a world."
+      ],
+      "patterns": [
+        "[skjade] reset ([the] [world[ ]]border [of] %worlds%|%worlds%'s world border)"
+      ],
+      "examples": [
+        "Reset the world border of player's world"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWorldBorderSizeOverTime",
+      "name": "World Border Size Over Time",
+      "documented": true,
+      "description": [
+        "Sets the worldborder of a world over time."
+      ],
+      "patterns": [
+        "set [skjade] [world[ ]]border size of %world% to %number% over %time span%",
+        "set [skjade] %world%'s [world[ ]]border size to %number% over %time span%"
+      ],
+      "examples": [
+        "set player's world's world border to 10 over 10 seconds"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBuildPaste",
+      "name": "Build Paste",
+      "documented": true,
+      "description": [
+        "Create's a pastebin paste. You should only call this once per paste. The developer key is linked to your pastebin account and found at this website: https://pastebin.com/doc_api#1"
+      ],
+      "patterns": [
+        "build [the] [paste] %types.paste% with the dev[eloper] key %text%"
+      ],
+      "examples": [
+        "build the paste with the id \"myPaste\" with the developer key \"{@developerKey}\"",
+        "send the link of last built pastebin"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreatePaste",
+      "name": "Create Paste",
+      "documented": true,
+      "description": [
+        "Creates a new pastebin paste. The ID must be unique."
+      ],
+      "patterns": [
+        "create [a] [new] paste[bin[ paste]] with [the] id %text%"
+      ],
+      "examples": [
+        "create a new paste with the id \"myPaste\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetPasteExpire",
+      "name": "Set Paste to Expire",
+      "documented": true,
+      "description": [
+        "Set when a paste will expire."
+      ],
+      "patterns": [
+        "set %types.paste% to never expire",
+        "set %types.paste% to expire in (a|1|one) year",
+        "set %types.paste% to expire in (6|six) months",
+        "set %types.paste% to expire in (a|1|one) month",
+        "set %types.paste% to expire in (2|two) weeks",
+        "set %types.paste% to expire in (a|1|one) week",
+        "set %types.paste% to expire in (a|1|one) day",
+        "set %types.paste% to expire in (an|1|one) hour",
+        "set %types.paste% to expire in (ten|10) min[ute]s"
+      ],
+      "examples": [
+        "set the paste with the id \"myPaste\" to never expire"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetPasteFormat",
+      "name": "Set Paste Format",
+      "documented": true,
+      "description": [
+        "Sets the formattinng of a paste. You can find more about the formatting options here: https://pastebin.com/doc_api#5"
+      ],
+      "patterns": [
+        "set [the] [text] format[ting] of %types.paste% to %text%"
+      ],
+      "examples": [
+        "set the format of the paste with the id \"myPaste\" to \"java\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetPasteText",
+      "name": "Set Paste Text",
+      "documented": true,
+      "description": [
+        "Sets the text of a paste."
+      ],
+      "patterns": [
+        "set [the] [raw] text of %types.paste% to %texts%"
+      ],
+      "examples": [
+        "set the raw text of the paste with id \"myPaste\" to \"Hi! This is my paste!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetPasteTitle",
+      "name": "Set Paste Title",
+      "documented": true,
+      "description": [
+        "Sets the title of a paste."
+      ],
+      "patterns": [
+        "set [the] title of %types.paste% to %text%"
+      ],
+      "examples": [
+        "set the title of the paste with id \"myPaste\" to \"Hi! This is my paste!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetPasteVisibility",
+      "name": "Set Paste Visibility",
+      "documented": true,
+      "description": [
+        "Sets the visibility of a paste."
+      ],
+      "patterns": [
+        "make %types.paste% be (public|private|unlisted)"
+      ],
+      "examples": [
+        "make the paste with the id \"myPaste\" be public"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRotatePlayer",
+      "name": "Rotate Player",
+      "documented": true,
+      "description": [
+        "Rotates a player without teleportation."
+      ],
+      "patterns": [
+        "rotate %players% by %number% [horizontally] [[and] %number% [vertically]]"
+      ],
+      "examples": [
+        "rotate all players by 3 horizontally and 7 vertically"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "ProtocolLib"
+      ]
+    },
+    {
+      "id": "EffShowBrand",
+      "name": "Show Brand",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(send|show) [server] brand %text% (to|for) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprBorderSlots",
+      "name": "Border Slots",
+      "documented": true,
+      "description": [
+        "Returns the border slots of an inventory."
+      ],
+      "patterns": [
+        "border slots of [the] [inventory] %inventory%"
+      ],
+      "examples": [
+        "set border slots of the event-inventory to glowing diamond"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCharacter",
+      "name": "Character",
+      "documented": true,
+      "description": [
+        "A single character."
+      ],
+      "patterns": [
+        "'\u003c(.)\u003e'"
+      ],
+      "examples": [
+        "broadcast 'h'"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Character"
+    },
+    {
+      "id": "ExprChunkAt",
+      "name": "Chunk at Location",
+      "documented": true,
+      "description": [
+        "Returns the chunk in a world from the x and y coordinates."
+      ],
+      "patterns": [
+        "chunk %number%(, | and) %number% of %world%"
+      ],
+      "examples": [
+        "set {_ch} to chunk 1, 3 of player's world"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "ExprCircle",
+      "name": "Circle",
+      "documented": true,
+      "description": [
+        "Returns the points of the outline of a circle which"
+      ],
+      "patterns": [
+        "[a[n]] [(upright)] circle (at|from) %location% with [a] radius [of] %number% [and %number% total (points|blocks|locations)]"
+      ],
+      "examples": [
+        "set all blocks at (circle at player's location with a radius of 5) to red wool"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprCone",
+      "name": "Cone",
+      "documented": true,
+      "description": [
+        "Returns a list of locations to make up a cone."
+      ],
+      "patterns": [
+        "[a] cone (with [a] cent(re|er) [of]|around) %location%(,| and) [a] radius [of] %number%[(,| and)] [a] height [of] %number%[(,| and)] [a] density [of] %number%"
+      ],
+      "examples": [
+        "show blue dust at cone around player, radius 5, height 8 and density 10"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprCoreWorld",
+      "name": "Core/Primary World",
+      "documented": true,
+      "description": [
+        "Returns the main world, aka the fallback world."
+      ],
+      "patterns": [
+        "[the] (core|main|original|primary) world [of [the] server]"
+      ],
+      "examples": [
+        "set {_world} to the main world"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "World"
+    },
+    {
+      "id": "ExprEntityId",
+      "name": "ID of Entity",
+      "documented": true,
+      "description": [
+        "Returns the id of an entity."
+      ],
+      "patterns": [
+        "%entity%'s id",
+        "the id of %entity%"
+      ],
+      "examples": [
+        "broadcast \"%event-entity's id%\""
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprExactTargetBlock",
+      "name": "Exact Target Block",
+      "documented": true,
+      "description": [
+        "Gets the exact target block of an entity."
+      ],
+      "patterns": [
+        "%entity%'s exact target[ed] block",
+        "%entity%'s exact target[ed] block including ([only ]source|[any] [type of]) fluid[s]"
+      ],
+      "examples": [
+        "set {-target::%player's uuid%} to player's exact target block"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprFormatNumber",
+      "name": "Formatted Number",
+      "documented": true,
+      "description": [
+        "Formats a number over 999 to be in readable form, such as 2000 -\u003e 2,000."
+      ],
+      "patterns": [
+        "[the] formatted number %number%"
+      ],
+      "examples": [
+        "broadcast \"%player%'s Balance: $%formatted number {eco::%%player's uuid%%}%"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprInetAddress",
+      "name": "Inet Address",
+      "documented": true,
+      "description": [
+        "Used for event-address in the AsyncPlayerPreLoginEvent"
+      ],
+      "patterns": [
+        "event(-| )[inet]address"
+      ],
+      "examples": [
+        "send \"event-address\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprItemCooldown",
+      "name": "Item Cooldown",
+      "documented": true,
+      "description": [
+        "Gets and sets the cooldown for a material for a player."
+      ],
+      "patterns": [
+        "[the] cooldown of %item types% for %player%"
+      ],
+      "examples": [
+        "set the cooldown of wool for player to 10 seconds"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprKickMsg",
+      "name": "Kick Message",
+      "documented": true,
+      "description": [
+        "Gets/sets the kick message in an AsyncPlayerPreLoginEvent"
+      ],
+      "patterns": [
+        "[event(-| )]kick[( |-)]message"
+      ],
+      "examples": [
+        "set kick-message to \"lol u got kicked\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLoginResult",
+      "name": "Login Result",
+      "documented": true,
+      "description": [
+        "Gets/sets the login result for an async prelogin event. Please note this can only be set to \"kick other\", \"allowed\", \"kick banned\", \"kick full\", or \"kick whitelist\""
+      ],
+      "patterns": [
+        "[event( |-)]login[( |-)]result"
+      ],
+      "examples": [
+        "broadcast event-login-result"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMidnight",
+      "name": "Midnight",
+      "documented": true,
+      "description": [
+        "Returns the date of midnight."
+      ],
+      "patterns": [
+        "midnight"
+      ],
+      "examples": [
+        "set {_midnight} to midnight"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprNearestEntity",
+      "name": "Nearest Entity",
+      "documented": true,
+      "description": [
+        "Returns the nearest entity to a location."
+      ],
+      "patterns": [
+        "[the] (nearest|closest) ([entity of type] %entity type%|entity) to %entity%",
+        "[the] (nearest|closest) entity ([entity of type] %entity type%|entity) to %location%"
+      ],
+      "examples": [
+        "kill the closest entity to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprNearestStructure",
+      "name": "Nearest Structure",
+      "documented": true,
+      "description": [
+        "Find the closest nearby structure of a given structure type. Will not be set if not found. Finding unexplored structures can, and will, block if the world is looking in chunks that gave not generated yet. This can lead to the world temporarily freezing while locating an unexplored structure.",
+        "The radius is not a rigid square radius. Each structure may alter how many chunks to check for each iteration. Do not assume that only a radius x radius chunk area will be checked. For example, a woodland mansion can potentially check up to 20,000 blocks away (or more) regardless of the radius used.",
+        "This will not load or generate chunks. This can also lead to instances where the server can hang if you are only looking for unexplored structures. This is because it will keep looking further and further out in order to find the structure."
+      ],
+      "patterns": [
+        "[the] (nearest|closest) [(not |un)(explored|discovered)] [structure [of]] %types.skjstructuretype% (in|within) [a] radius [of] %number% (around|at|from|of) %location%"
+      ],
+      "examples": [
+        "teleport player to the closest village within radius 10 around player"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprPlayerSpawn",
+      "name": "Player's Spawn Point",
+      "documented": true,
+      "description": [
+        "Gets and sets the spawn point of a player."
+      ],
+      "patterns": [
+        "[the] %player%[']s spawn[ point]",
+        "[the] spawn [point] of %player%"
+      ],
+      "examples": [
+        "set player's spawn point to event-location"
+      ],
+      "since": [
+        "1.3.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprStar",
+      "name": "Star",
+      "documented": true,
+      "description": [
+        "Returns the points of the outline of a star from the center, radius, and density"
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] [(loc[ation]s|points) of] [a] star (at|from) %location% with %number% points(,| and) [with] [a] radius [of] %number%(,| and) [a] density [of] %number%"
+      ],
+      "examples": [
+        "set blocks at (star at player's location with 5 points, with radius 10 and density 5) to red wool"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprTextBetween",
+      "name": "Text Between",
+      "documented": true,
+      "description": [
+        "Gets the text between two characters."
+      ],
+      "patterns": [
+        "[the] text between %types.character% and %types.character% (from|in) %text%"
+      ],
+      "examples": [
+        "set {_money} to the text between '[' and ']' from line 1 of event-item's lore"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTimespanTicks",
+      "name": "Timespan in Ticks",
+      "documented": true,
+      "description": [
+        "Converts a timespan into ticks."
+      ],
+      "patterns": [
+        "%time span% in ticks",
+        "ticks of %time span%",
+        "[the] amount of ticks in %time span%"
+      ],
+      "examples": [
+        "broadcast \"%20 seconds in ticks%\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprTorus",
+      "name": "Torus/Giant Donut",
+      "documented": true,
+      "description": [
+        "Returns the locations to make up a giant donut/torus."
+      ],
+      "patterns": [
+        "[a] (torus|[giant ]donut) (at|around) %location% with [a] major radius [of] %number% and [a] minor radius [of] %number% [with [a] density [of] %number%]"
+      ],
+      "examples": [
+        "play green spark at a giant donut around player's location with major radius 5 and minor radius 2"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprUnary",
+      "name": "Unary Value",
+      "documented": true,
+      "description": [
+        "Returns the unary value of a number."
+      ],
+      "patterns": [
+        "(-|unary [value of ])%~number%"
+      ],
+      "examples": [
+        "broadcast \"%-{hello::%player's uuid%}\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprWorldBorderCenter",
+      "name": "World Border Center",
+      "documented": true,
+      "description": [
+        "Allows you to get and set the center of a world border."
+      ],
+      "patterns": [
+        "[skjade] [world[ ]]border cent(re|er) of %world%",
+        "[skjade] [the] %world%'s [world[ ]]border cent(re|er)",
+        "[skjade] [the] cent(re|er) of %world%'s [world[ ]]border"
+      ],
+      "examples": [
+        "set the centre of player's world's world border to player's location"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprWorldBorderDamageAmount",
+      "name": "World Border Damage Amount",
+      "documented": true,
+      "description": [
+        "Allows you to get and set the damage amount of a world border."
+      ],
+      "patterns": [
+        "[skjade] [world[ ]]border damage amount of %world%",
+        "[skjade] %world%'s [world[ ]]border damage amount",
+        "[skjade] [the] damage amount of %world%'s [world[ ]]border"
+      ],
+      "examples": [
+        "set the damage amount of player's world's world border to 3"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprWorldBorderDamageBuffer",
+      "name": "World Border Damage Buffer",
+      "documented": true,
+      "description": [
+        "Allows you to get and set the damage buffer of a world border."
+      ],
+      "patterns": [
+        "[skjade] [world[ ]]border damage buffer of %world%",
+        "[skjade] %world%'s [world[ ]]border damage buffer",
+        "[skjade] [the] damage buffer of %world%'s [world[ ]]border"
+      ],
+      "examples": [
+        "set the damage buffer of player's world's world border to 3"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprWorldBorderSize",
+      "name": "World Border Size",
+      "documented": true,
+      "description": [
+        "Allows you to get and set the size of a world border."
+      ],
+      "patterns": [
+        "[skjade] [world[ ]]border size of %world%",
+        "[skjade] %world%'s [world[ ]]border size",
+        "[skjade] [the] size of %world%'s [world[ ]]border"
+      ],
+      "examples": [
+        "set the size of player's world's world border to 500"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprWorldBorderWarningDistance",
+      "name": "World Border Warning Distance",
+      "documented": true,
+      "description": [
+        "Allows you to get and set the warning distance of a world border."
+      ],
+      "patterns": [
+        "[skjade] [world[ ]]border warning distance of %world%",
+        "[skjade] %world%'s [world[ ]]border warning distance",
+        "[skjade] [the] warning distance of %world%'s [world[ ]]border"
+      ],
+      "examples": [
+        "set the warning distance of player's world's world border to 10"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprWorldBorderWarningTime",
+      "name": "World Border Warning Time",
+      "documented": true,
+      "description": [
+        "Allows you to get and set the warning time of a world border."
+      ],
+      "patterns": [
+        "[skjade] [world[ ]]border warning time of %world%",
+        "[skjade] %world%'s [world[ ]]border warning time",
+        "[skjade] [the] warning time of %world%'s [world[ ]]border"
+      ],
+      "examples": [
+        "set the warning time of player's world's world border to 20 seconds"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprWorldHardcore",
+      "name": "Hardcore World",
+      "documented": true,
+      "description": [
+        "Gets and sets wether or not a world is hardcore."
+      ],
+      "patterns": [
+        "[the] hardcore (value|mode|state) of %world%",
+        "[the] %world%'s hardcore (value|mode|state)"
+      ],
+      "examples": [
+        "set the hardcore value of world \"world\" to true"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprLastBuiltPaste",
+      "name": "Last Built Paste",
+      "documented": true,
+      "description": [
+        "Returns the link of the last built pastebin. If you build a new paste, this will be overridden."
+      ],
+      "patterns": [
+        "[the] [(link|url) of] [the] last built paste[bin [paste]]"
+      ],
+      "examples": [
+        "send the url of the last built paste"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPaste",
+      "name": "Paste",
+      "documented": true,
+      "description": [
+        "Returns the pastebin paste with that id if it exists, else, it will be null."
+      ],
+      "patterns": [
+        "[the] paste[builder] with [the] id %text%"
+      ],
+      "examples": [
+        "set {logs::%player's uuid%} to the pastebuilder with the id \"%player%Paste\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Paste"
+    },
+    {
+      "id": "ExprPasteResponse",
+      "name": "Paste Response",
+      "documented": true,
+      "description": [
+        "Returns the raw text from a pastebin. The developer key is linked to your pastebin account and found at this website: https://pastebin.com/doc_api#1"
+      ],
+      "patterns": [
+        "[the] [raw] [paste] (response|text) from [[the] paste] %text% with the dev[eloper] key %text%"
+      ],
+      "examples": [
+        "set {_pastebin} to the paste repsone from \"bpgexBcS\" with the developer key {@apiKey}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprFlippedBool",
+      "name": "Flipped Boolean",
+      "documented": true,
+      "description": [
+        "Returns the flipped value of a boolean"
+      ],
+      "patterns": [
+        "(flipped |toggled |inverted |!)%boolean (yes/no)%"
+      ],
+      "examples": [
+        "broadcast \"%flipped {bed::%player's uuid%}%\"",
+        "set player's flight mode to !(player's flight mode)"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprTimeAtPlayer",
+      "name": "Time at Player",
+      "documented": true,
+      "description": [
+        "Returns the player's time."
+      ],
+      "patterns": [
+        "[the] time at [(player|the player)] %player%"
+      ],
+      "examples": [
+        "broadcast \"%the time at player%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Time"
+    },
+    {
+      "id": "ExprEnglishPlural",
+      "name": "English Plural",
+      "documented": true,
+      "description": [
+        "Returns the english plural of a word. This may be inaccurate."
+      ],
+      "patterns": [
+        "[the] [english] plural of %text%"
+      ],
+      "examples": [
+        "set {_plural} to english plural of \"helicopter\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGlowing",
+      "name": "Glowing ItemStack",
+      "documented": true,
+      "description": [
+        "Makes a glowing(enchanted with no enchant flag) item."
+      ],
+      "patterns": [
+        "glowing %item stack%"
+      ],
+      "examples": [
+        "give player glowing diamond"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprRomanNumerals",
+      "name": "Roman Numerals",
+      "documented": true,
+      "description": [
+        "Returns the given number in roman numerals."
+      ],
+      "patterns": [
+        "[[the] value of] %number% in roman numeral[s]",
+        "[the] roman numeral[s] [value] of %number%"
+      ],
+      "examples": [
+        "send \"Sharpness level: %roman numeral of (level of sharpness of player's tool)%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "paste",
+      "name": "Paste",
+      "documented": true,
+      "description": [
+        "A PasteBuilder created with SkJade."
+      ],
+      "patterns": [
+        "paste"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "laser",
+      "name": "Laser",
+      "documented": true,
+      "description": [
+        "A guardian beam."
+      ],
+      "patterns": [
+        "laser"
+      ],
+      "examples": [],
+      "since": [
+        "1.3.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "skjstructuretype",
+      "name": "Structure Type",
+      "documented": true,
+      "description": [
+        "A specified structure type."
+      ],
+      "patterns": [
+        "skjstructuretype"
+      ],
+      "examples": [],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 70,
+    "ambiguous": 0,
+    "undocumented": 6
+  }
+}

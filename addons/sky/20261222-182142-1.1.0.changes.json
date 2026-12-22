@@ -1,0 +1,130 @@
+{
+  "formatVersion": 1,
+  "addon": "sky",
+  "generation": "20261222-182142-1.1.0",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondWithinIsland",
+      "name": "Island Contains"
+    },
+    {
+      "category": "condition",
+      "id": "CondIslandPurge",
+      "name": "Island Purge Protection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCreateIsland",
+      "name": "Create Island"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandAt",
+      "name": "Island At Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChallenges",
+      "name": "Skyblock Challenges"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandBiome",
+      "name": "Island Biome"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandLeaderName",
+      "name": "Island Leader Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandLocation",
+      "name": "Island Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandOnlineMembers",
+      "name": "Island Online Members"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandCreationDate",
+      "name": "Island Creation Date"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChallengeOwner",
+      "name": "Challenge Owner"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandName",
+      "name": "Island Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandLevel",
+      "name": "Island Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandSpawnPoint",
+      "name": "Island Spawnpoint"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChallengeCompletions",
+      "name": "Challenge Completions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChallengeName",
+      "name": "Challenge Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandLeader",
+      "name": "Island Leader"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandMembers",
+      "name": "Island Members"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslands",
+      "name": "Islands Of World"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerTrustedIslands",
+      "name": "Player Trusted Islands"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerHome",
+      "name": "Player Island Home"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandOfPlayer",
+      "name": "Player Island"
+    },
+    {
+      "category": "type",
+      "id": "challenge",
+      "name": "Challenge"
+    },
+    {
+      "category": "type",
+      "id": "island",
+      "name": "Island"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

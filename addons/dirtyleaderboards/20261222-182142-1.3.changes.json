@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "addon": "dirtyleaderboards",
+  "generation": "20261222-182142-1.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "leaderboard_rotate",
+      "name": "On Leaderboard Rotate"
+    },
+    {
+      "category": "condition",
+      "id": "CondDisplayRunning",
+      "name": "Display Running"
+    },
+    {
+      "category": "effect",
+      "id": "EffLeaderboardDisplay",
+      "name": "Leaderboard Display"
+    },
+    {
+      "category": "effect",
+      "id": "EffClearLeaderboard",
+      "name": "Clear Leaderboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRotateDetail",
+      "name": "Rotate Detail"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCurrentLeaderboard",
+      "name": "Current Leaderboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLeaderboardData",
+      "name": "Leaderboard Data"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

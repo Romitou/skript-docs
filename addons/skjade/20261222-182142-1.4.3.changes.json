@@ -1,0 +1,360 @@
+{
+  "formatVersion": 1,
+  "addon": "skjade",
+  "generation": "20261222-182142-1.4.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "async_prelogin",
+      "name": "On Async PreLogin"
+    },
+    {
+      "category": "event",
+      "id": "real_time",
+      "name": "On real time"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockConnected",
+      "name": "Block Connected"
+    },
+    {
+      "category": "condition",
+      "id": "CondBoolean",
+      "name": "Boolean"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanBreak",
+      "name": "Can Break Block"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanSee",
+      "name": "Can See"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInWorldBorder",
+      "name": "Within World Border"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSlimeChunk",
+      "name": "Slime Chunk"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsWet",
+      "name": "Is Wet"
+    },
+    {
+      "category": "condition",
+      "id": "CondLocIsWithin",
+      "name": "Location is Within"
+    },
+    {
+      "category": "condition",
+      "id": "CondMultiple",
+      "name": "Multiple Conditions"
+    },
+    {
+      "category": "effect",
+      "id": "EffBreakBlock",
+      "name": "Break Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffDropTool",
+      "name": "Drop Item"
+    },
+    {
+      "category": "effect",
+      "id": "EffEvaluate",
+      "name": "Evaluate Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffForceSleep",
+      "name": "Force Sleep"
+    },
+    {
+      "category": "effect",
+      "id": "EffForceWake",
+      "name": "Force Wake"
+    },
+    {
+      "category": "effect",
+      "id": "EffLasagna",
+      "name": "Lasagna"
+    },
+    {
+      "category": "effect",
+      "id": "EffRefreshChunks",
+      "name": "Refresh Chunks"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetLoginResult",
+      "name": "Set Login Result"
+    },
+    {
+      "category": "effect",
+      "id": "EffWorldBorderReset",
+      "name": "Reset World Border"
+    },
+    {
+      "category": "effect",
+      "id": "EffWorldBorderSizeOverTime",
+      "name": "World Border Size Over Time"
+    },
+    {
+      "category": "effect",
+      "id": "EffBuildPaste",
+      "name": "Build Paste"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreatePaste",
+      "name": "Create Paste"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetPasteExpire",
+      "name": "Set Paste to Expire"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetPasteFormat",
+      "name": "Set Paste Format"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetPasteText",
+      "name": "Set Paste Text"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetPasteTitle",
+      "name": "Set Paste Title"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetPasteVisibility",
+      "name": "Set Paste Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffRotatePlayer",
+      "name": "Rotate Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowBrand",
+      "name": "Show Brand"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBorderSlots",
+      "name": "Border Slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCharacter",
+      "name": "Character"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChunkAt",
+      "name": "Chunk at Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCircle",
+      "name": "Circle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCone",
+      "name": "Cone"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCoreWorld",
+      "name": "Core/Primary World"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityId",
+      "name": "ID of Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExactTargetBlock",
+      "name": "Exact Target Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFormatNumber",
+      "name": "Formatted Number"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInetAddress",
+      "name": "Inet Address"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemCooldown",
+      "name": "Item Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKickMsg",
+      "name": "Kick Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoginResult",
+      "name": "Login Result"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMidnight",
+      "name": "Midnight"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNearestEntity",
+      "name": "Nearest Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNearestStructure",
+      "name": "Nearest Structure"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSpawn",
+      "name": "Player's Spawn Point"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStar",
+      "name": "Star"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextBetween",
+      "name": "Text Between"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimespanTicks",
+      "name": "Timespan in Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTorus",
+      "name": "Torus/Giant Donut"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnary",
+      "name": "Unary Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderCenter",
+      "name": "World Border Center"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderDamageAmount",
+      "name": "World Border Damage Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderDamageBuffer",
+      "name": "World Border Damage Buffer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderSize",
+      "name": "World Border Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderWarningDistance",
+      "name": "World Border Warning Distance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderWarningTime",
+      "name": "World Border Warning Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldHardcore",
+      "name": "Hardcore World"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastBuiltPaste",
+      "name": "Last Built Paste"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaste",
+      "name": "Paste"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPasteResponse",
+      "name": "Paste Response"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFlippedBool",
+      "name": "Flipped Boolean"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimeAtPlayer",
+      "name": "Time at Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnglishPlural",
+      "name": "English Plural"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlowing",
+      "name": "Glowing ItemStack"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRomanNumerals",
+      "name": "Roman Numerals"
+    },
+    {
+      "category": "type",
+      "id": "paste",
+      "name": "Paste"
+    },
+    {
+      "category": "type",
+      "id": "laser",
+      "name": "Laser"
+    },
+    {
+      "category": "type",
+      "id": "skjstructuretype",
+      "name": "Structure Type"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

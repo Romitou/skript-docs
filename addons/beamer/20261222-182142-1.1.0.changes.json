@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "addon": "beamer",
+  "generation": "20261222-182142-1.1.0",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondBeamIsViewing",
+      "name": "Beam - is viewing"
+    },
+    {
+      "category": "condition",
+      "id": "CondBeamIsActive",
+      "name": "Beam - is active"
+    },
+    {
+      "category": "effect",
+      "id": "EffUpdateBeam",
+      "name": "Beam update"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartStopBeam",
+      "name": "Beam start and stop"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewGlobalBeam",
+      "name": "GuardianBeam - New beam"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewClientBeam",
+      "name": "GuardianBeam - New client beam"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeamLocation",
+      "name": "Beam start and ending locations"
+    },
+    {
+      "category": "type",
+      "id": "beam",
+      "name": "beam"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

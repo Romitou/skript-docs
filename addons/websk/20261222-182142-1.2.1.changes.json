@@ -1,0 +1,80 @@
+{
+  "formatVersion": 1,
+  "addon": "websk",
+  "generation": "20261222-182142-1.2.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "define_website",
+      "name": "On define website"
+    },
+    {
+      "category": "effect",
+      "id": "EffReturn",
+      "name": "Return"
+    },
+    {
+      "category": "expression",
+      "id": "LoopValue",
+      "name": "Loop Value"
+    },
+    {
+      "category": "expression",
+      "id": "EventRequest",
+      "name": "Request"
+    },
+    {
+      "category": "expression",
+      "id": "EventPath",
+      "name": "Path"
+    },
+    {
+      "category": "expression",
+      "id": "NewHeader",
+      "name": "New Header"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoadFile",
+      "name": "Load File"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoadJson",
+      "name": "Load Json"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestParam",
+      "name": "Request Param"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestMethod",
+      "name": "Request Method"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestIp",
+      "name": "Request Ip"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestSessionProperty",
+      "name": "Session Property"
+    },
+    {
+      "category": "type",
+      "id": "request",
+      "name": "Request"
+    },
+    {
+      "category": "type",
+      "id": "webheader",
+      "name": "Header"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

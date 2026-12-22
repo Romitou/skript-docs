@@ -1,0 +1,564 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skacket",
+    "version": "1.1.1",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "server_sign_change",
+      "name": "On server sign change",
+      "documented": true,
+      "description": [
+        "Called when the server sends a sign change event to a player.",
+        "Useful for sending lines on a sign to exact players, or permission based to see text on a sign."
+      ],
+      "patterns": [
+        "server [sending] sign change"
+      ],
+      "examples": [
+        "on server sending sign change:\n\tplayer doesn't have permission \"vip.sign.see\"\n\tlocation of block is {signs::vipEvent}\n\tcancel event"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "named_sound",
+      "name": "On named sound",
+      "documented": true,
+      "description": [
+        "Called when a sound is to be played to the client."
+      ],
+      "patterns": [
+        "[named] sound [(trigger|play)]",
+        "player hear[ing] sound[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.13"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "anvil_gui_use",
+      "name": "On anvil gui use",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "anvil gui use"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "steer_vehicle",
+      "name": "On steer vehicle",
+      "documented": true,
+      "description": [
+        "Called when a player attempts to move the entity they're riding."
+      ],
+      "patterns": [
+        "(steering [vehicle] [%steer movement%]|vehicle steer[ing])"
+      ],
+      "examples": [
+        "on steering vehicle left or right:"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_dig",
+      "name": "On player dig",
+      "documented": true,
+      "description": [
+        "Called when a sound is to be played to the client."
+      ],
+      "patterns": [
+        "[player] [(start|stop|abandon)] [block] (min(e|ing)|dig[ging]) [(for|of) %item types%]",
+        "player release (use item|(right mouse button|right[(-| )]click))"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondAnvilClick",
+      "name": "Anvil Click",
+      "documented": true,
+      "description": [
+        "Check the click type of the anvil click event."
+      ],
+      "patterns": [
+        "[the] anvil click[ed] [type] (was|is)[n('|o)t] %anvil click, anvil click type%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.13"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondSignOpen",
+      "name": "Sign Open",
+      "documented": true,
+      "description": [
+        "Checks if a sign gui is open to a player. Skacket sign guis only."
+      ],
+      "patterns": [
+        "%players% (has|have) [a] sign [gui] open",
+        "%players% (doesn't|does not|do not|don't) have [a] sign [gui] open"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffRedScreenClientBorder",
+      "name": "Red Screen Effect",
+      "documented": true,
+      "description": [
+        "Send the border warning red screen effect to someone. Time is required to reset it, otherwise it's forever."
+      ],
+      "patterns": [
+        "send red [world] [border] screen [effect] to %players% [for %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendClientBorder",
+      "name": "Send Client Border",
+      "documented": true,
+      "description": [
+        "Send a border to a player. This effect is for 1.16.3 and lower. 1.16.4 and up use the set border effect."
+      ],
+      "patterns": [
+        "send client [side] [world] border %types.clientworldborder% to %players%",
+        "set client [side] [world] border of %players% to %types.clientworldborder%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBlockBreakAnimation",
+      "name": "Block Break Animation",
+      "documented": true,
+      "description": [
+        "Sends a block break animation at a stage to players. 0-9 are the displayable destroy stage any other number like -1 will reset it."
+      ],
+      "patterns": [
+        "show [%players%] [a] block break animation at %locations% with stage %number%",
+        "show [a] block break [animation] stage %number% at %locations% [for %players%]",
+        "show stacking block break [animation] stage %number% at %locations% [for %players%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetClientBorder",
+      "name": "Set Client Border",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set client [side] [world] border of %players% to [(size|radius|diameter)] %number% and [center [at] [location]] %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGlowing",
+      "name": "Client Glowing",
+      "documented": true,
+      "description": [
+        "Make entities glow for players."
+      ],
+      "patterns": [
+        "set client glowing of %living entities% to %boolean (yes/no)% [(for|to) %players%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffToastNotification",
+      "name": "Toast Notification",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send %players% [advancement] toast [notification] %text% with [icon] %item stack% and frame %advancement frame%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffArmourChange",
+      "name": "Armour Change Client Side",
+      "documented": true,
+      "description": [
+        "Change what a player is wearing for another player, client side."
+      ],
+      "patterns": [
+        "make %living entities% appear to be wearing %item stacks% in slot %types.itemslot% [(for|to) %players%]",
+        "set armo[u]r of %living entities% to %item stacks% in slot %types.itemslot% [(for|to) %players%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLines",
+      "name": "Lines",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [sign] lines"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMovement",
+      "name": "Movement",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] movements"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Steer Movements"
+    },
+    {
+      "id": "ExprSound",
+      "name": "Event Sound",
+      "documented": true,
+      "description": [
+        "Get the string version of the sound that was played. Can be set to a string of a Sound.",
+        "Can be not present. Mojang made it that way."
+      ],
+      "patterns": [
+        "[the] sound"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.13"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRawSlot",
+      "name": "Raw Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [clicked] raw slot"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprVolume",
+      "name": "Volume",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] volume"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprPitch",
+      "name": "Pitch",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] pitch"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSoundSeed",
+      "name": "Sound Seed",
+      "documented": true,
+      "description": [
+        "Sound seed is the random variation that some sounds have.",
+        "This allows you to set the seed to always be the same sound"
+      ],
+      "patterns": [
+        "[the] sound seed"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprClientWorldBorder",
+      "name": "Client World Border",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new client [side] [world] border (with|for) %worlds%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Client World Border"
+    },
+    {
+      "id": "ExprClientBorderWarningDistance",
+      "name": "Client Border Warning Distance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] client [side] [world] border warning [block] distance of %types.clientworldborder%",
+        "%types.clientworldborder%'[s] client [side] [world] border warning [block] distance"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprClientBorderOldRadius",
+      "name": "Client Border Old Radius",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] client [side] [world] border old radius of %types.clientworldborder%",
+        "%types.clientworldborder%'[s] client [side] [world] border old radius"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprClientBorderPortalTeleportBoundary",
+      "name": "Client Border Portal Teleport Boundary",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] client [side] [world] border [portal] teleport boundary of %types.clientworldborder%",
+        "%types.clientworldborder%'[s] client [side] [world] border [portal] teleport boundary"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprClientBorderWarningTime",
+      "name": "Client Border Warning Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] client [side] [world] border warning [time] of %types.clientworldborder%",
+        "%types.clientworldborder%'[s] client [side] [world] border warning [time]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprClientBorderCenter",
+      "name": "Client Border Center",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] client [side] [world] border center [location] of %types.clientworldborder%",
+        "%types.clientworldborder%'[s] client [side] [world] border center [location]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprClientBorderSpeed",
+      "name": "Client Border Speed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] client [side] [world] border speed of %types.clientworldborder%",
+        "%types.clientworldborder%'[s] client [side] [world] border speed"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprClientBorderRadius",
+      "name": "Client Border Radius",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] client [side] [world] border radius of %types.clientworldborder%",
+        "%types.clientworldborder%'[s] client [side] [world] border radius"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecOpenSign",
+      "name": "Open Sign GUI",
+      "documented": true,
+      "description": [
+        "Opens a sign GUI to a player. The client does not like colour unfortunately for client side signs."
+      ],
+      "patterns": [
+        "open [a] sign [gui] to %players% [with [(text|lines)] %texts%]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.13"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecOpenAnvil",
+      "name": "Open Anvil",
+      "documented": true,
+      "description": [
+        "Opens a custom anvil inventory that cannot have the items taken from it.",
+        "Inside the section will be the event called when the player clicks either the left, right or output item."
+      ],
+      "patterns": [
+        "open [an] anvil [gui] (named|with title) %text% to %players% with left item %item stack% [and [right] item %item stack%]",
+        "open [an] anvil [gui] (named|with title) %text% to %players% with [items] %item stacks%",
+        "open [an] anvil [gui] (named|with title) %text% to %players% with left item %item stack% [and [right] item %item stack%] [[and] exclud(e|ing) left and right clicks]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.13"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "movement",
+      "name": "Steer Movements",
+      "documented": true,
+      "description": [
+        "Movements define direction in the steer vehicle event."
+      ],
+      "patterns": [
+        "forwards movement, jump movement, sneak movement, right movement, left movement, backwards movement, sprint movement"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "itemslot",
+      "name": "Item Slots Armour",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chest itemslot, head itemslot, legs itemslot, mainhand itemslot, offhand itemslot, saddle itemslot, body itemslot, feet itemslot"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "clientworldborder",
+      "name": "Client World Border",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clientworldborder"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "playerdigtype",
+      "name": "Player Block Dig Type",
+      "documented": true,
+      "description": [
+        "The different types that trigger a player block dig event."
+      ],
+      "patterns": [
+        "start destroy block playerdigtype, release use item playerdigtype, abort destroy block playerdigtype, swap held items playerdigtype, stop destroy block playerdigtype, drop all items playerdigtype, drop item playerdigtype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "anvilclick",
+      "name": "Anvil Click Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "left anvilclick, right anvilclick, complete anvilclick"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "advancementframe",
+      "name": "AdvancementFrame",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "challenge advancementframe, goal advancementframe, task advancementframe"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 37,
+    "ambiguous": 0,
+    "undocumented": 16
+  }
+}

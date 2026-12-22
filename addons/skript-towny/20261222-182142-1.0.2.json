@@ -1,0 +1,199 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-towny",
+    "version": "1.0.2",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprResidentFriends",
+      "name": "Resident Friends",
+      "documented": true,
+      "description": [
+        "Get the friends of a Resident."
+      ],
+      "patterns": [
+        "[the] [resident] friends of %types.resident%",
+        "%types.resident%'[s] [resident] friends"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Resident"
+    },
+    {
+      "id": "ExprResidentNationRanks",
+      "name": "Resident Nation Ranks",
+      "documented": true,
+      "description": [
+        "Get the nation ranks of a Resident."
+      ],
+      "patterns": [
+        "[the] nation ranks of %types.resident%",
+        "%types.resident%'[s] nation ranks"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprResidentTownRanks",
+      "name": "Resident Town Ranks",
+      "documented": true,
+      "description": [
+        "Get the town ranks of a Resident."
+      ],
+      "patterns": [
+        "[the] town ranks of %types.resident%",
+        "%types.resident%'[s] town ranks"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTownLevel",
+      "name": "Town Level",
+      "documented": true,
+      "description": [
+        "Get the level of a Town."
+      ],
+      "patterns": [
+        "[the] town level of %types.town%",
+        "%types.town%'[s] town level"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprTownNation",
+      "name": "Town Nation",
+      "documented": true,
+      "description": [
+        "Get the nation of a Town."
+      ],
+      "patterns": [
+        "[the] [towny] nation[s] of %types.town%",
+        "%types.town%'[s] [towny] nation[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Nation"
+    },
+    {
+      "id": "ExprTownBlocks",
+      "name": "Town Blocks",
+      "documented": true,
+      "description": [
+        "Get the town blocks of a Town. TownBlocks are not item blocks."
+      ],
+      "patterns": [
+        "[the] town (blocks|chunks) of %types.town%",
+        "%types.town%'[s] town (blocks|chunks)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "TownBlock"
+    },
+    {
+      "id": "ExprTownMayor",
+      "name": "Town Mayor",
+      "documented": true,
+      "description": [
+        "Get the town mayor of a Town."
+      ],
+      "patterns": [
+        "[the] [town] mayor of %types.town%",
+        "%types.town%'[s] [town] mayor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Resident"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "town",
+      "name": "Town",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "town"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "nation",
+      "name": "Nation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "nation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "resident",
+      "name": "Resident",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "resident"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "townyworld",
+      "name": "TownyWorld",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "townyworld"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "townblock",
+      "name": "TownBlock",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "townblock"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 12,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

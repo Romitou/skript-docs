@@ -1,0 +1,686 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkCoAPI",
+    "version": "0.3.0",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "logging_action",
+      "name": "On Logging Action",
+      "documented": true,
+      "description": [
+        "Fired when a CoreProtect logger is about to log an action.",
+        "Cancellable."
+      ],
+      "patterns": [
+        "CoreProtect log[ging] [(for %texts%|[an] action [by %texts%])]"
+      ],
+      "examples": [
+        "on CoreProtect logging:",
+        "    if username parsed as offlineplayer is op:",
+        "        cancel event"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondLoggingSucceeded",
+      "name": "Logging Succeeded",
+      "documented": true,
+      "description": [
+        "Checks if the log said/executed/placed/broke/container transaction/interaction effect lastly ran was successful."
+      ],
+      "patterns": [
+        "logging (succeeded|did(n't| not) fail)",
+        "logging (failed|din(n't| not) succeed)"
+      ],
+      "examples": [],
+      "since": [
+        "0.2.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "CondEnabled",
+      "name": "CoreProtect Is Enabled",
+      "documented": true,
+      "description": [
+        "Checks if the server has the CoreProtect API enabled, and false if it does not."
+      ],
+      "patterns": [
+        "[the] CoreProtect API is[1¦(n't| not)] (enabled|disabled)"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "CondRolledBack",
+      "name": "Is Rolled Back",
+      "documented": true,
+      "description": [
+        "Checks If the block is currently rolled back or not."
+      ],
+      "patterns": [
+        "%types.coreprotectlog% is[1¦(n't| not)] rolled back"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "CondPlaced",
+      "name": "Has Placed/Built",
+      "documented": true,
+      "description": [
+        "Checks if a user has already placed a block at the location within the specified time limit."
+      ],
+      "patterns": [
+        "%text% has[1¦(n't| not)] (placed|built) %block% in [last] %time span% [(until|till) %time span%]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "CondRemoved",
+      "name": "Has Broken/Removed",
+      "documented": true,
+      "description": [
+        "Checks if a user has already removed a block at the location within the specified time limit."
+      ],
+      "patterns": [
+        "%text% has[1¦(n't| not)] (broken|removed) %block% in [last] %time span% [(until|till) %time span%]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffTestAPI",
+      "name": "Test CoreProtect API",
+      "documented": true,
+      "description": [
+        "Prints out \"[CoreProtect] API Test Successful.\" in the server console."
+      ],
+      "patterns": [
+        "test [the] CoreProtect API"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "EffPurge",
+      "name": "Purge CoreProtect Data",
+      "documented": true,
+      "description": [
+        "Performs a purge on the CoreProtect database."
+      ],
+      "patterns": [
+        "(purge|delete) [(any|all)] CoreProtect (data|logs) older than %time span%"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "EffLogCommand",
+      "name": "Log Executed",
+      "documented": true,
+      "description": [
+        "Logs a command as having been executed by a player."
+      ],
+      "patterns": [
+        "log [that] %player% executed [[the] command] %text%"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "EffLogChat",
+      "name": "Log Said",
+      "documented": true,
+      "description": [
+        "Logs a message as having been send by a player."
+      ],
+      "patterns": [
+        "log [that] %player% (said|sent [the] message) %text%"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "EffLogInteraction",
+      "name": "Log Interaction",
+      "documented": true,
+      "description": [
+        "Logs a block as having been interacted with."
+      ],
+      "patterns": [
+        "log [that] %text% interacted [[a] block] at %location%"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "EffLogContainerTransaction",
+      "name": "Log Container Transaction",
+      "documented": true,
+      "description": [
+        "Logs any transactions made to a block's inventory immediately after calling the method."
+      ],
+      "patterns": [
+        "log [that] %text% made [a] transaction [to [a] container] at %location%"
+      ],
+      "examples": [
+        "command /takeall:",
+        "    executable by: players",
+        "    trigger:",
+        "        set {_block} to target block of player",
+        "        send \"\u0026aTaking items from %{_block}%\" to player",
+        "        loop all items in the inventory of {_block}:",
+        "            if player cannot hold loop-item:",
+        "                send \"\u0026cStopped taking items because your inventory is full!\" to player",
+        "                stop",
+        "            give loop-item to player",
+        "            remove loop-item from the inventory of {_block}",
+        "            log that player's name made a transaction to a container at location of {_block}"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "EffLogPlacement",
+      "name": "Log Placement",
+      "documented": true,
+      "description": [
+        "Logs a block as being placed."
+      ],
+      "patterns": [
+        "log [that] %text% (placed|built) %material/block data% at %location%"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "EffLogRemoval",
+      "name": "Log Broke/Removed",
+      "documented": true,
+      "description": [
+        "Logs a block as being removed/broken, and log the block's inventory (if applicable)."
+      ],
+      "patterns": [
+        "log [that] %text% (broke|removed) %material/block data% at %location%"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprResults",
+      "name": "Results",
+      "documented": true,
+      "description": [
+        "Usable only in lookup / rollback / restore effect sections.",
+        "Returns the result of the lookup."
+      ],
+      "patterns": [
+        "[CoreProtect] results"
+      ],
+      "examples": [],
+      "since": [
+        "0.3.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "CoreProtect Log"
+    },
+    {
+      "id": "ExprAPIVersion",
+      "name": "CoreProtect API Version",
+      "documented": true,
+      "description": [
+        "The version of CoreProtect API."
+      ],
+      "patterns": [
+        "[the] CoreProtect API['s] version",
+        "[the] version of CoreProtect API"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPreLogUserName",
+      "name": "User/Player Name",
+      "documented": true,
+      "description": [
+        "Usable only in CoreProtect logging event.",
+        "The name of the user under which this action will be logged.",
+        "This value can be changed.",
+        "This can be referred as 'event-string', which only the getter is provided."
+      ],
+      "patterns": [
+        "[the] (user[ ]|player )name"
+      ],
+      "examples": [
+        "on CoreProtect logging:",
+        "    if username parsed as offlineplayer is op:",
+        "        cancel event"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprQueueLookup",
+      "name": "Lookup Queue",
+      "documented": true,
+      "description": [
+        "Searches the consumer queue for changes on a block not yet saved in the database."
+      ],
+      "patterns": [
+        "lookup [consumer] queue on %block%"
+      ],
+      "examples": [
+        "function has_placed(p: string, b: block, t: timespan) :: boolean:",
+        "    if {_p} has placed {_b} in {_t}:",
+        "        return true",
+        "    else:",
+        "        set {_lookup::*} to lookup queue on {_b}",
+        "        loop {_lookup::*}:",
+        "            set {_action} to action id of loop-value",
+        "            if {_action} is 1:",
+        "                set {_name} to player name of loop-value",
+        "                if {_name} is {_p}:",
+        "                    return true",
+        "    return false"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "CoreProtect Log"
+    },
+    {
+      "id": "ExprSessionLookup",
+      "name": "Lookup Sessions",
+      "documented": true,
+      "description": [
+        "Performs a session lookup on a single player."
+      ],
+      "patterns": [
+        "lookup session[s] [(data|logs)] for %text% in [last] %time span%"
+      ],
+      "examples": [
+        "set {_lookup::*} to lookup sessions for arg-1 in a day"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "CoreProtect Log"
+    },
+    {
+      "id": "ExprBlockLookup",
+      "name": "Lookup On Block",
+      "documented": true,
+      "description": [
+        "Performs a full lookup on a single block."
+      ],
+      "patterns": [
+        "lookup [action] (data|logs) on %block% in [last] %time span%"
+      ],
+      "examples": [
+        "set {_logs::*} to lookup logs on target block of player in a month"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "CoreProtect Log"
+    },
+    {
+      "id": "ExprActionString",
+      "name": "Action String",
+      "documented": true,
+      "description": [
+        "Get the action as a string. (Removal, Placement, Interaction)"
+      ],
+      "patterns": [
+        "[the] [CoreProtect] action [(string|text)][s] of %types.coreprotectlog%",
+        "%types.coreprotectlog%'[s] [CoreProtect] action [(string|text)][s]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerName",
+      "name": "User/Player Name of Log",
+      "documented": true,
+      "description": [
+        "The username as a string."
+      ],
+      "patterns": [
+        "[the] [CoreProtect] (player |user[ ])name[s] of %types.coreprotectlog%",
+        "%types.coreprotectlog%'[s] [CoreProtect] (player |user[ ])name[s]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLoggedBlockData",
+      "name": "Logged Block Data",
+      "documented": true,
+      "description": [
+        "The BlockData of the block."
+      ],
+      "patterns": [
+        "[the] CoreProtect block data[s] of %types.coreprotectlog%",
+        "%types.coreprotectlog%'[s] CoreProtect block data[s]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "ExprBlockType",
+      "name": "Block Type",
+      "documented": true,
+      "description": [
+        "The Material of the block."
+      ],
+      "patterns": [
+        "[the] [CoreProtect] block type[s] of %types.coreprotectlog%",
+        "%types.coreprotectlog%'[s] [CoreProtect] block type[s]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprActionId",
+      "name": "Action ID",
+      "documented": true,
+      "description": [
+        "Get the action ID. (0=removed, 1=placed, 2=interaction)"
+      ],
+      "patterns": [
+        "[the] [CoreProtect] action ID[s] of %types.coreprotectlog%",
+        "%types.coreprotectlog%'[s] [CoreProtect] action ID[s]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprBlockLocation",
+      "name": "Block Location",
+      "documented": true,
+      "description": [
+        "The location of the block."
+      ],
+      "patterns": [
+        "[the] [CoreProtect] block (location|position)[s] of %types.coreprotectlog%",
+        "%types.coreprotectlog%'[s] [CoreProtect] block (location|position)[s]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprDate",
+      "name": "Date",
+      "documented": true,
+      "description": [
+        "The time of the action."
+      ],
+      "patterns": [
+        "[the] [CoreProtect] date[s] of %types.coreprotectlog%",
+        "%types.coreprotectlog%'[s] [CoreProtect] date[s]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprLoggedWorldName",
+      "name": "Logged World Name",
+      "documented": true,
+      "description": [
+        "The name of the world the block is located in."
+      ],
+      "patterns": [
+        "[the] CoreProtect world name[s] of %types.coreprotectlog%",
+        "%types.coreprotectlog%'[s] CoreProtect world name[s]"
+      ],
+      "examples": [],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "EffSecRollback",
+      "name": "Rollback",
+      "documented": true,
+      "description": [
+        "Performs a rollback.",
+        "This effect causes a delay of the script execution.",
+        "Objects specified with 'on' and 'expect on' can be Entity Types, Item Types or Block Data.",
+        "Use 'results' in this section to get the results of the rollback."
+      ],
+      "patterns": [
+        "rollback [action] (data|logs) in [last] %time span% [for %texts%] [except for %texts%] [on %objects%] [except on %objects%] [with ([an] action|actions) %integers%] [in radius %integer%] [at %location%]"
+      ],
+      "examples": [],
+      "since": [
+        "0.3.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "EffSecLookup",
+      "name": "Lookup",
+      "documented": true,
+      "description": [
+        "Performs a lookup.",
+        "This effect causes a delay of the script execution.",
+        "Objects specified with 'on' and 'expect on' can be Entity Data, Entity Types, Item Types or Block Data.",
+        "Use 'results' in this section to get the results of the lookup."
+      ],
+      "patterns": [
+        "lookup [action] (data|logs) in [last] %time span% [for %texts%] [except for %texts%] [on %objects%] [except on %objects%] [with ([an] action|actions) %integers%] [in radius %integer%] [at %location%]"
+      ],
+      "examples": [
+        "lookup logs in a month in radius 5 at location of player:",
+        "    set {_lookup::*} to results"
+      ],
+      "since": [
+        "0.3.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    },
+    {
+      "id": "EffSecRestore",
+      "name": "Restore",
+      "documented": true,
+      "description": [
+        "Performs a restore.",
+        "This effect causes a delay of the script execution.",
+        "Objects specified with 'on' and 'expect on' can be Entity Data, Entity Types, Item Types or Block Data.",
+        "Use 'results' in this section to get the results of the restore."
+      ],
+      "patterns": [
+        "restore [action] (data|logs) in [last] %time span% [for %texts%] [except for %texts%] [on %objects%] [except on %objects%] [with ([an] action|actions) %integers%] [in radius %integer%] [at %location%]"
+      ],
+      "examples": [],
+      "since": [
+        "0.3.0"
+      ],
+      "requiredPlugins": [
+        "CoreProtect"
+      ]
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "coreprotectlog",
+      "name": "CoreProtect Log",
+      "documented": true,
+      "description": [
+        "A result of lookup on CoreProtect logs."
+      ],
+      "patterns": [
+        "coreprotectlog"
+      ],
+      "examples": [
+        "function log_to_text(log: coreprotectlog) :: text:",
+        "    return \"%user name of {_log}% acted to %action of {_log}% a block at %date of {_log}%\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 32,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

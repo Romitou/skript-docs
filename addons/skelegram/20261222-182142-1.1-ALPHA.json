@@ -1,0 +1,512 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skelegram",
+    "version": "1.1-ALPHA",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "on_telegram_message",
+      "name": "On On Telegram Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "telegram message"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "on_telegram_callback_query",
+      "name": "On On Telegram Callback Query",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[telegram] callback query [[with data] %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffTelegramClearAllSessions",
+      "name": "Telegram Clear All Sessions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(clear|stop) all telegram sessions"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTelegramClearSession",
+      "name": "Telegram Clear Session",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(clear|stop) telegram session of bot %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTelegramDeleteMessage",
+      "name": "Telegram Delete Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "delete telegram message %types.telegrammessage% [with bot %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTelegramAnswerCallbackQuery",
+      "name": "Telegram Answer Callback Query",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[telegram] answer to callback query %types.callbackquery% with %text%",
+        "[telegram] answer to callback query %types.callbackquery% with %text% with popup"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTelegramBotLogin",
+      "name": "Telegram Bot Login",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "telegram login to bot %text% with token %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTelegramForwardMessage",
+      "name": "Telegram Forward Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "forward telegram message %types.telegrammessage% to %types.telegramuser/types.telegramchat/number% [with bot %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTelegramCopyMessage",
+      "name": "Telegram Copy Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "copy telegram message %types.telegrammessage% to %types.telegramuser/types.telegramchat/number% [with bot %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTelegramEditMessage",
+      "name": "Telegram Edit Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "edit telegram message %types.telegrammessage% to %types.telegrammessage/text% [with bot %text%]",
+        "edit telegram message %types.telegrammessage% to %types.telegrammessage/text% with markdown [with bot %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTelegramReplyMessage",
+      "name": "Telegram Reply Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reply to telegram message %types.telegrammessage% with %types.telegrammessage/text% [with bot %text%]",
+        "reply to telegram message %types.telegrammessage% with %types.telegrammessage/text% with markdown [with bot %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTelegramSendMessage",
+      "name": "Telegram Send Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send telegram message %text/types.telegrammessage% to %types.telegramuser/types.telegramchat/number% [with bot %text%]",
+        "send telegram message %text/types.telegrammessage% with markdown to %types.telegramuser/types.telegramchat/number% [with bot %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprTelegramNewMessage",
+      "name": "Telegram New Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[[a] new] telegram message with text %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "telegram message"
+    },
+    {
+      "id": "ExprTelegramLastSentMessage",
+      "name": "Telegram Last Sent Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] last sent [telegram] message [with bot %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "telegram message"
+    },
+    {
+      "id": "ExprTelegramNewInlineKeyboard",
+      "name": "Telegram New Inline Keyboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] [telegram] inline keyboard [markup] [with button[s] %types.inlinebutton%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "inline keyboard"
+    },
+    {
+      "id": "ExprTelegramNewInlineButton",
+      "name": "Telegram New Inline Button",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] [telegram] inline [keyboard] button with text %text%",
+        "[a] [new] [telegram] inline [keyboard] button with text %text% with url %text%",
+        "[a] [new] [telegram] inline [keyboard] button with text %text% with callback data %text%",
+        "[a] [new] [telegram] inline [keyboard] button with text %text% with switch inline %text%",
+        "[a] [new] [telegram] inline [keyboard] button with text %text% with switch inline current chat %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "inline button"
+    },
+    {
+      "id": "ExprTelegramInlineKeyboardRow",
+      "name": "Telegram Inline Keyboard Row",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] %number%(st|nd|rd|th) row of [the] [inline] keyboard %types.inlinekeyboard%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "inline button"
+    },
+    {
+      "id": "ExprTelegramFullName",
+      "name": "Telegram Full Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] full name of %types.telegramuser/types.telegramchat%",
+        "%types.telegramuser/types.telegramchat%'[s] full name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTelegramText",
+      "name": "Telegram Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] text of %types.telegrammessage/types.inlinebutton%",
+        "%types.telegrammessage/types.inlinebutton%'[s] text"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTelegramInlineButtonUrl",
+      "name": "Telegram Inline Button Url",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] url of %types.inlinebutton%",
+        "%types.inlinebutton%'[s] url"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTelegramMessageInlineKeyboard",
+      "name": "Telegram Message Inline Keyboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [inline] keyboard of %types.telegrammessage%",
+        "%types.telegrammessage%'[s] [inline] keyboard"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "inline keyboard"
+    },
+    {
+      "id": "ExprTelegramChatType",
+      "name": "Telegram Chat Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] type of %types.telegramchat%",
+        "%types.telegramchat%'[s] type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTelegramId",
+      "name": "Telegram Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] id of %types.telegramuser/types.telegramchat/types.telegrammessage/types.callbackquery%",
+        "%types.telegramuser/types.telegramchat/types.telegrammessage/types.callbackquery%'[s] id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprTelegramLanguage",
+      "name": "Telegram Language",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] language of %types.telegramuser%",
+        "%types.telegramuser%'[s] language"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTelegramMessageInReplyTo",
+      "name": "Telegram Message In Reply To",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] replied message of %types.telegrammessage%",
+        "%types.telegrammessage%'[s] replied message"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "telegram message"
+    },
+    {
+      "id": "ExprTelegramUsername",
+      "name": "Telegram Username",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] username of %types.telegramuser/types.telegramchat/types.telegrambot%",
+        "%types.telegramuser/types.telegramchat/types.telegrambot%'[s] username"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTelegramSender",
+      "name": "Telegram Sender",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] sender of %types.telegrammessage/types.callbackquery%",
+        "%types.telegrammessage/types.callbackquery%'[s] sender"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "telegram user"
+    },
+    {
+      "id": "ExprTelegramCallbackData",
+      "name": "Telegram Callback Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] callback data of %types.inlinebutton/types.callbackquery%",
+        "%types.inlinebutton/types.callbackquery%'[s] callback data"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTelegramChat",
+      "name": "Telegram Chat",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] chat of %types.telegrammessage%",
+        "%types.telegrammessage%'[s] chat"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "telegram chat"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "telegrammessage",
+      "name": "telegram message",
+      "documented": true,
+      "description": [
+        "Represents a telegram message object."
+      ],
+      "patterns": [
+        "telegrammessage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "telegramuser",
+      "name": "telegram user",
+      "documented": true,
+      "description": [
+        "Represents a telegram user object."
+      ],
+      "patterns": [
+        "telegramuser"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "telegramchat",
+      "name": "telegram chat",
+      "documented": true,
+      "description": [
+        "Represents a telegram chat object."
+      ],
+      "patterns": [
+        "telegramchat"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "inlinekeyboard",
+      "name": "inline keyboard",
+      "documented": true,
+      "description": [
+        "Represents a telegram inline keyboard object."
+      ],
+      "patterns": [
+        "inlinekeyboard"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "inlinebutton",
+      "name": "inline button",
+      "documented": true,
+      "description": [
+        "Represents a telegram inline button object."
+      ],
+      "patterns": [
+        "inlinebutton"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "callbackquery",
+      "name": "callback query",
+      "documented": true,
+      "description": [
+        "Represents a telegram callback query object."
+      ],
+      "patterns": [
+        "callbackquery"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "telegrambot",
+      "name": "telegram bot",
+      "documented": true,
+      "description": [
+        "Represents a telegram bot object."
+      ],
+      "patterns": [
+        "telegrambot"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 36,
+    "ambiguous": 0,
+    "undocumented": 29
+  }
+}

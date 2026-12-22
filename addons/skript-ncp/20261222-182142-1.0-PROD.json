@@ -1,0 +1,138 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-NCP",
+    "version": "1.0-PROD",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "any_check_failure",
+      "name": "On any check failure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[any] check failure"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "for_check_failure",
+      "name": "On for check failure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "check failure (for|of) %(check types|checktypes)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsExempt",
+      "name": "Player Is Exempt",
+      "documented": true,
+      "description": [
+        "Checks whether the given player is exempt from the given check."
+      ],
+      "patterns": [
+        "%players% (is|are) exempt (from|of) %(check types|checktypes)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCannotFreeze",
+      "name": "Player Cannot Freeze",
+      "documented": true,
+      "description": [
+        "Checks whether the given player has any type of material that prevents them from freezing."
+      ],
+      "patterns": [
+        "%players% (is|are) immune to freezing",
+        "%players% (isn't|is not|aren't|are not) immune to freezing"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffExemptCheck",
+      "name": "Exempt Player",
+      "documented": true,
+      "description": [
+        "Exempt or unexempt a player from a NoCheatPlus check type."
+      ],
+      "patterns": [
+        "make %player% [un]exempt from %(check types|checktypes)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprViolationHistory",
+      "name": "Player Violation History",
+      "documented": true,
+      "description": [
+        "Return the violations of a player for the session."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] violation[s] [level(s)] (of|for) %players%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "types.ncpviolationlevel"
+    },
+    {
+      "id": "ExprVLAmt",
+      "name": "Violation Level Amount",
+      "documented": true,
+      "description": [
+        "Return the sum or maximum amount of a given violation level."
+      ],
+      "patterns": [
+        "(sum|max[imum]) [amount] for check %(check types|checktypes)% of %players%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 7,
+    "ambiguous": 0,
+    "undocumented": 2
+  }
+}

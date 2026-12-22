@@ -3,7 +3,68 @@
   "slug": "skellett",
   "name": "Skellett",
   "repo": "TheLimeGlass/Skellett",
+  "latest": "20261222-182142-2.0.10",
   "generations": [
+    {
+      "id": "20261222-182142-2.0.10",
+      "release": {
+        "tag": "2.0.10",
+        "name": "2.0.10",
+        "url": "https://github.com/TheLimeGlass/Skellett/releases/tag/2.0.10",
+        "publishedAt": "2024-02-21T18:10:51Z"
+      },
+      "assetId": 152826011,
+      "assetName": "Skellett-2.0.10.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Skellett/releases/download/2.0.10/Skellett-2.0.10.jar",
+      "jarSha256": "7df881b00cbc5d48cea7049974929fddac231efa3fea72ed7c809d213c2335fb",
+      "reason": "retry: fallback images changed",
+      "status": "succeeded",
+      "file": "20261222-182142-2.0.10.json",
+      "changes": "20261222-182142-2.0.10.changes.json",
+      "changeSummary": {
+        "added": 215,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 215,
+      "plugin": {
+        "name": "Skellett",
+        "version": "2.0.10",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2",
+      "minecraft": "1.21.4",
+      "skript": "2.10.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2"
+        }
+      ],
+      "dependencies": [
+        "LibsDisguises",
+        "packetevents"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 4 libraries from plugin.yml (ch.ethz.globis.phtree:phtree:2.8.2, org.joml:joml:1.10.9, it.unimi.dsi:fastutil:8.5.16, team.unnamed:mocha:3.0.0).",
+        "Skellett did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "Skellett did not work on Minecraft 1.21.11 with Skript 2.14.3 (TARGET_NOT_ENABLED)",
+        "Optional dependencies absent from deps.json: Holograms. The syntaxes Skellett only registers when they are installed are missing.",
+        "No version of Citizens in deps.json runs on Minecraft 1.21.4: the syntaxes Skellett only registers with them are missing."
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-181713-2.0.10",
       "release": {

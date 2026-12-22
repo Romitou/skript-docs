@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "addon": "skworldguard",
+  "generation": "20261222-182142-2.3.542",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffDeleteRegion",
+      "name": "Delete Region"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddMember",
+      "name": "Add Member"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveOwner",
+      "name": "Remove Owner"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddOwner",
+      "name": "Add Owner"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveMember",
+      "name": "Remove Member"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetFlag",
+      "name": "Set Flag"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateRegion",
+      "name": "Create Region"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

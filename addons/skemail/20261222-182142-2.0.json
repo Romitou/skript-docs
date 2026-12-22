@@ -1,0 +1,672 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkEmail",
+    "version": "2.0",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "mail_connection_event",
+      "name": "On Mail Connection Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[e]mail connect(ed|ion)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "mail_folder_renamed_event",
+      "name": "On Mail Folder Renamed Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[[e]mail] folder renamed"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "email_sent_event",
+      "name": "On Email Sent Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[e]mail (sent|transport)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "mail_folder_created_event",
+      "name": "On Mail Folder Created Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[[e]mail] folder created"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "mail_folder_deleted_event",
+      "name": "On Mail Folder Deleted Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[[e]mail] folder deleted"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "mail_disconnection_event",
+      "name": "On Mail Disconnection Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[e]mail disconnect(ed|ion)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "email_received_event",
+      "name": "On Email Received Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[e]mail receive[d]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "email_removed_event",
+      "name": "On Email Removed Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[e]mail (remove|delete)[d]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffDisconnection",
+      "name": "Disconnection",
+      "documented": true,
+      "description": [
+        "Disconnection from one of your connected account."
+      ],
+      "patterns": [
+        "[(sync|async)] (logout|disconnect) %text% [from [all] connected [e]mail[s]]"
+      ],
+      "examples": [
+        "disconnect \"myemail@gmail.com\" from all connected mails"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffConnection",
+      "name": "Connection",
+      "documented": true,
+      "description": [
+        "Connect to your email account."
+      ],
+      "patterns": [
+        "[(sync|async)] (login|connect) to %types.emailservice% [(account|session)] [(with|as|from) (address|user[name]|[e]mail)] %text% (and|using) [with] [pass[word]] %text% [as %text%] [and store [it] in %objects%]"
+      ],
+      "examples": [
+        "login to gmail session \"email address of connection\" using pass \"password of the email address\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendEmail",
+      "name": "Send Email",
+      "documented": true,
+      "description": [
+        "Send an email"
+      ],
+      "patterns": [
+        "[(sync|async)] send %types.email% [to %text%] [(using|with) (%types.session%|%text%)]"
+      ],
+      "examples": [
+        "command send:\ttrigger:\t\tmake new email:\t\t\tset object of email to \"Look this email, it's awesome!\"\t\t\tset body of email to \"Hey dude, %nl% I got a cat, what name can I give him?\"\t\t\tset receiver of email to \"mybestfriend@gmailcom\"\t\tsend last email created"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastEmailCreated",
+      "name": "Last Email Created",
+      "documented": true,
+      "description": [
+        "Returns the email that was last made in a email scope"
+      ],
+      "patterns": [
+        "[the] last[ly] [e]mail (made|created|did)"
+      ],
+      "examples": [
+        "set {_email} to the last email created"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Email"
+    },
+    {
+      "id": "ExprService",
+      "name": "Service",
+      "documented": true,
+      "description": [
+        "Returns the specified mail service. This service must to be loaded before use it."
+      ],
+      "patterns": [
+        "[new] \u003c\\w+\u003e (service|session)"
+      ],
+      "examples": [
+        "command /login:\n\ttrigger:\n\t\tset {_service} to new gmail service\n\t\tlogin to {_service} from mail \"myemail@gmail.com\" and password \"my password\""
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Email Service"
+    },
+    {
+      "id": "ExprLastEmailSent",
+      "name": "Last Email Sent",
+      "documented": true,
+      "description": [
+        "Returns the email that was last sent."
+      ],
+      "patterns": [
+        "[the] last[ly] [e]mail (sent|transported)"
+      ],
+      "examples": [
+        "set {_email} to the last email sent"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Email"
+    },
+    {
+      "id": "ExprEmail",
+      "name": "Email expression",
+      "documented": true,
+      "description": [
+        "If it isn't inside an email scope, this expression returns a new Email. If it is inside of an email scope, it returns the email that belongs to that scope."
+      ],
+      "patterns": [
+        "[(the|an|[a] new|this|that)] [e]mail [(creator|build[er])]"
+      ],
+      "examples": [
+        "# outside a scope",
+        "set {_e} to a new email",
+        "# or in a scope",
+        "make a new email:",
+        "\tset object of email to \"TEST\"",
+        "\tset body of email to \"Hey! That's a test!\"",
+        "\tset receiver of email to \"hey@gmailcom\"",
+        "\tadd \"plugins/myfile.txt\" to attachments of email",
+        "set {_email} to last email"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Email"
+    },
+    {
+      "id": "ExprLastConnection",
+      "name": "Last Connection",
+      "documented": true,
+      "description": [
+        "Returns the last account connected."
+      ],
+      "patterns": [
+        "[the] last[ly] [connected] (account|session)"
+      ],
+      "examples": [
+        "set {_last session} to the last session"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Session Type"
+    },
+    {
+      "id": "ExprAuthorsOfEmail",
+      "name": "Author/From part of Email",
+      "documented": true,
+      "description": [
+        "Returns the author/from part of an email. Can be set in a email scope"
+      ],
+      "patterns": [
+        "(author[s]|from[s] part) of %types.email%",
+        "%types.email%'s (author[s]|from[s] part)"
+      ],
+      "examples": [
+        "make new email:",
+        "\tset author of email to \"Test\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Address Type"
+    },
+    {
+      "id": "ExprReceiversOfEmail",
+      "name": "Receiver/Recipients of Email",
+      "documented": true,
+      "description": [
+        "Returns the receivers/recipients of an email. Can be set in a email scope"
+      ],
+      "patterns": [
+        "%types.email%'s (receiver|recipient)[s]",
+        "(receiver|recipient)[s] of %types.email%"
+      ],
+      "examples": [
+        "make new email:",
+        "\tset receiver of email to \"myfriend@gmail.com\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Address Type"
+    },
+    {
+      "id": "ExprIAddress",
+      "name": "IAddress",
+      "documented": true,
+      "description": [
+        "Returns a internet address from a string."
+      ],
+      "patterns": [
+        "%text% as %types.recipienttype%"
+      ],
+      "examples": [],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "IAddress"
+    },
+    {
+      "id": "ExprLastEmails",
+      "name": "Last Emails",
+      "documented": true,
+      "description": [
+        "Return last received mails in a box."
+      ],
+      "patterns": [
+        "last[ly] [%integer%] [e]mail[s] [in [(folder|dir)] (%text%|%types.folder%)] [(using|with) (%types.session%|%text%)]",
+        "[e]mail[s] from %integer% to %integer% [in [(folder|dir)] (%text%|%types.folder%)] [(using|with) (%types.session%|%text%)]"
+      ],
+      "examples": [
+        "command read:\n\ttrigger:\n\t\tset {_mails::*} to last 2 mails\n\t\tbroadcast \"The author of the last received mail is %author of {_mails::1}%\""
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Email"
+    },
+    {
+      "id": "ExprAttachFilesOfEmail",
+      "name": "Attach files of Email",
+      "documented": true,
+      "description": [
+        "Returns attach files of an email. Can be set in a email scope"
+      ],
+      "patterns": [
+        "%types.email%['s] (attached file|attachment)[s]",
+        "(attached file|attachment)[s] of %types.email%"
+      ],
+      "examples": [
+        "make new email:",
+        "\tset attachment of email to \"plugin/myfile.txt\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSMTPPortOfService",
+      "name": "SMTP Port of Email Service",
+      "documented": true,
+      "description": [
+        "Returns the smtp port of an email service. Can be set in a email service scope"
+      ],
+      "patterns": [
+        "[the] smtp(-|_| )port of %types.emailservice%",
+        "%types.emailservice%'[s] smtp(-|_| )port"
+      ],
+      "examples": [
+        "make new email service:",
+        "\tset smtp port of service to 900"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNameOfService",
+      "name": "Name of Email Service",
+      "documented": true,
+      "description": [
+        "Returns the name of an email service. Can be set in a email service scope"
+      ],
+      "patterns": [
+        "[the] service name of %types.emailservice%",
+        "%types.emailservice%'[s] service name"
+      ],
+      "examples": [
+        "make new email service:",
+        "\tset name of service to \"My service\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSMTPAddressOfService",
+      "name": "SMTP Address of Email Service",
+      "documented": true,
+      "description": [
+        "Returns the smtp address of an email service. Can be set in a email service scope"
+      ],
+      "patterns": [
+        "[the] smtp(-|_| )address of %types.emailservice%",
+        "%types.emailservice%'[s] smtp(-|_| )address"
+      ],
+      "examples": [
+        "make new email service:",
+        "\tset smtp address of service to \"smtp.myservice.com\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBodyOfEmail",
+      "name": "Body of Email",
+      "documented": true,
+      "description": [
+        "Returns the body of an email. Can be set in a email scope"
+      ],
+      "patterns": [
+        "[the] (body|content) of %types.email%",
+        "%types.email%'[s] (body|content)"
+      ],
+      "examples": [
+        "make new email:",
+        "\tset body of email to \"welcome on my new server!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSubjectOfEmail",
+      "name": "Object of Email",
+      "documented": true,
+      "description": [
+        "Returns the object of an email. Can be set in a email scope"
+      ],
+      "patterns": [
+        "[the] (title|subject|object) of %types.email%",
+        "%types.email%'[s] (title|subject|object)"
+      ],
+      "examples": [
+        "make new email:",
+        "\tset object of email to \"Test\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSentDateOfEmail",
+      "name": "Sent Date of Email",
+      "documented": true,
+      "description": [
+        "Returns the sent date of an email. Can be set in a email scope"
+      ],
+      "patterns": [
+        "[the] sent date of %types.email%",
+        "%types.email%'[s] sent date"
+      ],
+      "examples": [
+        "make new email:",
+        "\tset sent date of email to \"welcome on my new server!\""
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprIMAPPortOfService",
+      "name": "IMAP Port of Email Service",
+      "documented": true,
+      "description": [
+        "Returns the imap port of an email service. Can be set in a email service scope"
+      ],
+      "patterns": [
+        "[the] imap(-|_| )port of %types.emailservice%",
+        "%types.emailservice%'[s] imap(-|_| )port"
+      ],
+      "examples": [
+        "make new email service:",
+        "\tset imap port of service to 900"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprIMAPAddressOfService",
+      "name": "IMAP Address of Email Service",
+      "documented": true,
+      "description": [
+        "Returns the imap address of an email service. Can be set in a email service scope"
+      ],
+      "patterns": [
+        "[the] imap(-|_| )address of %types.emailservice%",
+        "%types.emailservice%'[s] imap(-|_| )address"
+      ],
+      "examples": [
+        "make new email service:",
+        "\tset imap address of service to \"imap.myservice.com\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ScopeEmailCreation",
+      "name": "Scope Email Creation",
+      "documented": true,
+      "description": [
+        "Scope for mail creation"
+      ],
+      "patterns": [
+        "(make|do|create) [new] [e]mail [(using|with|for) [account] (%types.session%|%text%)]"
+      ],
+      "examples": [
+        "make new email:",
+        "\tset author of email to \"myemail@gmail.com\"",
+        "\tset receiver of email to \"receiver@gmail.com\"",
+        "\tset object of email to \"Welcome\"",
+        "\tset body of email to \"Welcome on my new server!\"",
+        "\tset attach file of email to \"plugin/Test/myfile.txt\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "email",
+      "name": "Email",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "email"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "internetaddress",
+      "name": "Internet Address Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "internetaddress"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "session",
+      "name": "Session Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "session"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "address",
+      "name": "Address Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "address"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "folder",
+      "name": "Folder Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "folder"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "recipienttype",
+      "name": "Recipient Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "recipienttype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "emailservice",
+      "name": "Email Service",
+      "documented": true,
+      "description": [
+        "A email service like Gmail. Store smtp and imap, port and address."
+      ],
+      "patterns": [
+        "emailservice"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "iaddress",
+      "name": "IAddress",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "iaddress"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 38,
+    "ambiguous": 0,
+    "undocumented": 8
+  }
+}

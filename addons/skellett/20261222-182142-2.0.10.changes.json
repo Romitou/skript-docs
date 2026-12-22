@@ -1,0 +1,1085 @@
+{
+  "formatVersion": 1,
+  "addon": "skellett",
+  "generation": "20261222-182142-2.0.10",
+  "added": [
+    {
+      "category": "event",
+      "id": "fishing",
+      "name": "On Fishing"
+    },
+    {
+      "category": "event",
+      "id": "[on]_([item]_enchant_prepare|prepare_[item]_enchant):",
+      "name": "On [on] ([item] enchant prepare|prepare [item] enchant):"
+    },
+    {
+      "category": "event",
+      "id": "[on]_[player]_map_[(initialize|open)]:",
+      "name": "On [on] [player] map [(initialize|open)]:"
+    },
+    {
+      "category": "event",
+      "id": "[on]_[skellett]_brew[ing]:",
+      "name": "On [on] [skellett] brew[ing]:"
+    },
+    {
+      "category": "event",
+      "id": "(multi[ple]|double)[_][block][_]place",
+      "name": "On (multi[ple]|double)[ ][block][ ]place"
+    },
+    {
+      "category": "event",
+      "id": "off[_]hand_(switch|move)",
+      "name": "On off[ ]hand (switch|move)"
+    },
+    {
+      "category": "event",
+      "id": "creative_inventory_click",
+      "name": "On creative inventory click"
+    },
+    {
+      "category": "event",
+      "id": "entity_teleport",
+      "name": "On entity teleport"
+    },
+    {
+      "category": "event",
+      "id": "(vehicle|minecart|boat)_move",
+      "name": "On (vehicle|minecart|boat) move"
+    },
+    {
+      "category": "event",
+      "id": "entity_block_(change|modify)",
+      "name": "On entity block (change|modify)"
+    },
+    {
+      "category": "event",
+      "id": "bre[e]d[ing]",
+      "name": "On bre[e]d[ing]"
+    },
+    {
+      "category": "event",
+      "id": "[entity]_(un(leash|lead)|(leash|lead)_break)",
+      "name": "On [entity] (un(leash|lead)|(leash|lead) break)"
+    },
+    {
+      "category": "event",
+      "id": "[entity]_(elytra|glide)_[toggle]",
+      "name": "On [entity] (elytra|glide) [toggle]"
+    },
+    {
+      "category": "event",
+      "id": "brew[ing]_[stand]_fuel_[increase]",
+      "name": "On brew[ing] [stand] fuel [increase]"
+    },
+    {
+      "category": "event",
+      "id": "([item]_anvil_prepare|prepare_[item]_anvil)",
+      "name": "On ([item] anvil prepare|prepare [item] anvil)"
+    },
+    {
+      "category": "event",
+      "id": "slime_split",
+      "name": "On slime split"
+    },
+    {
+      "category": "event",
+      "id": "spawner_spawn",
+      "name": "On spawner spawn"
+    },
+    {
+      "category": "event",
+      "id": "(unhang|[entity]_unhung)",
+      "name": "On (unhang|[entity] unhung)"
+    },
+    {
+      "category": "event",
+      "id": "(hang|[entity]_hung)",
+      "name": "On (hang|[entity] hung)"
+    },
+    {
+      "category": "event",
+      "id": "([un]hang[ing]|[un]hung)_[entity]_(remove|break|destroy|damage)",
+      "name": "On ([un]hang[ing]|[un]hung) [entity] (remove|break|destroy|damage)"
+    },
+    {
+      "category": "event",
+      "id": "[on]_entity_sho[o]t:",
+      "name": "On [on] entity sho[o]t:"
+    },
+    {
+      "category": "condition",
+      "id": "CondBossBarFlag",
+      "name": "Boss Bar Flag"
+    },
+    {
+      "category": "condition",
+      "id": "CondBossBarPlayer",
+      "name": "Boss Bar Player"
+    },
+    {
+      "category": "condition",
+      "id": "CondClientTimeRelative",
+      "name": "Client Time Relative"
+    },
+    {
+      "category": "condition",
+      "id": "CondObjectiveExists",
+      "name": "Objective Exists"
+    },
+    {
+      "category": "condition",
+      "id": "CondObjectiveIsModifiable",
+      "name": "Objective Is Modifiable"
+    },
+    {
+      "category": "condition",
+      "id": "CondTeamHasEntry",
+      "name": "Team Has Entry"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSticky",
+      "name": "Is Sticky"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAdult",
+      "name": "Is Adult"
+    },
+    {
+      "category": "condition",
+      "id": "CondMapBeingHandled",
+      "name": "Map Being Handled"
+    },
+    {
+      "category": "condition",
+      "id": "CondStylishExists",
+      "name": "Stylish Exists"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasCooldown",
+      "name": "Has Cooldown"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsOfRow",
+      "name": "Is Of Row"
+    },
+    {
+      "category": "condition",
+      "id": "CondScoreboardExists",
+      "name": "Scoreboard Exists"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanSeePlayer",
+      "name": "Can See Player"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanBreed",
+      "name": "Can Breed"
+    },
+    {
+      "category": "condition",
+      "id": "CondVirtualMap",
+      "name": "Virtual Map"
+    },
+    {
+      "category": "condition",
+      "id": "CondLineOfSight",
+      "name": "Line Of Sight"
+    },
+    {
+      "category": "condition",
+      "id": "CondBossBarVisible",
+      "name": "Boss Bar Visible"
+    },
+    {
+      "category": "condition",
+      "id": "CondCollidable",
+      "name": "Collidable"
+    },
+    {
+      "category": "condition",
+      "id": "ConfSleepIgnored",
+      "name": "Conf Sleep Ignored"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterBossBar",
+      "name": "Unregister Boss Bar"
+    },
+    {
+      "category": "effect",
+      "id": "SetBossBarVisible",
+      "name": "Set Boss Bar Visible"
+    },
+    {
+      "category": "effect",
+      "id": "EffFireworkBoost",
+      "name": "Firework Boost"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteScoreboard",
+      "name": "Delete Scoreboard"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterObjective",
+      "name": "Register Objective"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterObjective",
+      "name": "Unregister Objective"
+    },
+    {
+      "category": "effect",
+      "id": "EffScoreboardClearSlot",
+      "name": "Scoreboard Clear Slot"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetEntryScores",
+      "name": "Reset Entry Scores"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterTeam",
+      "name": "Register Team"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeamAddEntry",
+      "name": "Team Add Entry"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeamRemoveEntry",
+      "name": "Team Remove Entry"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterTeam",
+      "name": "Unregister Team"
+    },
+    {
+      "category": "effect",
+      "id": "EffStylishSlotCreate",
+      "name": "Stylish Slot Create"
+    },
+    {
+      "category": "effect",
+      "id": "EffChunkUnload",
+      "name": "Chunk Unload"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetInventoryProperty",
+      "name": "Set Inventory Property"
+    },
+    {
+      "category": "effect",
+      "id": "EffMapDrawImage",
+      "name": "Map Draw Image"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateNametag",
+      "name": "Create Nametag"
+    },
+    {
+      "category": "effect",
+      "id": "EffStylishDelete",
+      "name": "Stylish Delete"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendMap",
+      "name": "Send Map"
+    },
+    {
+      "category": "effect",
+      "id": "EffMapDrawCursor",
+      "name": "Map Draw Cursor"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetNametagPrefix",
+      "name": "Reset Nametag Prefix"
+    },
+    {
+      "category": "effect",
+      "id": "EffMapDrawText",
+      "name": "Map Draw Text"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntityEffect",
+      "name": "Entity Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffChunkLoad",
+      "name": "Chunk Load"
+    },
+    {
+      "category": "effect",
+      "id": "EffStylishSlotDelete",
+      "name": "Stylish Slot Delete"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemovePlayerNametag",
+      "name": "Remove Player Nametag"
+    },
+    {
+      "category": "effect",
+      "id": "EffManageMap",
+      "name": "Manage Map"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetNametag",
+      "name": "Reset Nametag"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteNametag",
+      "name": "Delete Nametag"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetNametagSuffix",
+      "name": "Reset Nametag Suffix"
+    },
+    {
+      "category": "effect",
+      "id": "EffClearSlot",
+      "name": "Clear Slot"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetNametagPrefix",
+      "name": "Set Nametag Prefix"
+    },
+    {
+      "category": "effect",
+      "id": "EffBabyAdult",
+      "name": "Baby Adult"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterMap",
+      "name": "Unregister Map"
+    },
+    {
+      "category": "effect",
+      "id": "EffStylishCreate",
+      "name": "Stylish Create"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetNametagSuffix",
+      "name": "Set Nametag Suffix"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddPlayerNametag",
+      "name": "Add Player Nametag"
+    },
+    {
+      "category": "effect",
+      "id": "EffLeashBlock",
+      "name": "Leash Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBars",
+      "name": "Boss Bars"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewBossBar",
+      "name": "New Boss Bar"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChunkOutlineBlocks",
+      "name": "Chunk Outline Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingHook",
+      "name": "Fishing State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingState",
+      "name": "Fishing State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInstaBreak",
+      "name": "Insta Break"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOperators",
+      "name": "Operators"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBreedingItem",
+      "name": "Breeding Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBreedingBreeder",
+      "name": "Breeding Breeder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBreedingEntity",
+      "name": "Breeding Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBreedingXP",
+      "name": "Breeding XP"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBreedingFather",
+      "name": "Breeding Father"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBreedingMother",
+      "name": "Breeding Mother"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnleashReason",
+      "name": "Unleash Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnleashHitch",
+      "name": "Unleash Hitch"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetScoreboard",
+      "name": "Get Scoreboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewScoreboard",
+      "name": "New Scoreboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerScoreboard",
+      "name": "Player Scoreboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetObjective",
+      "name": "Get Objective"
+    },
+    {
+      "category": "expression",
+      "id": "ExprObjectiveCriteria",
+      "name": "Objective Criteria"
+    },
+    {
+      "category": "expression",
+      "id": "ExprObjectives",
+      "name": "Objectives"
+    },
+    {
+      "category": "expression",
+      "id": "ExprObjectivesByCriteria",
+      "name": "Objectives By Criteria"
+    },
+    {
+      "category": "expression",
+      "id": "ExprObjectiveDisplayName",
+      "name": "Objective Display Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprObjectiveName",
+      "name": "Objective Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprObjectiveDisplaySlot",
+      "name": "Objective Display Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprObjectiveGetScore",
+      "name": "Objective Get Score"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntries",
+      "name": "Entries"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetEntryTeam",
+      "name": "Get Entry Team"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetEntryScores",
+      "name": "Get Entry Scores"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeams",
+      "name": "Teams"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetTeam",
+      "name": "Get Team"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreEntry",
+      "name": "Score Entry"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreObjective",
+      "name": "Score Objective"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScore",
+      "name": "Score"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamFriendlyFire",
+      "name": "Team Friendly Fire"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamFriendlyInvisibles",
+      "name": "Team Friendly Invisibles"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamDisplayName",
+      "name": "Team Display Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamEntries",
+      "name": "Team Entries"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamName",
+      "name": "Team Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamOptions",
+      "name": "Team Options"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamPrefix",
+      "name": "Team Prefix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamSuffix",
+      "name": "Team Suffix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeamSize",
+      "name": "Team Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventMap",
+      "name": "Event Map"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingInventory",
+      "name": "Brewing Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShootGetArrow",
+      "name": "Shoot Get Arrow"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTick",
+      "name": "Tick"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShootArrowSpeed",
+      "name": "Shoot Arrow Speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClickedCursor",
+      "name": "Clicked Cursor"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemsWithinEntity",
+      "name": "Items Within Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHangingRemover",
+      "name": "Hanging Remover"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMap",
+      "name": "New Map"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClickedSlotType",
+      "name": "Clicked Slot Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClickedItem",
+      "name": "Clicked Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClickedRow",
+      "name": "Clicked Row"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClickedRawSlot",
+      "name": "Clicked Raw Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShootGetBow",
+      "name": "Shoot Get Bow"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpreadSource",
+      "name": "Spread Source"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHangingCause",
+      "name": "Hanging Cause"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderCrystalBase",
+      "name": "Ender Crystal Base"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimeValues",
+      "name": "Time Values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStylishTitle",
+      "name": "Stylish Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStylishSlotNumber",
+      "name": "Stylish Slot Number"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingInventoryIngredient",
+      "name": "Brewing Inventory Ingredient"
+    },
+    {
+      "category": "expression",
+      "id": "ExprImageFile",
+      "name": "Image File"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRoundDecimal",
+      "name": "Round Decimal"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSneakState",
+      "name": "Sneak State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCanvasPixel",
+      "name": "Canvas Pixel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityFarAway",
+      "name": "Entity Far Away"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapCursors",
+      "name": "Map Cursors"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAmountOfDroppedItem",
+      "name": "Amount Of Dropped Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStylishSlotText",
+      "name": "Stylish Slot Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventorySize",
+      "name": "Inventory Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerInventoryCursor",
+      "name": "Player Inventory Cursor"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPistonPower",
+      "name": "Piston Power"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingInventoryTime",
+      "name": "Brewing Inventory Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNumbersOfString",
+      "name": "Numbers Of String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStatistics",
+      "name": "Statistics"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCursorVisible",
+      "name": "Cursor Visible"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingInventoryFuelTime",
+      "name": "Brewing Inventory Fuel Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSprintState",
+      "name": "Sprint State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStylishSlotBoard",
+      "name": "Stylish Slot Board"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAge",
+      "name": "Age"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRedstoneCurrent",
+      "name": "Redstone Current"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventoryRows",
+      "name": "Inventory Rows"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBreedState",
+      "name": "Breed State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetNametagPrefix",
+      "name": "Get Nametag Prefix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderCrystalBeam",
+      "name": "Ender Crystal Beam"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCursorType",
+      "name": "Cursor Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapCenter",
+      "name": "Map Center"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStylishPlayerBoard",
+      "name": "Stylish Player Board"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCursorCoordinate",
+      "name": "Cursor Coordinate"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapScale",
+      "name": "Map Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPistonReaction",
+      "name": "Piston Reaction"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingInventoryFuel",
+      "name": "Brewing Inventory Fuel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNextEmptySlot",
+      "name": "Next Empty Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCursorDirection",
+      "name": "Cursor Direction"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAgeLock",
+      "name": "Age Lock"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAbsorptionHearts",
+      "name": "Absorption Hearts"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapWorld",
+      "name": "Map World"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetNametagSuffix",
+      "name": "Get Nametag Suffix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxDamageTicks",
+      "name": "Max Damage Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarColours",
+      "name": "Boss Bar Colours"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarFlags",
+      "name": "Boss Bar Flags"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarPlayers",
+      "name": "Boss Bar Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarProgress",
+      "name": "Boss Bar Progress"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarStyles",
+      "name": "Boss Bar Styles"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarTitle",
+      "name": "Boss Bar Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockSave",
+      "name": "Block Save"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityID",
+      "name": "Entity ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingHookEntity",
+      "name": "Fishing Hooked Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHideEnchants",
+      "name": "Hide Enchants"
+    },
+    {
+      "category": "type",
+      "id": "fishinghook",
+      "name": "Fishing Hook"
+    },
+    {
+      "category": "type",
+      "id": "blocksave",
+      "name": "BlockSave"
+    },
+    {
+      "category": "type",
+      "id": "fishingstate",
+      "name": "Fishing State"
+    },
+    {
+      "category": "type",
+      "id": "bossbarflag",
+      "name": "BossBar Flags"
+    },
+    {
+      "category": "type",
+      "id": "bossbarcolor",
+      "name": "BossBar Colour"
+    },
+    {
+      "category": "type",
+      "id": "bossbarstyle",
+      "name": "BossBar Style"
+    },
+    {
+      "category": "type",
+      "id": "bossbar",
+      "name": "bossbar"
+    },
+    {
+      "category": "type",
+      "id": "anvilinventory",
+      "name": "anvilinventory"
+    },
+    {
+      "category": "type",
+      "id": "objective",
+      "name": "scoreboard objective"
+    },
+    {
+      "category": "type",
+      "id": "scoreboard",
+      "name": "scoreboard"
+    },
+    {
+      "category": "type",
+      "id": "score",
+      "name": "scoreboard score"
+    },
+    {
+      "category": "type",
+      "id": "team",
+      "name": "scoreboard team"
+    },
+    {
+      "category": "type",
+      "id": "teamoption",
+      "name": "teamoption"
+    },
+    {
+      "category": "type",
+      "id": "optionstatus",
+      "name": "optionstatus"
+    },
+    {
+      "category": "type",
+      "id": "uuid",
+      "name": "uuid"
+    },
+    {
+      "category": "type",
+      "id": "map",
+      "name": "map"
+    },
+    {
+      "category": "type",
+      "id": "inventoryproperty",
+      "name": "inventoryproperty"
+    },
+    {
+      "category": "type",
+      "id": "brewerinventory",
+      "name": "brewerinventory"
+    },
+    {
+      "category": "type",
+      "id": "mapimage",
+      "name": "mapimage"
+    },
+    {
+      "category": "type",
+      "id": "mapcursor",
+      "name": "mapcursor"
+    },
+    {
+      "category": "type",
+      "id": "entityeffect",
+      "name": "entityeffect"
+    },
+    {
+      "category": "type",
+      "id": "clickedslottype",
+      "name": "clickedslottype"
+    },
+    {
+      "category": "type",
+      "id": "mapscale",
+      "name": "mapscale"
+    },
+    {
+      "category": "type",
+      "id": "pistonreaction",
+      "name": "pistonreaction"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,316 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-Mandzukuo",
+    "version": "1.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "tab_complete",
+      "name": "On Tab Complete",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tab complete"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondMandzuPapiAvailable",
+      "name": "Mandzu Papi Available",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mandzu papi is (installed|available|enabled)",
+        "placeholderapi is (installed|available|enabled)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCustomPlaceholderRegistered",
+      "name": "Custom Placeholder Registered",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mandzu [custom] placeholder %text% is registered",
+        "mandzu [custom] placeholder %text% (isn't|is not) registered"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondYmlExists",
+      "name": "Yml Exists",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "yml [file] %text% exists",
+        "yml [file] %text% does(n't| not) exist"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffUnregisterCustomPlaceholder",
+      "name": "Unregister Custom Placeholder",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unregister mandzu [custom] placeholder %text%",
+        "delete mandzu [custom] placeholder %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateYml",
+      "name": "Create Yml",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [a] yml [file] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetTabCompletions",
+      "name": "Set Tab Completions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] tab completions to %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffClearPlayerPlaceholder",
+      "name": "Clear Player Placeholder",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear mandzu placeholder %text% for %offline player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRegisterCustomPlaceholder",
+      "name": "Register Custom Placeholder",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register mandzu [custom] placeholder %text% (as|with value) %text%",
+        "create mandzu [custom] placeholder %text% (as|with value) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteYmlValue",
+      "name": "Delete Yml Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "delete yml value %text% from %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetGhostBlock",
+      "name": "Reset Ghost Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset [the] [global] ghost block at %location%",
+        "reset [the] ghost block at %location% for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetYmlValue",
+      "name": "Set Yml Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set yml value %text% in %text% to %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetCustomPlaceholder",
+      "name": "Set Custom Placeholder",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "update mandzu [custom] placeholder %text% to %text%",
+        "set mandzu custom placeholder %text% to %text%",
+        "update mandzu [custom] placeholder %text% for %offline player% to %text%",
+        "set mandzu placeholder %text% for %offline player% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShowGhostBlock",
+      "name": "Show Ghost Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "show [a] [global] ghost block %text% at %location%",
+        "show [a] ghost block %text% at %location% to %players%",
+        "set [the] [global] ghost block at %location% to %text%",
+        "set [the] ghost block at %location% to %text% for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprYmlValue",
+      "name": "Yml Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "yml value %text% from %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprTabBuffer",
+      "name": "Tab Buffer",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] tab buffer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTabArgumentNumber",
+      "name": "Tab Argument Number",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] tab argument number"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprTabCompletions",
+      "name": "Tab Completions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] tab completions"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTabCommand",
+      "name": "Tab Command",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] tab command"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprParsedMandzuPlaceholders",
+      "name": "Parsed Mandzu Placeholders",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "parsed mandzu placeholders in %text% for %offline player%",
+        "parse[d] papi placeholders in %text% for %offline player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMandzuPlaceholder",
+      "name": "Mandzu Placeholder",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] mandzu placeholder %text% for %offline player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCustomPlaceholderValue",
+      "name": "Custom Placeholder Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] value of mandzu [custom] placeholder %text%",
+        "[the] value of mandzu [custom] placeholder %text% for %offline player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 22,
+    "ambiguous": 1,
+    "undocumented": 22
+  }
+}

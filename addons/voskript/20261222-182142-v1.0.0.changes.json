@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "addon": "voskript",
+  "generation": "20261222-182142-v1.0.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "voice_phrase_detected",
+      "name": "On Voice Phrase Detected"
+    },
+    {
+      "category": "condition",
+      "id": "HasVoice",
+      "name": "Has Voice"
+    },
+    {
+      "category": "expression",
+      "id": "VoiceRules",
+      "name": "Voice Rules"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

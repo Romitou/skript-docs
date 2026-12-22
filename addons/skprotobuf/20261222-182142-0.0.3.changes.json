@@ -1,0 +1,75 @@
+{
+  "formatVersion": 1,
+  "addon": "skprotobuf",
+  "generation": "20261222-182142-0.0.3",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondIsFieldSet",
+      "name": "Protobuf Message Field Is Set"
+    },
+    {
+      "category": "effect",
+      "id": "EffModifyField",
+      "name": "Modify Protobuf Message Builder Field"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultInstance",
+      "name": "Protobuf Message Default Instance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMessageFromBuilder",
+      "name": "Protobuf Message From Builder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPackAny",
+      "name": "Pack Protobuf Any"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBuilderFromMessage",
+      "name": "Builder From Protobuf Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMessageBuilder",
+      "name": "Protobuf Message Builder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFieldValue",
+      "name": "Protobuf Message Field Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnpackAny",
+      "name": "Unpack Protobuf Any"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBuilderForField",
+      "name": "Builder For Protobuf Message Field"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMessageFromJson",
+      "name": "Protobuf Message From Json"
+    },
+    {
+      "category": "type",
+      "id": "protobufenumvalue",
+      "name": "Protobuf Enum Value"
+    },
+    {
+      "category": "type",
+      "id": "protobufmessage",
+      "name": "Protobuf Message"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

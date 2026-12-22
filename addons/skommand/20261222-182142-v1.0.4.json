@@ -1,0 +1,38 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skommand",
+    "version": "1.0.4",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [],
+  "sections": [],
+  "structures": [
+    {
+      "id": "StructBukkitCommand",
+      "name": "Bukkit Command",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bukkit command \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 1,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

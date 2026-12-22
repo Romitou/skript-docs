@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "addon": "jobssk",
+  "generation": "20261222-182142-1.0.2",
+  "added": [
+    {
+      "category": "event",
+      "id": "player_join_job",
+      "name": "On Player join job"
+    },
+    {
+      "category": "event",
+      "id": "player_leave_job",
+      "name": "On Player leave job"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJob",
+      "name": "Job from ID/Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJobName",
+      "name": "Job Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJobId",
+      "name": "Job Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJobsOfPlayer",
+      "name": "Jobs Of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJobDisplayname",
+      "name": "Job Displayname"
+    },
+    {
+      "category": "expression",
+      "id": "ExprXpOfPlayer",
+      "name": "Xp Of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLevelsOfPlayer",
+      "name": "Levels Of Player"
+    },
+    {
+      "category": "type",
+      "id": "job",
+      "name": "Job"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

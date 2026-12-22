@@ -3,7 +3,54 @@
   "slug": "jobssk",
   "name": "jobssk",
   "repo": "Antasia-Network-FR/JobsSK",
+  "latest": "20261222-182142-1.0.2",
   "generations": [
+    {
+      "id": "20261222-182142-1.0.2",
+      "release": {
+        "tag": "1.0.2",
+        "name": "1.0.2",
+        "url": "https://github.com/Antasia-Network-FR/JobsSK/releases/tag/1.0.2",
+        "publishedAt": "2025-02-05T12:42:58Z"
+      },
+      "assetId": 226497123,
+      "assetName": "JobsSK-1.0.2.jar",
+      "jarUrl": "https://github.com/Antasia-Network-FR/JobsSK/releases/download/1.0.2/JobsSK-1.0.2.jar",
+      "jarSha256": "cf3ec66eb81cf9339692da84b501ed1e4414bec25470fcb1483c4107a792607f",
+      "reason": "retry: fallback images changed",
+      "status": "succeeded",
+      "file": "20261222-182142-1.0.2.json",
+      "changes": "20261222-182142-1.0.2.changes.json",
+      "changeSummary": {
+        "added": 10,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 10,
+      "plugin": {
+        "name": "jobssk",
+        "version": "1.0.2",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "Jobs",
+        "CMILib"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-180749-1.0.2",
       "release": {

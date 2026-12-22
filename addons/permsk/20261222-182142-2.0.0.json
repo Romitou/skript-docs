@@ -1,0 +1,267 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "PermSk",
+    "version": "2.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffCreateGroup",
+      "name": "Create Group",
+      "documented": true,
+      "description": [
+        "Creates a Group. (Optional: With parent groups)"
+      ],
+      "patterns": [
+        "[permsk] create [new] group %text% [with parent[s] %texts%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprPlayerPrimaryGroup",
+      "name": "Primary Group of Player",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] [primary] group of %offline player%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAllGroups",
+      "name": "Groups of server",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] [all] groups [of server]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGroupWeight",
+      "name": "Weight of Group",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] weight of group %text%",
+        "[permsk] group %text%'s weight"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprGroupRank",
+      "name": "Rank of Group",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] [the] rank of group %text%",
+        "[permsk] group %text%'s rank"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprGroupInheritedGroups",
+      "name": "Inherited Groups of Group",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] [all] [group] inheritances of group %text%",
+        "[permsk] group %text%'s [group] inheritances"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerGroups",
+      "name": "Groups of Player",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] [all] groups of [player] %offline player%",
+        "[permsk] [player] %offline player%'s groups"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerPrefix",
+      "name": "Prefix of Player",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] prefix of [player] %offline player% [in [world] %world%]",
+        "[permsk] [player] %offline player%'s prefix [in [world] %world%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGroupSuffix",
+      "name": "Suffix of Group",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] suffix of group %text% [in [world] %world%]",
+        "[permsk] group %text%'s suffix [in [world] %world%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGroupPrefix",
+      "name": "Prefix of Group",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] prefix of group %text% [in [world] %world%]",
+        "[permsk] group %text%'s prefix [in [world] %world%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGroupMembers",
+      "name": "Members of group",
+      "documented": true,
+      "description": [
+        "Returns the members of a group."
+      ],
+      "patterns": [
+        "[permsk] [all] members of group %text% [in [world] %world%]",
+        "[permsk] group %text%'s members [in [world] %world%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprPlayerPrefix-2",
+      "name": "Prefix of Player",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] suffix of [player] %offline player% [in [world] %world%]",
+        "[permsk] [player] %offline player%'s suffix [in [world] %world%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGroupExpireDate",
+      "name": "Expire Date of Group",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] expire date of group %text% for [player] %offline player%",
+        "[permsk] [player] %offline player%'s expire date of group %text%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprGroupPerms",
+      "name": "Permissions of Group",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] [all] perm[ission][s] of group %text% [in [world] %world%] [for %time span%]",
+        "[permsk] group %text%'s perm[ission][s] [in [world] %world%] [for %time span%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerPerms",
+      "name": "Permissions of Player",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[permsk] [all] perm[ission][s] of [player] %offline player% [in [world] %world%] [for %time span%]",
+        "[permsk] %offline player%'s perm[ission][s] [in [world] %world%] [for %time span%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0-pre1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 15,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

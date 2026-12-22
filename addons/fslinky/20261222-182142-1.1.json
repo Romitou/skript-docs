@@ -1,0 +1,53 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "FSlinky",
+    "version": "1.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffCameraDistance",
+      "name": "Camera Distance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "camera distance %number% (to|for) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprCameraDistance",
+      "name": "Camera Distance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] camera distance of %players%",
+        "%players%'[s] camera distance"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 2,
+    "ambiguous": 0,
+    "undocumented": 2
+  }
+}

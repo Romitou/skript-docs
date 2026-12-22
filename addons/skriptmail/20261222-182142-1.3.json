@@ -1,0 +1,640 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkriptMail",
+    "version": "1.2",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "email_receive",
+      "name": "On Email Receive",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "email receive"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EvtEmailReceivedEffDelete",
+      "name": "Delete email message",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "delete %email message%"
+      ],
+      "examples": [
+        "\n       on email receive:\n            delete event-email"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnregisterService",
+      "name": "Unregister email service",
+      "documented": true,
+      "description": [
+        "Try unregister email service for given Id"
+      ],
+      "patterns": [
+        "unregister email service for id %text%"
+      ],
+      "examples": [
+        "\n    on script unload:\n         unregister email service for id \"test\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EvtEmailReceivedEffMark",
+      "name": "Mark email as read/unread",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "mark %email message% as (read|unread)"
+      ],
+      "examples": [
+        "\n       on email receive:\n            mark event-email as read"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRegisterService",
+      "name": "Register new email service",
+      "documented": true,
+      "description": [
+        "Try register new email service for given Account or either Account id string from your configuration 'config.yml'"
+      ],
+      "patterns": [
+        "register service with id %text% using %email account/text%"
+      ],
+      "examples": [
+        "\n    on script load:\n         register service with id \"test\" and using email account \"example\"\n         register service with id \"test\" and using \"example\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EvtEmailReceivedEffAnswer",
+      "name": "Answer with email",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "answer with %email% to %email message%"
+      ],
+      "examples": [
+        "\n       on email receive:\n            set {_email} to new email using {_account}\n            set body of {_email} to \"\u003ch1\u003eHello\u003c/h1\u003e\"\n            answer with {_email} ot event-email"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EvtEmailReceivedEffMove",
+      "name": "Move email from folder to folder",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "move %email message% to %text%"
+      ],
+      "examples": [
+        "\n       on email receive:\n            move event-email to \"Something\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTransmitEmail",
+      "name": "Send email",
+      "documented": true,
+      "description": [
+        "That will send the email to the recipients in asynchronous mode."
+      ],
+      "patterns": [
+        "(transmit|post) email %email%",
+        "(transmit|post) email %email% using auth[entication] cred(s|entials) %text% and pass[word|code] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprInbox",
+      "name": "Inbox Emails",
+      "documented": true,
+      "description": [
+        "Get emails from the inbox"
+      ],
+      "patterns": [
+        "(last|first) message of service %text%",
+        "(last|first) %number% messages of service %text%"
+      ],
+      "examples": [
+        "\n     set {_mails::*} to last 2 emails of service \"test\" \n     set {_mail} to first email of service \"test\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Email Message"
+    },
+    {
+      "id": "EvtExprEmailReceivedEmail",
+      "name": "Event-Email (On Email Received)",
+      "documented": true,
+      "description": [
+        "Gets the email object"
+      ],
+      "patterns": [
+        "[the] [event-]email"
+      ],
+      "examples": [
+        "\n    on email received:\n        mark event-email as unread\n        mark event-email as read\n        move event-email to \"...\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Email Message"
+    },
+    {
+      "id": "EvtExprEmailReceivedMessage",
+      "name": "Event-Message (On Email Received)",
+      "documented": true,
+      "description": [
+        "Gets message from that event"
+      ],
+      "patterns": [
+        "[the] [event-][email ]message"
+      ],
+      "examples": [
+        "\n    on email received:\n        send event-message to console"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EvtExprEmailReceivedRecipient",
+      "name": "Event-Recipient (On Email Received)",
+      "documented": true,
+      "description": [
+        "Gets recipient from that event"
+      ],
+      "patterns": [
+        "[the] [event-][email ]recipient[(s)]"
+      ],
+      "examples": [
+        "\n    on email received:\n        send event-recipient to console"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EvtExprEmailReceivedID",
+      "name": "Service id (On Email Received)",
+      "documented": true,
+      "description": [
+        "Gets id of service from that event"
+      ],
+      "patterns": [
+        "[the] [event-][email ]service id"
+      ],
+      "examples": [
+        "\n    on email received:\n        send event-service id to console"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EvtExprEmailReceivedDate",
+      "name": "Event-Received Date (On Email Received)",
+      "documented": true,
+      "description": [
+        "Gets the received date of email from that event"
+      ],
+      "patterns": [
+        "[the] [event-][email ]received date"
+      ],
+      "examples": [
+        "\n    on email received:\n         send event-received date to console"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "EvtExprEmailSender",
+      "name": "Event-Sender(On Email Received)",
+      "documented": true,
+      "description": [
+        "Gets the sender of that email from event"
+      ],
+      "patterns": [
+        "[the] [event-][email ]sender"
+      ],
+      "examples": [
+        "\n    on email received:\n         send event-sender to console"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EvtExprEmailReceivedSubject",
+      "name": "Event-Subject (On Email Received)",
+      "documented": true,
+      "description": [
+        "Gets subject from that event"
+      ],
+      "patterns": [
+        "[the] [event-][email ]subject"
+      ],
+      "examples": [
+        "\n    on email received:\n        send event-subject to console"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "account",
+      "name": "Configured email account/s",
+      "documented": true,
+      "description": [
+        "\n    # get all of them\n    set {_accounts::*} to configured emails accounts\n    # get single of them\n    set {_account} to configured email account \"id of your account\"\n    \n    **Your config.yml**\n    # accounts:\n    #  example: -\u003e id of the account\n    #     ... accounts details\n    #   example1:\n    #     ... accounts details"
+      ],
+      "patterns": [
+        "[configured] emails accounts",
+        "[configured] email account %text%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "email account"
+    },
+    {
+      "id": "ExprTemplates",
+      "name": "Configured Email Templates",
+      "documented": true,
+      "description": [
+        "You can get all of your pre-configured email templates or one of them"
+      ],
+      "patterns": [
+        "all email templates",
+        "email template %text% [(with) [objects|data] %objects%]"
+      ],
+      "examples": [
+        "\n    set {_templates::*} to all email templates\n    \n    # without re-rendered variables in the template,\n    set {_template} to email template \"main\"\n    \n    set {_d::hello} to \"hello, world.\"\n    set {_template} to email template \"main\" with objects {_d::*}\n    # the variable in the template need to starts 'it::' e.g. like this `{it::*}` the star can be replaced by anything\n    # for e.g. you define 'set {_d::hello} to \"hello, world.\"' and then you have in the template '{it::hello}'\n    # it's will be replaced by the reload value so \"hello, world' during the parsing the html template as content of email."
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEmail",
+      "name": "Create/Make new email form",
+      "documented": true,
+      "description": [
+        "you can create an email form using multiple configurations",
+        "1. using an account",
+        "2. using an registered service",
+        "3. using credential string",
+        "4. using a predefined host"
+      ],
+      "patterns": [
+        "[new] email using [config[uration]|account] %text/email account%",
+        "[new] email using credential string %text% [(with) [[custom] [email]] address %text%]",
+        "[new] email using predefined service %types.emailservice% [(with) [[custom] [email]] address %text%]",
+        "[new] email using registered service %text%"
+      ],
+      "examples": [
+        "\n    set {_email} to new email using {_account}\n    send {_email} to console\n\n    set {_email} to new email using credential string \"smtp:gmail.com:587@auth=true\u0026starttls=true\" with address \"test@gmail.com\"\n    send {_email} to console\n\n    set {_email} to new email using predefined service OUTLOOK with address \"test2@gmail.com\"\n    send {_email} to console\n    \n    set {_account} to email account \"using_predefined\"\n    register service with id \"test\" using {_account}\n    \n    set {_email} to new email using registered service \"test\"\n    send {_email} to console"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "email"
+    },
+    {
+      "id": "PropsEmailAccountAuth",
+      "name": "Authentication of Account",
+      "documented": true,
+      "description": [
+        "Get authentication of Account what is saved in your accounts section in 'config.yml'",
+        "Allow to enable either disable authentication for service server"
+      ],
+      "patterns": [
+        "[the] [account] auth[entication] of %email account%",
+        "%email account%'[s] [account] auth[entication]"
+      ],
+      "examples": [
+        "\n    set {_account} to configured email account \"Test\"\n    send {_account}'s auth\n    send auth of {_account}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "PropsEmailAccountPort",
+      "name": "Port of Account",
+      "documented": true,
+      "description": [
+        "Get port of Account what is saved in your accounts section in 'config.yml'"
+      ],
+      "patterns": [
+        "[the] [account] port of %email account%",
+        "%email account%'[s] [account] port"
+      ],
+      "examples": [
+        "\n    set {_account} to configured email account \"Test\"\n    send {_account}'s port\n    send port of {_account}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "PropsEmailSubject",
+      "name": "Subject of Email",
+      "documented": true,
+      "description": [
+        "You can set/get/reset subject to the email form"
+      ],
+      "patterns": [
+        "[the] [email] subject of %email%",
+        "%email%'[s] [email] subject"
+      ],
+      "examples": [
+        "\n    set {_email} to new email using account \"example\"\n    set {_email}'s subject to \"Another mail\"\n    set {_subject} to subject of {_email}\n    reset subject of {_email}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "PropsEmailRecipient",
+      "name": "Recipient/s of Email",
+      "documented": true,
+      "description": [
+        "You can set/get/reset/add the recipient to the email form"
+      ],
+      "patterns": [
+        "[the] [email] recipient[s] of %email%",
+        "%email%'[s] [email] recipient[s]"
+      ],
+      "examples": [
+        "\n    set {_email} to new email using account \"example\"\n    set {_email}'s recipients to \"test2@seznam.cz\"\n    add \"test@gmail.com\" to recipients of {_email}\n    set {_recipients::*} to recipients of {_email}\n    reset recipients of {_email}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "PropsEmailAccountStartTLS",
+      "name": "Starttls fields of Account",
+      "documented": true,
+      "description": [
+        "Get Starttls fields of Account of Account what is saved in your accounts section in 'config.yml'",
+        "Its allowed you enable or either disable TLS/SSL security flag"
+      ],
+      "patterns": [
+        "[the] [account] starttls of %email account%",
+        "%email account%'[s] [account] starttls"
+      ],
+      "examples": [
+        "\n    set {_account} to configured email account \"Test\"\n    send {_account}'s starttls\n    send starttls of {_account}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "PropsEmailAccountType",
+      "name": "type of Account service",
+      "documented": true,
+      "description": [
+        "Get type field of Account what is saved in your accounts section in 'config.yml'",
+        "SMTP / POP3(Not implemented yet) / IMAP(Not implemented yet)"
+      ],
+      "patterns": [
+        "[the] [account] service type of %email account%",
+        "%email account%'[s] [account] service type"
+      ],
+      "examples": [
+        "\n    set {_account} to configured email account \"Test\"\n    send {_account}'s service type\n    send service type of {_account}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprProperties",
+      "name": "Template/Body of Email",
+      "documented": true,
+      "description": [
+        "You can set/get/reset body/template to the email form"
+      ],
+      "patterns": [
+        "[the] [email] (template[s]|body) of %email%",
+        "%email%'[s] [email] (template[s]|body)"
+      ],
+      "examples": [
+        "\n    set {_email} to new email using {_account}\n    \n    # using a content without rendering the data\n    set {_email}'s body to \"22\"\n    \n    # using template without rendering data\n    set {_email}'s template to (email template \"main\")\n    \n    # using template with rendering data, for e.g. if you have template and then you have `{it::title}, {it::name}`\n    # that will be replaced to corresponded variable values e.g. \"title = Welcome on Something\", \"name = Jorge\"\n    set {_data::title} to \"Welcome on Something\"\n    set {_data::name} to \"Jorge\"\n    \n    set {_email}'s template to (email template \"main\" with {_data::*})\n    \n    set {_subject} to body of {_email}\n    reset body of {_email}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "PropsEmailAccountHost",
+      "name": "Host of Account",
+      "documented": true,
+      "description": [
+        "Get host of Account what is saved in your accounts section in 'config.yml'",
+        "host service through which it will be sent for example 'smtp.gmail.com'"
+      ],
+      "patterns": [
+        "[the] [account] host of %email account%",
+        "%email account%'[s] [account] host"
+      ],
+      "examples": [
+        "\n    set {_account} to configured email account \"Test\"\n    send {_account}'s host\n    send host of {_account}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "PropsEmailAccountId",
+      "name": "Id of Account",
+      "documented": true,
+      "description": [
+        "Get id of Account what is saved in your accounts section in 'config.yml'"
+      ],
+      "patterns": [
+        "[the] [account] id of %email account%",
+        "%email account%'[s] [account] id"
+      ],
+      "examples": [
+        "\n    set {_account} to configured email account \"Test\"\n    send {_account}'s id\n    send id of {_account}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "PropsEmailAccountAddress",
+      "name": "Address of Account",
+      "documented": true,
+      "description": [
+        "Get address of Account what is saved in your accounts section in 'config.yml'",
+        "the address under which the email will be sent"
+      ],
+      "patterns": [
+        "[the] [account] address of %email account%",
+        "%email account%'[s] [account] address"
+      ],
+      "examples": [
+        "\n    set {_account} to configured email account \"Test\"\n    send {_account}'s address\n    send address of {_account}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "emailaccount",
+      "name": "email account",
+      "documented": true,
+      "description": [
+        "Representing of Email configuration/account",
+        "```applescript\n    set {_email} to configured email account \"example\"\n    send address of {_email}\n    send type of {_email}\n    send host of {_email}\n    send port of {_email}\n    send auth of {_email}\n    send starttls of {_email}\n    send service of {_email}\n```"
+      ],
+      "patterns": [
+        "emailaccount"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "emailservice",
+      "name": "Email Services",
+      "documented": true,
+      "description": [
+        "represent all predefined email services as like *GMAIL*, *YAHOO* etc."
+      ],
+      "patterns": [
+        "gmail, zoho email service, gmx, yahoo, outlook, icloud, aol"
+      ],
+      "examples": [
+        "set {_email} to new email using predefined service GMAIL"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "email",
+      "name": "email",
+      "documented": true,
+      "description": [
+        "Representing new email form",
+        "```applescript\n    set {_email} to new email using {_account}\n    send {_email} to console\n\n    set {_email} to new email using credential string \"smtp:gmail.com:587@auth=true\u0026starttls=true\" with address \"test@gmail.com\"\n    send {_email} to console\n\n    set {_email} to new email using predefined service OUTLOOK with address \"test2@gmail.com\"\n    send {_email} to console\n````"
+      ],
+      "patterns": [
+        "email"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "emailmessage",
+      "name": "Email Message",
+      "documented": true,
+      "description": [
+        "The message (email) object from IMAP"
+      ],
+      "patterns": [
+        "emailmessage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 33,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

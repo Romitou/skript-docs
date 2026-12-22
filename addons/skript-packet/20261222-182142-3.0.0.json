@@ -1,0 +1,623 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-Packet",
+    "version": "3.0.0",
+    "skriptVersion": "2.10.2",
+    "minecraftVersion": "1.21.4"
+  },
+  "events": [
+    {
+      "id": "packet_event_-_skript-packet",
+      "name": "On Packet Event - Skript-Packet",
+      "documented": true,
+      "description": [
+        "Called when a packet of one of the specified types is being sent or received."
+      ],
+      "patterns": [
+        "[(sync|async)] packet event %types.packettype%"
+      ],
+      "examples": [
+        "packet event play_server_entity_equipments:",
+        "\tbroadcast \"equipment changed\""
+      ],
+      "since": [
+        "1.0, 2.0 (sync/async)"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "IsBukkitMaterial",
+      "name": "Is Bukkit Material",
+      "documented": true,
+      "description": [
+        "Check if a given object is an instance of org.bukkit.Material"
+      ],
+      "patterns": [
+        "%objects% (is|are) Bukkit Material",
+        "%objects% (isn't|is not|aren't|are not) Bukkit Material"
+      ],
+      "examples": [
+        "if {_something} is Bukkit Material:"
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "IsFromClient",
+      "name": "Is from client",
+      "documented": true,
+      "description": [
+        "Check if a given packet is sent by the client to the server"
+      ],
+      "patterns": [
+        "%types.packet% (is|are) from client",
+        "%types.packet% (isn't|is not|aren't|are not) from client"
+      ],
+      "examples": [
+        "if {_packet} is from client:"
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "IsFromServer",
+      "name": "Is from server",
+      "documented": true,
+      "description": [
+        "Check if a given packet is sent by the server to the client"
+      ],
+      "patterns": [
+        "%types.packet% (is|are) from server",
+        "%types.packet% (isn't|is not|aren't|are not) from server"
+      ],
+      "examples": [
+        "if {_packet} is from server:"
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "IsJavaList",
+      "name": "Is Java List",
+      "documented": true,
+      "description": [
+        "Check if a given object is an instance of java.util.List"
+      ],
+      "patterns": [
+        "%objects% (is|are) Java List",
+        "%objects% (isn't|is not|aren't|are not) Java List"
+      ],
+      "examples": [
+        "if {_something} is Java List:"
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "IsNMS",
+      "name": "Is MMS",
+      "documented": true,
+      "description": [
+        "Check if a given object can be found within the package net.minecraft.server"
+      ],
+      "patterns": [
+        "%objects% (is|are) NMS",
+        "%objects% (isn't|is not|aren't|are not) NMS"
+      ],
+      "examples": [
+        "if {_something} is NMS:"
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffReceivePacket",
+      "name": "Receive Packet",
+      "documented": true,
+      "description": [
+        "Makes the server simulate receiving the specified packet(s) from the specified player(s)"
+      ],
+      "patterns": [
+        "rec(ei|ie)ve packet[s] %types.packet% from %players% [without calling event]",
+        "rec(ei|ie)ve %players% packet[s] %types.packet% [without calling event]"
+      ],
+      "examples": [
+        "function serverSideSlot(players: players, slot: number):",
+        "\tset {_packet} to new play_client_held_item_slot packet",
+        "\tset field 0 of packet {_packet} to {_slot}",
+        "\treceive {_players::*} packet {_packet}"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendPacket",
+      "name": "Send Packet",
+      "documented": true,
+      "description": [
+        "Sends the specified packet(s) to the specified player(s)."
+      ],
+      "patterns": [
+        "(dispatch|send) packet[s] %types.packet% to %players% [without calling event]",
+        "(dispatch|send) %players% packet[s] %types.packet% [without calling event]"
+      ],
+      "examples": [
+        "function unloadChunk(x: number, z: number, players: players):",
+        "\tset {_packet} to new play_server_unload_chunk packet",
+        "\tset field 0 of packet {_packet} to {_x}",
+        "\tset field 1 of packet {_packet} to {_z}",
+        "\tsend {_players::*} packet {_packet}"
+      ],
+      "since": [
+        "1.0, 1.1 (without calling event)"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUpdateEntity",
+      "name": "Packet Update Entity",
+      "documented": true,
+      "description": [
+        "Force the update of an entity to a specific player(s)"
+      ],
+      "patterns": [
+        "packet update %entities% for %players%"
+      ],
+      "examples": [
+        "packet update {_entity} for all players in world of {_entity}"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprNewDataWatcher",
+      "name": "DataWatcher",
+      "documented": true,
+      "description": [
+        "Create a new datawatcher. Used for metadata packet.",
+        "The data watcher is linked to the packet and you don't need to set the packet field to it",
+        "More information at https://github.com/Anarchick/skript-packet/wiki/Data-Watcher"
+      ],
+      "patterns": [
+        "new data[ ]watcher from %types.packet%"
+      ],
+      "examples": [
+        "on packet event play_server_entity_metadata:",
+        "\tset {_dw} to new data watcher from event-packet",
+        "\tdatawatcher index 0 of {_dw} exist"
+      ],
+      "since": [
+        "2.0, 2.2.0 need a packet"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Datawatcher"
+    },
+    {
+      "id": "ExprPacketFields",
+      "name": "Packet Fields",
+      "documented": true,
+      "description": [
+        "Get all packet fields, can't be set"
+      ],
+      "patterns": [
+        "[all] [packet] fields [of %types.packet%]",
+        "[all] (convert|wrap) [packet] fields [of %types.packet%]"
+      ],
+      "examples": [
+        "set {_fields::*} to all fields of event-packet"
+      ],
+      "since": [
+        "1.0, 2.2.0(wrap option)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprDataWatcherIndex",
+      "name": "DataWatcher Index",
+      "documented": true,
+      "description": [
+        "Get or set a datawatcher's index. Used for metadata packet. More information at https://github.com/Anarchick/skript-packet/wiki/Data-Watcher"
+      ],
+      "patterns": [
+        "[the] data[ ]watcher index %number% of %types.datawatcher%"
+      ],
+      "examples": [
+        "set {_dw} to data watcher from {_packet}",
+        "data watcher index 0 of {_dw} is set",
+        "set data watcher index 0 of {_dw} to 64"
+      ],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNMS",
+      "name": "NMS",
+      "documented": true,
+      "description": [
+        "Get the NMS (net.minecraft.server) from a convertible object or invert",
+        "More information here https://github.com/Anarchick/skript-packet/wiki/ExprNMS"
+      ],
+      "patterns": [
+        "NMS (of|from) %location/block/block data/item type/item stack/material/slot/biome/entity/world/vector/text%",
+        "NMS (of|from) %entity type%",
+        "(convert|wrap) from nms %object%"
+      ],
+      "examples": [
+        "set {_nms} to nms of player",
+        "set {_bukkit} to wrap from {_nms}"
+      ],
+      "since": [
+        "2.0, 2.2.0 -%chunk%  +%block data/material/slot/string% + wrap pattern modified"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNewPacket",
+      "name": "New Packet",
+      "documented": true,
+      "description": [
+        "Create a new packet from a ProtocolLib's packettype"
+      ],
+      "patterns": [
+        "new %types.packettype% packet [with default values]"
+      ],
+      "examples": [
+        "set {_packet} to new play_server_block_break_animation packet"
+      ],
+      "since": [
+        "1.0, 2.0 (default)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Packet"
+    },
+    {
+      "id": "ExprPacketField",
+      "name": "Packet Field",
+      "documented": true,
+      "description": [
+        "Get or set a packet field",
+        "Field id start from 0 and increase by 1 for each existent field",
+        "This expression has an auto-converter. More information on the wiki https://github.com/Anarchick/skript-packet/wiki"
+      ],
+      "patterns": [
+        "[packet] field %number% [of %types.packet%]",
+        "(convert|wrap) [packet] field %number% [of %types.packet%]"
+      ],
+      "examples": [
+        "set field 0 of packet {_packet} to 5",
+        "set field 1 of packet {_packet} to id of player"
+      ],
+      "since": [
+        "1.0, 1.2 (optional packet), 2.2.0(wrap option)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprPacketMeta",
+      "name": "Packet Meta",
+      "documented": true,
+      "description": [
+        "Get or set a packet meta",
+        "Meta are extra-datas that can be added to a packet"
+      ],
+      "patterns": [
+        "[the] meta %text% of [packet] %types.packet%"
+      ],
+      "examples": [
+        "set meta \"meta_name\" of packet {_packet} to (1, 2 and 3)",
+        "set {_meta::*} to meta \"meta_name\" of packet {_packet}"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEntityFromID",
+      "name": "Entity From ID",
+      "documented": true,
+      "description": [
+        "Get the entity related to his ID in specified world"
+      ],
+      "patterns": [
+        "entity from id %number% in %world%"
+      ],
+      "examples": [
+        "set {_entity} to entity from id 39 in world of player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprEnum",
+      "name": "Enum",
+      "documented": true,
+      "description": [
+        "Get an Enum from a class"
+      ],
+      "patterns": [
+        "enum %text% from class %text%",
+        "enum %text% from nms class %text%",
+        "enum %text% from class of %object%"
+      ],
+      "examples": [
+        "set {_enum} to enum \"GAME_INFO\" from class \"net.minecraft.server.v1_16_R3.ChatMessageType\"",
+        "set {_enum} to enum \"GAME_INFO\" from nms class \"ChatMessageType\""
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprItemFromMaterial",
+      "name": "Item from Material",
+      "documented": true,
+      "description": [
+        "Get the ItemStack from a Material"
+      ],
+      "patterns": [
+        "%integer% of item[s] from %material%"
+      ],
+      "examples": [
+        "give 1 of item from {_material} to player"
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprNumberAs",
+      "name": "Number As",
+      "documented": true,
+      "description": [
+        "Convert a %number% to int/float/long/double/short/byte"
+      ],
+      "patterns": [
+        "%number% as [primitive] (int[eger]|float|long|double|short|byte)"
+      ],
+      "examples": [
+        "set {_byte} to 5 as byte"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprNumbersAsArray",
+      "name": "Number As Array",
+      "documented": true,
+      "description": [
+        "Convert %numbers% to int/float/long/double/short/byte array",
+        "Support conversion to primitive array"
+      ],
+      "patterns": [
+        "%numbers% as (Int[eger]|Float|Long|Double|Short|Byte) array",
+        "%numbers% as primitive (int|float|long|double|short|byte) array"
+      ],
+      "examples": [
+        "set {_int::*} to 5, 3 and 1 as primitive int array # Return int[]",
+        "set {_integer::*} to 5, 3 and 1 as int array # Return Integer[]"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprDataWatcherIndexes",
+      "name": "DataWatcher Indexes",
+      "documented": true,
+      "description": [
+        "Get all indexes of a data watcher"
+      ],
+      "patterns": [
+        "[all] data[ ]watcher (indexes|indices) of %types.datawatcher%",
+        "[all] %types.datawatcher%'s data[ ]watcher (indexes|indices)"
+      ],
+      "examples": [],
+      "since": [
+        "2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPacketClone",
+      "name": "Clone of Packet",
+      "documented": true,
+      "description": [
+        "Get a full copy (=deep) or a fast copy (=shallow) of a packet"
+      ],
+      "patterns": [
+        "[the] [packet] (deep|shallow) (clone|copy) of %types.packet%",
+        "%types.packet%'[s] [packet] (deep|shallow) (clone|copy)"
+      ],
+      "examples": [
+        "set {_copy} to deep clone of event-packet"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Packet"
+    },
+    {
+      "id": "ExprPacketFieldsClasses",
+      "name": "Packet Fields Classes",
+      "documented": true,
+      "description": [
+        "Get all fields's classes of a packet.",
+        "This is not intended to be use on your final code,",
+        "it's only to help you to know what is inside a packet"
+      ],
+      "patterns": [
+        "[all] [packet] fields class[es] [of %types.packet%]",
+        "[all] (convert|wrap) [packet] fields class[es] [of %types.packet%]"
+      ],
+      "examples": [
+        "set {_packet} to new play_server_block_break_animation packet",
+        "broadcast \"%all wrap fields classes of packet {_packet}%\""
+      ],
+      "since": [
+        "1.0, 2.2.0(wrap option)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPacketType",
+      "name": "Packettype",
+      "documented": true,
+      "description": [
+        "Return the packet type of a %packet%"
+      ],
+      "patterns": [
+        "[the] packettype of %types.packet%",
+        "%types.packet%'[s] packettype"
+      ],
+      "examples": [
+        "set {_packettype} to packetttype of event-packet"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "PacketType"
+    },
+    {
+      "id": "ExprBukkitMaterial",
+      "name": "Bukkit Material",
+      "documented": true,
+      "description": [
+        "Get the Material of an item or block"
+      ],
+      "patterns": [
+        "[the] [Bukkit] Material of %item stack/item type/block/block data/text%",
+        "%item stack/item type/block/block data/text%'[s] [Bukkit] Material"
+      ],
+      "examples": [
+        "broadcast material of tool",
+        "broadcast material of (1 of stone)",
+        "broadcast {_block}'s material",
+        "broadcast material of \"STONE\""
+      ],
+      "since": [
+        "2.2.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "material"
+    },
+    {
+      "id": "ExprEntityID",
+      "name": "ID of Entity",
+      "documented": true,
+      "description": [
+        "Get the ID of an entity. This method return a number and not the UUID"
+      ],
+      "patterns": [
+        "[the] [entity] id of %entity%",
+        "%entity%'[s] [entity] id"
+      ],
+      "examples": [
+        "broadcast \"%entity id of player%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPair",
+      "name": "NMS Pair",
+      "documented": true,
+      "description": [
+        "Pair object A with object B uning com.mojang.datafixers.util.Pair"
+      ],
+      "patterns": [
+        "pair %object% (with|and) %object%"
+      ],
+      "examples": [
+        "set {_pair} to pair {_itemSlot} with {_item}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "packettype",
+      "name": "PacketType",
+      "documented": true,
+      "description": [
+        "Represents the type of a packet from ProtocolLib"
+      ],
+      "patterns": [
+        "handshake_client_set_protocol, login_client_cookie_response, login_client_custom_payload, login_client_encryption_begin, login_client_login_ack, login_client_start, login_server_cookie_request, login_server_custom_payload, login_server_disconnect, login_server_encryption_begin, login_server_set_compression, login_server_success, play_client_abilities, play_client_advancements, play_client_arm_animation, play_client_auto_recipe, play_client_beacon, play_client_block_dig, play_client_boat_move, play_client_b_edit, play_client_change_game_mode, play_client_chat, play_client_chat_ack, play_client_chat_command, play_client_chat_command_signed, play_client_chat_preview, play_client_chat_session_update, play_client_chunk_batch_received, play_client_client_command, play_client_client_tick_end, play_client_close_window, play_client_configuration_ack, play_client_container_slot_state_changed, play_client_cookie_response, play_client_custom_click_action, play_client_custom_payload, play_client_debug_sample_subscription, play_client_difficulty_change, play_client_difficulty_lock, play_client_enchant_item, play_client_entity_action, play_client_entity_nbt_query, play_client_flying, play_client_ground, play_client_held_item_slot, play_client_item_name, play_client_jigsaw_generate, play_client_keep_alive, play_client_look, play_client_pick_item, play_client_pick_item_from_block, play_client_ping_request, play_client_player_loaded, play_client_pong, play_client_position, play_client_position_look, play_client_recipe_displayed, play_client_recipe_settings, play_client_resource_pack_status, play_client_select_bundle_item, play_client_settings, play_client_set_command_block, play_client_set_command_minecart, play_client_set_creative_slot, play_client_set_jigsaw, play_client_set_test_block, play_client_spectate, play_client_steer_vehicle, play_client_struct, play_client_tab_complete, play_client_teleport_accept, play_client_test_instance_block_action, play_client_tile_nbt_query, play_client_transaction, play_client_tr_sel, play_client_update_sign, play_client_use_entity, play_client_use_item, play_client_use_item_on, play_client_vehicle_move, play_client_window_click, play_server_abilities, play_server_add_resource_pack, play_server_add_vibration_signal, play_server_advancements, play_server_animation, play_server_attach_entity, play_server_auto_recipe, play_server_bed, play_server_block_action, play_server_block_break, play_server_block_break_animation, play_server_block_change, play_server_block_changed_ack, play_server_boss, play_server_bundle, play_server_camera, play_server_chat, play_server_chat_preview, play_server_chunks_biomes, play_server_chunk_batch_finished, play_server_chunk_batch_start, play_server_clear_dialog, play_server_clear_titles, play_server_close_window, play_server_collect, play_server_combat_event, play_server_commands, play_server_cookie_request, play_server_custom_chat_completions, play_server_custom_payload, play_server_custom_sound_effect, play_server_damage_event, play_server_debug_sample, play_server_delete_chat_message, play_server_disguised_chat, play_server_entity, play_server_entity_destroy, play_server_entity_effect, play_server_entity_equipment, play_server_entity_head_rotation, play_server_entity_look, play_server_entity_metadata, play_server_entity_position_sync, play_server_entity_sound, play_server_entity_status, play_server_entity_teleport, play_server_entity_velocity, play_server_experience, play_server_explosion, play_server_game_state_change, play_server_held_item_slot, play_server_hurt_animation, play_server_initialize_border, play_server_keep_alive, play_server_kick_disconnect, play_server_light_update, play_server_login, play_server_look_at, play_server_map, play_server_map_chunk, play_server_map_chunk_bulk, play_server_mount, play_server_move_minecart, play_server_multi_block_change, play_server_named_entity_spawn, play_server_named_sound_effect, play_server_nbt_query, play_server_open_book, play_s"
+      ],
+      "examples": [
+        "broadcast all packettypes"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [
+    "Dropped an element of category type without id or pattern (\"Packet\").",
+    "Dropped an element of category type without id or pattern (\"Datawatcher\")."
+  ],
+  "stats": {
+    "total": 29,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

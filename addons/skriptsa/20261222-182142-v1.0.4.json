@@ -1,0 +1,227 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkriptSA",
+    "version": "1.0.4",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "serverunboost",
+      "name": "On serverunboost",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]serverunboost"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "serverboost",
+      "name": "On serverboost",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]serverboost"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsServerbooster",
+      "name": "Is Serverbooster",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%offline players% (is|are)  serverbooster",
+        "%offline players% (isn't|is not|aren't|are not)  serverbooster"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsVip",
+      "name": "Is Vip",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%offline players% (is|are)  vip",
+        "%offline players% (isn't|is not|aren't|are not)  vip"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsStaff",
+      "name": "Is Staff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%offline players% (is|are)  staff",
+        "%offline players% (isn't|is not|aren't|are not)  staff"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprGetHead",
+      "name": "Get Head",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "get head %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprFindInteger",
+      "name": "Find Integer",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%double% (er|is) %double% (procent af hvad|percent of what)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprPercentageChange",
+      "name": "Percentage Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(hvad er|what is) %double% (procent af|percent of) %double%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprPercentageDecrease",
+      "name": "Percentage Decrease",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(fald fra|fall from) %double% (til|to) %double%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprPercentageIncrease",
+      "name": "Percentage Increase",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(stining fra|increase from) %double% (til|to) %double%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprFindPercentage",
+      "name": "Find Percentage",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%double% (is what percent of|er hvilken procent af) %double%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprPlayerPoints",
+      "name": "Player Points",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] playerpoints of %offline player%",
+        "%offline player%'[s] playerpoints"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprSARates",
+      "name": "SA Rates",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] rates of %offline player%",
+        "%offline player%'[s] rates"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprSARole",
+      "name": "SA Role",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] role of %offline player%",
+        "%offline player%'[s] role"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprSAVip",
+      "name": "SA Vip",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] vip days of %offline player%",
+        "%offline player%'[s] vip days"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 15,
+    "ambiguous": 0,
+    "undocumented": 15
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-citizenmodern",
+  "generation": "20261222-182142-1.0.0",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondIsNavigating",
+      "name": "Citizen Is Navigating"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsSpawned",
+      "name": "Citizen Is Spawned"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsCitizen",
+      "name": "Entity Is Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffDespawn",
+      "name": "Despawn"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetPathfindLocation",
+      "name": "Set Pathfind Location"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnCitizen",
+      "name": "Spawn Citizen"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllCitizens",
+      "name": "All Citizens"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastSpawnedNPC",
+      "name": "Last Spawned NPC"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenID",
+      "name": "Citizen ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeldItem",
+      "name": "Held Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenEntity",
+      "name": "Citizen Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenName",
+      "name": "Citizen Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenProtection",
+      "name": "Citizen Protection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenType",
+      "name": "Citizen Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenFromEntity",
+      "name": "Citizen From Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNPCName",
+      "name": "NPC Name"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

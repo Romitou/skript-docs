@@ -1,0 +1,70 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-towny",
+  "generation": "20261222-182142-1.0.2",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ExprResidentFriends",
+      "name": "Resident Friends"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResidentNationRanks",
+      "name": "Resident Nation Ranks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResidentTownRanks",
+      "name": "Resident Town Ranks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTownLevel",
+      "name": "Town Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTownNation",
+      "name": "Town Nation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTownBlocks",
+      "name": "Town Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTownMayor",
+      "name": "Town Mayor"
+    },
+    {
+      "category": "type",
+      "id": "town",
+      "name": "Town"
+    },
+    {
+      "category": "type",
+      "id": "nation",
+      "name": "Nation"
+    },
+    {
+      "category": "type",
+      "id": "resident",
+      "name": "Resident"
+    },
+    {
+      "category": "type",
+      "id": "townyworld",
+      "name": "TownyWorld"
+    },
+    {
+      "category": "type",
+      "id": "townblock",
+      "name": "TownBlock"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

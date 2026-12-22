@@ -1,0 +1,102 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkJvm",
+    "version": "2.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffEndJava",
+      "name": "End Java",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "end java"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRunJv",
+      "name": "Run Jv",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "run jv %text%",
+        "include jv %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetVar",
+      "name": "Set Var",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "setVar %text% to %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprGetVar",
+      "name": "Get Var",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "getVar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecExecuteJava",
+      "name": "Execute Java",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "execute java"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecJavaCallback",
+      "name": "Java Callback",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "java callback %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 6,
+    "ambiguous": 0,
+    "undocumented": 6
+  }
+}

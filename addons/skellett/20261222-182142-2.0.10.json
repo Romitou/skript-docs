@@ -1,0 +1,2844 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skellett",
+    "version": "2.0.10",
+    "skriptVersion": "2.10.2",
+    "minecraftVersion": "1.21.4"
+  },
+  "events": [
+    {
+      "id": "fishing",
+      "name": "On Fishing",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] fish[ing] [state[s] [of] %fishingstates%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "[on]_([item]_enchant_prepare|prepare_[item]_enchant):",
+      "name": "On [on] ([item] enchant prepare|prepare [item] enchant):",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[on] ([item] enchant prepare|prepare [item] enchant)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "[on]_[player]_map_[(initialize|open)]:",
+      "name": "On [on] [player] map [(initialize|open)]:",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[on] [player] map [(initialize|open)]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "[on]_[skellett]_brew[ing]:",
+      "name": "On [on] [skellett] brew[ing]:",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[on] [skellett] brew[ing]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "(multi[ple]|double)[_][block][_]place",
+      "name": "On (multi[ple]|double)[ ][block][ ]place",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] (multi[ple]|double)[ ][block][ ]place"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "off[_]hand_(switch|move)",
+      "name": "On off[ ]hand (switch|move)",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] off[ ]hand (switch|move)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "creative_inventory_click",
+      "name": "On creative inventory click",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] creative inventory click"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "entity_teleport",
+      "name": "On entity teleport",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] entity teleport"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "(vehicle|minecart|boat)_move",
+      "name": "On (vehicle|minecart|boat) move",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] (vehicle|minecart|boat) move"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "entity_block_(change|modify)",
+      "name": "On entity block (change|modify)",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] entity block (change|modify)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "bre[e]d[ing]",
+      "name": "On bre[e]d[ing]",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] bre[e]d[ing]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "[entity]_(un(leash|lead)|(leash|lead)_break)",
+      "name": "On [entity] (un(leash|lead)|(leash|lead) break)",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [entity] (un(leash|lead)|(leash|lead) break)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "[entity]_(elytra|glide)_[toggle]",
+      "name": "On [entity] (elytra|glide) [toggle]",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [entity] (elytra|glide) [toggle]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "brew[ing]_[stand]_fuel_[increase]",
+      "name": "On brew[ing] [stand] fuel [increase]",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] brew[ing] [stand] fuel [increase]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "([item]_anvil_prepare|prepare_[item]_anvil)",
+      "name": "On ([item] anvil prepare|prepare [item] anvil)",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] ([item] anvil prepare|prepare [item] anvil)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "slime_split",
+      "name": "On slime split",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] slime split"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "spawner_spawn",
+      "name": "On spawner spawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] spawner spawn"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "(unhang|[entity]_unhung)",
+      "name": "On (unhang|[entity] unhung)",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] (unhang|[entity] unhung)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "(hang|[entity]_hung)",
+      "name": "On (hang|[entity] hung)",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] (hang|[entity] hung)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "([un]hang[ing]|[un]hung)_[entity]_(remove|break|destroy|damage)",
+      "name": "On ([un]hang[ing]|[un]hung) [entity] (remove|break|destroy|damage)",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] ([un]hang[ing]|[un]hung) [entity] (remove|break|destroy|damage)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "[on]_entity_sho[o]t:",
+      "name": "On [on] entity sho[o]t:",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[on] entity sho[o]t"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondBossBarFlag",
+      "name": "Boss Bar Flag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%bossbars% (has|have) [[boss[ ]]bar] flag[s] %bossbarflags, bossbar flags, bar flags%",
+        "%bossbars% (doesn't|does not|do not|don't) have [[boss[ ]]bar] flag[s] %bossbarflags, bossbar flags, bar flags%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBossBarPlayer",
+      "name": "Boss Bar Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%bossbars% (contains|has|have) player[s] %players%",
+        "%bossbars% (doesn't|does not|do not|don't) (have|contain) player[s] %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondClientTimeRelative",
+      "name": "Client Time Relative",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [client] relative time of %player% [is] [%boolean (yes/no)%] [relative] [to] [server]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondObjectiveExists",
+      "name": "Objective Exists",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "objective %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]] ((is set|[does] exist[s])|(is(n't| not) set|does(n't| not) exist[s]))"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondObjectiveIsModifiable",
+      "name": "Objective Is Modifiable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) objective %scoreboardobjectives scoreboard objective% (is modifiable|is(n't| not) modifiable)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondTeamHasEntry",
+      "name": "Team Has Entry",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) ((ha(s|ve)|contain[s])|(do[es](n't| not) have| do[es](n't| not) contain)) [the] [entry] %text% [(in|within)] the [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsSticky",
+      "name": "Is Sticky",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[piston] %block% (is|is(n't| not)) [a] sticky [piston]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsAdult",
+      "name": "Is Adult",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[entity] %entity% (is|is(n't| not)) [a[n]] adult"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondMapBeingHandled",
+      "name": "Map Being Handled",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[map] %map% (is|is(n't| not)) being handled [by skellett]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondStylishExists",
+      "name": "Stylish Exists",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(stylish|style|simple) [score][ ]board %text% ((is set|[does] exist[s])|(is(n't| not) set|does(n't| not) exist[s]))"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondHasCooldown",
+      "name": "Has Cooldown",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% ((has|does)|(has|does)(n't| not)) [(have|got)] [a] cool[ ]down for [(item|material)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsOfRow",
+      "name": "Is Of Row",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[slot] %number% (is|is(n't| not)) (within|of|in) row %number% [(of|in|from) [inventory] %inventory%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondScoreboardExists",
+      "name": "Scoreboard Exists",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "score[ ][board] %text% ((is set|[does] exist[s])|(is(n't| not) set|does(n't| not) exist[s]))"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCanSeePlayer",
+      "name": "Can See Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[player] %player% (can|can([ ]no|')t) see [player] %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCanBreed",
+      "name": "Can Breed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[entity] %entity% (can|can([ ]no|')t) [be] breed"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondVirtualMap",
+      "name": "Virtual Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[map] %map% (is|is(n't| not)) virtual"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondLineOfSight",
+      "name": "Line Of Sight",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entity% (can|can([ ]no|')t) [visibly] see %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBossBarVisible",
+      "name": "Boss Bar Visible",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%bossbars% (is|are) [[boss[ ]]bar] visible",
+        "%bossbars% (isn't|is not|aren't|are not) [[boss[ ]]bar] visible"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCollidable",
+      "name": "Collidable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%living entities% (is|are) collidable",
+        "%living entities% (isn't|is not|aren't|are not) collidable"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "ConfSleepIgnored",
+      "name": "Conf Sleep Ignored",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%players% (is|are) sleep ignored",
+        "%players% (isn't|is not|aren't|are not) sleep ignored"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffUnregisterBossBar",
+      "name": "Unregister Boss Bar",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unregister [all [of]] [the] bossbar[s] (from key|keyed) %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetBossBarVisible",
+      "name": "Set Boss Bar Visible",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [[boss][ ]bar] visib(le|ility) of %bossbars% to %boolean (yes/no)%",
+        "set %bossbars%'[s] [[boss][ ]bar] visib(le|ility) to %boolean (yes/no)%",
+        "make %bossbars% [[boss][ ]bar] visib(le|ility)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFireworkBoost",
+      "name": "Firework Boost",
+      "documented": true,
+      "description": [
+        "Boosts a player based on the provided item."
+      ],
+      "patterns": [
+        "(boost|launch) %players% using [firework [rocket]] %item stack%"
+      ],
+      "examples": [
+        "boost the player using a long firework rocket"
+      ],
+      "since": [
+        "2.0.9"
+      ],
+      "requiredPlugins": [
+        "MC 1.19.3+"
+      ]
+    },
+    {
+      "id": "EffDeleteScoreboard",
+      "name": "Delete Scoreboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(delete|clear|remove) (score[ ][board]|[skellett[ ]]board)) [(with|named)] [(name|id)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRegisterObjective",
+      "name": "Register Objective",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [new] (score[ ][board]|[skellett[ ]]board) objective %text% with [criteria] %text% [[(in|from)] %scoreboard%]",
+        "register [new] objective %text% with [criteria] %text% [(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnregisterObjective",
+      "name": "Unregister Objective",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unregister (score[ ][board]|[skellett[ ]]board) objective %scoreboardobjectives scoreboard objective%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffScoreboardClearSlot",
+      "name": "Scoreboard Clear Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear (score[ ][board]|board) [display] slot %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetEntryScores",
+      "name": "Reset Entry Scores",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset [(the|all)] [of] [the] (score[ ][board]|[skellett[ ]]board) scores of [entry] %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]",
+        "reset [(the|all)] [of] [the] (score[ ][board]|[skellett[ ]]board) [entry] %text%'s scores [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]",
+        "(score[ ][board]|[skellett[ ]]board) reset [(the|all)] [of] [the] scores of [entry] %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRegisterTeam",
+      "name": "Register Team",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [a] [new] (score[ ][board]|[skellett[ ]]board) team %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTeamAddEntry",
+      "name": "Team Add Entry",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(score[ ][board]|[skellett[ ]]board) add [the] entry [(from|of)] %text% to [the] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTeamRemoveEntry",
+      "name": "Team Remove Entry",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(score[ ][board]|[skellett[ ]]board)] remove [the] entry [(from|of)] %text% from [the] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnregisterTeam",
+      "name": "Unregister Team",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unregister [the] (score[ ][board]|[skellett[ ]]board) team %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStylishSlotCreate",
+      "name": "Stylish Slot Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] create [a[n]] [new] id [based] [score] [(with [id]|named)] %text% [(with|and)] [(text|string)] %text% [(in|with|for|and)] slot %number% (in|for|of) (stylish|style|simple) [score][ ]board [with] [name[d]] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChunkUnload",
+      "name": "Chunk Unload",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] unload chunk %chunk% [[with] sav(e|ing) %boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetInventoryProperty",
+      "name": "Set Inventory Property",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(set|change) %player%['s] (window|[current] inventory) property [of] %inventoryproperty% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMapDrawImage",
+      "name": "Map Draw Image",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw [buffered] image %mapimage% [at [coordinate[s]] [x] %number%(,| and) [y] %number%] on [skellett] map %map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateNametag",
+      "name": "Create Nametag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [(create|set|make)] [a] [name][ ]tag [ID] [(with|named)] [(name|string|text|id)] %text% [(with|from) [player] %player%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStylishDelete",
+      "name": "Stylish Delete",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] (delete|remove) [the] (stylish|style|simple) [score][ ][board] [with] [name[d]] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendMap",
+      "name": "Send Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(show|send|display) [skellett] [custom] map %map% to %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMapDrawCursor",
+      "name": "Map Draw Cursor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw [map] cursor %text% pointing %number% at [coordinate[s]] [x] %number%(,| and) [y] %number% on [skellett] map %map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetNametagPrefix",
+      "name": "Reset Nametag Prefix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] reset [the] [name][ ]tag prefix [(with|of)] [id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMapDrawText",
+      "name": "Map Draw Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw text %text% at [coordinate[s]] [x] %number%(,| and) [y] %number% on [skellett] map %map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEntityEffect",
+      "name": "Entity Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] (make|force) %entity% [to] [(perform|do)] [entity] effect %entityeffect%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChunkLoad",
+      "name": "Chunk Load",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] load chunk %chunk% [[with] generat(e|ing) %boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStylishSlotDelete",
+      "name": "Stylish Slot Delete",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] (delete|remove) [the] id [based] [score] [(with [id]|named)] %text% (in|from|for|of) (stylish|style|simple) [score][ ]board [with] [name[d]] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemovePlayerNametag",
+      "name": "Remove Player Nametag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] remove %player% from [the] [name][ ]tag [(with|of)] [id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffManageMap",
+      "name": "Manage Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(manage|override|overwrite|create) [skellett] map %map% [[and] [with] override %boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetNametag",
+      "name": "Reset Nametag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] reset [the] [name][ ]tag [with] [id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteNametag",
+      "name": "Delete Nametag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] delete [the] [name][ ]tag [with] [id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetNametagSuffix",
+      "name": "Reset Nametag Suffix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] reset [the] [name][ ]tag suffix [(with|of)] [id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffClearSlot",
+      "name": "Clear Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(clear|empty|reset) (inventory|menu|gui) [slot %integer%] [(of|in)] %inventory%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetNametagPrefix",
+      "name": "Set Nametag Prefix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [(set|make)] prefix [of] [the] [name][ ]tag [(with|of)] [id] %text% to [(string|text)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBabyAdult",
+      "name": "Baby Adult",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(make|set)] [entity] %entity% [to] [a[n]] (baby|adult)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnregisterMap",
+      "name": "Unregister Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(erase|clear|remove|delete|unregister) [skellett] map %map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStylishCreate",
+      "name": "Stylish Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] create [a] [new] (stylish|style|simple) [score][ ]board [with] [name[d]] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetNametagSuffix",
+      "name": "Set Nametag Suffix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [(set|make)] suffix [of] [the] [name][ ]tag [(with|of)] [id] %text% to [(string|text)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAddPlayerNametag",
+      "name": "Add Player Nametag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] add %player% to [the] [name][ ]tag [(with|of)] [id] %text% [(with|from) [[score][ ]board] %scoreboard%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffLeashBlock",
+      "name": "Leash Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(leash|lead) %living entities% to %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprBossBars",
+      "name": "Boss Bars",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [of]] [the] bossbars",
+        "bossbar[s] (from key|keyed) %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "bossbar"
+    },
+    {
+      "id": "ExprNewBossBar",
+      "name": "New Boss Bar",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [a] new [boss[ ]]bar [with flag[s] %bossbarflags, bossbar flags, bar flags%] [(with title|titled) %text%][(with colo[u]r|colo[u]red) %bossbarcolors, bossbarcolours, bossbar colours, bar colours, bossbar colors, bar colors, barcolour%] [(with style|styled) %bossbarstyles, boss bar styles, bar styles, barstyle%] [keyed %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "bossbar"
+    },
+    {
+      "id": "ExprChunkOutlineBlocks",
+      "name": "Chunk Outline Blocks",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [of]] [the] blocks [in [a[n]]] (around|outlin(e|ing)) [of] chunk %chunks% [[at] [y(-| )coordinate] %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprFishingHook",
+      "name": "Fishing State",
+      "documented": true,
+      "description": [
+        "The fishing state of a fishing event."
+      ],
+      "patterns": [
+        "[the] [event-]fish[ing]( |-)hook"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Fishing Hook"
+    },
+    {
+      "id": "ExprFishingState",
+      "name": "Fishing State",
+      "documented": true,
+      "description": [
+        "The fishing state of a fishing event."
+      ],
+      "patterns": [
+        "[the] [event-]fish[ing]( |-)state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Fishing State"
+    },
+    {
+      "id": "ExprInstaBreak",
+      "name": "Insta Break",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[event-block] inst(ant|a) break [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprOperators",
+      "name": "Operators",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(the|all)] [of] [the] [server] operators"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprBreedingItem",
+      "name": "Breeding Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bre[e]d[ing] (item|material) [used]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprBreedingBreeder",
+      "name": "Breeding Breeder",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "breeder"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Living Entity"
+    },
+    {
+      "id": "ExprBreedingEntity",
+      "name": "Breeding Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[final] bre[e]d[ed] entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Living Entity"
+    },
+    {
+      "id": "ExprBreedingXP",
+      "name": "Breeding XP",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bre[e]d[ing] (xp|experience)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBreedingFather",
+      "name": "Breeding Father",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bre[e]d[ing] father"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Living Entity"
+    },
+    {
+      "id": "ExprBreedingMother",
+      "name": "Breeding Mother",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bre[e]d[ing] mother"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Living Entity"
+    },
+    {
+      "id": "ExprUnleashReason",
+      "name": "Unleash Reason",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(un(leash|lead)|(leash|lead) break) reason"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Unleash Reason"
+    },
+    {
+      "id": "ExprUnleashHitch",
+      "name": "Unleash Hitch",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-hitch"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprGetScoreboard",
+      "name": "Get Scoreboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] (score[ ][board]|[skellett[ ]]board)) [(with|named)] [(name|id)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard"
+    },
+    {
+      "id": "ExprNewScoreboard",
+      "name": "New Scoreboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[create] [a] new (score[ ][board]|[skellett[ ]]board) [(with|named)] [(name|id)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard"
+    },
+    {
+      "id": "ExprPlayerScoreboard",
+      "name": "Player Scoreboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(score[ ][board]|[skellett[ ]]board) of [player] %player%",
+        "%player%'s (score[ ][board]|[skellett[ ]]board)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard"
+    },
+    {
+      "id": "ExprGetObjective",
+      "name": "Get Objective",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) objective %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard objective"
+    },
+    {
+      "id": "ExprObjectiveCriteria",
+      "name": "Objective Criteria",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) objective criteria [of] %scoreboardobjectives scoreboard objective%",
+        "[the] (score[ ][board]|[skellett[ ]]board) %scoreboardobjectives scoreboard objective%'s objective criteria"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprObjectives",
+      "name": "Objectives",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(the|all)] [of] [the] [(score[ ][board]|board)[[']s]] objectives [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard objective"
+    },
+    {
+      "id": "ExprObjectivesByCriteria",
+      "name": "Objectives By Criteria",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(the|all)] [of] [the] (score[ ][board]|board)[[']s] objectives (by|with) [criteria] %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard objective"
+    },
+    {
+      "id": "ExprObjectiveDisplayName",
+      "name": "Objective Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) objective display name [(for|from|of)] %scoreboardobjectives scoreboard objective%",
+        "[the] (score[ ][board]|[skellett[ ]]board) %scoreboardobjectives scoreboard objective%['s] objective['s] display name",
+        "[the] (score[ ][board]|[skellett[ ]]board) objective %scoreboardobjectives scoreboard objective%['s] display name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprObjectiveName",
+      "name": "Objective Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) objective name [(for|from|of)] %scoreboardobjectives scoreboard objective%",
+        "[the] (score[ ][board]|[skellett[ ]]board) %scoreboardobjectives scoreboard objective%['s] objective['s] name",
+        "[the] (score[ ][board]|[skellett[ ]]board) objective %scoreboardobjectives scoreboard objective%['s] name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprObjectiveDisplaySlot",
+      "name": "Objective Display Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) objective [display] slot [(for|from|of)] %scoreboardobjectives scoreboard objective%",
+        "[the] (score[ ][board]|[skellett[ ]]board) %scoreboardobjectives scoreboard objective%['s] objective['s] [display] slot",
+        "[the] (score[ ][board]|[skellett[ ]]board) objective %scoreboardobjectives scoreboard objective%['s] [display] slot"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprObjectiveGetScore",
+      "name": "Objective Get Score",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) [objective] %scoreboardobjectives scoreboard objective%['s] score [(for|from|of)] [entry] %text%",
+        "[the] (score[ ][board]|[skellett[ ]]board) %scoreboardobjectives scoreboard objective%['s] [objective['s]] score [(for|from|of)] [entry] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard score"
+    },
+    {
+      "id": "ExprEntries",
+      "name": "Entries",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(the|all)] [of] [the] (score[ ][board]|board)[[']s] entr(ies|y[[']s]) [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetEntryTeam",
+      "name": "Get Entry Team",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|board) team of [entry] %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]",
+        "[the] (score[ ][board]|board) [entry] %text%'s team [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard team"
+    },
+    {
+      "id": "ExprGetEntryScores",
+      "name": "Get Entry Scores",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(the|all)] [of] [the] (score[ ][board]|[skellett[ ]]board) scores of [entry] %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]",
+        "[(the|all)] [of] [the] (score[ ][board]|[skellett[ ]]board) [entry] %text%'s scores [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard score"
+    },
+    {
+      "id": "ExprTeams",
+      "name": "Teams",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(the|all)] [of] [the] teams [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard team"
+    },
+    {
+      "id": "ExprGetTeam",
+      "name": "Get Team",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) %text% team [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]",
+        "(score[ ][board]|[skellett[ ]]board) [get] team %text% [[(in|from)] (score[ ][board]|[skellett[ ]]board) [%scoreboard%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard team"
+    },
+    {
+      "id": "ExprScoreEntry",
+      "name": "Score Entry",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) [get] entry [(for|from|of)] score %score%",
+        "(score[ ][board]|[skellett[ ]]board) %score%'s score entry"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprScoreObjective",
+      "name": "Score Objective",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) objective [(for|from|of)] score %score%",
+        "[the] (score[ ][board]|[skellett[ ]]board) %score%'s scores objective"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard objective"
+    },
+    {
+      "id": "ExprScore",
+      "name": "Score",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) (score|number|slot) [(for|from|of)] %score%",
+        "(score[ ][board]|[skellett[ ]]board) %score%'s (score|number|slot)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprTeamFriendlyFire",
+      "name": "Team Friendly Fire",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(score[ ][board]|[skellett[ ]]board)] friendly [fire] state [(for|of)] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprTeamFriendlyInvisibles",
+      "name": "Team Friendly Invisibles",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) [friendly] invisible[s] [state] [(for|of)] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprTeamDisplayName",
+      "name": "Team Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(score[ ][board]|[skellett[ ]]board)] team display name [(for|from|of)] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTeamEntries",
+      "name": "Team Entries",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(the|all)] [of] [the] (score[ ][board]|[skellett[ ]]board)[[']s] entr(ies|y[[']s]) (in|within) [the] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTeamName",
+      "name": "Team Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board)) [team] name [(for|of)] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTeamOptions",
+      "name": "Team Options",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (score[ ][board]|[skellett[ ]]board) [team] option[s] [status] %teamoption% [(for|of)] [the] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "optionstatuss, option status"
+    },
+    {
+      "id": "ExprTeamPrefix",
+      "name": "Team Prefix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(score[ ][board]|[skellett[ ]]board)] [team] prefix [(for|of)] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTeamSuffix",
+      "name": "Team Suffix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(score[ ][board]|[skellett[ ]]board)] [team] suffix [(for|of)] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTeamSize",
+      "name": "Team Size",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(score[ ][board]|[skellett[ ]]board)] team size [(for|of)] [team] %team%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprEventMap",
+      "name": "Event Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [the] event[(-| )]map"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "map"
+    },
+    {
+      "id": "ExprBrewingInventory",
+      "name": "Brewing Inventory",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [event] brew[ing] [stand] inventory",
+        "[skellett] event-brewinginventory"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "brewerinventorys, brewer inventory"
+    },
+    {
+      "id": "ExprShootGetArrow",
+      "name": "Shoot Get Arrow",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [skellett] [(event|get)] [the] shot (arrow|projectile)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprTick",
+      "name": "Tick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] server tick[s]",
+        "[the] server's tick[s]",
+        "[the] tick[s] of [the] server"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprShootArrowSpeed",
+      "name": "Shoot Arrow Speed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(arrow|shot|velocity) speed [of (shot|arrow)]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprClickedCursor",
+      "name": "Clicked Cursor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [skellett] [click[ed]] cursor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprItemsWithinEntity",
+      "name": "Items Within Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [get] item[s] (of|in|inside|within) entity %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprHangingRemover",
+      "name": "Hanging Remover",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (hung|hang)[(ed|ing)] remover [entity]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprNewMap",
+      "name": "New Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [a] new map[[ ]view] (for|from|with) [world] %world%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "map"
+    },
+    {
+      "id": "ExprClickedSlotType",
+      "name": "Clicked Slot Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "click[ed] slot type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "clickedslottypes, clicked slot type"
+    },
+    {
+      "id": "ExprClickedItem",
+      "name": "Clicked Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [skellett] [click[ed]] item"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprClickedRow",
+      "name": "Clicked Row",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] click[ed] row"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprClickedRawSlot",
+      "name": "Clicked Raw Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "click[ed] raw slot"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprShootGetBow",
+      "name": "Shoot Get Bow",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [skellett] [(event|get)] bow"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprSpreadSource",
+      "name": "Spread Source",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[spread] source block"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    },
+    {
+      "id": "ExprHangingCause",
+      "name": "Hanging Cause",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [un](hung|hang)[(ed|ing)] cause"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEnderCrystalBase",
+      "name": "Ender Crystal Base",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[ender] crystal base [visib(le|ility)] [state] of %entity%",
+        "%entity%'s [ender] crystal base [visib(le|ility)] [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprTimeValues",
+      "name": "Time Values",
+      "documented": true,
+      "description": [
+        "Returns the defined time unit of the timespans."
+      ],
+      "patterns": [
+        "(ticks|milli[( |-)]seconds|seconds|minutes|hours|days|weeks|months|years) (of|from|[with]in) %time spans%"
+      ],
+      "examples": [
+        "if hours of a day is 24 hours:",
+        "if weeks of a day is 0.14285714285714285714285714285714:"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprStylishTitle",
+      "name": "Stylish Title",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [(update|edit)] [the] [display] title of (stylish|style|simple) [score][ ][board] [named] %text%",
+        "[skellett] [(update|edit)] [the] (stylish|style|simple) [score][ ][board] %text%['s] [display] title"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprStylishSlotNumber",
+      "name": "Stylish Slot Number",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [(update|edit)] [the] slot [of] id [based] [score] [(with [id]|named)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBrewingInventoryIngredient",
+      "name": "Brewing Inventory Ingredient",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "ingredient [item] (of|in) [brew[ing] stand] [inventory] %brewerinventory%",
+        "[brew[ing] stand] %brewerinventory%'s ingredient [item]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprImageFile",
+      "name": "Image File",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [the] image (of|from) [the] file [(location|path)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mapimages, map image"
+    },
+    {
+      "id": "ExprRoundDecimal",
+      "name": "Round Decimal",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[Skellett] %number% round[ed] [to] [the] [nearest] %number% decimal (digit[s]|place[s])"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSneakState",
+      "name": "Sneak State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "sneak[ing] [state] of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCanvasPixel",
+      "name": "Canvas Pixel",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] map pixel [colo[u]r] at [coordinate[s]] [x] %number%(,| and) [y] %number% (on|in) [skellett] map %map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprEntityFarAway",
+      "name": "Entity Far Away",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [(despawn|remove|clear)] [get] %entity% when [it([']s| is)] far away [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprMapCursors",
+      "name": "Map Cursors",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [(the|all)] [of] [the] map cursors (in|on|for) [skellett] [map] %map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mapcursors, map cursor"
+    },
+    {
+      "id": "ExprAmountOfDroppedItem",
+      "name": "Amount Of Dropped Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [get] (size|number|amount) of dropped %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprStylishSlotText",
+      "name": "Stylish Slot Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [(update|edit)] [the] (text|name|display|data|string) [of] id [based] [score] [(with [id]|named)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprInventorySize",
+      "name": "Inventory Size",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] (gui|menu|inventory|chest|window) (size|number|slots) (of|from) %inventory%",
+        "%inventory%'s (gui|menu|inventory|chest|window) (size|number|slots)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPlayerInventoryCursor",
+      "name": "Player Inventory Cursor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[current [inventory]] cursor of %player%",
+        "%player%'s [current [inventory]] cursor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprPistonPower",
+      "name": "Piston Power",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] piston[s] (power|toggle) [state] of %block%",
+        "%block%'s piston (power|toggle) [state]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprBrewingInventoryTime",
+      "name": "Brewing Inventory Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[brew[ing]] time (of|in) brew[ing] [stand] [inventory] %brewerinventory%",
+        "brew[ing] [stand] %brewerinventory%'s [brew[ing]] time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprNumbersOfString",
+      "name": "Numbers Of String",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] [the] (digit|num[ber])[s] (of|from|in) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprStatistics",
+      "name": "Statistics",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] stat[istic][s] %text% (of|from) %player% [[(with|from|for|of)] entity[[ ]type] %text%] [[(with|from|for|of)] material %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprCursorVisible",
+      "name": "Cursor Visible",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] map cursor visibl(e|ity) [state] (of|for) [[map][ ]cursor] %mapcursor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprBrewingInventoryFuelTime",
+      "name": "Brewing Inventory Fuel Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[brew[ing]] fuel time (of|in) [brew[ing] stand] [inventory] %brewerinventory%",
+        "[brew[ing] stand] %brewerinventory%'s [brew[ing]] fuel time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSprintState",
+      "name": "Sprint State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(sprint|run)[ing] [state] of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprStylishSlotBoard",
+      "name": "Stylish Slot Board",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [(update|edit)] [the] [(stylish|style|simple)] [score][ ]board [of] id [based] [score] [(with [id]|named)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard"
+    },
+    {
+      "id": "ExprAge",
+      "name": "Age",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] age of [entity] %entity%",
+        "[entity] %entity%'s age"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprRedstoneCurrent",
+      "name": "Redstone Current",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [skellett] ((new|future)|(old|past)) [event] [redstone] current"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprInventoryRows",
+      "name": "Inventory Rows",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] (gui|menu|inventory|chest|window) row[s] (of|from) %inventory%",
+        "%inventory%'s (gui|menu|inventory|chest|window) row[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBreedState",
+      "name": "Breed State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] breeding state of [entity] %entity%",
+        "[entity] %entity%'s breeding state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprGetNametagPrefix",
+      "name": "Get Nametag Prefix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [get] prefix [of] [the] [name][ ]tag [with] [id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEnderCrystalBeam",
+      "name": "Ender Crystal Beam",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[ender] crystal (target|beam) [location] of %entity%",
+        "%entity%'s [ender] crystal (target|beam) [location]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprCursorType",
+      "name": "Cursor Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] map cursor type (of|for) [[map][ ]cursor] %mapcursor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMapCenter",
+      "name": "Map Center",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "center (x|z)[( |-)][(position|coord[inate])] (of|from|in) [map] %map%",
+        "%map%'s center (x|z)[( |-)][(position|coord[inate])]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprStylishPlayerBoard",
+      "name": "Stylish Player Board",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (stylish|style|simple) [score][ ][board] of %player%",
+        "%player%'s (stylish|style|simple) [score][ ][board]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "scoreboard"
+    },
+    {
+      "id": "ExprCursorCoordinate",
+      "name": "Cursor Coordinate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] map cursor (x|y)(-| )(coord[inate]|pos[ition]|loc[ation])[s] of [[map][ ]cursor] %mapcursor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMapScale",
+      "name": "Map Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "map (scale|size) of %map%",
+        "map %map%'s (scale|size)",
+        "(scale|size) of map %map%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mapscales, map scale"
+    },
+    {
+      "id": "ExprPistonReaction",
+      "name": "Piston Reaction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] piston [move] reaction (of|from) %block%",
+        "%block%'s piston [move] reaction"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "pistonreactions, piston reaction"
+    },
+    {
+      "id": "ExprBrewingInventoryFuel",
+      "name": "Brewing Inventory Fuel",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(fuel|burning) [item] (of|in) [brew[ing] stand] [inventory] %brewerinventory%",
+        "[brew[ing] stand] %brewerinventory%'s (fuel|burning) [item]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprNextEmptySlot",
+      "name": "Next Empty Slot",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(next|first) empty slot of %inventory%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCursorDirection",
+      "name": "Cursor Direction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] map cursor direction (of|for) [[map][ ]cursor] %mapcursor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprAgeLock",
+      "name": "Age Lock",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] age lock of [entity] %entity%",
+        "[entity] %entity%'s age lock"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprAbsorptionHearts",
+      "name": "Absorption Hearts",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] absorption hearts of %player%",
+        "[skellett] %player%'s absorption hearts"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMapWorld",
+      "name": "Map World",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "world of map %map%",
+        "map %map%'s world"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "World"
+    },
+    {
+      "id": "ExprGetNametagSuffix",
+      "name": "Get Nametag Suffix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [get] suffix [of] [the] [name][ ]tag [with] [id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMaxDamageTicks",
+      "name": "Max Damage Ticks",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skellett] [maximum] damage delay of %entity%",
+        "[skellett] %entity%'s [maximum] damage delay"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprBossBarColours",
+      "name": "Boss Bar Colours",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [of]] [the] colo[u]r[s] (from|of) [[boss[ ]]bar] %bossbars%",
+        "[all [of]] [the] %bossbars%'[s] [[boss[ ]]bar] colo[u]r[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "BossBar Colour"
+    },
+    {
+      "id": "ExprBossBarFlags",
+      "name": "Boss Bar Flags",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [of]] [the] flags (from|of) [[boss[ ]]bar] %bossbars%",
+        "[all [of]] [the] %bossbars%'[s] [[boss[ ]]bar] flags"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "BossBar Flags"
+    },
+    {
+      "id": "ExprBossBarPlayers",
+      "name": "Boss Bar Players",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [of]] [the] players (from|of) [[boss][ ]bar] %bossbars%",
+        "[all [of]] [the] %bossbars%'[s] [[boss][ ]bar] players"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprBossBarProgress",
+      "name": "Boss Bar Progress",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [of]] [the] progress (from|of) [[boss[ ]]bar] %bossbars%",
+        "[all [of]] [the] %bossbars%'[s] [boss[ ]]bar progress"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprBossBarStyles",
+      "name": "Boss Bar Styles",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [of]] [the] styles (from|of) [[boss[ ]]bar] %bossbars%",
+        "[all [of]] [the] %bossbars%'[s] [[boss[ ]]bar] styles"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "BossBar Style"
+    },
+    {
+      "id": "ExprBossBarTitle",
+      "name": "Boss Bar Title",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all [of]] [the] title[s] (from|of) [[boss[ ]]bar] %bossbars%",
+        "[all [of]] [the] %bossbars%'[s] [[boss[ ]]bar] title[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBlockSave",
+      "name": "Block Save",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] block save[s] of %blocks%",
+        "%blocks%'[s] block save[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "BlockSave"
+    },
+    {
+      "id": "ExprEntityID",
+      "name": "Entity ID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [entity] ID of %entities%",
+        "%entities%'[s] [entity] ID"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprFishingHookEntity",
+      "name": "Fishing Hooked Entity",
+      "documented": true,
+      "description": [
+        "Returns the hooked entity of the fishing hook."
+      ],
+      "patterns": [
+        "[the] hook[ed] entity of %fishinghooks, fishing hook%",
+        "%fishinghooks, fishing hook%'[s] hook[ed] entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprHideEnchants",
+      "name": "Hide Enchants",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stacks% with hid(den|ing) enchant[ment][s]",
+        "[skellett] (shiny|hidden enchant[ment][s]|glow|glowing) [item] %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "fishinghook",
+      "name": "Fishing Hook",
+      "documented": true,
+      "description": [
+        "Represents the fishing hook in a \u003ca href='events.html#fishing'\u003efishing\u003c/a\u003e event."
+      ],
+      "patterns": [
+        "fishinghook"
+      ],
+      "examples": [],
+      "since": [
+        "INSERT VERSION"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "blocksave",
+      "name": "BlockSave",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "blocksave"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "fishingstate",
+      "name": "Fishing State",
+      "documented": true,
+      "description": [
+        "Represents the fishing state in a fishing event."
+      ],
+      "patterns": [
+        "fail, lured fishingstate, bite, fishing, in ground, ground, failed, reel in, caught fish, failed attempt, caught entity, reel"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "bossbarflag",
+      "name": "BossBar Flags",
+      "documented": true,
+      "description": [
+        "The flags of a bossbar."
+      ],
+      "patterns": [
+        "darken sky, dark sky, boss music, create fog, play boss music, fog"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "bossbarcolor",
+      "name": "BossBar Colour",
+      "documented": true,
+      "description": [
+        "The colour of a bossbar."
+      ],
+      "patterns": [
+        "red, pink, green, classic, blue, white, yellow, purple"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "bossbarstyle",
+      "name": "BossBar Style",
+      "documented": true,
+      "description": [
+        "The styles of a bossbar."
+      ],
+      "patterns": [
+        "6 segments, solid, segmented 6, segmented 12, 12 segments, segmented 10, segmented 20, 10 segments, 20 segments"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "bossbar",
+      "name": "bossbar",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "bossbar"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "anvilinventory",
+      "name": "anvilinventory",
+      "documented": true,
+      "description": [
+        "A getter for AnvilInventory"
+      ],
+      "patterns": [
+        "anvilinventory"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "objective",
+      "name": "scoreboard objective",
+      "documented": true,
+      "description": [
+        "A getter for scoreboard objectives."
+      ],
+      "patterns": [
+        "objective"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "scoreboard",
+      "name": "scoreboard",
+      "documented": true,
+      "description": [
+        "A getter for skellett scoreboards."
+      ],
+      "patterns": [
+        "scoreboard"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "score",
+      "name": "scoreboard score",
+      "documented": true,
+      "description": [
+        "A getter for scoreboard scores."
+      ],
+      "patterns": [
+        "score"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "team",
+      "name": "scoreboard team",
+      "documented": true,
+      "description": [
+        "A getter for scoreboard teams."
+      ],
+      "patterns": [
+        "team"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "teamoption",
+      "name": "teamoption",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "teamoption"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "optionstatus",
+      "name": "optionstatus",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "optionstatus"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "uuid",
+      "name": "uuid",
+      "documented": true,
+      "description": [
+        "A getter for uuid's"
+      ],
+      "patterns": [
+        "uuid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "map",
+      "name": "map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "map"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "inventoryproperty",
+      "name": "inventoryproperty",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "inventoryproperty"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "brewerinventory",
+      "name": "brewerinventory",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "brewerinventory"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "mapimage",
+      "name": "mapimage",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mapimage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "mapcursor",
+      "name": "mapcursor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mapcursor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "entityeffect",
+      "name": "entityeffect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entityeffect"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "clickedslottype",
+      "name": "clickedslottype",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clickedslottype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "mapscale",
+      "name": "mapscale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mapscale"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "pistonreaction",
+      "name": "pistonreaction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pistonreaction"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 215,
+    "ambiguous": 20,
+    "undocumented": 186
+  }
+}

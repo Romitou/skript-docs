@@ -1,0 +1,259 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "NySkriptSA",
+    "version": "1.0",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "sa_rate_changed",
+      "name": "On sa rate changed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa rate changed"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sa_badges_change",
+      "name": "On sa badges change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa badges change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sa_servers_change",
+      "name": "On sa servers change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa servers change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sa_pro_days_change",
+      "name": "On sa pro days change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa pro days change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sa_vip_days_change",
+      "name": "On sa vip days change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa vip days change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sa_player_points_change",
+      "name": "On sa player points change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa player points change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sa_server_boosts_change",
+      "name": "On sa server boosts change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa server boosts change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sa_role_change",
+      "name": "On sa role change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa role change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sa_lobby_points_change",
+      "name": "On sa lobby points change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa lobby points change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "sa_rate_received",
+      "name": "On sa rate received",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SkriptSA ][on ]sa rate received"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprPlayerDiscordID",
+      "name": "Player Discord ID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] discordid of %offline player%",
+        "%offline player%'[s] discordid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerRole",
+      "name": "Player Role",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] role of %offline player%",
+        "%offline player%'[s] role"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerLobbyPoints",
+      "name": "Player Lobby Points",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] lobby points of %offline player%",
+        "%offline player%'[s] lobby points"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPlayerVipDays",
+      "name": "Player Vip Days",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] vip days of %offline player%",
+        "%offline player%'[s] vip days"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPlayerRates",
+      "name": "Player Rates",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] rates of %offline player%",
+        "%offline player%'[s] rates"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPlayerBadges",
+      "name": "Player Badges",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] badges of %offline player%",
+        "%offline player%'[s] badges"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPlayerProDays",
+      "name": "Player Pro Days",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] pro days of %offline player%",
+        "%offline player%'[s] pro days"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprPlayerPlayerPoints",
+      "name": "Player Player Points",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] player points of %offline player%",
+        "%offline player%'[s] player points"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 18,
+    "ambiguous": 0,
+    "undocumented": 18
+  }
+}

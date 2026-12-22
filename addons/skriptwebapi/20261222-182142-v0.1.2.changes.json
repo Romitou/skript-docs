@@ -1,0 +1,145 @@
+{
+  "formatVersion": 1,
+  "addon": "skriptwebapi",
+  "generation": "20261222-182142-v0.1.2",
+  "added": [
+    {
+      "category": "event",
+      "id": "http_request_received",
+      "name": "On HTTP request received"
+    },
+    {
+      "category": "event",
+      "id": "async_web_request_response",
+      "name": "On Async web request response"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopHttpServer",
+      "name": "Stop http server"
+    },
+    {
+      "category": "effect",
+      "id": "EffAsyncWebRequest",
+      "name": "Send a async web request"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetWebRequestURL",
+      "name": "Set web request URL"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartHttpServer",
+      "name": "Start http server"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveHttpResponseHeader",
+      "name": "Remove value from response header"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveHeaderValue",
+      "name": "Remove header value"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetWebRequestBody",
+      "name": "Set web request body"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetWebRequestMethod",
+      "name": "Set web request method"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetHttpResponseHeader",
+      "name": "Set http response header"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetHeaderValue",
+      "name": "Set web request header value"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendHttpResponse",
+      "name": "Response to web request"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWebRequest",
+      "name": "Send web request"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetResponseBody",
+      "name": "Retrieve body from web request response"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetNewHTTPRequest",
+      "name": "Retrieve the new web request instance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetResponseCode",
+      "name": "Retrieve body from web request response"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHTTPRequestMethod",
+      "name": "Get HTTP request method"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHTTPRequestRemoteIP",
+      "name": "Get HTTP Request Remote IP"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHTTPRequestBody",
+      "name": "Get HTTP request body"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetRequestMethod",
+      "name": "Get request method"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHTTPRequestContextPath",
+      "name": "Get HTTP request context path"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHTTPRequestHeaderValue",
+      "name": "Get HTTP request header value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHeaderValue",
+      "name": "Get header value"
+    },
+    {
+      "category": "type",
+      "id": "httprequest",
+      "name": "httprequest"
+    },
+    {
+      "category": "type",
+      "id": "httpresponse",
+      "name": "httpresponse"
+    },
+    {
+      "category": "type",
+      "id": "httpheader",
+      "name": "httpheader"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

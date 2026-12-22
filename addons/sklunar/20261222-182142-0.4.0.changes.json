@@ -1,0 +1,190 @@
+{
+  "formatVersion": 1,
+  "addon": "sklunar",
+  "generation": "20261222-182142-0.4.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "apollo_unregister_player",
+      "name": "On Apollo Unregister Player"
+    },
+    {
+      "category": "event",
+      "id": "apollo_register_player",
+      "name": "On Apollo Register Player"
+    },
+    {
+      "category": "event",
+      "id": "lunar_transfer_player_reject",
+      "name": "On Lunar Transfer Player Reject"
+    },
+    {
+      "category": "event",
+      "id": "lunar_transfer_player_accept",
+      "name": "On Lunar Transfer Player Accept"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRunningLunar",
+      "name": "Is Using Lunar Client"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetAllNametags",
+      "name": "Reset All Lunar Nametags"
+    },
+    {
+      "category": "effect",
+      "id": "EffStaffMods",
+      "name": "Enable/Disable Staff Mods"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetCooldowns",
+      "name": "Reset Cooldowns"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartStopwatch",
+      "name": "Start Stopwatch"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetStopwatch",
+      "name": "Reset Stopwatch"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopStopwatch",
+      "name": "Stop Stopwatch"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetNick",
+      "name": "Reset Lunar Nick"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetBeams",
+      "name": "Reset Beams"
+    },
+    {
+      "category": "effect",
+      "id": "EffTransferLunarPlayer",
+      "name": "Transfer Lunar Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffFlipEntity",
+      "name": "Flip Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetRainbowState",
+      "name": "Reset Rainbow State"
+    },
+    {
+      "category": "effect",
+      "id": "EffOverrideRainbowState",
+      "name": "Override Rainbow State"
+    },
+    {
+      "category": "effect",
+      "id": "EffOverrideNick",
+      "name": "Override Lunar Nick"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveBeam",
+      "name": "Remove Beam"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetFlipState",
+      "name": "Reset Flip State"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveLiveChatMessage",
+      "name": "Remove Live Chat Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveCooldown",
+      "name": "Remove Cooldown"
+    },
+    {
+      "category": "effect",
+      "id": "EffOverrideNametag",
+      "name": "Override Lunar Nametag"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetBodyPart",
+      "name": "Reset Body Part"
+    },
+    {
+      "category": "effect",
+      "id": "EffHideBodyPart",
+      "name": "Hide Body Part"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisplayLiveChatMessage",
+      "name": "Display Live Chat Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffOverrideColoredFire",
+      "name": "Override Colored Fire"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetArmorPiece",
+      "name": "Reset Armor Piece"
+    },
+    {
+      "category": "effect",
+      "id": "EffHideArmorPiece",
+      "name": "Hide Armor Piece"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisplayBeam",
+      "name": "Display Beam"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisplayCooldown",
+      "name": "Display Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllBodyPart",
+      "name": "All Body Part"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllArmorPiece",
+      "name": "All Armor Piece"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllLunarPlayers",
+      "name": "All Lunar Players"
+    },
+    {
+      "category": "type",
+      "id": "armorpiece",
+      "name": "Armor pieces"
+    },
+    {
+      "category": "type",
+      "id": "bodypart",
+      "name": "Body parts"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

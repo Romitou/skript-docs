@@ -1,0 +1,338 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-Frame",
+    "version": "1.0",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffImageResize",
+      "name": "Resize image",
+      "documented": true,
+      "description": [
+        "Resize an image by given pixel definition"
+      ],
+      "patterns": [
+        "resize image %~types.bufferedimage% by %integer% and %integer%"
+      ],
+      "examples": [
+        "set {image} to image from url arg-1",
+        "resize image {image} by 256 and 256"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffImageSave",
+      "name": "Save image",
+      "documented": true,
+      "description": [
+        "Save an image as a file"
+      ],
+      "patterns": [
+        "(save|write) image %~types.bufferedimage% at %text%"
+      ],
+      "examples": [
+        "# /!\\ if the file already exist, it will be replaced /!\\",
+        "# /!\\ You can't use a local variable in this effect /!\\",
+        "command download: \u003cstring\u003e \u003cstring\u003e",
+        "\ttrigger:",
+        "\t\tset {image} to image from url arg-1",
+        "\t\tsave image {image} at \"plugins/images/%arg-2%.png\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMapDraw",
+      "name": "Draw image on map",
+      "documented": true,
+      "description": [
+        "Draw a given image (from URL or FILE) to a map item"
+      ],
+      "patterns": [
+        "draw image %~types.bufferedimage% to map %integer%",
+        "draw image %~types.bufferedimage% to map %integer% for %players%"
+      ],
+      "examples": [
+        "set {image} to image from url arg-1",
+        "draw image {image} to map 0"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "BKCommonLib"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprColorMC",
+      "name": "MC color",
+      "documented": true,
+      "description": [
+        "Convert a color to the minecraft color palette"
+      ],
+      "patterns": [
+        "[the] (mc|mine[ ]craft) color from %color%"
+      ],
+      "examples": [
+        "broadcast \"%mc color from rgb(128, 177, 57)% should return 127, 178, 56\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "BKCommonLib"
+      ],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprColorMCID",
+      "name": "MC color ID",
+      "documented": true,
+      "description": [
+        "Convert a color to the minecraft color palette ID"
+      ],
+      "patterns": [
+        "[the] (mc|mine[ ]craft) color id from %color%"
+      ],
+      "examples": [
+        "# See https://minecraft.gamepedia.com/Map_item_format for more informations",
+        "broadcast \"%mc color id from rgb(250, 238, 77)% should return 122\"",
+        "# gold (30) * 4 + 2 = 122"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "BKCommonLib"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprColorMCPalette",
+      "name": "MC colors palette",
+      "documented": true,
+      "description": [
+        "Get all of the minecraft colors palette"
+      ],
+      "patterns": [
+        "all (mc|mine[ ]craft) colors palette"
+      ],
+      "examples": [
+        "broadcast \"%all mc colors palette%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprImageDefinition",
+      "name": "Image definition",
+      "documented": true,
+      "description": [
+        "Get the width or height of an image"
+      ],
+      "patterns": [
+        "[the] (width|height) of image %~types.bufferedimage%"
+      ],
+      "examples": [
+        "# /!\\ to resize an image you have to use the resize effect /!\\",
+        "set {_image} to image from url \"https://i.imgur.com/fC0OOYE.png\"",
+        "broadcast \"%width of {_image}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprImageFile",
+      "name": "Image File",
+      "documented": true,
+      "description": [
+        "Get an image from a file"
+      ],
+      "patterns": [
+        "[the] image [from] file %text%"
+      ],
+      "examples": [
+        "set {_image} to image from file \"claptrap.png\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "BufferedImage"
+    },
+    {
+      "id": "ExprImageMC",
+      "name": "Image to mc image",
+      "documented": true,
+      "description": [
+        "Convert an image to a mc image look"
+      ],
+      "patterns": [
+        "convert %~types.bufferedimage% as (mc|mine[ ]craft) image"
+      ],
+      "examples": [
+        "set {image} to image from url \"https://i.imgur.com/fC0OOYE.png\"",
+        "set {_imageMC} to convert {image} as mc image"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "BKCommonLib"
+      ],
+      "returnType": "BufferedImage"
+    },
+    {
+      "id": "ExprImageMCByte",
+      "name": "Image to mc palette ID",
+      "documented": true,
+      "description": [
+        "Convert an image to a mc palette ID, it return a list of numbers in range -128 to 128 (signed) or 0 to 256 (unsigned)",
+        "This is intended to be use with packet"
+      ],
+      "patterns": [
+        "convert %~types.bufferedimage% as (mc|mine[ ]craft) palette id (signed|unsigned)"
+      ],
+      "examples": [
+        "# Be sure to use an image of size 128*128",
+        "set {image} to image from url \"https://i.imgur.com/fC0OOYE.png\"",
+        "set {_imageMCByte} to convert {image} as mc palette"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "BKCommonLib"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprImageURL",
+      "name": "Image URL",
+      "documented": true,
+      "description": [
+        "Get an image from an URL"
+      ],
+      "patterns": [
+        "[the] image [from] url %text%"
+      ],
+      "examples": [
+        "set {_image} to image from url \"https://i.imgur.com/fC0OOYE.png\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "BufferedImage"
+    },
+    {
+      "id": "ExprNewMap",
+      "name": "New map item",
+      "documented": true,
+      "description": [
+        "Generate a new map and return the item"
+      ],
+      "patterns": [
+        "new map item"
+      ],
+      "examples": [
+        "set {_mapItem} to new map item"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "BKCommonLib"
+      ],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprImageSub",
+      "name": "image Definition",
+      "documented": true,
+      "description": [
+        "Get the width or height of an image"
+      ],
+      "patterns": [
+        "[the] (trimmed|cropped|clipped) image at %integers% of image %~types.bufferedimage%",
+        "[the] image %~types.bufferedimage%'s (trimmed|cropped|clipped) image at %integers%"
+      ],
+      "examples": [
+        "# /!\\ to resize an image you have to use the resize effect /!\\",
+        "set {image} to image from url \"https://i.imgur.com/fC0OOYE.png\"",
+        "set {_subimage} to cropped image at (0, 0, 128 and 128) of image {image}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "BufferedImage"
+    },
+    {
+      "id": "ExprBlockPixel",
+      "name": "Block pixel",
+      "documented": true,
+      "description": [
+        "Return a vector of relative cursor's pixel position from target block face"
+      ],
+      "patterns": [
+        "[the] target block pixel of %entity%",
+        "%entity%'[s] target block pixel"
+      ],
+      "examples": [
+        "set {_vector} to target block pixel of player",
+        "broadcast \"X:%x component of {_vector}% and Y: %y component of {_vector}%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "bufferedimage",
+      "name": "BufferedImage",
+      "documented": true,
+      "description": [
+        "Represents an Image from a file or an URL"
+      ],
+      "patterns": [
+        "bufferedimage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 15,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-maps",
+  "generation": "20261222-182142-v1.0.0-alpha2",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffDrawMapContent",
+      "name": "Draw Map Content"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawMapPixels",
+      "name": "Draw Map Pixels"
+    },
+    {
+      "category": "effect",
+      "id": "EffRenderRect",
+      "name": "Draw Map Rectangle"
+    },
+    {
+      "category": "effect",
+      "id": "EffRenderLine",
+      "name": "Draw Map Line"
+    },
+    {
+      "category": "effect",
+      "id": "EffRenderOval",
+      "name": "Draw Map Oval"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapPixel",
+      "name": "Map Pixel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapImage",
+      "name": "Map Image"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMapView",
+      "name": "New Map View"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapView",
+      "name": "Map View"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapViewScale",
+      "name": "Map View Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapLayers",
+      "name": "Map Layers"
+    },
+    {
+      "category": "section",
+      "id": "SecMapLayer",
+      "name": "New Map Layer Section"
+    },
+    {
+      "category": "type",
+      "id": "mappixel",
+      "name": "Map Pixel"
+    },
+    {
+      "category": "function",
+      "id": "mapColor",
+      "name": "mapColor"
+    },
+    {
+      "category": "function",
+      "id": "mapColorRGB",
+      "name": "mapColorRGB"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

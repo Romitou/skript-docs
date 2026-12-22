@@ -1,0 +1,1382 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkHttp",
+    "version": "1.6.1",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "websocket_binary_event",
+      "name": "On Websocket Binary Event",
+      "documented": true,
+      "description": [
+        "Called whenever a binary data was received."
+      ],
+      "patterns": [
+        "websocket binary [receive[d]]"
+      ],
+      "examples": [
+        "on websocket binary:"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "websocket_open_event",
+      "name": "On Websocket Open Event",
+      "documented": true,
+      "description": [
+        "Called whenever a websocket opens."
+      ],
+      "patterns": [
+        "websocket open[ed|s]"
+      ],
+      "examples": [
+        "on websocket open:"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "websocket_pong_event",
+      "name": "On Websocket Pong Event",
+      "documented": true,
+      "description": [
+        "Called whenever a pong gets sent out."
+      ],
+      "patterns": [
+        "websocket pong[ed]"
+      ],
+      "examples": [
+        "on websocket pong:"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "websocket_text_event",
+      "name": "On Websocket Text Event",
+      "documented": true,
+      "description": [
+        "Called whenever a websocket sends out a text to all listeners."
+      ],
+      "patterns": [
+        "websocket text [receive[ed]]"
+      ],
+      "examples": [
+        "on websocket text:"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "websocket_error_event",
+      "name": "On Websocket Error Event",
+      "documented": true,
+      "description": [
+        "Called whenever a error is received."
+      ],
+      "patterns": [
+        "websocket error [receive[d]]"
+      ],
+      "examples": [
+        "on websocket error:"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "websocket_close_event",
+      "name": "On Websocket Close Event",
+      "documented": true,
+      "description": [
+        "Called whenever a websocket was closed."
+      ],
+      "patterns": [
+        "websocket close[d]"
+      ],
+      "examples": [
+        "on websocket close:"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "websocket_ping_event",
+      "name": "On Websocket Ping Event",
+      "documented": true,
+      "description": [
+        "Called whenever a ping get received."
+      ],
+      "patterns": [
+        "websocket ping[ed]"
+      ],
+      "examples": [
+        "on websocket ping:"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondJsonHas",
+      "name": "Json - Has Element",
+      "documented": true,
+      "description": [
+        "Returns true if the json has the specified value or key"
+      ],
+      "patterns": [
+        "%json arrays/json objects% (has|contains) (value|key) %object%"
+      ],
+      "examples": [
+        "if {_json} has value \"aabss\":",
+        "if {_json} has key \"name\":",
+        "\treturn true"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsInputOutputClosed",
+      "name": "Is Input/Output Closed",
+      "documented": true,
+      "description": [
+        "Returns true if either the input or output is closed."
+      ],
+      "patterns": [
+        "%types.websocket% (is|are) (output|input) closed",
+        "%types.websocket% (isn't|is not|aren't|are not) (output|input) closed"
+      ],
+      "examples": [
+        "if output is input closed"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsHttpClientTerminated",
+      "name": "Is Terminated",
+      "documented": true,
+      "description": [
+        "Returns true if the http client has been closed/shutdown.",
+        "Required Java 21+"
+      ],
+      "patterns": [
+        "%http clients% (is|are) terminated",
+        "%http clients% (isn't|is not|aren't|are not) terminated"
+      ],
+      "examples": [
+        "if {_client} is not terminated:",
+        "\tclose {_client}"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCloseHttpClient",
+      "name": "Close Http Client",
+      "documented": true,
+      "description": [
+        "Closes/shutdowns an http client",
+        "Required Java 21+"
+      ],
+      "patterns": [
+        "(close|shutdown [now]) http[ ]client %http clients%"
+      ],
+      "examples": [
+        "close http client {_client}"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendWebsocketRequest",
+      "name": "Websocket Request",
+      "documented": true,
+      "description": [
+        "Requests a websocket."
+      ],
+      "patterns": [
+        "request %types.websocket%"
+      ],
+      "examples": [
+        "request last websocket"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWebsocketAbort",
+      "name": "Websocket Abort",
+      "documented": true,
+      "description": [
+        "Aborts a websocket."
+      ],
+      "patterns": [
+        "abort %types.websocket%"
+      ],
+      "examples": [
+        "abort last websocket"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffServerLifecycle",
+      "name": "Http Server Lifecycle",
+      "documented": true,
+      "description": [
+        "Stops/starts a http server."
+      ],
+      "patterns": [
+        "start [http[ server]] %http servers%",
+        "(stop|shut[ ]down) [http[ server]] %http servers% [with delay %integer%]",
+        "close http[ ]exchange %http exchanges%"
+      ],
+      "examples": [
+        "on load:",
+        "\tstart {httpserver}",
+        "on unload:",
+        "\tstop {httpserver}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveServerEndpoint",
+      "name": "Remove Server Endpoint",
+      "documented": true,
+      "description": [
+        "Removes a server http endpoint/context."
+      ],
+      "patterns": [
+        "(remove|delete) endpoint %http contexts/texts% from [http[server]] %http server%"
+      ],
+      "examples": [
+        "remove endpoint \"info\" from last http server"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDownloadFile",
+      "name": "Download file from URL",
+      "documented": true,
+      "description": [
+        "Downloads all data from a website and will be stored as a file with any given extension",
+        "Will be stored in the data folder."
+      ],
+      "patterns": [
+        "download file from %http resposne/http request/text% to [file] %text%"
+      ],
+      "examples": [
+        "download file from \"https://i.imgur.com/h8iRx75.png\" to \"image.png\""
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendDiscordWebhook",
+      "name": "Send Discord Webhook",
+      "documented": true,
+      "description": [
+        "Sends strings to a discord webhook."
+      ],
+      "patterns": [
+        "(send|post) %discord webhook/text% to [discord] webhook with url %text%"
+      ],
+      "examples": [
+        "send \"ok 123\" to discord webhook with url \"https://discord.com/something\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffExchangeRespond",
+      "name": "Exchange Respond",
+      "documented": true,
+      "description": [
+        "Sends a response to the endpoint/context."
+      ],
+      "patterns": [
+        "respond with [response] code %integer% [and message %object%] [using %http exchange%]",
+        "(send|post) [response] code %integer% [and message %object%] [using %http exchange%]"
+      ],
+      "examples": [
+        "set {server} to new http server",
+        "make endpoint using {server}:",
+        "\tmethod: \"GET\"",
+        "\tpath: \"getTest\"",
+        "\ttrigger:",
+        "\t\tadd 1 to {amount}",
+        "\t\trespond with code 200 and message \"{\"\"amount\"\": %{amount}%}\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPublishHttpSite",
+      "name": "Publish Http Site",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(publish|make|create) [a] [new] [web]site using %http server% (from|at) [path] %text% [and] (from|with) [folder|file[s]] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffWebsocketSendStatus",
+      "name": "Websocket Send Status",
+      "documented": true,
+      "description": [
+        "Sends a websocket status."
+      ],
+      "patterns": [
+        "(send|post) close with status code %integer% and reason %text% (with|by|using) [websocket] %types.websocket%",
+        "(send|post) [last] binary message %text% (with|by|using) [websocket] %types.websocket%",
+        "(send|post) ping message %text% (with|by|using) [websocket] %types.websocket%",
+        "(send|post) pong message %text% (with|by|using) [websocket] %types.websocket%",
+        "(send|post) [last] (text|message) %text% (with|by|using) [websocket] %types.websocket%"
+      ],
+      "examples": [
+        "post close with status code 1000 and reason \"normal closure\" by {_websocket}",
+        "post binary message \"binary message\" by {_websocket}",
+        "post ping message \"ping message\" by {_websocket}",
+        "post pong message \"pong message\" by {_websocket}",
+        "post last text \"hello\" by {_websockets::*}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffJsonEdit",
+      "name": "Json - Json Edit",
+      "documented": true,
+      "description": [
+        "Adds/Removes elements from a json object/array"
+      ],
+      "patterns": [
+        "(put|add) [[key] %text% [and]] [value] %object% in %json objects/json arrays%",
+        "remove [first|all] %object% in %json arrays/json objects%",
+        "remove [object at] index [of] %integer% in %json arrays/json objects%"
+      ],
+      "examples": [
+        "add key \"uuid\" value random uuid in {_json}",
+        "remove all 123 in {_jsonObject}",
+        "remove object at index 1 in {_jsonArray}"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastResponse",
+      "name": "Last Http Response",
+      "documented": true,
+      "description": [
+        "Returns the last http response."
+      ],
+      "patterns": [
+        "[the] last [http] response"
+      ],
+      "examples": [
+        "set {_r} to last response"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Response"
+    },
+    {
+      "id": "ExprLastHttpExchange",
+      "name": "Last Http Exchange",
+      "documented": true,
+      "description": [
+        "Returns the last http exchange."
+      ],
+      "patterns": [
+        "[the] last [http[s]] exchange"
+      ],
+      "examples": [
+        "set {_r} to last exchange"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Exchange"
+    },
+    {
+      "id": "ExprLastWebsocket",
+      "name": "Last Http Websocket",
+      "documented": true,
+      "description": [
+        "Returns the last http websocket."
+      ],
+      "patterns": [
+        "[the] last [http] websocket"
+      ],
+      "examples": [
+        "set {_r} to last websocket"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Websocket"
+    },
+    {
+      "id": "ExprLastHttpContext",
+      "name": "Last Http Context",
+      "documented": true,
+      "description": [
+        "Returns the last http context."
+      ],
+      "patterns": [
+        "[the] last [http[s]] context"
+      ],
+      "examples": [
+        "set {_r} to last context"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Context"
+    },
+    {
+      "id": "ExprEventExchange",
+      "name": "HTTP Exchange",
+      "documented": true,
+      "description": [
+        "Returns the http exchange in a create endpoint event."
+      ],
+      "patterns": [
+        "[the] [event-][http[s][ |-]]exchange"
+      ],
+      "examples": [
+        "send event-httpexchange"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Exchange"
+    },
+    {
+      "id": "ExprEventResponse",
+      "name": "Event Response",
+      "documented": true,
+      "description": [
+        "Gets a event-response."
+      ],
+      "patterns": [
+        "(the |event-)[http[ |-]]response"
+      ],
+      "examples": [
+        "send the response"
+      ],
+      "since": [
+        "1.6"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Response"
+    },
+    {
+      "id": "ExprLastHttpServer",
+      "name": "Last Http Server",
+      "documented": true,
+      "description": [
+        "Returns the last http server."
+      ],
+      "patterns": [
+        "[the] last [http[s]] server"
+      ],
+      "examples": [
+        "set {_r} to last server"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Server"
+    },
+    {
+      "id": "ExprHttpClient",
+      "name": "New HTTP Client",
+      "documented": true,
+      "description": [
+        "Returns a new HTTP client."
+      ],
+      "patterns": [
+        "[a] [new] [empty] http client"
+      ],
+      "examples": [
+        "set {_c} to a new http client."
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Client"
+    },
+    {
+      "id": "ExprNewJson",
+      "name": "Json - New Json Object/Array",
+      "documented": true,
+      "description": [
+        "Gets a new json object or array"
+      ],
+      "patterns": [
+        "[a] [new] json[ ](object|array)",
+        "json[[ ](object|array)] from [string|object] %objects%"
+      ],
+      "examples": [
+        "set {_object} to new json object",
+        "set {_array} to a json array"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprNewHttpServer",
+      "name": "New Http Server",
+      "documented": true,
+      "description": [
+        "Returns a new http server with an optional specified port."
+      ],
+      "patterns": [
+        "[a] [new] http[s] server [with port %integer%]"
+      ],
+      "examples": [
+        "set {_server} to new http server"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Server"
+    },
+    {
+      "id": "ExprParameterByKey",
+      "name": "HTTP Parameter by Key",
+      "documented": true,
+      "description": [
+        "Gets a parameter by it's key."
+      ],
+      "patterns": [
+        "(parameter|arg[ument]) of %http exchange% (with|by|from) key %text%"
+      ],
+      "examples": [
+        "send parameter of {_exchange} by key \"name\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEmbedField",
+      "name": "Embed Field",
+      "documented": true,
+      "description": [
+        "Makes a new optionally inlined embed field with a name and a value"
+      ],
+      "patterns": [
+        "[a] [new] [inline[d]] [embed] field named %text% [and] with value %text%"
+      ],
+      "examples": [
+        "set {_field} to field with text \"Hi\" and with url \"https://aabss.lol\" and with icon \"https://aabss.lol/assets/aabss.jpg\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Discord Field"
+    },
+    {
+      "id": "ExprEmbedFooter",
+      "name": "Embed Footer",
+      "documented": true,
+      "description": [
+        "Makes a new embed footer with a text and an icon."
+      ],
+      "patterns": [
+        "[a] [new] [embed] footer with [text] %text% [[and] with icon [url] %text%]"
+      ],
+      "examples": [
+        "set {_footer} to footer with text \"Hi\" and with icon \"https://aabss.lol/assets/aabss.jpg\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Discord Footer"
+    },
+    {
+      "id": "ExprGetJson",
+      "name": "Json - Get Object from Json",
+      "documented": true,
+      "description": [
+        "Gets an object from a json object/array"
+      ],
+      "patterns": [
+        "key %text% (from|of) [json[[ ](object|array)]] %json objects/json arrays%",
+        "index %integer% (from|of) [json[[ ](object|array)]] %json objects/json arrays%"
+      ],
+      "examples": [
+        "set {_value} to key \"uuid\" from {_object}",
+        "set {_value2} to index 1 of {_array}"
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprExchangeAttribute",
+      "name": "HTTP Attribute by Key",
+      "documented": true,
+      "description": [
+        "Gets a attribute by it's key."
+      ],
+      "patterns": [
+        "attribute of %http exchange% (with|by|from) key %text%"
+      ],
+      "examples": [
+        "set attribute of {_exchange} by key \"named\" to 100",
+        "send attribute of {_exchange} by key \"name\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprHeadersByKey",
+      "name": "HTTP Header By Key",
+      "documented": true,
+      "description": [
+        "Gets a header by it's key."
+      ],
+      "patterns": [
+        "header of %http resposnes/http requests/http exchanges% (with|by|from) key %text%"
+      ],
+      "examples": [
+        "send header of {_request} by key \"Content-Type\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprEmbedAuthor",
+      "name": "Embed Author",
+      "documented": true,
+      "description": [
+        "Makes a new embed author with a text, url and an icon."
+      ],
+      "patterns": [
+        "[a] [new] [embed] author with [text] %text% [and] with url %text% [[and] with icon [url] %text%]"
+      ],
+      "examples": [
+        "set {_author} to author with text \"Hi\" and with url \"https://aabss.lol\" and with icon \"https://aabss.lol/assets/aabss.jpg\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Discord Author"
+    },
+    {
+      "id": "ExprURL",
+      "name": "Http Url",
+      "documented": true,
+      "description": [
+        "Returns the url of a http response or request."
+      ],
+      "patterns": [
+        "[the] [repsonse|request] ur(l|i) of %http resposnes/http requests%",
+        "%http resposnes/http requests%'[s] [repsonse|request] ur(l|i)"
+      ],
+      "examples": [
+        "send url of {_r}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprExchangeProtocol",
+      "name": "HTTP Protocol",
+      "documented": true,
+      "description": [
+        "Gets the protocol of the http exchange."
+      ],
+      "patterns": [
+        "[the] [http[s]] protocol of %http exchanges%",
+        "%http exchanges%'[s] [http[s]] protocol"
+      ],
+      "examples": [
+        "send http protocol of {_exchange}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprHttpContextServer",
+      "name": "Http Server from Http Context",
+      "documented": true,
+      "description": [
+        "Gets thee http server from a context."
+      ],
+      "patterns": [
+        "[the] http[s] server of %http contexts%",
+        "%http contexts%'[s] http[s] server"
+      ],
+      "examples": [
+        "send full path of {_exchange}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Server"
+    },
+    {
+      "id": "ExprBody",
+      "name": "Response/Request Body",
+      "documented": true,
+      "description": [
+        "Returns the body of a response/exchange."
+      ],
+      "patterns": [
+        "[the] [request|response] body of %http resposnes/http exchanges%",
+        "%http resposnes/http exchanges%'[s] [request|response] body"
+      ],
+      "examples": [
+        "send body of {_r}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMethod",
+      "name": "Http Method",
+      "documented": true,
+      "description": [
+        "Returns the method of a http request/exchange."
+      ],
+      "patterns": [
+        "[the] [request] method of %http requests/http exchanges%",
+        "%http requests/http exchanges%'[s] [request] method"
+      ],
+      "examples": [
+        "send method of {_r}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprHttpContextPath",
+      "name": "Http Path",
+      "documented": true,
+      "description": [
+        "Returns the path of either a http context or http exchange."
+      ],
+      "patterns": [
+        "[the] [full] [ur(l|i)] path of %http contexts/http exchanges%",
+        "%http contexts/http exchanges%'[s] [full] [ur(l|i)] path"
+      ],
+      "examples": [
+        "send full path of {_exchange}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprStatusCode",
+      "name": "Response Status Code",
+      "documented": true,
+      "description": [
+        "Returns the status code of a response/exchange."
+      ],
+      "patterns": [
+        "[the] (status|response) code of %http resposnes/http exchanges%",
+        "%http resposnes/http exchanges%'[s] (status|response) code"
+      ],
+      "examples": [
+        "if status code of {_r} = 404:",
+        "\tsend \"bad response\" to console"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprHttpAddress",
+      "name": "Http Address",
+      "documented": true,
+      "description": [
+        "Returns the inetaddress of either a http server or http exchange."
+      ],
+      "patterns": [
+        "[the] [local|remote] address of %http exchanges/http servers%",
+        "%http exchanges/http servers%'[s] [local|remote] address"
+      ],
+      "examples": [
+        "send remote address of {_exchange}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprVersion",
+      "name": "Http Version",
+      "documented": true,
+      "description": [
+        "Returns the version of a http response, request or client."
+      ],
+      "patterns": [
+        "[the] [repsonse|request] version of %http resposnes/http requests/http clients%",
+        "%http resposnes/http requests/http clients%'[s] [repsonse|request] version"
+      ],
+      "examples": [
+        "send version of {_r}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPreviousResponse",
+      "name": "Previous HTTP Response",
+      "documented": true,
+      "description": [
+        "Returns the previous HTTP response of another httpresponse."
+      ],
+      "patterns": [
+        "[the] previous [http] response of %http resposnes%",
+        "%http resposnes%'[s] previous [http] response"
+      ],
+      "examples": [
+        "set {_r} to previous response of last response"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Http Response"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecWebhookBuilder",
+      "name": "Discord Webhook Builder",
+      "documented": true,
+      "description": [
+        "Builds a discord webhook."
+      ],
+      "patterns": [
+        "discord webhook [builder]"
+      ],
+      "examples": [
+        "discord webhook builder:",
+        "\tcontent: \"SkHttp is a new skript addon for http things!\"",
+        "\tusername: \"SkHttp\"",
+        "\tavatar: \"https://aabss.cc/assets/aabss.jpg\"",
+        "\tembed: {_embed}",
+        "\tvariable: {_webhook}"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecEmbedBuilder",
+      "name": "Discord Webhook Embed Builder",
+      "documented": true,
+      "description": [
+        "Builds a discord webhook embed."
+      ],
+      "patterns": [
+        "discord [webhook] embed [builder]"
+      ],
+      "examples": [
+        "discord embed builder:",
+        "\ttitle: \"Embed title\"",
+        "\tdescription: \"Embed Description\"",
+        "\turl: \"https://discord.com/webhook\"",
+        "\tcolor: \"##ffffff\"",
+        "\ttimestamp: true",
+        "\tfooter: footer with text \"hi\"",
+        "\tthumbnail: \"https://aabss.cc/assets/bg.jpg\"",
+        "\timage: \"https://aabss.cc/assets/aabss.jpg\"",
+        "\tauthor: author with text \"aabss\" and url \"https://aabss.cc\"",
+        "\tfields: {_field1}, {_field2}, {_field3}",
+        "\tvariable: {_var}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecRequestBuilder",
+      "name": "HTTP Request Builder",
+      "documented": true,
+      "description": [
+        "Builds a HTTP request."
+      ],
+      "patterns": [
+        "http request [builder] stored in %object%"
+      ],
+      "examples": [
+        "http request builder stored in {_var}:",
+        "\turl: \"https://www.someurl.com\"",
+        "\tmethod: \"GET\"",
+        "http request builder stored in {_request}:",
+        "\turl: \"https://www.someurl.com\"",
+        "\tmethod: \"GET\"",
+        "\tbody: \"some body\"",
+        "\ttimeout: 30 seconds",
+        "\theaders:",
+        "\t\tsomekey: somevalue",
+        "\t\tContent-Type: application/json"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecCreateEndpoint",
+      "name": "Create Endpoint",
+      "documented": true,
+      "description": [
+        "Creates a new endpoint."
+      ],
+      "patterns": [
+        "(create|make) [a] [new] (endpoint|context) using %http server%"
+      ],
+      "examples": [
+        "set {server} to new http server",
+        "make endpoint using {server}:",
+        "\tmethod: \"GET\"",
+        "\tpath: \"getTest\"",
+        "\ttrigger:",
+        "\t\tadd 1 to {amount}",
+        "\t\trespond with code 200 and message \"{\"\"amount\"\": %{amount}%}\"",
+        "start http {server}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecHttpClientBuilder",
+      "name": "HTTP Client Builder",
+      "documented": true,
+      "description": [
+        "Builds a HTTP client."
+      ],
+      "patterns": [
+        "http client [builder] stored in %object%"
+      ],
+      "examples": [
+        "http client builder stored in {_var}:",
+        "\ttimeout: 10 minutes",
+        "http client builder stored in {_client}:",
+        "\ttimeout: 10 minutes",
+        "\tfollow redirects: \"always\" # always, normal, never",
+        "\tpriority: 256 # 1 through 256",
+        "\tversion: 1 # 1 or 2",
+        "\texecutor:",
+        "\t\tbroadcast \"this happens multiple times every time a request is sent\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSecSendHttpRequest",
+      "name": "Send Http Request",
+      "documented": true,
+      "description": [
+        "Sends an, optionally async, http request.",
+        "# Note:",
+        "If you are sending an async request, you will have to use the section in order to get the response on time."
+      ],
+      "patterns": [
+        "(send|post) [[a]sync[hronous]] [http] request using [[client] %http client% and] [request] %http request%",
+        "(send|post) [http] request using [[client] %http client% and] [request] %http request% [a]synchronously"
+      ],
+      "examples": [
+        "send async request using {_client} and {_request}:",
+        "\tbroadcast body of the response",
+        "send request using {_request}"
+      ],
+      "since": [
+        "1.0, 1.2 (effect section)"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecWebsocketRequestBuilder",
+      "name": "Send Websocket Builder",
+      "documented": true,
+      "description": [
+        "Creates a new websocket.",
+        "# Note:",
+        "Use WebsocketOpenEvent in order to do actions when opened."
+      ],
+      "patterns": [
+        "(register|make|send) [a] [new] websocket request with [ur(l|i)] %text% and store it in %object%"
+      ],
+      "examples": [
+        "make websocket request with url \"wss://something.com/websocket\" and store it in {_websocket}",
+        "\theaders:",
+        "\t\tkey: value",
+        "\t\tanotherkey: anothervalue",
+        "send websocket with url \"ws://example.com\" and store it in {_example}"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "discordwebhook",
+      "name": "Discord Webhook",
+      "documented": true,
+      "description": [
+        "Represents a discord webhook."
+      ],
+      "patterns": [
+        "discordwebhook"
+      ],
+      "examples": [],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "discordembed",
+      "name": "Discord Embed",
+      "documented": true,
+      "description": [
+        "Represents a discord embed."
+      ],
+      "patterns": [
+        "discordembed"
+      ],
+      "examples": [],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "discordfooter",
+      "name": "Discord Footer",
+      "documented": true,
+      "description": [
+        "Represents a discord embed footer."
+      ],
+      "patterns": [
+        "discordfooter"
+      ],
+      "examples": [],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "discordauthor",
+      "name": "Discord Author",
+      "documented": true,
+      "description": [
+        "Represents a discord embed author."
+      ],
+      "patterns": [
+        "discordauthor"
+      ],
+      "examples": [],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "discordfield",
+      "name": "Discord Field",
+      "documented": true,
+      "description": [
+        "Represents a discord embed field."
+      ],
+      "patterns": [
+        "discordfield"
+      ],
+      "examples": [],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "httpclient",
+      "name": "Http Client",
+      "documented": true,
+      "description": [
+        "Represents an http client."
+      ],
+      "patterns": [
+        "httpclient"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "httprequest",
+      "name": "Http Request",
+      "documented": true,
+      "description": [
+        "Represents an http request."
+      ],
+      "patterns": [
+        "httprequest"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "httpresponse",
+      "name": "Http Response",
+      "documented": true,
+      "description": [
+        "Represents an http response."
+      ],
+      "patterns": [
+        "httpresponse"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "jsonobject",
+      "name": "Json Object",
+      "documented": true,
+      "description": [
+        "Represents a json object."
+      ],
+      "patterns": [
+        "jsonobject"
+      ],
+      "examples": [],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "jsonarray",
+      "name": "Json Array",
+      "documented": true,
+      "description": [
+        "Represents a json array."
+      ],
+      "patterns": [
+        "jsonarray"
+      ],
+      "examples": [],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "httpcontext",
+      "name": "Http Context",
+      "documented": true,
+      "description": [
+        "Represents a http context."
+      ],
+      "patterns": [
+        "httpcontext"
+      ],
+      "examples": [],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "httpexchange",
+      "name": "Http Exchange",
+      "documented": true,
+      "description": [
+        "Represents a http exchange."
+      ],
+      "patterns": [
+        "httpexchange"
+      ],
+      "examples": [],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "httphandler",
+      "name": "Http Handler",
+      "documented": true,
+      "description": [
+        "Represents a http handler."
+      ],
+      "patterns": [
+        "httphandler"
+      ],
+      "examples": [],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "httpserver",
+      "name": "Http Server",
+      "documented": true,
+      "description": [
+        "Represents a http server."
+      ],
+      "patterns": [
+        "httpserver"
+      ],
+      "examples": [],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "websocket",
+      "name": "Websocket",
+      "documented": true,
+      "description": [
+        "Represents a websocket."
+      ],
+      "patterns": [
+        "websocket"
+      ],
+      "examples": [],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 70,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

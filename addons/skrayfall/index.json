@@ -3,8 +3,64 @@
   "slug": "skrayfall",
   "name": "skRayFall",
   "repo": "eyesniper2/skRayFall",
-  "latest": "20261130-152429-1.9.30",
+  "latest": "20261222-182142-1.9.30",
   "generations": [
+    {
+      "id": "20261222-182142-1.9.30",
+      "release": {
+        "tag": "1.9.30",
+        "name": "SkRayFall 1.9.30",
+        "url": "https://modrinth.com/plugin/skrayfall/version/i324Zww3",
+        "publishedAt": "2026-06-05T11:35:21.19324Z"
+      },
+      "assetId": 0,
+      "assetName": "skRayFall v1.9.30.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/nj61MB1w/versions/i324Zww3/skRayFall%20v1.9.30.jar",
+      "jarSha256": "71539de9b151de4fef918c42fbb78f7b8fa224bacbf6d281b6383f68453dd6cf",
+      "reason": "optional dependency added to deps.json",
+      "status": "succeeded",
+      "file": "20261222-182142-1.9.30.json",
+      "changes": "20261222-182142-1.9.30.changes.json",
+      "changeSummary": {
+        "previous": "20261130-152429-1.9.30",
+        "added": 30,
+        "removed": 2,
+        "changed": 2,
+        "unchanged": 73
+      },
+      "syntaxCount": 105,
+      "plugin": {
+        "name": "skRayFall",
+        "version": "1.9.30",
+        "apiVersion": "1.16"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "Citizens",
+        "CoreProtect",
+        "ProtocolLib"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 4 libraries from plugin.yml (ch.ethz.globis.phtree:phtree:2.8.2, org.joml:joml:1.10.9, it.unimi.dsi:fastutil:8.5.16, team.unnamed:mocha:3.0.0).",
+        "Optional dependencies absent from deps.json: Builder, CrackShot, EffectLib, HolographicDisplays, Sentry, Votifier. The syntaxes skRayFall only registers when they are installed are missing.",
+        "The id \"CondCitizenIs\" is used by several elements of category condition: this one is renamed \"CondCitizenIs_condition\".",
+        "The id \"CondCitizenIs\" is used by several elements of category condition: this one is renamed \"CondCitizenIs_condition_2\".",
+        "The id \"AddRemovePlayerFromGroupScore\" is used by several elements of category effect: this one is renamed \"AddRemovePlayerFromGroupScore_effect\".",
+        "The id \"GroupScoreValue\" is used by several elements of category expression: this one is renamed \"GroupScoreValue_expression\".",
+        "The id \"SingleIDScoreValue\" is used by several elements of category expression: this one is renamed \"SingleIDScoreValue_expression\"."
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-152429-1.9.30",
       "release": {

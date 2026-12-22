@@ -1,0 +1,679 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-orm",
+    "version": "1.4.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffRollbackTransaction",
+      "name": "Rollback Database Transaction",
+      "documented": true,
+      "description": [
+        "Rolls back the current database transaction and exits its section. Execution continues after the section using the same connection. This effect can only be used inside database transaction. Check last database error for failures."
+      ],
+      "patterns": [
+        "roll[ ]back [the] [current] [database] transaction"
+      ],
+      "examples": [
+        "database transaction:\n    update one entity in table \"accounts\" by id {_from} and wait:\n        values:\n            balance: {_from::balance} - {_amount}\n    if {_from::balance} \u003c {_amount}:\n        rollback database transaction"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetDefaultConnection",
+      "name": "Make Database Connection The Default",
+      "documented": true,
+      "description": [
+        "Sets a named connection as the default when no connection is selected by a section or use connection effect. The first successful connection is already the default. Replacing an unnamed default disconnects it; named connections remain open. An unknown or disconnected name leaves the default unchanged and sets last database error. You cannot change the default during a transaction."
+      ],
+      "patterns": [
+        "make [the] connection %text% the default [database] [connection]"
+      ],
+      "examples": [
+        "make connection \"logs\" the default"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUseConnection",
+      "name": "Use Database Connection",
+      "documented": true,
+      "description": [
+        "Uses a named connection for the rest of the current event. The change takes effect immediately. An unknown or disconnected name leaves the current connection unchanged and sets last database error. An in connection section still uses its own connection."
+      ],
+      "patterns": [
+        "use [the] [database] connection %text%"
+      ],
+      "examples": [
+        "on load:\n    create a connection named \"logs\" to database \"MySQL\" with properties:\n        url: \"jdbc:mysql://localhost:3306/logs\"\n        username: \"root\"\n        password: \"123456\"\n\ncommand /newlog:\n    trigger:\n        use connection \"logs\"\n        insert one entity into table \"entries\":\n            values:\n                message: \"the command ran\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDisconnect",
+      "name": "Disconnect Database",
+      "documented": true,
+      "description": [
+        "Closes a database connection and waits for disconnection before continuing. Without a name, it closes the connection currently in use: first the innermost in connection section, then an event-level use connection selection, then the default. A name closes that connection; all closes every connection. Check last database error for failures."
+      ],
+      "patterns": [
+        "disconnect [from] all [database] connections",
+        "disconnect [from] [the] [database] connection %text%",
+        "disconnect [from] [the] [current] [database] [connection]"
+      ],
+      "examples": [
+        "disconnect from the current database",
+        "disconnect from connection \"logs\"",
+        "disconnect from all connections"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSelectManyUnfiltered",
+      "name": "Select Many Entities Without A Filter",
+      "documented": true,
+      "description": [
+        "Selects all rows into numbered list entries such as {_users::1::name}. Use this form without a colon; use the section form for a where block. Results over 5000 rows are rejected without storing a partial list. The next line runs after the query finishes. Check last database error for failures."
+      ],
+      "patterns": [
+        "select many [entities] from [table] %text% [and] store [the] [results] in %objects% [and wait]"
+      ],
+      "examples": [
+        "select many entities from table \"users\" and store the results in {_users::*}\nsend \"first: %{_users::1::name}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSelectOneUnfiltered",
+      "name": "Select One Entity Without A Filter",
+      "documented": true,
+      "description": [
+        "Selects at most one row without a filter. Columns are stored by name, such as {_user::name}. Use this form without a colon; use the section form for a where block. The next line runs after the query finishes. Check last database error for failures."
+      ],
+      "patterns": [
+        "select one [entity] from [table] %text% [and] store [the] [result] in %objects% [and wait]"
+      ],
+      "examples": [
+        "select one entity from table \"users\" and store the result in {_user::*}\nsend \"name: %{_user::name}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffExecuteCommand",
+      "name": "Execute Raw Command",
+      "documented": true,
+      "description": [
+        "Runs a JSON command on a document database and stores the response document. The command is sent as written, without checking registered tables or binding parameters. It does not work with SQL connections."
+      ],
+      "patterns": [
+        "execute command %text% and store [the] [result] in %objects% [and wait]"
+      ],
+      "examples": [
+        "execute command \"{ \"\"count\"\": \"\"users\"\" }\" and store the result in {_answer::*}\nsend \"There are %{_answer::n}% users.\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSelectById",
+      "name": "Select Entity By ID Without A Colon",
+      "documented": true,
+      "description": [
+        "Selects the row with the given primary-key value. Columns are stored by name, such as {_user::name}. Use this form without a colon; it does not accept a where block. The next line runs after the query finishes. Check last database error for failures."
+      ],
+      "patterns": [
+        "select [one] [entity] from [table] %text% by id %object% [and] store [the] [result] in %objects% [and wait]"
+      ],
+      "examples": [
+        "select entity from table \"users\" by id {_id} and store the result in {_user::*}\nsend \"%{_user::name}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffInsertOneFromVariable",
+      "name": "Insert One Entity From A Variable Without A Colon",
+      "documented": true,
+      "description": [
+        "Inserts one row from a list variable in select-result format. Use this form without a colon when no section body is needed. The next line runs after the insert finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "insert one [entity] %objects% into [table] %text% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "select one entity from table \"users\" and store the result in {_user::*}\ninsert one {_user::*} into table \"archived_users\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffInsertManyFromVariable",
+      "name": "Insert Many Entities From A Variable Without A Colon",
+      "documented": true,
+      "description": [
+        "Inserts rows from a list variable in select-result format. Large variables are read across ticks, then written in batches. Keep the source variable unchanged until the insert finishes. Use this form without a colon when no section body is needed. The next line runs after the insert finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "insert many [entities] %objects% into [table] %text% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "select many entities from table \"users\" and store the results in {_rows::*}\ninsert many {_rows::*} into table \"archived_users\" and wait"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffInsertIfAbsentFromVariable",
+      "name": "Insert Entity If Absent From A Variable Without A Colon",
+      "documented": true,
+      "description": [
+        "Inserts a row from a list variable in select-result format if it does not already exist. Conflict rules vary by database implementation. Use this form without a colon when no section body is needed. The next line runs after the insert finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "insert [one] [entity] %objects% if absent into [table] %text% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "insert entity {_user::*} if absent into table \"users\" and wait"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffExecuteUpdate",
+      "name": "Execute Raw Update",
+      "documented": true,
+      "description": [
+        "Runs a SQL statement such as ALTER TABLE or UPDATE. Use with to bind values to ? placeholders. You can store the affected-row count reported by the database; statements without a count report 0. The SQL is sent as written, without checking registered tables or translating it for the database. It does not work with command-based databases. Check last database error for failures."
+      ],
+      "patterns": [
+        "execute update %text% [with %objects%] [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "execute update \"ALTER TABLE users ADD COLUMN age INT NULL\"\nset {_values::*} to 30, \"Alice\"\nexecute update \"UPDATE users SET age = ? WHERE name = ?\" with {_values::*} and store affected rows in {_rows}"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteUnfiltered",
+      "name": "Delete Entities Without A Colon",
+      "documented": true,
+      "description": [
+        "Deletes all rows allowed by the database implementation, optionally up to a positive limit. Use this form without a colon when there is no where block. The next line runs after the delete finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "delete [entities] from [table] %text% [with limit %integer%] [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "delete entities from table \"logs\" with limit 500 and wait"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffExecuteQuery",
+      "name": "Execute Raw Query",
+      "documented": true,
+      "description": [
+        "Runs a SQL query and stores its rows under one-based indexes and column labels, such as {_rows::1::name}. Use with to bind values to ? placeholders. The SQL is sent as written: registered table definitions are not checked, and no database-specific translation is applied. This form does not accept a where block or work with command-based databases."
+      ],
+      "patterns": [
+        "execute query %text% [with %objects%] and store [the] [result] in %objects% [and wait]"
+      ],
+      "examples": [
+        "execute query \"SELECT id, name FROM users WHERE age \u003e ?\" with (18) and store the result in {_rows::*}\nloop {_rows::*}:\n    send \"%{_rows::%loop-index%::name}%\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteById",
+      "name": "Delete One Entity By ID Without A Colon",
+      "documented": true,
+      "description": [
+        "Deletes the row with the given primary-key value. Use this form without a colon when no section body is needed. The next line runs after the delete finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "delete [one] [entity] from [table] %text% by id %object% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "delete one entity from table \"users\" by id {_id} and wait"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSelectPageUnfiltered",
+      "name": "Select Page Without A Filter",
+      "documented": true,
+      "description": [
+        "Selects an unfiltered page by its one-based page number and positive page size. Results are numbered from 1 within the page, such as {_users::1::name}. The table needs a registered primary key, and a page may contain at most 5000 rows. Use this form without a colon; use the section form for a where block."
+      ],
+      "patterns": [
+        "select page %integer% [with] size %integer% from [table] %text% [and] store [the] [results] in %objects% [and wait]"
+      ],
+      "examples": [
+        "select page 2 with size 20 from table \"users\" and store the results in {_page::*}\nsend \"%{_page::1::name}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUpsertByIdFromVariable",
+      "name": "Upsert One Entity By ID From A Variable Without A Colon",
+      "documented": true,
+      "description": [
+        "Updates the row with the given primary-key value, or inserts it if absent, using a list variable in select-result format. Support varies by database implementation. Use this form without a colon when no section body is needed. The next line runs after the operation finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "upsert [one] [entity] %objects% in [table] %text% by id %object% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "set {_user::id} to 1\nset {_user::name} to \"Alice\"\nupsert one entity {_user::*} in table \"users\" by id {_user::id} and wait"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUpdateByIdFromVariable",
+      "name": "Update One Entity By ID From A Variable Without A Colon",
+      "documented": true,
+      "description": [
+        "Updates the row with the given primary-key value using a list variable in select-result format. Only columns present in the variable are updated. Use this form without a colon when no section body is needed. The next line runs after the update finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "update [one] [entity] %objects% in [table] %text% by id %object% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "select one entity from table \"users\" and store the result in {_user::*}\nset {_user::age} to {_user::age} + 1\nupdate one entity {_user::*} in table \"users\" by id {_user::id} and wait"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastDatabaseError",
+      "name": "Last Database Error",
+      "documented": true,
+      "description": [
+        "Returns the most recent database error in the current event. Database statements finish before the next line runs, so you can check this expression immediately after a statement."
+      ],
+      "patterns": [
+        "[the] last (database|query) error"
+      ],
+      "examples": [
+        "delete one entity from table \"users\" by id {_id} and wait\nif last database error is set:\n    send \"Delete failed: %last database error%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecInConnection",
+      "name": "In Database Connection",
+      "documented": true,
+      "description": [
+        "Runs the section using a named connection, then restores the previous one. A use connection effect inside the section also ends when the section ends. If the name is unknown or disconnected, the section is skipped and last database error is set. An open transaction cannot switch to another connection."
+      ],
+      "patterns": [
+        "in [the] [database] connection %text%"
+      ],
+      "examples": [
+        "in connection \"logs\":\n    insert one entity into table \"entries\":\n        values:\n            message: \"written to the logs database\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecRegisterTable",
+      "name": "Register Database Table",
+      "documented": true,
+      "description": [
+        "Registers a table definition and waits for the database check to finish. Declare at least one column and at most one primary key; an auto-increment column must be the primary key. Repeating the same definition has no effect. An existing table is checked for compatibility but is never altered. Incompatible definitions fail during registration; check last database error for details."
+      ],
+      "patterns": [
+        "register [a] [database] table %text%"
+      ],
+      "examples": [
+        "register a database table \"users\":\n    id: bigint, primary key, auto increment, not null\n    name: string(64), not null\n    age: int, nullable"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecCreateConnection",
+      "name": "Create Database Connection",
+      "documented": true,
+      "description": [
+        "Opens a database connection and waits until it is ready. An unnamed connection replaces the default; a named connection leaves existing connections in place. The first successful connection also becomes the default. The url property is required; username and password may be empty. Other literal properties are passed to the database implementation. On failure, check last database error."
+      ],
+      "patterns": [
+        "create [a] connection named %text% to [database] %text% [with properties]",
+        "create [a] connection to [database] %text% [with properties]"
+      ],
+      "examples": [
+        "create a connection to database \"MySQL\" with properties:\n    url: \"jdbc:mysql://localhost:3306/mydb\"\n    username: \"root\"\n    password: \"123456\"\nif last database error is set:\n    send \"Connection failed: %last database error%\"",
+        "create a connection named \"logs\" to database \"MySQL\" with properties:\n    url: \"jdbc:mysql://localhost:3306/logs\"\n    username: \"root\"\n    password: \"123456\"",
+        "# MongoDB reads a host and port or a whole connection string, and takes the database to use\n# from `database` rather than from the url. `auth database` names where the credentials belong.\ncreate a connection to database \"MongoDB\" with properties:\n    url: \"localhost:27017\"\n    database: \"mydb\"\n    auth database: \"admin\"\n    username: \"app\"\n    password: \"secret\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSelectMany",
+      "name": "Select Many Entities",
+      "documented": true,
+      "description": [
+        "Selects matching rows into numbered list entries such as {_users::1::name}. Numbering starts at 1, even if only one row matches. Results over 5000 rows are rejected without storing a partial list. The next line runs after the query finishes; check last database error for failures."
+      ],
+      "patterns": [
+        "select many [entities] from [table] %text% [and] store [the] [results] in %objects% [and wait]"
+      ],
+      "examples": [
+        "select many entities from table \"users\" and store the results in {_users::*}:\n    where all:\n        active = true\nsend \"%{_users::1::name}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSelectOne",
+      "name": "Select One Entity",
+      "documented": true,
+      "description": [
+        "Selects at most one row, optionally filtered by a where block. Columns are stored by name, such as {_user::name}. The next line runs after the query finishes; check last database error for failures."
+      ],
+      "patterns": [
+        "select one [entity] from [table] %text% [and] store [the] [result] in %objects% [and wait]"
+      ],
+      "examples": [
+        "select one entity from table \"users\" and store the result in {_user::*}:\n    where any:\n        name = \"Alice\"\n        age \u003e 25\nsend \"name: %{_user::name}%, age: %{_user::age}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecTransaction",
+      "name": "Database Transaction",
+      "documented": true,
+      "description": [
+        "Runs the section in one transaction on the current or a named connection. Completing the section commits. Using exit, stop or return, or encountering a failed database statement, rolls it back. After a statement fails, later database statements in the section are skipped. The default timeout is 30 seconds; an open transaction is rolled back when it expires."
+      ],
+      "patterns": [
+        "database transaction [on connection %text%] [with [a] timeout [of] %time span%]"
+      ],
+      "examples": [
+        "database transaction:\n    update one entity in table \"accounts\" by id {_from} and wait:\n        values:\n            balance: {_from::balance} - {_amount}\n    update one entity in table \"accounts\" by id {_to} and wait:\n        values:\n            balance: {_to::balance} + {_amount}\nif last database error is set:\n    send \"The transfer was rolled back: %last database error%\"",
+        "database transaction on connection \"logs\" with timeout 2 minutes:\n    delete entities from table \"old_entries\" with limit 500 and wait"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSelectById",
+      "name": "Select Entity By ID",
+      "documented": true,
+      "description": [
+        "Selects the row with the given primary-key value. Columns are stored by name, such as {_user::name}. This form does not accept a where block. The next line runs after the query finishes. Check last database error for failures."
+      ],
+      "patterns": [
+        "select [one] [entity] from [table] %text% by id %object% [and] store [the] [result] in %objects% [and wait]"
+      ],
+      "examples": [
+        "select entity from table \"users\" by id {_id} and store the result in {_user::*}\nsend \"%{_user::name}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDeleteById",
+      "name": "Delete Entity By ID",
+      "documented": true,
+      "description": [
+        "Deletes the row with the given primary-key value. The next line runs after the delete finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "delete [one] [entity] from [table] %text% by id %object% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "delete one entity from table \"users\" by id {_id} and wait\nif last database error is set:\n    send \"Delete failed: %last database error%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecDelete",
+      "name": "Delete Entities",
+      "documented": true,
+      "description": [
+        "Deletes rows matching an optional where block. Without a filter, it deletes all rows allowed by the database implementation. A positive limit may restrict the number deleted. The next line runs after the delete finishes; check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "delete [entities] from [table] %text% [with limit %integer%] [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "delete entities from table \"users\" with limit 10 and wait:\n    where any:\n        active = false\n        age \u003c 18"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecInsertMany",
+      "name": "Insert Many Entities",
+      "documented": true,
+      "description": [
+        "Inserts multiple rows. Each block under values describes one row; alternatively, supply a list variable in select-result format. Large variables are read across ticks, then written in batches. Keep the source variable unchanged until the insert finishes. The next line runs after the insert finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "insert many [entities] into [table] %text% [and store affected rows in %number%] [and wait]",
+        "insert many [entities] %objects% into [table] %text% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "insert many entities into table \"users\" and wait:\n    values:\n        first:\n            name: \"Alice\"\n            age: 25\n        second:\n            name: \"Bob\"\n            age: 30",
+        "select many entities from table \"users\" and store the results in {_rows::*}:\n    where all:\n        active = false\ninsert many {_rows::*} into table \"archived_users\" and wait"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecInsertOne",
+      "name": "Insert One Entity",
+      "documented": true,
+      "description": [
+        "Inserts one row using values from the section body or a list variable in select-result format. The next line runs after the insert finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "insert one [entity] into [table] %text% [and store affected rows in %number%] [and wait]",
+        "insert one [entity] %objects% into [table] %text% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "insert one entity into table \"users\" and wait:\n    values:\n        name: \"Alice\"\n        age: 25\nif last database error is set:\n    send \"Insert failed: %last database error%\"",
+        "select one entity from table \"users\" and store the result in {_user::*}:\n    where all:\n        name = \"Alice\"\ninsert one {_user::*} into table \"archived_users\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecInsertIfAbsent",
+      "name": "Insert Entity If Absent",
+      "documented": true,
+      "description": [
+        "Inserts one row if it does not already exist. Supply values in the section body or through a list variable in select-result format. Conflict rules vary by database implementation. The next line runs after the insert finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "insert [one] [entity] if absent into [table] %text% [and store affected rows in %number%] [and wait]",
+        "insert [one] [entity] %objects% if absent into [table] %text% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "insert entity if absent into table \"users\" and wait:\n    values:\n        id: {_id}\n        name: \"Alice\"",
+        "insert entity {_user::*} if absent into table \"archived_users\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecUpdate",
+      "name": "Update Entities",
+      "documented": true,
+      "description": [
+        "Updates rows matching an optional where block. Without a filter, it updates all rows allowed by the database implementation. Supply new values in the section body or through a list variable in select-result format. A positive limit may restrict the number updated. The next line runs after the update finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "update [entities] in [table] %text% [with limit %integer%] [and store affected rows in %number%] [and wait]",
+        "update [entities] %objects% in [table] %text% [with limit %integer%] [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "update entities in table \"users\" with limit 10 and wait:\n    values:\n        active: false\n    where all:\n        last_seen \u003c {_cutoff}\n        active = true",
+        "update entities {_changes::*} in table \"users\" and wait:\n    where all:\n        name = \"Alice\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecSelectPage",
+      "name": "Select Page",
+      "documented": true,
+      "description": [
+        "Selects a page by its one-based page number and positive page size. Results are numbered from 1 within each page, such as {_users::1::name}. The table must have a registered primary key. Pages larger than 5000 rows are rejected before the query runs. Check last database error for failures."
+      ],
+      "patterns": [
+        "select page %integer% [with] size %integer% from [table] %text% [and] store [the] [results] in %objects% [and wait]"
+      ],
+      "examples": [
+        "select page 2 with size 20 from table \"users\" and store the results in {_page::*}:\n    where all:\n        active = true\nsend \"%{_page::1::name}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecUpdateById",
+      "name": "Update Entity By ID",
+      "documented": true,
+      "description": [
+        "Updates the row with the given primary-key value. Supply new values in the section body or through a list variable in select-result format. The next line runs after the update finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "update [one] [entity] in [table] %text% by id %object% [and store affected rows in %number%] [and wait]",
+        "update [one] [entity] %objects% in [table] %text% by id %object% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "update one entity in table \"users\" by id {_id} and wait:\n    values:\n        name: \"Alice\"\n        age: 26",
+        "update one entity {_changes::*} in table \"users\" by id {_id}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecUpsertById",
+      "name": "Upsert Entity By ID",
+      "documented": true,
+      "description": [
+        "Updates the row with the given primary-key value, or inserts it if absent. Supply values in the section body or through a list variable in select-result format. Support varies by database implementation. The next line runs after the operation finishes. Check last database error for failures or store affected rows for the reported count."
+      ],
+      "patterns": [
+        "upsert [one] [entity] in [table] %text% by id %object% [and store affected rows in %number%] [and wait]",
+        "upsert [one] [entity] %objects% in [table] %text% by id %object% [and store affected rows in %number%] [and wait]"
+      ],
+      "examples": [
+        "upsert one entity in table \"users\" by id {_id} and wait:\n    values:\n        name: \"Alice\"\n        age: 26",
+        "upsert one entity {_user::*} in table \"users\" by id {_id}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 35,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

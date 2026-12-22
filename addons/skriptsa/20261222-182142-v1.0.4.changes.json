@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "addon": "skriptsa",
+  "generation": "20261222-182142-v1.0.4",
+  "added": [
+    {
+      "category": "event",
+      "id": "serverunboost",
+      "name": "On serverunboost"
+    },
+    {
+      "category": "event",
+      "id": "serverboost",
+      "name": "On serverboost"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsServerbooster",
+      "name": "Is Serverbooster"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsVip",
+      "name": "Is Vip"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsStaff",
+      "name": "Is Staff"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHead",
+      "name": "Get Head"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFindInteger",
+      "name": "Find Integer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPercentageChange",
+      "name": "Percentage Change"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPercentageDecrease",
+      "name": "Percentage Decrease"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPercentageIncrease",
+      "name": "Percentage Increase"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFindPercentage",
+      "name": "Find Percentage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerPoints",
+      "name": "Player Points"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSARates",
+      "name": "SA Rates"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSARole",
+      "name": "SA Role"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSAVip",
+      "name": "SA Vip"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

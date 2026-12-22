@@ -1,0 +1,278 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "unsafe-skript",
+    "version": "1.0-alpha1",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondIsLocal",
+      "name": "Is Local",
+      "documented": true,
+      "description": [
+        "Checks whether a function is local."
+      ],
+      "patterns": [
+        "%functions% (is|are) local",
+        "%functions% (isn't|is not|aren't|are not) local"
+      ],
+      "examples": [
+        "set {_functions::*} to all functions where [function input is local]"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondOrigin",
+      "name": "Is Java/Script Function",
+      "documented": true,
+      "description": [
+        "Checks whether a function is a Java function or a script function."
+      ],
+      "patterns": [
+        "%functions% (is|are) [a] (java|script) function",
+        "%functions% (isn't|is not|aren't|are not) [a] (java|script) function"
+      ],
+      "examples": [
+        "{_function} is a script function"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffExecuteFunction",
+      "name": "Execute Function",
+      "documented": true,
+      "description": [
+        "Executes a function with the given parameters."
+      ],
+      "patterns": [
+        "(call|execute|run) %functions% [with [[the] (argument|parameter)[s]] %objects%]"
+      ],
+      "examples": [
+        "run function \"rotate_%{_direction}%\" with {_structure-name}"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllFunctions",
+      "name": "All Functions",
+      "documented": true,
+      "description": [
+        "Returns a list of all functions. It can be filtered to include only Java or script functions."
+      ],
+      "patterns": [
+        "[the|all [[of] the]] [registered] [java|script] functions"
+      ],
+      "examples": [
+        "set {_functions::*} to all java functions"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Function Reference"
+    },
+    {
+      "id": "ExprFunction",
+      "name": "Function",
+      "documented": true,
+      "description": [
+        "Returns a reference to the provided function."
+      ],
+      "patterns": [
+        "[the] [global] function[ reference][s] %texts% [(in|from) [script] [file] %text%]",
+        "[the|a] reference[s] to [the] [global] function[s] %texts% [(in|from) [script] [file] %text%]"
+      ],
+      "examples": [
+        "run (local function \"hello_there\" from \"bob.sk\")"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Function Reference"
+    },
+    {
+      "id": "ExprNewParameter",
+      "name": "New Function Parameter",
+      "documented": true,
+      "description": [
+        "Returns a new function parameter with the given type, name, and default value."
+      ],
+      "patterns": [
+        "[a] [new] %*type% parameter %~objects% [(with default value|defaulting to) %objects%]"
+      ],
+      "examples": [
+        "set parameters of function \"bong\" to a new player parameter {_p}"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Function Parameter"
+    },
+    {
+      "id": "ExprFunctionResult",
+      "name": "Function Result",
+      "documented": true,
+      "description": [
+        "Returns the result of executing a function with the given arguments."
+      ],
+      "patterns": [
+        "[the] [call|execution] result[s] of %functions% [with [[the] (argument|parameter)[s]] %objects%]"
+      ],
+      "examples": [
+        "broadcast result of function {_thing} with {_pong}"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprFunctionScript",
+      "name": "Function Script",
+      "documented": true,
+      "description": [
+        "Returns the declaring script of a given function."
+      ],
+      "patterns": [
+        "[the] [declaring] script of %functions%",
+        "%functions%'[s] [declaring] script"
+      ],
+      "examples": [
+        "send \"Function %{_function}% was defined in %script of {_function}%\""
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprParameters",
+      "name": "Function Parameters",
+      "documented": true,
+      "description": [
+        "Returns a list of all the parameters of a function. This list can be modified."
+      ],
+      "patterns": [
+        "[the] parameters of %functions%",
+        "%functions%'[s] parameters"
+      ],
+      "examples": [
+        "clear parameters of function \"floor\" # \u003e:)"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Function Parameter"
+    },
+    {
+      "id": "ExprReturnType",
+      "name": "Return Type",
+      "documented": true,
+      "description": [
+        "Returns the return type of a function. This can be modified."
+      ],
+      "patterns": [
+        "[the] return[ ]type of %functions%",
+        "%functions%'[s] return[ ]type"
+      ],
+      "examples": [
+        "set {_functions::*} to all functions where [function input is local]"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Type"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecSwapFunctionCode",
+      "name": "Swap Function Code",
+      "documented": true,
+      "description": [
+        "Swaps the code of any given function to the one within this section."
+      ],
+      "patterns": [
+        "(swap|set|overwrite|override) [the] code of %function%",
+        "(swap|set|overwrite|override) %function%'s code",
+        "(overwrite|override) %function%"
+      ],
+      "examples": [
+        "swap code of function \"floor\":",
+        "\treturn 0 # \u003e:O"
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "function",
+      "name": "Function Reference",
+      "documented": true,
+      "description": [
+        "Represents a reference to a Skript function."
+      ],
+      "patterns": [
+        "function"
+      ],
+      "examples": [
+        "set {_function} to the function \"product\""
+      ],
+      "since": [
+        "1.0-alpha1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "parameter",
+      "name": "Function Parameter",
+      "documented": true,
+      "description": [
+        "A function parameter consists of a name, a type (singular or plural), and a default value."
+      ],
+      "patterns": [
+        "parameter"
+      ],
+      "examples": [
+        "set {_parameter} to a new string parameter {_title} defaulting to \"\u003cno title provided\u003e\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 13,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

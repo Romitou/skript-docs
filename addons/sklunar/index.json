@@ -3,7 +3,64 @@
   "slug": "sklunar",
   "name": "SkLunar",
   "repo": "tarna/SkLunar",
+  "latest": "20261222-182142-0.4.0",
   "generations": [
+    {
+      "id": "20261222-182142-0.4.0",
+      "release": {
+        "tag": "0.4.0",
+        "name": "Release 0.4.0",
+        "url": "https://github.com/tarna/SkLunar/releases/tag/0.4.0",
+        "publishedAt": "2024-12-13T04:16:23Z"
+      },
+      "assetId": 213051743,
+      "assetName": "SkLunar-0.4.0.jar",
+      "jarUrl": "https://github.com/tarna/SkLunar/releases/download/0.4.0/SkLunar-0.4.0.jar",
+      "jarSha256": "ad21b54992db1c9c15de8a05a3a08f2cbb9f3371d800cdcfd53bce87f18f064e",
+      "reason": "retry: fallback images changed",
+      "status": "succeeded",
+      "file": "20261222-182142-0.4.0.json",
+      "changes": "20261222-182142-0.4.0.changes.json",
+      "changeSummary": {
+        "added": 36,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 36,
+      "plugin": {
+        "name": "SkLunar",
+        "version": "0.2.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+      "minecraft": "1.21.11",
+      "skript": "2.14.3",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3"
+        }
+      ],
+      "dependencies": [
+        "Apollo-Bukkit"
+      ],
+      "warnings": [
+        "SkLunar did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "SkLunar did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-181713-0.4.0",
       "release": {

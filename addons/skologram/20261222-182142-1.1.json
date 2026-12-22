@@ -1,0 +1,596 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skologram",
+    "version": "1.1",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [
+    {
+      "id": "decentholograms_-_on_click",
+      "name": "On DecentHolograms - On Click",
+      "documented": true,
+      "description": [
+        "Called when a decenthologram gets clicked."
+      ],
+      "patterns": [
+        "hologram click"
+      ],
+      "examples": [
+        "on hologram click:",
+        "\tbroadcast \"%player% clicked %event-hologram%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "ConditionHoloExist",
+      "name": "DecentHolograms - Exists",
+      "documented": true,
+      "description": [
+        "Returns a boolean of its existence"
+      ],
+      "patterns": [
+        "hologram [named|with name] %text% [does] exist[s]",
+        "hologram %text% [named|with name] does(n't| not) exist"
+      ],
+      "examples": [
+        "if hologram named \"holo\" exists:"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "ConditionHoloToggle",
+      "name": "DecentHolograms - Toggle",
+      "documented": true,
+      "description": [
+        "Returns a boolean if a hologram is either disabled or enabled."
+      ],
+      "patterns": [
+        "%holograms% (is|are) (en|dis)abled",
+        "%holograms% (isn't|is not|aren't|are not) (en|dis)abled"
+      ],
+      "examples": [
+        "if hologram named \"holo\" is disabled:",
+        "if hologram named \"holo\" is enabled:"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffectHoloDelete",
+      "name": "DecentHolograms - Delete",
+      "documented": true,
+      "description": [
+        "Deletes a decenthologram."
+      ],
+      "patterns": [
+        "(delete|remove) hologram %holograms%"
+      ],
+      "examples": [
+        "delete hologram named \"unused_holo\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "EffectHoloEditLine",
+      "name": "DecentHolograms - Edit Line",
+      "documented": true,
+      "description": [
+        "Edits a line of a decenthologram."
+      ],
+      "patterns": [
+        "add [line] of hologram %holograms% to %text%",
+        "remove [line] %integer% of hologram %holograms%",
+        "create line from [page] %integer% of hologram %holograms% to %text%",
+        "insert [line] %integer% of hologram %holograms% to %text%",
+        "set [line] %integer% of hologram %holograms% to %text%"
+      ],
+      "examples": [
+        "set line 1 of hologram \"test\" to \"hi\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "EffectHoloEditPage",
+      "name": "DecentHolograms - Edit Page",
+      "documented": true,
+      "description": [
+        "Edits a page of a decenthologram."
+      ],
+      "patterns": [
+        "add [page] of hologram %holograms%",
+        "remove [page] %integer% of hologram %holograms%",
+        "insert [page] %integer% of hologram %holograms%"
+      ],
+      "examples": [
+        "remove page 2 of hologram \"test\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "EffectHoloMove",
+      "name": "DecentHolograms - Move",
+      "documented": true,
+      "description": [
+        "Moves a decenthologram."
+      ],
+      "patterns": [
+        "move hologram %hologram% to %location%"
+      ],
+      "examples": [
+        "move hologram \"move\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "EffectHoloRealignLine",
+      "name": "DecentHolograms - Realign Lines",
+      "documented": true,
+      "description": [
+        "Realigns lines of a decenthologram."
+      ],
+      "patterns": [
+        "[re]align lines of hologram %holograms%"
+      ],
+      "examples": [
+        "realign lines of hologram {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "EffectHoloSave",
+      "name": "DecentHolograms - Save",
+      "documented": true,
+      "description": [
+        "saves a decenthologram."
+      ],
+      "patterns": [
+        "save hologram %holograms%"
+      ],
+      "examples": [
+        "save hologram {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "EffectHoloToggle",
+      "name": "DecentHolograms - Toggle",
+      "documented": true,
+      "description": [
+        "Toggles a decenthologram."
+      ],
+      "patterns": [
+        "(en|dis)able hologram %holograms%"
+      ],
+      "examples": [
+        "disable hologram {_holo}",
+        "enable hologram {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "EffectHoloUpdate",
+      "name": "DecentHolograms - Update",
+      "documented": true,
+      "description": [
+        "Updates a decenthologram."
+      ],
+      "patterns": [
+        "update hologram %holograms%"
+      ],
+      "examples": [
+        "update hologram {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "EffectHoloVisibility",
+      "name": "DecentHolograms - Visibility",
+      "documented": true,
+      "description": [
+        "Hides/shows a decenthologram to a player."
+      ],
+      "patterns": [
+        "(hide) %holograms% from %players%",
+        "(show|reveal) %holograms% to %players%"
+      ],
+      "examples": [
+        "hide hologram named \"hologram\" from all players",
+        "show hologram named \"hologram\" to player(\"Kacey__\")"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExpressionHoloFromName",
+      "name": "Decent Holograms - Name",
+      "documented": true,
+      "description": [
+        "Gets a decenthologram by its name."
+      ],
+      "patterns": [
+        "hologram (from name|named) %text%"
+      ],
+      "examples": [
+        "set {_holo} to hologram named \"cat\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "hologram"
+    },
+    {
+      "id": "ExpressionHoloAll",
+      "name": "DecentHolograms - All Holograms",
+      "documented": true,
+      "description": [
+        "Gets all the decentholograms."
+      ],
+      "patterns": [
+        "[all [of the]] holograms"
+      ],
+      "examples": [
+        "send all holograms"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "hologram"
+    },
+    {
+      "id": "ExpressionHoloAllLines",
+      "name": "DecentHolograms - All Lines",
+      "documented": true,
+      "description": [
+        "Gets all the lines of a decenthologram."
+      ],
+      "patterns": [
+        "[all [of the]] lines of %hologram ?pages%"
+      ],
+      "examples": [
+        "set {_lines::*} to all lines of {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExpressionHoloAllPages",
+      "name": "DecentHolograms - All Pages",
+      "documented": true,
+      "description": [
+        "Gets all the pages of a decenthologram."
+      ],
+      "patterns": [
+        "[all [of the]] pages of %holograms%"
+      ],
+      "examples": [
+        "set {_pages::*} to all pages of {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "DecentHolograms - Page"
+    },
+    {
+      "id": "ExpressionHoloLine",
+      "name": "DecentHolograms - Line",
+      "documented": true,
+      "description": [
+        "Gets a decenthologram line by its index. (Starts from 0)"
+      ],
+      "patterns": [
+        "[the] line %integer% of %hologram ?pages%",
+        "%hologram ?pages%'s line %integer%"
+      ],
+      "examples": [
+        "set {_line} to 1st line of {_page}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExpressionHoloPage",
+      "name": "DecentHolograms - Page",
+      "documented": true,
+      "description": [
+        "Gets a decenthologram page by its index. (Starts from 0)"
+      ],
+      "patterns": [
+        "[the] %integer%(st|nd|rd|th) page of %holograms%",
+        "%holograms%'s %integer%(st|nd|rd|th) page",
+        "[the] page %integer% of %holograms%",
+        "%holograms%'s page %integer%"
+      ],
+      "examples": [
+        "set {_page} to hologram named \"cat\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "DecentHolograms - Page"
+    },
+    {
+      "id": "ExpressionHoloFacing",
+      "name": "DecentHolograms - Facing",
+      "documented": true,
+      "description": [
+        "Gets/Sets a decenthologram facing."
+      ],
+      "patterns": [
+        "[the] hologram facing of %holograms%",
+        "%holograms%'[s] hologram facing"
+      ],
+      "examples": [
+        "send hologram facing of {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExpressionHoloID",
+      "name": "DecentHolograms - ID",
+      "documented": true,
+      "description": [
+        "Gets a decenthologram id."
+      ],
+      "patterns": [
+        "[the] hologram id of %holograms%",
+        "%holograms%'[s] hologram id"
+      ],
+      "examples": [
+        "send hologram id of {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExpressionHoloLocation",
+      "name": "DecentHolograms - Location",
+      "documented": true,
+      "description": [
+        "Gets/Sets a decenthologram location."
+      ],
+      "patterns": [
+        "[the] hologram location of %holograms%",
+        "%holograms%'[s] hologram location"
+      ],
+      "examples": [
+        "send hologram location of {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExpressionHoloName",
+      "name": "DecentHolograms - Name",
+      "documented": true,
+      "description": [
+        "Gets a decenthologram name."
+      ],
+      "patterns": [
+        "[the] hologram name of %holograms%",
+        "%holograms%'[s] hologram name"
+      ],
+      "examples": [
+        "send hologram name of {_holo}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SectionHoloClone",
+      "name": "DecentHolograms - Clone",
+      "documented": true,
+      "description": [
+        "Clones a decenthologram"
+      ],
+      "patterns": [
+        "[temp[orar[il]y]] clone [hologram[s]] %hologram%"
+      ],
+      "examples": [
+        "clone hologram named \"cat\":",
+        "\tname: \"dog\"",
+        "\tlocation: player's location"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    },
+    {
+      "id": "SectionHoloCreate",
+      "name": "DecentHolograms - Create",
+      "documented": true,
+      "description": [
+        "Creates a decenthologram"
+      ],
+      "patterns": [
+        "(create|make) [a] [new] [persistent] hologram[s]"
+      ],
+      "examples": [
+        "create a new hologram:",
+        "\tname: \"test\"",
+        "\tlocation: player's location",
+        "\tlines: \"\u0026fthis is cool text\", \"\u00267idk\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "DecentHolograms"
+      ]
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "hologram",
+      "name": "hologram",
+      "documented": true,
+      "description": [
+        "Represents a decenthologram."
+      ],
+      "patterns": [
+        "hologram"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "hologramclicktype",
+      "name": "hologramclicktype",
+      "documented": true,
+      "description": [
+        "Represents a decentholograms click type."
+      ],
+      "patterns": [
+        "hologramclicktype"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "hologrampage",
+      "name": "DecentHolograms - Page",
+      "documented": true,
+      "description": [
+        "Represents a decentholograms page."
+      ],
+      "patterns": [
+        "hologrampage"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 27,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

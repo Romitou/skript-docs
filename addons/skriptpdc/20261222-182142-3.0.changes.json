@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "addon": "skriptpdc",
+  "generation": "20261222-182142-3.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffClearPDC",
+      "name": "Clear PDC"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllPDCTags",
+      "name": "All PDC Tags"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPDC",
+      "name": "PDC"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

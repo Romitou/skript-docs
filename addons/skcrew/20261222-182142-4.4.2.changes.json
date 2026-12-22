@@ -1,0 +1,625 @@
+{
+  "formatVersion": 1,
+  "addon": "skcrew",
+  "generation": "20261222-182142-4.4.2",
+  "added": [
+    {
+      "category": "event",
+      "id": "inventorydrag",
+      "name": "On InventoryDrag"
+    },
+    {
+      "category": "event",
+      "id": "on_filedirectory_change",
+      "name": "On On File/Directory Change"
+    },
+    {
+      "category": "condition",
+      "id": "CondExists",
+      "name": "Files - File or Directory Exists"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsExecutable",
+      "name": "Files - Is Executable"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsHidden",
+      "name": "Files - Is Hidden"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsDirectory",
+      "name": "Files - Is Directory"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasGUI",
+      "name": "GUI - Player has gui"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsEmpty",
+      "name": "Files - Is Empty"
+    },
+    {
+      "category": "condition",
+      "id": "CondChunkLoaded",
+      "name": "World - Chunk is loaded"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsSystem",
+      "name": "Files - Is System File"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsReadable",
+      "name": "Files - Is Readable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsFile",
+      "name": "Files - Is File"
+    },
+    {
+      "category": "condition",
+      "id": "CondWorldExists",
+      "name": "World - World exists"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsWritable",
+      "name": "Files - is File Writable"
+    },
+    {
+      "category": "condition",
+      "id": "CondRegexMatched",
+      "name": "StringUtils - Regex is matched"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelGUIClose",
+      "name": "GUI - Cancel close"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadChunk",
+      "name": "World - Load chunk"
+    },
+    {
+      "category": "effect",
+      "id": "EffEvalnode",
+      "name": "interpret - Evalnode"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteWorld",
+      "name": "World - Delete world"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnloadWorld",
+      "name": "World - Unload world"
+    },
+    {
+      "category": "effect",
+      "id": "EffSaveMap",
+      "name": "Save Map"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadWorld",
+      "name": "World - Load world"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnloadChunk",
+      "name": "World - Unload chunk"
+    },
+    {
+      "category": "effect",
+      "id": "EffRunSystemCommand",
+      "name": "Runtime - Run system cmd"
+    },
+    {
+      "category": "effect",
+      "id": "EffEvaluate",
+      "name": "interpret - evaluate"
+    },
+    {
+      "category": "effect",
+      "id": "EffDuplicateWorld",
+      "name": "World - Copy world"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawImage",
+      "name": "Draw Image"
+    },
+    {
+      "category": "effect",
+      "id": "EffRunAsOp",
+      "name": "Permissions - execute as op"
+    },
+    {
+      "category": "effect",
+      "id": "EffDelete",
+      "name": "Files - Delete File"
+    },
+    {
+      "category": "effect",
+      "id": "EffGiveOrDrop",
+      "name": "Other - Give or drop"
+    },
+    {
+      "category": "effect",
+      "id": "EffMove",
+      "name": "Files - Move File or Directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffRename",
+      "name": "Files - Rename File or Directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreate",
+      "name": "Files - Create File or Directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffCopy",
+      "name": "Files - Copy File or Directory"
+    },
+    {
+      "category": "effect",
+      "id": "EffDownload",
+      "name": "Files - Download File"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnzip",
+      "name": "Files - Unzip"
+    },
+    {
+      "category": "effect",
+      "id": "EffZip",
+      "name": "Files - Zip"
+    },
+    {
+      "category": "effect",
+      "id": "EffDamageWithArmor",
+      "name": "Damage with Armor and Potions"
+    },
+    {
+      "category": "effect",
+      "id": "EffAsyncExecuteStatement",
+      "name": "SQL - Async execute statement"
+    },
+    {
+      "category": "effect",
+      "id": "EffSyncExecuteStatement",
+      "name": "SQL - Sync execute statement"
+    },
+    {
+      "category": "effect",
+      "id": "EffsyncRequest",
+      "name": "Requests - Sync request to url"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateWorld",
+      "name": "World - Create world with optional parameters"
+    },
+    {
+      "category": "effect",
+      "id": "EffAsyncRequest",
+      "name": "Requests - Async request to url"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawPixel",
+      "name": "Draw Pixel"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawCircle",
+      "name": "Draw Circle"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawLine",
+      "name": "Draw Line"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawPixels",
+      "name": "Draw Pixels"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawText",
+      "name": "Draw Text"
+    },
+    {
+      "category": "effect",
+      "id": "EffBezierCurve",
+      "name": "Bezier Curve"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessorCores",
+      "name": "Runtime - Amount of processor cores and threads"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDrawingMap",
+      "name": "Drawing Map"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUsedSysMemory",
+      "name": "Runtime - Used system memory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessorName",
+      "name": "Runtime - Processor Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMainWorld",
+      "name": "World - Main world"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNumber",
+      "name": "Number"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChangedSlots",
+      "name": "Other - Changed slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewItems",
+      "name": "Other - Added items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerUptime",
+      "name": "Runtime - Server uptime"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxMemory",
+      "name": "Runtime - Max memory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxSysMemory",
+      "name": "Runtime - Max memory of system"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastGUI",
+      "name": "GUI - Last created GUI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSystemLoad",
+      "name": "Runtime - Average CPU load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxSwapMemory",
+      "name": "Runtime - Max Swap Memory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUsedSwapMemory",
+      "name": "Runtime - Used Swap Memory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRamInfo",
+      "name": "Runtime - RAM Type and Speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUsedMemory",
+      "name": "Runtime - Used memory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessLoad",
+      "name": "Runtime - Average CPU load from this server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUIValues",
+      "name": "GUI - GUI Values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNextGUISlot",
+      "name": "GUI - Next GUI Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListFilesInDirectory",
+      "name": "Files - List Files in Directory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPixelOfMap",
+      "name": "Pixel Of Map"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReverseString",
+      "name": "StringUtils - Reverse text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSize",
+      "name": "Files - File or Directory Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerVersion",
+      "name": "Via - Player version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnaryComplement",
+      "name": "Bitwise - Unary complement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitiesOfChunk",
+      "name": "World - Entities in chunk"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCreationTime",
+      "name": "Files - Creation Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastAccessTime",
+      "name": "Files - Last Access Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastModifiedTime",
+      "name": "Files - Last Modified Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoadedChunks",
+      "name": "World - Loaded chunks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDiskSpace",
+      "name": "Files - Disk Space Info"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParent",
+      "name": "Files - Parent Path"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFileContents",
+      "name": "Files - File Contents"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapFromItem",
+      "name": "Map From Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFileExtension",
+      "name": "Files - File Extension"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerPermissions",
+      "name": "Permissions - player's permissions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFromMap",
+      "name": "Item From Map"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAbsolutePath",
+      "name": "Files - Absolute Path"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerProtocol",
+      "name": "Via - Player protocol"
+    },
+    {
+      "category": "expression",
+      "id": "ExprName",
+      "name": "Files - Name of Path"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFile",
+      "name": "File"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapFromItem-2",
+      "name": "Map From Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderSize",
+      "name": "World - Size of world border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexSplit",
+      "name": "StringUtils - Regex split"
+    },
+    {
+      "category": "expression",
+      "id": "ExprXOR",
+      "name": "Bitwise - XOR"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLinesFromFile",
+      "name": "Files - Line(s) from File"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLogical",
+      "name": "Bitwise - Logical"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSplitEveryNumber",
+      "name": "StringUtils - Split text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShift",
+      "name": "Bitwise - Shift"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldChunk",
+      "name": "World - Chunk"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDataSource",
+      "name": "SQL - Database"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexReplace",
+      "name": "StringUtils - Regex replace"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexGroup",
+      "name": "StringUtils - Regex match"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestProperty",
+      "name": "Requests - Request Property"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUI",
+      "name": "GUI - GUI of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUIProperties",
+      "name": "GUI - GUI Properties"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForceLoadedChunk",
+      "name": "World - Force loaded chunk"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderCenter",
+      "name": "World - Center of world border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestPropertyKey",
+      "name": "Requests - Key of request property"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestPropertyValue",
+      "name": "Requests - Value of request property"
+    },
+    {
+      "category": "section",
+      "id": "SecGUIOpenClose",
+      "name": "GUI - GUI Slot section"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateGUI",
+      "name": "GUI - Create / Edit GUI"
+    },
+    {
+      "category": "section",
+      "id": "SecMakeGUI",
+      "name": "GUI - Make GUI"
+    },
+    {
+      "category": "type",
+      "id": "synctype",
+      "name": "Async/sync"
+    },
+    {
+      "category": "type",
+      "id": "path",
+      "name": "Path"
+    },
+    {
+      "category": "type",
+      "id": "guiinventory",
+      "name": "GUI"
+    },
+    {
+      "category": "type",
+      "id": "slottype",
+      "name": "Slot Types"
+    },
+    {
+      "category": "type",
+      "id": "map",
+      "name": "map"
+    },
+    {
+      "category": "type",
+      "id": "damagetypecategory",
+      "name": "Category of Damage Type"
+    },
+    {
+      "category": "type",
+      "id": "requestproperty",
+      "name": "requestproperty"
+    },
+    {
+      "category": "type",
+      "id": "datasource",
+      "name": "datasource"
+    },
+    {
+      "category": "type",
+      "id": "typeofworld",
+      "name": "World Type"
+    },
+    {
+      "category": "type",
+      "id": "worlddimension",
+      "name": "World Dimension"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

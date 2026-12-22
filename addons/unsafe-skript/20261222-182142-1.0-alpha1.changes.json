@@ -1,0 +1,75 @@
+{
+  "formatVersion": 1,
+  "addon": "unsafe-skript",
+  "generation": "20261222-182142-1.0-alpha1",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondIsLocal",
+      "name": "Is Local"
+    },
+    {
+      "category": "condition",
+      "id": "CondOrigin",
+      "name": "Is Java/Script Function"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteFunction",
+      "name": "Execute Function"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllFunctions",
+      "name": "All Functions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFunction",
+      "name": "Function"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewParameter",
+      "name": "New Function Parameter"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFunctionResult",
+      "name": "Function Result"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFunctionScript",
+      "name": "Function Script"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParameters",
+      "name": "Function Parameters"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReturnType",
+      "name": "Return Type"
+    },
+    {
+      "category": "section",
+      "id": "SecSwapFunctionCode",
+      "name": "Swap Function Code"
+    },
+    {
+      "category": "type",
+      "id": "function",
+      "name": "Function Reference"
+    },
+    {
+      "category": "type",
+      "id": "parameter",
+      "name": "Function Parameter"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

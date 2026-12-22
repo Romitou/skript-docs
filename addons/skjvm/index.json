@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "slug": "skjvm",
+  "name": "SkJvm",
+  "repo": "",
+  "latest": "20261222-182142-2.0.0",
+  "generations": [
+    {
+      "id": "20261222-182142-2.0.0",
+      "release": {
+        "tag": "2.0.0",
+        "name": "SkJvm 2.0.0",
+        "url": "https://modrinth.com/plugin/skjvm/version/cLddjMxU",
+        "publishedAt": "2026-11-19T15:29:10.799282Z"
+      },
+      "assetId": 0,
+      "assetName": "SkJvm-2.0.0.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/Hd2xESEn/versions/cLddjMxU/SkJvm-2.0.0.jar",
+      "jarSha256": "b3fe4748d3b07fc618f1e6448826ff90bd5925bc69934c0ee868cfc58e7c829e",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261222-182142-2.0.0.json",
+      "changes": "20261222-182142-2.0.0.changes.json",
+      "changeSummary": {
+        "added": 6,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 6,
+      "plugin": {
+        "name": "SkJvm",
+        "version": "2.0.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    }
+  ]
+}

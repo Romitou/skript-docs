@@ -1,0 +1,164 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-AnvilGUI",
+    "version": "1.4",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "on_anvilgui_close",
+      "name": "On On AnvilGUI Close",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "anvil gui close"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "on_anvilgui_click",
+      "name": "On On AnvilGUI Click",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "anvil gui click"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffOpenAnvilGUI",
+      "name": "Open Anvil GUI",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open (anvilgui|anvil gui) %[virtual[ ]]anvil[[ ]gui]% to %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprNewAnvilGUI",
+      "name": "New Anvil GUI",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new anvil gui",
+        "[a] new anvil gui (named|with title) %text% with [default] text %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "anvil gui"
+    },
+    {
+      "id": "ExprAnvilGUITitle",
+      "name": "Anvil GUI Title",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] title of %[virtual[ ]]anvil[[ ]gui]%",
+        "%[virtual[ ]]anvil[[ ]gui]%'[s] title"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAnvilGUIText",
+      "name": "Anvil GUI Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] text of %[virtual[ ]]anvil[[ ]gui]%",
+        "%[virtual[ ]]anvil[[ ]gui]%'[s] text"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAnvilGUIItemOutput",
+      "name": "Anvil GUI Item Output",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] output (slot|item) of %[virtual[ ]]anvil[[ ]gui]%",
+        "%[virtual[ ]]anvil[[ ]gui]%'[s] output (slot|item)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprAnvilGUIItemRight",
+      "name": "Anvil GUI Item Right",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] right (slot|item) of %[virtual[ ]]anvil[[ ]gui]%",
+        "%[virtual[ ]]anvil[[ ]gui]%'[s] right (slot|item)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprAnvilGUIItemLeft",
+      "name": "Anvil GUI Item Left",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] left (slot|item) of %[virtual[ ]]anvil[[ ]gui]%",
+        "%[virtual[ ]]anvil[[ ]gui]%'[s] left (slot|item)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "virtualanvil",
+      "name": "anvil gui",
+      "documented": true,
+      "description": [
+        "Represents an anvil gui."
+      ],
+      "patterns": [
+        "virtualanvil"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 10,
+    "ambiguous": 0,
+    "undocumented": 9
+  }
+}

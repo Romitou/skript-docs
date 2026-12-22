@@ -1,0 +1,115 @@
+{
+  "formatVersion": 1,
+  "addon": "priskm",
+  "generation": "20261222-182142-1.2.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "thunder_state_change",
+      "name": "On Thunder State Change"
+    },
+    {
+      "category": "event",
+      "id": "player_inventory_craft",
+      "name": "On Player Inventory Craft"
+    },
+    {
+      "category": "event",
+      "id": "vault_display_item-2",
+      "name": "On Vault Display Item"
+    },
+    {
+      "category": "condition",
+      "id": "IsBlockClipping",
+      "name": "Is Block Clipping"
+    },
+    {
+      "category": "condition",
+      "id": "CanBreakBlock",
+      "name": "Can Break Block"
+    },
+    {
+      "category": "effect",
+      "id": "ServerPing",
+      "name": "Server Ping"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerBreakBlock",
+      "name": "Player Break Block"
+    },
+    {
+      "category": "expression",
+      "id": "ServerExpr",
+      "name": "Server Expr"
+    },
+    {
+      "category": "expression",
+      "id": "MaximumAir",
+      "name": "Maximum Air"
+    },
+    {
+      "category": "expression",
+      "id": "ServerPlayerCount",
+      "name": "Server Player Count"
+    },
+    {
+      "category": "expression",
+      "id": "DripstoneThickness",
+      "name": "Dripstone Thickness"
+    },
+    {
+      "category": "expression",
+      "id": "ServerMOTD",
+      "name": "Server MOTD"
+    },
+    {
+      "category": "expression",
+      "id": "EntityEyeHeight",
+      "name": "Entity Eye Height"
+    },
+    {
+      "category": "expression",
+      "id": "ServerVersion",
+      "name": "Server Version"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerEnderPearls",
+      "name": "Player Ender Pearls"
+    },
+    {
+      "category": "expression",
+      "id": "ServerMaxCount",
+      "name": "Server Max Count"
+    },
+    {
+      "category": "expression",
+      "id": "ServerOnline",
+      "name": "Server Online"
+    },
+    {
+      "category": "expression",
+      "id": "ServerPingTime",
+      "name": "Server Ping Time"
+    },
+    {
+      "category": "expression",
+      "id": "ThunderState",
+      "name": "Thunder State"
+    },
+    {
+      "category": "expression",
+      "id": "SwimmingState",
+      "name": "Swimming State"
+    },
+    {
+      "category": "expression",
+      "id": "PickupState",
+      "name": "Pickup State"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

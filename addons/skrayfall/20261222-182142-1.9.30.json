@@ -1,0 +1,1790 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skRayFall",
+    "version": "1.9.30",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "on_unstore",
+      "name": "On On Unstore",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(unstore|chest remove)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "armorstand_damage",
+      "name": "On armorstand damage",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "armo[u]r stand damage"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "on_store",
+      "name": "On On Store",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(store|chest add)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "crafting_click",
+      "name": "On Crafting Click",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "crafting click in slot %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsScoreboardSet",
+      "name": "Sidebar Is Set",
+      "documented": true,
+      "description": [
+        "Check if sidebar:",
+        "* Is set",
+        "* For player",
+        "This will check if a sidebar is being displayed to a player"
+      ],
+      "patterns": [
+        "side bar is set for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCitizenIs",
+      "name": "Citizen is",
+      "documented": true,
+      "description": [
+        "Checks if a citizen has a certain ID."
+      ],
+      "patterns": [
+        "(NPC|Citizen) is %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondIsNpcNamed",
+      "name": "Citizen is named",
+      "documented": true,
+      "description": [
+        "Check citizen by:",
+        "* Name",
+        "A conditional check using citizens names over id numbers"
+      ],
+      "patterns": [
+        "(NPC|Citizen)['s] [is] name[d] [is] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondIsGlowing",
+      "name": "Is Glowing",
+      "documented": true,
+      "description": [
+        "Check to see if a player is currently glowing"
+      ],
+      "patterns": [
+        "%player% glowing"
+      ],
+      "examples": [],
+      "since": [
+        "1.9.13"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondCitizenIs_condition",
+      "name": "Citizen is",
+      "documented": true,
+      "description": [
+        "Checks if a citizen has a certain ID."
+      ],
+      "patterns": [
+        "%entity% is [a] (npc|citizen)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIs_condition_2",
+      "name": "Citizen is",
+      "documented": true,
+      "description": [
+        "Checks if a citizen has a certain ID."
+      ],
+      "patterns": [
+        "%entity% is (citizen|npc) %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffDeleteModernBossBar",
+      "name": "Delete ID based Bossbar",
+      "documented": true,
+      "description": [
+        "Delete/destroy an ID based Bossbar."
+      ],
+      "patterns": [
+        "(remove|destroy) bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenToggleCrouch",
+      "name": "Make Citizen Crouch/Uncrouch/Stand",
+      "documented": true,
+      "description": [
+        "Make a NPC/Citizen Crouch, Uncrouch or stand."
+      ],
+      "patterns": [
+        "toggle citizen %number%['s] crouch"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenVulnerability",
+      "name": "Citizen Invulnerability",
+      "documented": true,
+      "description": [
+        "Change if a citizen takes damage by:",
+        "* ID",
+        "* Invulnerable",
+        "* Vulnerable",
+        "This will allow you to choose if an NPC can receive damage"
+      ],
+      "patterns": [
+        "make citizen %number% (invulnerable|vulnerable)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffRemoveScoreboard",
+      "name": "Wipe/Delete/Remove Sidebar",
+      "documented": true,
+      "description": [
+        "Delete a sidebar by:",
+        "* Scoreboard",
+        "* Player",
+        "This will completely wipe a specified player's sidebar deleting all scores and the name of the sidebar."
+      ],
+      "patterns": [
+        "(wipe|erase|delete) %player%['s] sidebar"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGiveLookCloseTrait",
+      "name": "Citizens Look Close Trait",
+      "documented": true,
+      "description": [
+        "Allow citizens to look at the closest player automatically. This effect is toggleable, so to disable this trait for a citizen run this effect again."
+      ],
+      "patterns": [
+        "(give|set) npc %number% the look close trait"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffRemoveScoreTab",
+      "name": "Wipe Tablist Score",
+      "documented": true,
+      "description": [
+        "Wipe tablist score by:",
+        "* Scoreboard",
+        "* Player",
+        "This will remove the score from a player in the tablist"
+      ],
+      "patterns": [
+        "(wipe|erase|delete) %player%['s] tab[list]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBossBarHide",
+      "name": "Hide BossBar",
+      "documented": true,
+      "description": [
+        "Hide a ID based Bossbar."
+      ],
+      "patterns": [
+        "hide bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenSleep",
+      "name": "Citizen Sleep",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(make|force) (npc|citizen) with id %number% to sleep",
+        "(make|force) (npc|citizen) with id %number% to wake [up]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "RemoveGroupIdScore",
+      "name": "Delete Group Score",
+      "documented": true,
+      "description": [
+        "Deletes a group score."
+      ],
+      "patterns": [
+        "(delete|remove) score[s] [with] group id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteEffect",
+      "name": "Delete/Stop Effect",
+      "documented": true,
+      "description": [
+        "Stops a EffectLib effect that matches the id value."
+      ],
+      "patterns": [
+        "(delete|stop) (effect|formation) %text%"
+      ],
+      "examples": [
+        "command /bleedtest:",
+        "\ttrigger:",
+        "\t\tcreate a bleed effect to player with id \"bleedtest\"",
+        "\t\twait 10 seconds",
+        "\t\tmessage \"\u0026cDelete\"",
+        "\t\tdelete effect \"bleedtest\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenNameVisible",
+      "name": "Citizen Nametag Visibility",
+      "documented": true,
+      "description": [
+        "Modify citizen nametags by:",
+        "* ID",
+        "* Invisibility",
+        "* Visibility",
+        "For if you want to toggle the visibility of names above the NPC's head"
+      ],
+      "patterns": [
+        "(set|make) citizen[s] %number% nametag (invisible|visible)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffDeleteCitizen",
+      "name": "Remove Citizen",
+      "documented": true,
+      "description": [
+        "Remove citizens by:",
+        "* ID",
+        "This will permanently remove a citizen"
+      ],
+      "patterns": [
+        "(remove|destroy) citizen %number%"
+      ],
+      "examples": [
+        "command /removelastnpc:",
+        "\ttrigger:",
+        "\t\tdestroy citizen last created citizen"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffRemoveScoreBelowName",
+      "name": "Wipe Below Name",
+      "documented": true,
+      "description": [
+        "Wipe score below player by:",
+        "* Scoreboard",
+        "* Player",
+        "This will wipe the score below the player"
+      ],
+      "patterns": [
+        "(wipe|erase) below score[s] for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMakePlayerGlow",
+      "name": "Make Player Glow",
+      "documented": true,
+      "description": [
+        "Make a player glow. This is based on team color, will be white by default."
+      ],
+      "patterns": [
+        "make %player% glow"
+      ],
+      "examples": [
+        "command /playerglow:",
+        "\ttrigger:",
+        "\t\tmake player glow",
+        "\t\twait 5 seconds",
+        "\t\tmake player stop glowing"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenSetCrouch",
+      "name": "Make Citizen Crouch/Uncrouch/Stand",
+      "documented": true,
+      "description": [
+        "Make a NPC/Citizen Crouch, Uncrouch or stand."
+      ],
+      "patterns": [
+        "(set|make) citizen %number% [to] [be] crouch[ed]",
+        "(set|make) citizen %number% [to] [be] (uncrouch[ed]|standing)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffRemoveLookCloseTrait",
+      "name": "Citizens Look Close Trait",
+      "documented": true,
+      "description": [
+        "Allow citizens to look at the closest player automatically. This effect is toggleable, so to disable this trait for a citizen run this effect again."
+      ],
+      "patterns": [
+        "remove npc %number%['s] look close trait"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenSwing",
+      "name": "Make Citizen Swing",
+      "documented": true,
+      "description": [
+        "Force a citizens to play the arm swing animation"
+      ],
+      "patterns": [
+        "make citizen %number% swing [arm]"
+      ],
+      "examples": [
+        "command /npcarmswing:",
+        "\ttrigger:",
+        "\t\tmake citizen last created citizen swing arm"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffDespawnCitizen",
+      "name": "Despawn Citizen",
+      "documented": true,
+      "description": [
+        "Despawn citizens by:",
+        "* ID",
+        "Unlike delete a citizen this will just kill the NPC you can respawnit back at the created location with the respawn citizen effect."
+      ],
+      "patterns": [
+        "despawn citizen %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffUnglowPlayer",
+      "name": "Unglow/Stop Glowing",
+      "documented": true,
+      "description": [
+        "Remove the glowing effect from the player."
+      ],
+      "patterns": [
+        "make %player% (unglow|stop glowing)"
+      ],
+      "examples": [
+        "command /playerglow:",
+        "\ttrigger:",
+        "\t\tmake player glow",
+        "\t\twait 5 seconds",
+        "\t\tmake player stop glowing"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffFakeFakeLightning",
+      "name": "Fake Lightning (No Sound)",
+      "documented": true,
+      "description": [
+        "Creates a silent fake lightning strike at a location."
+      ],
+      "patterns": [
+        "(create|strike) (fake|ultra|no sound) fake lightning at %location%"
+      ],
+      "examples": [
+        "command /fakelightningtest:",
+        "\ttrigger:",
+        "\t\tcreate fake fake lightning at location of player"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteIdScore",
+      "name": "Delete Group Score",
+      "documented": true,
+      "description": [
+        "Deletes a group score."
+      ],
+      "patterns": [
+        "(delete|remove) score [with] id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBossBarShow",
+      "name": "Show/Unhide Bossbar",
+      "documented": true,
+      "description": [
+        "Show a hidden ID based Bossbar."
+      ],
+      "patterns": [
+        "(show|display|unhide) bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenLookTarget",
+      "name": "Citizen Look Targeting",
+      "documented": true,
+      "description": [
+        "Change the view of a citizen by:",
+        "* ID",
+        "* Location",
+        "Pick a location for an NPC to look at"
+      ],
+      "patterns": [
+        "make citizen %number% look at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffChangeBossBarColor",
+      "name": "Set Bossbar Color",
+      "documented": true,
+      "description": [
+        "Set the color of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(set|edit) bossbar %text% colo[u]r to %types.skrayfallbossbarcolor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetCitizenName",
+      "name": "Set Citizens Name",
+      "documented": true,
+      "description": [
+        "Set the name of a citizen/npc using their ID number."
+      ],
+      "patterns": [
+        "(set|make) citizen[s] %number% name to %text%"
+      ],
+      "examples": [
+        "set citizen 1 name to \"eyesniper2\""
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffNameOfScore",
+      "name": "Set Sidebar Name",
+      "documented": true,
+      "description": [
+        "Change the sidebar name by:",
+        "* Scoreboard",
+        "* Name",
+        "* Players",
+        "This will change the name of a player's sidebar. The sidebar of the player must have at least one score in order for it to show on the sidebar"
+      ],
+      "patterns": [
+        "set name of sidebar (of|for) %players% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeleteScore",
+      "name": "Delete Sidebar Score",
+      "documented": true,
+      "description": [
+        "Delete a sidebar score by:",
+        "* Name",
+        "* Player",
+        "This will delete a specified score from a specified player"
+      ],
+      "patterns": [
+        "delete score %text% in sidebar of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffActionBar",
+      "name": "Set Action Bar",
+      "documented": true,
+      "description": [
+        "Display Action Bar by:",
+        "* Player",
+        "* Text",
+        "This will display text above the player's hotbar for a few seconds. This is like the text you receive when changing the item in your hand"
+      ],
+      "patterns": [
+        "set action bar of %players% to %text%",
+        "set %player%['s] action bar to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetBossBar",
+      "name": "Add Player to ID Based Bossbar",
+      "documented": true,
+      "description": [
+        "Add a player to an ID based Bossbar."
+      ],
+      "patterns": [
+        "(add|set) bossbar %text% for %player%",
+        "(add|give) %players% [to] bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChangeBossBarTitle",
+      "name": "Set Bossbar Title/Name",
+      "documented": true,
+      "description": [
+        "Set the name of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(set|edit) bossbar %text% (title|name) to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChangeBossBarValue",
+      "name": "Set Bossbar Progress/Value",
+      "documented": true,
+      "description": [
+        "Set the progress of an ID based bossbar."
+      ],
+      "patterns": [
+        "(set|edit) bossbar %text% (value|progress) to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenSetMaxHealth",
+      "name": "Citizen Max Health",
+      "documented": true,
+      "description": [
+        "Modify citizens max health by:",
+        "* ID",
+        "* Number",
+        "Will allow you to modify the maximum amount of health an NPC can have. 0.5 = half a heart, 1 = a heart, etc..."
+      ],
+      "patterns": [
+        "(set|make) citizen[s] %number% max health [to] %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffSetPlayerListName",
+      "name": "Players Tab Name",
+      "documented": true,
+      "description": [
+        "Lets you customize a players name within the tab menu. Please note the ['s] was added as of 1.9.18."
+      ],
+      "patterns": [
+        "set %player%['s] tab name to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChangeBossBarStyle",
+      "name": "Set Bossbar Style",
+      "documented": true,
+      "description": [
+        "Set the style of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(set|edit) bossbar %text% style to %types.skrayfallbossbarstyle%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEquipCitizen",
+      "name": "Equip Citizen",
+      "documented": true,
+      "description": [
+        "Give citizens:",
+        "* Tools",
+        "* Armo(u)r",
+        "Give citizens things to hold in their hands and wear"
+      ],
+      "patterns": [
+        "(equip|give) citizen %number% with [an] %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenHold",
+      "name": "Citizen Hold",
+      "documented": true,
+      "description": [
+        "This will make a Citizen hold an object in their hand."
+      ],
+      "patterns": [
+        "make citizen %number% hold [an] %item stack%"
+      ],
+      "examples": [
+        "command /npcholdsword:",
+        "\ttrigger:",
+        "\t\tmake citizen last created citizen id hold iron sword"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "AddRemovePlayerFromGroupScore",
+      "name": "Add/Remove Players from Group Scores",
+      "documented": true,
+      "description": [
+        "Add or removed a players group based score."
+      ],
+      "patterns": [
+        "(delete|remove) %player% from group [id based] score %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenSetSkin",
+      "name": "Change Citizen Skin",
+      "documented": true,
+      "description": [
+        "Change the skin of a citizen by:",
+        "* ID",
+        "* Minecraft Username",
+        "This will change the skin of an NPC to a given Minecraft username"
+      ],
+      "patterns": [
+        "change citizen %number% skin to %text%"
+      ],
+      "examples": [
+        "command /npcskin:",
+        "\ttrigger:",
+        "\t\tcreate a citizen named \"notch\" at location of player",
+        "\t\tchange citizen last created citizen skin to \"eyesniper2\""
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffEffectLibBleed",
+      "name": "Bleed Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib bleed effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) bleed (effect|formation) (at|on|for|to) %entity/location% with id %text%"
+      ],
+      "examples": [
+        "command /bleedtest:",
+        "\ttrigger:",
+        "\t\tcreate a bleed effect to player with id \"test\"",
+        "\t\twait 10 seconds",
+        "\t\tmessage \"\u0026cDelete\"",
+        "\t\tdelete effect \"test\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "AddRemovePlayerFromGroupScore_effect",
+      "name": "Add/Remove Players from Group Scores",
+      "documented": true,
+      "description": [
+        "Add or removed a players group based score."
+      ],
+      "patterns": [
+        "add %player% to group score [with id] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBossBarRemoveFlag",
+      "name": "Remove/Delete Bossbar Flag",
+      "documented": true,
+      "description": [
+        "Remove a flag from a ID based Bossbar."
+      ],
+      "patterns": [
+        "(remove|delete) [a] [the] flag %types.skrayfallbossbarflag% [to] [from] [the] bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemovePlayerFromBossBar",
+      "name": "Remove Player from BossBar",
+      "documented": true,
+      "description": [
+        "Remove a player from a ID based Bossbar."
+      ],
+      "patterns": [
+        "remove %players% [from] bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMaxHealth",
+      "name": "Max Health",
+      "documented": true,
+      "description": [
+        "Set max health by:",
+        "* Entity",
+        "* Value",
+        "This will change the maximum health of an entity"
+      ],
+      "patterns": [
+        "set rf max[imum] h(p|ealth) of %living entities% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenAttack",
+      "name": "Make Citizen Attack",
+      "documented": true,
+      "description": [
+        "Make citizens attack with:",
+        "* ID",
+        "* Mobs",
+        "* Players",
+        "Makes a citizen attack a living entity. The entity must be close enough to the NPC"
+      ],
+      "patterns": [
+        "make citizen %number% (attack|fight) %entity%"
+      ],
+      "examples": [
+        "command /attack \u003cinteger\u003e:",
+        "\ttrigger:",
+        "\t\tmake citizen arg 1 attack player",
+        "\t\tmake citizen arg 1 vulnerable"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffEffectLibAtom",
+      "name": "Atom Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib atom effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) atom (effect|formation) (at|on|for|to) %entity/location% with id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBossBarAddFlag",
+      "name": "Add/Set Bossbar Flag",
+      "documented": true,
+      "description": [
+        "Add a flag to a ID based Bossbar."
+      ],
+      "patterns": [
+        "(add|set) [a] [the] flag %types.skrayfallbossbarflag% to [the] bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEditIdScore",
+      "name": "Edit ID based score",
+      "documented": true,
+      "description": [
+        "Edit an ID based score."
+      ],
+      "patterns": [
+        "(edit|update) score [with] id %text% to %text% and %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibWave",
+      "name": "Wave Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib wave effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) wave (effect|formation) at %entity/location% with id %text% [with particle[s] %particles%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetMetaData",
+      "name": "Set Meta Data",
+      "documented": true,
+      "description": [
+        "Set a meta data on an entity to a value"
+      ],
+      "patterns": [
+        "set meta %text% for %entity% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScore",
+      "name": "Set Sidebar Score",
+      "documented": true,
+      "description": [
+        "Set score of a sidebar by:",
+        "* Scoreboard",
+        "* Name",
+        "* Value",
+        "* Player",
+        "This will change the score of a score in a player's sidebar or create a new score if it does not exist"
+      ],
+      "patterns": [
+        "set score %text% in sidebar of %player% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScoreTab",
+      "name": "Set Tablist Score",
+      "documented": true,
+      "description": [
+        "Set the tablist score by:",
+        "* Scoreboard",
+        "* Value",
+        "* Player",
+        "* Target",
+        "This will change the score for a player in the tablist"
+      ],
+      "patterns": [
+        "set tab[list] score of %player% to %number% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEditGroupIdScore",
+      "name": "Update Group Score",
+      "documented": true,
+      "description": [
+        "Updates a group based score."
+      ],
+      "patterns": [
+        "(edit|update) score [with][in] group [id] %text% to %text% and %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenSpeak",
+      "name": "Make Citizen Talk",
+      "documented": true,
+      "description": [
+        "Make citizens communicate with:",
+        "* ID",
+        "* Messages",
+        "* Players",
+        "This will make an NPC speak to a player with a custom message"
+      ],
+      "patterns": [
+        "make citizen %number% (say|communicate) %text% to %living entities%"
+      ],
+      "examples": [
+        "command /npcspeak \u003cinteger\u003e \u003ctext\u003e:",
+        "\ttrigger:",
+        "\t\tmake citizen arg 1 say \"%arg 2%\" to player"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffPlaySoundPacket",
+      "name": "Play Sound",
+      "documented": true,
+      "description": [
+        "Play sound by:",
+        "* Player",
+        "* Client",
+        "* Volume",
+        "* This will play a sound to a player and nobody else",
+        "If you want a list of skRayFall sounds go https://hub.spigotmc.org/javadocs/spigot/ click ctrl + f and type 'sound' then press the down arrow once and then click the sound that is shown in green text and that will list all the sounds for you"
+      ],
+      "patterns": [
+        "play %text% to %players% [at volume %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenMove",
+      "name": "Move Citizen",
+      "documented": true,
+      "description": [
+        "Move citizens by:",
+        "* ID",
+        "* Location",
+        "* Speed",
+        "This will make a given NPC pathfind to a location"
+      ],
+      "patterns": [
+        "move citizen %number% to %location% [at speed %number%]"
+      ],
+      "examples": [
+        "command /movenpc:",
+        "\ttrigger:",
+        "\t\tmove citizen 1 to location of player at speed 2"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffTabTitles",
+      "name": "Set Tab Header \u0026 Footer",
+      "documented": true,
+      "description": [
+        "Modify Tab by:",
+        "* Header",
+        "* Footer",
+        "* Player",
+        "This will display a client side header and footer for a player"
+      ],
+      "patterns": [
+        "set tab header to %text% and footer to %text% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetIdBasedScore",
+      "name": "Set ID based Score",
+      "documented": true,
+      "description": [
+        "Make an ID based score in a players scoreboard. This method is ideal for creating complex text based scoreboards."
+      ],
+      "patterns": [
+        "(set|create) id [based] score %text% in sidebar of %player% to %number% with id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateGroupIdScore",
+      "name": "Create Group Based Score",
+      "documented": true,
+      "description": [
+        "Create a group ID based score and assign it to a player or multiple players."
+      ],
+      "patterns": [
+        "(set|create) group id [based] score %text% in sidebar for %players% to %number% with id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetScoreBelowName",
+      "name": "Set Below Name Score",
+      "documented": true,
+      "description": [
+        "Set score of a sidebar by:",
+        "* Name",
+        "* Value",
+        "* Player",
+        "* Target",
+        "This will change the name and score below a player's name"
+      ],
+      "patterns": [
+        "set score %text% below %player% to %number% for %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibLine",
+      "name": "Line Effect",
+      "documented": true,
+      "description": [
+        "Creates a EffectLib line effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) line (effect|formation) from %entity/location% to %entity/location% with id %text% [with particle[s] %particles%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibCircle",
+      "name": "Circle Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib circle effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) circle (effect|formation) (at|on|for) %entity/location% with id %text% [with particle[s] %particles%] [(and|with) radius %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlayResourcePackSound",
+      "name": "Play Resource Pack Sound",
+      "documented": true,
+      "description": [
+        "Play a sound from a resource pack."
+      ],
+      "patterns": [
+        "play (resource|[custom ]sound) [sound] pack %text% to %player% [at %location%] [(and|with) volume %number%] [(and|with) pitch %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibText",
+      "name": "Text Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib text effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) text (effect|formation) with text %text% as %particles% (at|on|for|to) %entities/location% with id %text%[(,| and) %number% large]"
+      ],
+      "examples": [
+        "command /texteffect:",
+        "\ttrigger:",
+        "\t\tapply the text effect with text \"Text Effect\" as Redstone to player with id \"texteffecttest\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectTornado",
+      "name": "Tornado Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib tornado effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) tornado (effect|formation) at %entity/location% with id %text% [with tornado particle[s] %particles% and cloud particle[s] %particles%] [(set|and) radius %number%] [(set|and) max height %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTitle",
+      "name": "Send Title",
+      "documented": true,
+      "description": [
+        "Set title by:",
+        "* Name",
+        "* Subtitle",
+        "* Player",
+        "* Time",
+        "* Fadein",
+        "* Fadeout",
+        "This will send a title to a player with an optional subtitle and display time"
+      ],
+      "patterns": [
+        "send %players% title %text% [with subtitle %text%] [for %time span%] [with %time span% fade in and %time span% fade out]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEffectLibArc",
+      "name": "Arc Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib arc effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) arc (effect|formation) from %entity/location% to %entity/location% with id %text% [with particle[s] %particles%] [%number% high] [and %number% particles]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateModernBossBar",
+      "name": "Create ID based Bossbar",
+      "documented": true,
+      "description": [
+        "Create a ID based Bossbar for a group of people."
+      ],
+      "patterns": [
+        "create (bossbar|boss bar) title[d] %text% and id %text% for %players% [with (value|progress) %number%] [with colors %types.skrayfallbossbarcolor%] [with style %types.skrayfallbossbarstyle%] [with flags %types.skrayfallbossbarflag%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRespawnCitizen",
+      "name": "Respawn Citizen",
+      "documented": true,
+      "description": [
+        "Respawn citizens by:",
+        "* ID",
+        "* Direction",
+        "* Location",
+        "This will force an NPC to come back to life if it was previously killed or despawned by the despawn citizen effect. This will not work if the citizen is already alive so it can't be used to duplicate citizens"
+      ],
+      "patterns": [
+        "respawn citizen %number% (at|%direction%) %location%"
+      ],
+      "examples": [
+        "command /npcrespawn:",
+        "\ttrigger:",
+        "\t\trespawn citizen 0 at location of player"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCreateCitizen",
+      "name": "Create Citizen",
+      "documented": true,
+      "description": [
+        "Create citizens with:",
+        "* Name",
+        "* Direction",
+        "* Location",
+        "* Entity Type",
+        "This will place an NPC in your world that can be modified"
+      ],
+      "patterns": [
+        "create [a] citizen named %text% (at|%direction%) %location% [as (a|an) %entity types%]"
+      ],
+      "examples": [
+        "command /createwolf \u003ctext\u003e:",
+        "\ttrigger:",
+        "\t\tcreate a citizen named \"%arg 1%\" at location of player as a wolf"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffEffectLibAnimatedBallEffect",
+      "name": "Animated Ball Effect",
+      "documented": true,
+      "description": [
+        "Creates an EffectLib animated ball effect."
+      ],
+      "patterns": [
+        "(spawn|create|apply) (a|the|an) animated ball (effect|formation) (at|on|for|to) %entity/location% with id %text% [with particle %particles%] [offset by %number%, %number%(,| and) %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffParticles",
+      "name": "Show Particle",
+      "documented": true,
+      "description": [
+        "Show particle by:",
+        "* Player",
+        "* Location",
+        "* Amount",
+        "* Particle Type",
+        "This will display a particle at a given location for a player. This is client side!",
+        "[List of particles](https://gist.github.com/eyesniper2/935315532ef05fc56656)"
+      ],
+      "patterns": [
+        "show %number% %text% particle[s] at %location% for %player% [offset by %number%, %number%( and|,) %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastCitizen",
+      "name": "Last Created Citizen ID",
+      "documented": true,
+      "description": [
+        "Checks for:",
+        "* The last created citizen",
+        "You can use this to check the ID of the last created citizen good for if you want to check the unique ID of a citizen you just created"
+      ],
+      "patterns": [
+        "last created citizen [id]"
+      ],
+      "examples": [
+        "command /npctest \u003ctext\u003e:",
+        "\ttrigger:",
+        "\t\tcreate a citizen named \"%arg 1%\" at location of player as a player",
+        "\t\tmessage \"%last created citizen%\""
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprScoreBoardTitle",
+      "name": "Name/Title of Sidebar",
+      "documented": true,
+      "description": [
+        "Get the name/title of a players side bar."
+      ],
+      "patterns": [
+        "sidebar (title|name) for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTextToLocation",
+      "name": "Convert Text to Location",
+      "documented": true,
+      "description": [
+        "Convert a comma separated string of x, y and z cords into a location. eg. \"1.3,4.5,1.5\" to a location"
+      ],
+      "patterns": [
+        "%text% converted to location"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "GroupScoreValue",
+      "name": "Group Score Value",
+      "documented": true,
+      "description": [
+        "These expressions will get either the name or value of a group based score."
+      ],
+      "patterns": [
+        "group score (name|title) (of|from) id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRayfallOffhand",
+      "name": "skRayFall Offhand",
+      "documented": true,
+      "description": [
+        "Manipulate items in the players offhand/secondary hand."
+      ],
+      "patterns": [
+        "%player%['s] offhand",
+        "item in %player%['s] offhand"
+      ],
+      "examples": [
+        "command /offhand:",
+        "\ttrigger:",
+        "\t\tbroadcast \"%player's offhand%\"",
+        "\t\tset player's offhand to 1 diamond block"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprBossBarValue",
+      "name": "Value/Progress of Bossbar",
+      "documented": true,
+      "description": [
+        "Get the value of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(value|progress) of bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBossBarTitle",
+      "name": "Title/Name of BossBar",
+      "documented": true,
+      "description": [
+        "Get the name of an ID based Bossbar."
+      ],
+      "patterns": [
+        "(title|name) of bossbar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprNumberOfEnchants",
+      "name": "Number of Enchantments",
+      "documented": true,
+      "description": [
+        "Get the number of enchantments on an item."
+      ],
+      "patterns": [
+        "number of enchant[ment]s on %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "SingleIDScoreValue",
+      "name": "Single ID Score Value",
+      "documented": true,
+      "description": [
+        "These expressions will get either the name or value of a ID based score."
+      ],
+      "patterns": [
+        "score (value|number) (of|from) id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "GroupScoreValue_expression",
+      "name": "Group Score Value",
+      "documented": true,
+      "description": [
+        "These expressions will get either the name or value of a group based score."
+      ],
+      "patterns": [
+        "group score (value|number) (of|from) id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "SingleIDScoreValue_expression",
+      "name": "Single ID Score Value",
+      "documented": true,
+      "description": [
+        "These expressions will get either the name or value of a ID based score."
+      ],
+      "patterns": [
+        "score (name|title) (of|from) id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCitizenIdFromEntity",
+      "name": "Citizen ID",
+      "documented": true,
+      "description": [
+        "Get the id number of a citizen from an entity."
+      ],
+      "patterns": [
+        "citizen id of %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprNameOfCitizen",
+      "name": "Name of Citizen",
+      "documented": true,
+      "description": [
+        "Used for:",
+        "* Checking citizen names",
+        "* Changing citizen names",
+        "This will allow you to check and set an NPC's name"
+      ],
+      "patterns": [
+        "name of citizen %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprMetaData",
+      "name": "Meta Data",
+      "documented": true,
+      "description": [
+        "Get the meta data value for an entity"
+      ],
+      "patterns": [
+        "meta %text% for %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAbsoluteInventoryCount",
+      "name": "Absolute Amount of Items",
+      "documented": true,
+      "description": [
+        "Get the number of items in a player’s inventory that are an absolute match to a sample item. To match they must have the same enchants, name and lore."
+      ],
+      "patterns": [
+        "(absolute|complex|abs) number of %item stack% in %player%['s] (inventory|inv)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSpecificEnchantIndex",
+      "name": "Info of Enchantment",
+      "documented": true,
+      "description": [
+        "Get the presentable info of a specific enchantment number of an item."
+      ],
+      "patterns": [
+        "info of enchant[ment] %number% (of|on) %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGeneralCitizen",
+      "name": "General Citizen",
+      "documented": true,
+      "description": [
+        "Get the general entity for a citizen"
+      ],
+      "patterns": [
+        "citizen %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprOwnerOfCitizen",
+      "name": "Citizen Owner",
+      "documented": true,
+      "description": [
+        "Gets the owner of a citizen."
+      ],
+      "patterns": [
+        "owner of (citizen|npc) %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprShinyItem",
+      "name": "Shiny Item",
+      "documented": true,
+      "description": [
+        "Show Items by:",
+        "* Glow",
+        "Makes an item glow as an enchanted item but without the lore"
+      ],
+      "patterns": [
+        "shiny %item stacks%"
+      ],
+      "examples": [
+        "give player shiny diamond"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprArmorValue",
+      "name": "Armor Value",
+      "documented": true,
+      "description": [
+        "Get a players armor value."
+      ],
+      "patterns": [
+        "%player%['s] armo[u]r value"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprNoNbt",
+      "name": "No NBT",
+      "documented": true,
+      "description": [
+        "Removes all NBT tags by:",
+        "Item Stack",
+        "Using this expression will remove all vanilla minecraft lore from an item. For example a diamond sword would not show the vanilla +7 damage in the lore anymore"
+      ],
+      "patterns": [
+        "%item stacks% with no nbt"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "skrayfallbossbarcolor",
+      "name": "Bossbar Color",
+      "documented": true,
+      "description": [
+        "A data type to call the colors for the new 1.9 bossbars."
+      ],
+      "patterns": [
+        "blue, green, pink, purple, red, white or yellow"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "skrayfallbossbarflag",
+      "name": "Bossbar Flag",
+      "documented": true,
+      "description": [
+        "Bar Flags to support the new 1.9 bossbars."
+      ],
+      "patterns": [
+        "create fog, darken sky or play boss music"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "skrayfallbossbarstyle",
+      "name": "Bossbar Style",
+      "documented": true,
+      "description": [
+        "Bossbar styles to support the new 1.9 BossBar."
+      ],
+      "patterns": [
+        "segmented 10, segmented 12, segmented 20, segmented 6 and solid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [
+    "The id \"CondCitizenIs\" is used by several elements of category condition: this one is renamed \"CondCitizenIs_condition\".",
+    "The id \"CondCitizenIs\" is used by several elements of category condition: this one is renamed \"CondCitizenIs_condition_2\".",
+    "The id \"AddRemovePlayerFromGroupScore\" is used by several elements of category effect: this one is renamed \"AddRemovePlayerFromGroupScore_effect\".",
+    "The id \"GroupScoreValue\" is used by several elements of category expression: this one is renamed \"GroupScoreValue_expression\".",
+    "The id \"SingleIDScoreValue\" is used by several elements of category expression: this one is renamed \"SingleIDScoreValue_expression\"."
+  ],
+  "stats": {
+    "total": 105,
+    "ambiguous": 0,
+    "undocumented": 5
+  }
+}

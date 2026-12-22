@@ -3,7 +3,73 @@
   "slug": "unsafe-skript",
   "name": "unsafe-skript",
   "repo": "Skriptness/unsafe-skript",
+  "latest": "20261222-182142-1.0-alpha1",
   "generations": [
+    {
+      "id": "20261222-182142-1.0-alpha1",
+      "release": {
+        "tag": "1.0-alpha1",
+        "name": "First Release: Introducing unsafe-skript [1.0-alpha1]",
+        "url": "https://github.com/Skriptness/unsafe-skript/releases/tag/1.0-alpha1",
+        "prerelease": true,
+        "publishedAt": "2023-07-01T14:06:40Z"
+      },
+      "assetId": 115144178,
+      "assetName": "unsafe-skript-1.0-alpha1.jar",
+      "jarUrl": "https://github.com/Skriptness/unsafe-skript/releases/download/1.0-alpha1/unsafe-skript-1.0-alpha1.jar",
+      "jarSha256": "e586026119be9401832f48426b57e3e5210411131b88cefb37cfd07adb89875b",
+      "reason": "retry: fallback images changed",
+      "status": "succeeded",
+      "file": "20261222-182142-1.0-alpha1.json",
+      "changes": "20261222-182142-1.0-alpha1.changes.json",
+      "changeSummary": {
+        "added": 13,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 13,
+      "plugin": {
+        "name": "unsafe-skript",
+        "version": "1.0-alpha1",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7",
+      "minecraft": "1.20.4",
+      "skript": "2.8.7",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [
+        "unsafe-skript did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "unsafe-skript did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "unsafe-skript did not work on Minecraft 1.21.11 with Skript 2.14.3 (TARGET_NOT_ENABLED)",
+        "unsafe-skript did not work on Minecraft 1.21.4 with Skript 2.10.2 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-183344-1.0-alpha1",
       "release": {

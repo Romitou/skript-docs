@@ -1,0 +1,515 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "MineCheat-SkriptAddon",
+    "version": "1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprPaginatedRecords",
+      "name": "Paginated Records",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "records of %types.paginatedgrouprecord%",
+        "%types.paginatedgrouprecord%'[s] records"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "minecheatgrouprecord"
+    },
+    {
+      "id": "ExprRequestNextPage",
+      "name": "Request Next Page",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "retrieve next MineCheat records with accessToken %types.accesstoken% and paginatedGroupRecord %types.paginatedgrouprecord%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "paginatedgrouprecord"
+    },
+    {
+      "id": "ExprAccessToken",
+      "name": "Access Token",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "retrieve MineCheat AccessToken with clientId %text% and clientSecret %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "accesstoken"
+    },
+    {
+      "id": "ExprRequestNickname",
+      "name": "Request Nickname",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "retrieve MineCheat records with accessToken %types.accesstoken% and nickname %text% and page %number% limit %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "paginatedgrouprecord"
+    },
+    {
+      "id": "ExprRequestUUID",
+      "name": "Request UUID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "retrieve MineCheat records with accessToken %types.accesstoken% and uuid %text% and page %number% limit %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "paginatedgrouprecord"
+    },
+    {
+      "id": "ExprUserEmail",
+      "name": "User Email",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] public email[s] of %types.minecheatuser%",
+        "%types.minecheatuser%'[s] public email[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprUserNickName",
+      "name": "User Nick Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] nickname[s] of %types.minecheatuser%",
+        "%types.minecheatuser%'[s] nickname[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprUserAvatar",
+      "name": "User Avatar",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] avatar[s] [file[s][name[s]]] of %types.minecheatuser%",
+        "%types.minecheatuser%'[s] avatar[s] [file[s][name[s]]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGroupId",
+      "name": "Group Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] id[s] of %types.minecheatgroup%",
+        "%types.minecheatgroup%'[s] id[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprAccessToken_expression",
+      "name": "Access Token",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [access]token[s] of %types.accesstoken%",
+        "%types.accesstoken%'[s] [access]token[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPaginatedSearch",
+      "name": "Paginated Search",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] search[s] of %types.paginatedgrouprecord%",
+        "%types.paginatedgrouprecord%'[s] search[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGroupDescription",
+      "name": "Group Description",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] description[s] of %types.minecheatgroup%",
+        "%types.minecheatgroup%'[s] description[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRecordSevereness",
+      "name": "Record Severeness",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] severeness[s] of %types.minecheatgrouprecord%",
+        "%types.minecheatgrouprecord%'[s] severeness[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprPaginatedTotalPage",
+      "name": "Paginated Total Page",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] totalpage[s] of %types.paginatedgrouprecord%",
+        "%types.paginatedgrouprecord%'[s] totalpage[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprUserId",
+      "name": "User Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] id[s] of %types.minecheatuser%",
+        "%types.minecheatuser%'[s] id[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprRecordWriter",
+      "name": "Record Writer",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] writer[s] of %types.minecheatgrouprecord%",
+        "%types.minecheatgrouprecord%'[s] writer[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "minecheatuser"
+    },
+    {
+      "id": "ExprRecordWritten",
+      "name": "Record Written",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] written[s] of %types.minecheatgrouprecord%",
+        "%types.minecheatgrouprecord%'[s] written[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprGroupName",
+      "name": "Group Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] name[s] of %types.minecheatgroup%",
+        "%types.minecheatgroup%'[s] name[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPaginatedSearchType",
+      "name": "Paginated Search Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] searchtype[s] of %types.paginatedgrouprecord%",
+        "%types.paginatedgrouprecord%'[s] searchtype[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprUserMinecraft",
+      "name": "User Minecraft",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] minecraft[s] [uuid[s]] of %types.minecheatuser%",
+        "%types.minecheatuser%'[s] minecraft[s] [uuid[s]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRecordGroup",
+      "name": "Record Group",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] group[s] of %types.minecheatgrouprecord%",
+        "%types.minecheatgrouprecord%'[s] group[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "minecheatgroup"
+    },
+    {
+      "id": "ExprRecordUsername",
+      "name": "Record Username",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] username[s] of %types.minecheatgrouprecord%",
+        "%types.minecheatgrouprecord%'[s] username[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAccessTokenTokenType",
+      "name": "Access Token Token Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [token]type[s] of %types.accesstoken%",
+        "%types.accesstoken%'[s] [token]type[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPaginatedLimit",
+      "name": "Paginated Limit",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] limit[s] of %types.paginatedgrouprecord%",
+        "%types.paginatedgrouprecord%'[s] limit[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprRecordGroupId",
+      "name": "Record Group Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] groupid[s] of %types.minecheatgrouprecord%",
+        "%types.minecheatgrouprecord%'[s] groupid[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprRecordId",
+      "name": "Record Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [record]id[s] of %types.minecheatgrouprecord%",
+        "%types.minecheatgrouprecord%'[s] [record]id[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprAccessTokenScope",
+      "name": "Access Token Scope",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] scope[s] of %types.accesstoken%",
+        "%types.accesstoken%'[s] scope[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRecordUUID",
+      "name": "Record UUID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] uuid[s] of %types.minecheatgrouprecord%",
+        "%types.minecheatgrouprecord%'[s] uuid[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRecordShortDescription",
+      "name": "Record Short Description",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] shortdescription[s] of %types.minecheatgrouprecord%",
+        "%types.minecheatgrouprecord%'[s] shortdescription[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPaginatedPage",
+      "name": "Paginated Page",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] page[s] of %types.paginatedgrouprecord%",
+        "%types.paginatedgrouprecord%'[s] page[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "accesstoken",
+      "name": "accesstoken",
+      "documented": true,
+      "description": [
+        "Represents AccessToken retrieved from MineCheat service"
+      ],
+      "patterns": [
+        "accesstoken"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "minecheatuser",
+      "name": "minecheatuser",
+      "documented": true,
+      "description": [
+        "Represents a User on MineCheat service"
+      ],
+      "patterns": [
+        "minecheatuser"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "minecheatgroup",
+      "name": "minecheatgroup",
+      "documented": true,
+      "description": [
+        "Represents a Group on MineCheat service"
+      ],
+      "patterns": [
+        "minecheatgroup"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "minecheatgrouprecord",
+      "name": "minecheatgrouprecord",
+      "documented": true,
+      "description": [
+        "Represents a Record on a Group on MineCheat service"
+      ],
+      "patterns": [
+        "minecheatgrouprecord"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "paginatedgrouprecord",
+      "name": "paginatedgrouprecord",
+      "documented": true,
+      "description": [
+        "Represents a retrieved records from MineCheat service"
+      ],
+      "patterns": [
+        "paginatedgrouprecord"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [
+    "The id \"ExprAccessToken\" is used by several elements of category expression: this one is renamed \"ExprAccessToken_expression\"."
+  ],
+  "stats": {
+    "total": 35,
+    "ambiguous": 0,
+    "undocumented": 30
+  }
+}

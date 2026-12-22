@@ -1,0 +1,195 @@
+{
+  "formatVersion": 1,
+  "addon": "skacket",
+  "generation": "20261222-182142-1.1.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "server_sign_change",
+      "name": "On server sign change"
+    },
+    {
+      "category": "event",
+      "id": "named_sound",
+      "name": "On named sound"
+    },
+    {
+      "category": "event",
+      "id": "anvil_gui_use",
+      "name": "On anvil gui use"
+    },
+    {
+      "category": "event",
+      "id": "steer_vehicle",
+      "name": "On steer vehicle"
+    },
+    {
+      "category": "event",
+      "id": "player_dig",
+      "name": "On player dig"
+    },
+    {
+      "category": "condition",
+      "id": "CondAnvilClick",
+      "name": "Anvil Click"
+    },
+    {
+      "category": "condition",
+      "id": "CondSignOpen",
+      "name": "Sign Open"
+    },
+    {
+      "category": "effect",
+      "id": "EffRedScreenClientBorder",
+      "name": "Red Screen Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendClientBorder",
+      "name": "Send Client Border"
+    },
+    {
+      "category": "effect",
+      "id": "EffBlockBreakAnimation",
+      "name": "Block Break Animation"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetClientBorder",
+      "name": "Set Client Border"
+    },
+    {
+      "category": "effect",
+      "id": "EffGlowing",
+      "name": "Client Glowing"
+    },
+    {
+      "category": "effect",
+      "id": "EffToastNotification",
+      "name": "Toast Notification"
+    },
+    {
+      "category": "effect",
+      "id": "EffArmourChange",
+      "name": "Armour Change Client Side"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLines",
+      "name": "Lines"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMovement",
+      "name": "Movement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSound",
+      "name": "Event Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRawSlot",
+      "name": "Raw Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVolume",
+      "name": "Volume"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPitch",
+      "name": "Pitch"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSoundSeed",
+      "name": "Sound Seed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientWorldBorder",
+      "name": "Client World Border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientBorderWarningDistance",
+      "name": "Client Border Warning Distance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientBorderOldRadius",
+      "name": "Client Border Old Radius"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientBorderPortalTeleportBoundary",
+      "name": "Client Border Portal Teleport Boundary"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientBorderWarningTime",
+      "name": "Client Border Warning Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientBorderCenter",
+      "name": "Client Border Center"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientBorderSpeed",
+      "name": "Client Border Speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientBorderRadius",
+      "name": "Client Border Radius"
+    },
+    {
+      "category": "section",
+      "id": "SecOpenSign",
+      "name": "Open Sign GUI"
+    },
+    {
+      "category": "section",
+      "id": "SecOpenAnvil",
+      "name": "Open Anvil"
+    },
+    {
+      "category": "type",
+      "id": "movement",
+      "name": "Steer Movements"
+    },
+    {
+      "category": "type",
+      "id": "itemslot",
+      "name": "Item Slots Armour"
+    },
+    {
+      "category": "type",
+      "id": "clientworldborder",
+      "name": "Client World Border"
+    },
+    {
+      "category": "type",
+      "id": "playerdigtype",
+      "name": "Player Block Dig Type"
+    },
+    {
+      "category": "type",
+      "id": "anvilclick",
+      "name": "Anvil Click Type"
+    },
+    {
+      "category": "type",
+      "id": "advancementframe",
+      "name": "AdvancementFrame"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

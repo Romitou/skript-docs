@@ -1,0 +1,320 @@
+{
+  "formatVersion": 1,
+  "addon": "morkazsk",
+  "generation": "20261222-182142-1.4",
+  "added": [
+    {
+      "category": "event",
+      "id": "player_jump",
+      "name": "On Player Jump"
+    },
+    {
+      "category": "event",
+      "id": "piston_block_pull",
+      "name": "On Piston Block Pull"
+    },
+    {
+      "category": "event",
+      "id": "entity_hanging_destroy",
+      "name": "On Entity Hanging Destroy"
+    },
+    {
+      "category": "event",
+      "id": "sponge_absorb_event",
+      "name": "On Sponge Absorb Event"
+    },
+    {
+      "category": "event",
+      "id": "block_start_fall",
+      "name": "On Block Start Fall"
+    },
+    {
+      "category": "event",
+      "id": "url_response_catch_(callback)",
+      "name": "On URL Response Catch (Callback)"
+    },
+    {
+      "category": "event",
+      "id": "block_fall",
+      "name": "On Block Fall"
+    },
+    {
+      "category": "event",
+      "id": "entity_hanging_place",
+      "name": "On Entity Hanging Place"
+    },
+    {
+      "category": "event",
+      "id": "chunk_enterleave",
+      "name": "On Chunk Enter/Leave"
+    },
+    {
+      "category": "event",
+      "id": "armor_stand_interact",
+      "name": "On Armor Stand Interact"
+    },
+    {
+      "category": "event",
+      "id": "block_stop_fall",
+      "name": "On Block Stop Fall"
+    },
+    {
+      "category": "event",
+      "id": "piston_push_block",
+      "name": "On Piston Push Block"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsUnbreakable",
+      "name": "Item Is Unbreakable"
+    },
+    {
+      "category": "condition",
+      "id": "CondInventoryContainItem",
+      "name": "Entity Having Potion Effect"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsEntityHavingPotionEffect",
+      "name": "Entity Having Potion Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffSoftURLCall",
+      "name": "Soft URL Call"
+    },
+    {
+      "category": "effect",
+      "id": "EffBreakBlock",
+      "name": "Naturally Break Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffDropItem",
+      "name": "Drop Item At Location"
+    },
+    {
+      "category": "effect",
+      "id": "EffBetterRemoveItemFromInventory",
+      "name": "Better Remove Item From Inventory"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakePlayerSendChatMessage",
+      "name": "Force Player To Send Chat Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffBreakBlock-2",
+      "name": "Naturally Break Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowBlockBreakStage",
+      "name": "Show Block Break Stage to Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisguiseEntity",
+      "name": "Disguise Entity to Player With Skin"
+    },
+    {
+      "category": "effect",
+      "id": "EffPushEntityFromLocation",
+      "name": "Push Player or Entity from Location"
+    },
+    {
+      "category": "effect",
+      "id": "EffSoftTextFromURL",
+      "name": "Call URL With Callback"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaySound",
+      "name": "Play Sound at Location"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaySoundForPlayer",
+      "name": "Play Sound for Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendJsonMessage",
+      "name": "Send Json Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowParticleToPlayer",
+      "name": "Spawn Particle for Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnParticle",
+      "name": "Spawn Particle at Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReplacedBlockOnPlaceEvent",
+      "name": "Replaced Block On Place Event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLCallbackIndex",
+      "name": "URL Callback Index"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingCaughtEntity",
+      "name": "Fishing Caught Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingHook",
+      "name": "Fishing Hook"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLCallbackReturnValue",
+      "name": "URL Callback Return Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLCallbackURL",
+      "name": "URL of URL Callback"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCalculatedDamage",
+      "name": "Final / Calculated Damage in Damage Event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFertilizedBlocks",
+      "name": "Fertilized Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChunkEnterPreviousChunk",
+      "name": "Previous Chunk of Chunk Enter Event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockMovePistonBlock",
+      "name": "Piston Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHangingEntity",
+      "name": "Hanging entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockBreakBlockDropping",
+      "name": "Block Break Dropping Items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChunkEnterNewChunk",
+      "name": "Actual Chunk of Chunk Enter Event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandManipulateArmorStand",
+      "name": "Armor Stand Manipulate Armor Stand"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingState",
+      "name": "Fishing State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLinesOfFile",
+      "name": "All Lines Of File"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnixFromDate",
+      "name": "Unix Time from Date"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPotionEffectsOfPotion",
+      "name": "Potion Effect Types of Potion Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShulkerBoxInventory",
+      "name": "Shulker Box Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastLoginOfOfflinePlayer",
+      "name": "Last Login Date of Offline Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAgeOfBlock",
+      "name": "Growth Level/Age of Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAbsorptionHeartsOfPlayer",
+      "name": "Absorption Hearts Of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShieldWithPattern",
+      "name": "Shield with Banner"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastLoginOfPlayer",
+      "name": "Last Login Date of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemOfItemEntity",
+      "name": "Item of Dropped Item or Item Frame"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDateFromUnix",
+      "name": "Date from Unix Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCursorItemOfPlayer",
+      "name": "Cursor Item of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDropOfBlock",
+      "name": "Drops Of Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSortWithCustomOutput",
+      "name": "Sorted List By Values With Custom Format"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTierOfPotionOnEntity",
+      "name": "Tier/Level of Potion Effect of Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDurationOfPotionOnEntity",
+      "name": "Duration of Potion Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStatisticOfPlayer",
+      "name": "Statistics of Player"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

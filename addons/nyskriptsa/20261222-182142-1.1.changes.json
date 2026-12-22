@@ -1,0 +1,100 @@
+{
+  "formatVersion": 1,
+  "addon": "nyskriptsa",
+  "generation": "20261222-182142-1.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "sa_rate_changed",
+      "name": "On sa rate changed"
+    },
+    {
+      "category": "event",
+      "id": "sa_badges_change",
+      "name": "On sa badges change"
+    },
+    {
+      "category": "event",
+      "id": "sa_servers_change",
+      "name": "On sa servers change"
+    },
+    {
+      "category": "event",
+      "id": "sa_pro_days_change",
+      "name": "On sa pro days change"
+    },
+    {
+      "category": "event",
+      "id": "sa_vip_days_change",
+      "name": "On sa vip days change"
+    },
+    {
+      "category": "event",
+      "id": "sa_player_points_change",
+      "name": "On sa player points change"
+    },
+    {
+      "category": "event",
+      "id": "sa_server_boosts_change",
+      "name": "On sa server boosts change"
+    },
+    {
+      "category": "event",
+      "id": "sa_role_change",
+      "name": "On sa role change"
+    },
+    {
+      "category": "event",
+      "id": "sa_lobby_points_change",
+      "name": "On sa lobby points change"
+    },
+    {
+      "category": "event",
+      "id": "sa_rate_received",
+      "name": "On sa rate received"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerDiscordID",
+      "name": "Player Discord ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerRole",
+      "name": "Player Role"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerLobbyPoints",
+      "name": "Player Lobby Points"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerVipDays",
+      "name": "Player Vip Days"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerRates",
+      "name": "Player Rates"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerBadges",
+      "name": "Player Badges"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerProDays",
+      "name": "Player Pro Days"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerPlayerPoints",
+      "name": "Player Player Points"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "addon": "schema-validator",
+  "generation": "20261222-182142-1.4.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffValidateData",
+      "name": "Validate Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastValidationErrors",
+      "name": "Last Validation Errors"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

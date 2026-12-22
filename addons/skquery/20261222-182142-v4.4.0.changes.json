@@ -1,0 +1,565 @@
+{
+  "formatVersion": 1,
+  "addon": "skquery",
+  "generation": "20261222-182142-v4.4.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "vehicle_collide_with_block",
+      "name": "On Vehicle Collide With Block"
+    },
+    {
+      "category": "event",
+      "id": "script_options_header",
+      "name": "Script Options Header"
+    },
+    {
+      "category": "event",
+      "id": "sheep_dye",
+      "name": "On Sheep Dye"
+    },
+    {
+      "category": "event",
+      "id": "close_inventory",
+      "name": "On Close Inventory"
+    },
+    {
+      "category": "event",
+      "id": "enchant-2",
+      "name": "On Enchant"
+    },
+    {
+      "category": "event",
+      "id": "vehicle_collide_with_entity",
+      "name": "On Vehicle Collide With Entity"
+    },
+    {
+      "category": "event",
+      "id": "book_editing",
+      "name": "On Book Editing"
+    },
+    {
+      "category": "event",
+      "id": "item_projectile_hit",
+      "name": "On Item Projectile Hit"
+    },
+    {
+      "category": "event",
+      "id": "generic_move",
+      "name": "On Generic Move"
+    },
+    {
+      "category": "event",
+      "id": "inventory_click",
+      "name": "On Inventory Click"
+    },
+    {
+      "category": "event",
+      "id": "server_ping",
+      "name": "On Server Ping"
+    },
+    {
+      "category": "event",
+      "id": "flight_toggle-2",
+      "name": "On Flight Toggle"
+    },
+    {
+      "category": "event",
+      "id": "falling_block_land",
+      "name": "On Falling Block Land"
+    },
+    {
+      "category": "event",
+      "id": "tab_complete",
+      "name": "Tab Complete"
+    },
+    {
+      "category": "event",
+      "id": "lambda_when",
+      "name": "Lambda when"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPrime",
+      "name": "Is Prime"
+    },
+    {
+      "category": "condition",
+      "id": "CondMidi",
+      "name": "Midi is playing"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBlock",
+      "name": "Is Block"
+    },
+    {
+      "category": "condition",
+      "id": "CondBoolean",
+      "name": "Boolean"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsDivisible",
+      "name": "Is Divisible"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileExistance",
+      "name": "File existance"
+    },
+    {
+      "category": "condition",
+      "id": "CondWithinBorder",
+      "name": "Within Border"
+    },
+    {
+      "category": "effect",
+      "id": "EffOptionDeveloperMode",
+      "name": "Developer Mode Option"
+    },
+    {
+      "category": "effect",
+      "id": "EffOptionThread",
+      "name": "Safely Execute Thread"
+    },
+    {
+      "category": "effect",
+      "id": "EffEscape",
+      "name": "Escape Lines"
+    },
+    {
+      "category": "effect",
+      "id": "EffSQLUpdate",
+      "name": "SQL Update"
+    },
+    {
+      "category": "effect",
+      "id": "EffMIDIStop",
+      "name": "Stop MIDI"
+    },
+    {
+      "category": "effect",
+      "id": "EffTrail",
+      "name": "Trail Projectile"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowCredits",
+      "name": "Show Credits"
+    },
+    {
+      "category": "effect",
+      "id": "EffEvaluateEffect",
+      "name": "Evaluate Input Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetBlock",
+      "name": "Set Block Without Updates"
+    },
+    {
+      "category": "effect",
+      "id": "EffBlockFall",
+      "name": "Spawn Falling Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteLambda",
+      "name": "Execute Lambda"
+    },
+    {
+      "category": "effect",
+      "id": "EffTexture",
+      "name": "Texture"
+    },
+    {
+      "category": "effect",
+      "id": "EffTame",
+      "name": "Tame"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeserializeInventory",
+      "name": "Restore Inventory"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeSleep",
+      "name": "Make Sleep"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeSay",
+      "name": "Make Say"
+    },
+    {
+      "category": "effect",
+      "id": "EffLeash",
+      "name": "Leash Entities"
+    },
+    {
+      "category": "effect",
+      "id": "EffHoming",
+      "name": "Entity Homing"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeDamage",
+      "name": "Make Damage"
+    },
+    {
+      "category": "effect",
+      "id": "EffShootItemProjectile",
+      "name": "Shoot Item Projectile"
+    },
+    {
+      "category": "effect",
+      "id": "EffMIDI",
+      "name": "Play MIDI"
+    },
+    {
+      "category": "effect",
+      "id": "EffFormatSlot",
+      "name": "Format Inventory Slot"
+    },
+    {
+      "category": "effect",
+      "id": "EffOptionSQLURL",
+      "name": "SQL URL Option"
+    },
+    {
+      "category": "effect",
+      "id": "EffOptionSQLInit",
+      "name": "Preinit Driver Option"
+    },
+    {
+      "category": "effect",
+      "id": "EffOptionSQLPool",
+      "name": "Option SQL Pool"
+    },
+    {
+      "category": "effect",
+      "id": "EffOptionSQLPassword",
+      "name": "SQL Password Option"
+    },
+    {
+      "category": "effect",
+      "id": "EffOptionSQLUsername",
+      "name": "SQL Username Option"
+    },
+    {
+      "category": "effect",
+      "id": "EffClientSign",
+      "name": "Client Sign"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNull",
+      "name": "Null"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventoryName",
+      "name": "Inventory Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFormerLocation",
+      "name": "Former Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchantLevel",
+      "name": "Enchant Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMessageFormat",
+      "name": "Message Format"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTabCompletions",
+      "name": "Tab Completions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArt",
+      "name": "Art"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventorySerials",
+      "name": "Inventory Serials"
+    },
+    {
+      "category": "expression",
+      "id": "ExprImageLocal",
+      "name": "Image Local"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInput",
+      "name": "Input"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrowCrit",
+      "name": "Arrow Crit"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBorderWarningTime",
+      "name": "Border Warning Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRomanNumeralTo",
+      "name": "Roman Numeral To"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBorderDamageBuffer",
+      "name": "Border Damage Buffer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTileEntities",
+      "name": "Tile Entities"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTntSource",
+      "name": "Tnt Source"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPluginVersion",
+      "name": "Plugin Version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPrimer",
+      "name": "Primer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBorderWarningDistance",
+      "name": "Border Warning Distance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlastRadius",
+      "name": "Blast Radius"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOpenInventory",
+      "name": "Open Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVillagerJob",
+      "name": "Villager Job"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimeAbs",
+      "name": "Time Abs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBorderCenter",
+      "name": "Border Center"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHealthScale",
+      "name": "Health Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLandBoats",
+      "name": "Land Boats"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTameOwner",
+      "name": "Tame Owner"
+    },
+    {
+      "category": "expression",
+      "id": "ExprImageURL",
+      "name": "Image URL"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBorderDamageAmount",
+      "name": "Border Damage Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSQLQuery",
+      "name": "SQL Query"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHealthScaleMode",
+      "name": "Health Scale Mode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIncendiaryExplosion",
+      "name": "Incendiary Explosion"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBorder",
+      "name": "Border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCheck",
+      "name": "Check"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoadedChunks",
+      "name": "Loaded Chunks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLText",
+      "name": "URL Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRomanNumeralFrom",
+      "name": "Roman Numeral From"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSerial",
+      "name": "Serial"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNthPrime",
+      "name": "Nth Prime"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNotBoolean",
+      "name": "Not Boolean"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlowingItemStack",
+      "name": "Glowing Item Stack"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTabCompleteArgument",
+      "name": "Tab Complete Argument"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKeyString",
+      "name": "Key String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCharacterIndex",
+      "name": "Character Index"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRadix",
+      "name": "Radix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprComplicatedMath",
+      "name": "Complicated Math"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBorderSize",
+      "name": "Border Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimeRel",
+      "name": "Time Rel"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSQLQueryObjects",
+      "name": "SQL Query Objects"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModulus",
+      "name": "Modulus"
+    },
+    {
+      "category": "expression",
+      "id": "ExprYaml",
+      "name": "Yaml"
+    },
+    {
+      "category": "expression",
+      "id": "ExprComparisons",
+      "name": "Comparisons"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlankInventories",
+      "name": "Blank Inventories"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDirectionFromTo",
+      "name": "Direction From To"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLambdaConcatenate",
+      "name": "Lambda Concatenate"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrayValue",
+      "name": "Array Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIIf",
+      "name": "I If"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexMatches",
+      "name": "Regex Matches"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockInChunk",
+      "name": "Block In Chunk"
+    },
+    {
+      "category": "section",
+      "id": "EffBranch",
+      "name": "Branch"
+    },
+    {
+      "category": "type",
+      "id": "queryresult",
+      "name": "Query Result"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

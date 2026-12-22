@@ -1,0 +1,605 @@
+{
+  "formatVersion": 1,
+  "addon": "diskuise",
+  "generation": "20261222-182142-v0.3.4",
+  "added": [
+    {
+      "category": "event",
+      "id": "on_disguise",
+      "name": "On On Disguise"
+    },
+    {
+      "category": "event",
+      "id": "on_undisguise",
+      "name": "On On Undisguise"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsDisguised",
+      "name": "Is Disguised"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAge",
+      "name": "Ageable Disguise - Is Age"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasArms",
+      "name": "Armor Stand Disguise - Has Arms"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasBasePlate",
+      "name": "Armor Stand Disguise - Has Base Plate"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsMarker",
+      "name": "Armor Stand Disguise - Is Marker"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSmall",
+      "name": "Armor Stand Disguise - Is Small"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCritical",
+      "name": "Arrow Disguise - Is Critical"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPlayingDead",
+      "name": "Axolotl Disguise - Is Playing Dead"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsHanging",
+      "name": "Bat Disguise - Is Hanging"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasNectar",
+      "name": "Bee Disguise - Has Nectar"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasStinger",
+      "name": "Bee Disguise - Has Stinger"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsFlipped",
+      "name": "Bee Disguise - Is Flipped"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasBottom",
+      "name": "Ender Crystal Disguise - Has Bottom"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsGridLocked",
+      "name": "Falling Block Disguise - Is Grid Locked"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasCustomName",
+      "name": "Disguise - Has Custom Name"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBurning",
+      "name": "Disguise - Is Burning"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCustomNameVisible",
+      "name": "Disguise - Is Custom Name Visible"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsGlowing",
+      "name": "Disguise - Is Glowing"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInvisible",
+      "name": "Disguise - Is Invisible"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRotationLocked",
+      "name": "Disguise - Is Rotation Locked"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSleeping",
+      "name": "Disguise - Is Sleeping"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSneaking",
+      "name": "Disguise - Is Sneaking"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSprinting",
+      "name": "Disguise - Is Sprinting"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSwimming",
+      "name": "Disguise - Is Swimming"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsUpsideDown",
+      "name": "Disguise - Is Upside Down"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAggressive",
+      "name": "Hostile Disguise - Is Aggressive"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsEnraged",
+      "name": "Hostile Disguise - Is Enraged"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSpinning",
+      "name": "Living Disguise - Is Spinning"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAimingBow",
+      "name": "Pillager Disguise - Is Aiming Bow"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsDisplayedInTab",
+      "name": "Player Disguise - Is Displayed In Tab"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsDominantHand",
+      "name": "Player Disguise - Is Dominant Hand"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBlueSkull",
+      "name": "Wither Skull Disguise - Is Blue Skull"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisguiseEntity",
+      "name": "Disguise Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffUndisguiseEntity",
+      "name": "Undisguise Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeAge",
+      "name": "Ageable Disguise - Make Age"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeMarker",
+      "name": "Armor Stand Disguise - Make Marker"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeSmall",
+      "name": "Armor Stand Disguise - Make Small"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowHideArms",
+      "name": "Armor Stand Disguise - Arms Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowHideBasePlate",
+      "name": "Armor Stand Disguise - Base Plate Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeCritical",
+      "name": "Arrow Disguise - Make Critical"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakePlayDead",
+      "name": "Axolotl Disguise - Make Play Dead"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeHang",
+      "name": "Bat Disguise - Make Hang"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeFlipped",
+      "name": "Make Flipped"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeHaveNectar",
+      "name": "Bee Disguise - Have Nectar"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeHaveStinger",
+      "name": "Bee Disguise - Have Stinger"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowHideBottom",
+      "name": "Ender Crystal Disguise - Bottom"
+    },
+    {
+      "category": "effect",
+      "id": "EffLockGrid",
+      "name": "Falling Block Disguise - Lock Grid"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeBurn",
+      "name": "Disguise - Make Burn"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeCustomNameVisible",
+      "name": "Disguise - Make Custom Name Visible"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeGlow",
+      "name": "Disguise - Make Glow"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeInvisible",
+      "name": "Disguise - Make Invisible"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeSleep",
+      "name": "Disguise - Make Sleep"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeSneak",
+      "name": "Disguise - Make Sneak"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeSwim",
+      "name": "Disguise - Make Swim"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeUpsideDown",
+      "name": "Disguise - Make Upside Down"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeAggressive",
+      "name": "Hostile Disguise - Make Aggressive"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeEnraged",
+      "name": "Hostile Disguise - Make Enraged"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeSpin",
+      "name": "Living Disguise - Make Spin"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeAimBow",
+      "name": "Pillager Disguise - Make Aim Bow"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisplayInTab",
+      "name": "Player Disguise - Make Display In Tab"
+    },
+    {
+      "category": "effect",
+      "id": "EffDominantHand",
+      "name": "Player Disguise - Make Dominant Hand"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeBlueSkull",
+      "name": "Wither Skull Disguise - Make Blue Skull"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastCreatedDisguise",
+      "name": "Last Created Disguise"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCreateDisguise",
+      "name": "Create Disguise"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisguiseOfEntity",
+      "name": "Disguise Of Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAge",
+      "name": "Ageable Disguise - Age"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMarker",
+      "name": "Armor Stand Disguise - Marker"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPose",
+      "name": "Armor Stand Disguise - Pose"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCritical",
+      "name": "Arrow Disguise - Critical"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTippedArrowColor",
+      "name": "Arrow Disguise - Tipped Arrow Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAxolotlVariant",
+      "name": "Axolotl Disguise - Variant"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayingDead",
+      "name": "Axolotl Disguise - Playing Dead"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHanging",
+      "name": "Bat Disguise - Hanging"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeeAnger",
+      "name": "Bee Disguise - Anger"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFlipped",
+      "name": "Bee Disguise - Flipped"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNectar",
+      "name": "Bee Disguise - Nectar"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStinger",
+      "name": "Bee Disguise - Stinger"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeamTarget",
+      "name": "Ender Crystal Disguise - Beam Target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGridLock",
+      "name": "Falling Block Disguise - Grid Lock State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlock",
+      "name": "Disguise - Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockData",
+      "name": "Disguise - Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBurning",
+      "name": "Disguise - Burning"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomName",
+      "name": "Disguise - Custom Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomNameVisibility",
+      "name": "Disguise - Custom Name Visibility"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEquipment",
+      "name": "Disguise - Equipment"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlowColor",
+      "name": "Disguise - Glowing Color"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlowing",
+      "name": "Disguise - Glowing"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemStack",
+      "name": "Disguise - Item Stack"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSize",
+      "name": "Disguise - Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSleeping",
+      "name": "Disguise - Sleeping"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSwimming",
+      "name": "Disguise - Swimming"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVisibility",
+      "name": "Disguise - Visibility"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDarkTicksRemaining",
+      "name": "Glow Squid Disguise - Dark Time Remaining"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLaserTarget",
+      "name": "Guardian Disguise - Laser Beam"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAggressive",
+      "name": "Hostile Disguise - Aggressive"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnraged",
+      "name": "Hostile Disguise - Enraged"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCracks",
+      "name": "Iron Golem Disguise - Cracks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRotation",
+      "name": "Item Frame Disguise - Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpinning",
+      "name": "Living Disguise - Spinning"
+    },
+    {
+      "category": "expression",
+      "id": "ExprYOffset",
+      "name": "Minecart Disguise - Y Block Offset"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArt",
+      "name": "Painting Disguise - Art"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAimingBow",
+      "name": "Pillager Disguise - Aiming Bow"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCape",
+      "name": "Player Disguise - Cape"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkin",
+      "name": "Player Disguise - Skin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPufferState",
+      "name": "Puffer Fish Disguise - Puff State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlueSkull",
+      "name": "Wither Skull Disguise - Blue Skull"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisguiseClone",
+      "name": "Clone Disguise"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisguiseKeepOnDeath",
+      "name": "Keep On Death"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitiesOfDisguise",
+      "name": "Entities Of Disguise"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityTypeOfDisguise",
+      "name": "Entity Type Of Disguise"
+    },
+    {
+      "category": "expression",
+      "id": "ExprViewSelfOfDisguise",
+      "name": "View Self Of Disguise"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateDisguise",
+      "name": "Create Disguise"
+    },
+    {
+      "category": "type",
+      "id": "age",
+      "name": "Age"
+    },
+    {
+      "category": "type",
+      "id": "axolotlvariant",
+      "name": "Axolotl Variant"
+    },
+    {
+      "category": "type",
+      "id": "disguise",
+      "name": "Disguise"
+    },
+    {
+      "category": "type",
+      "id": "notifybar",
+      "name": "Notify Bar"
+    },
+    {
+      "category": "type",
+      "id": "paintingart",
+      "name": "Painting Art"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

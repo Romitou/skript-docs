@@ -1,0 +1,180 @@
+{
+  "formatVersion": 1,
+  "addon": "repack",
+  "generation": "20261222-182142-1.1.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "repack_join",
+      "name": "On Repack Join"
+    },
+    {
+      "category": "event",
+      "id": "custom_block_action",
+      "name": "On Custom Block Action"
+    },
+    {
+      "category": "event",
+      "id": "custom_block_interact",
+      "name": "On Custom Block Interact"
+    },
+    {
+      "category": "event",
+      "id": "custom_gui_action",
+      "name": "On Custom GUI Action"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerEffects",
+      "name": "Player Has Pack / Can See Screen Effects"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCustomBlock",
+      "name": "Is Custom Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveCustomBlock",
+      "name": "Remove Custom Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterCustomBlock",
+      "name": "Register Custom Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffBlockAnimation",
+      "name": "Play Block Animation"
+    },
+    {
+      "category": "effect",
+      "id": "EffGui",
+      "name": "Custom GUI Effects"
+    },
+    {
+      "category": "effect",
+      "id": "EffSkybox",
+      "name": "Set Skybox"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaceCustomBlock",
+      "name": "Place Custom Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffEditCustomBlock",
+      "name": "Edit Custom Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffEditCustomItem",
+      "name": "Edit Custom Item"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnRipple",
+      "name": "Spawn Ripple"
+    },
+    {
+      "category": "effect",
+      "id": "EffImpactScene",
+      "name": "Impact Scene"
+    },
+    {
+      "category": "effect",
+      "id": "EffShake",
+      "name": "Screen Shake"
+    },
+    {
+      "category": "effect",
+      "id": "EffImpact",
+      "name": "Impact Frame"
+    },
+    {
+      "category": "effect",
+      "id": "EffTextRule",
+      "name": "Text Rule"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRipples",
+      "name": "Active / Maximum Ripples"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomBlockIds",
+      "name": "Custom Block IDs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGuiIds",
+      "name": "Custom GUI IDs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRepackJoinReason",
+      "name": "Repack Join Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextRuleMarker",
+      "name": "Text Rule Marker"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGuiLayout",
+      "name": "Custom GUI Layout / Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomBlockId",
+      "name": "Custom Block Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGuiEvent",
+      "name": "Custom GUI Click Values"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGui",
+      "name": "Custom GUI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRepackIds",
+      "name": "Repack IDs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomBlockItem",
+      "name": "Custom Block / Item Item"
+    },
+    {
+      "category": "section",
+      "id": "SecGuiRun",
+      "name": "Custom GUI Open / Close Code"
+    },
+    {
+      "category": "section",
+      "id": "SecMakeSlot",
+      "name": "Make Custom GUI Slot"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateGui",
+      "name": "Create Custom GUI"
+    },
+    {
+      "category": "type",
+      "id": "customgui",
+      "name": "Custom GUI"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

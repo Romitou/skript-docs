@@ -1,0 +1,56 @@
+{
+  "formatVersion": 1,
+  "slug": "skwhy",
+  "name": "SkWhy",
+  "repo": "Mael-RD/skwhy",
+  "latest": "20261222-182142-1.5.0",
+  "generations": [
+    {
+      "id": "20261222-182142-1.5.0",
+      "release": {
+        "tag": "1.5.0",
+        "name": "SkWhy V1.5.0",
+        "url": "https://github.com/Mael-RD/skwhy/releases/tag/1.5.0",
+        "publishedAt": "2026-10-26T22:35:25Z"
+      },
+      "assetId": 679695664,
+      "assetName": "skwhy-1.5.0.jar",
+      "jarUrl": "https://github.com/Mael-RD/skwhy/releases/download/1.5.0/skwhy-1.5.0.jar",
+      "jarSha256": "286122b39f379ded31151585dcf0ebcefb0e509ad8b513a3cc722d1cc32d8ab3",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261222-182142-1.5.0.json",
+      "changes": "20261222-182142-1.5.0.changes.json",
+      "changeSummary": {
+        "added": 102,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 102,
+      "plugin": {
+        "name": "SkWhy",
+        "version": "1.5.0",
+        "apiVersion": "26.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "packetevents"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: nuvotifier. The syntaxes SkWhy only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    }
+  ]
+}

@@ -1,0 +1,2282 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skonic",
+    "version": "1.2.8",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "citizen_create",
+      "name": "On Citizen Create",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is created by the server or an external service (Such as this plugin)."
+      ],
+      "patterns": [
+        "(citizen|npc) create"
+      ],
+      "examples": [
+        "on citizen create:\n\tid of event-npc is 3\n\tbroadcast \"%event-npc% was created!\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "citizen_damage_by_entity",
+      "name": "On Citizen Damage by Entity",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is damaged by an entity."
+      ],
+      "patterns": [
+        "(citizen|npc) damage by [an] entity"
+      ],
+      "examples": [
+        "on citizen damage by an entity:\n\tbroadcast \"%event-npc% took %event-number% damage by %event-entity%\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_right_click",
+      "name": "On Citizen Right Click",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is right clicked by a player"
+      ],
+      "patterns": [
+        "(citizen|npc) right click"
+      ],
+      "examples": [
+        "on citizen right click:\n\tsend \"You right clicked %event-npc%\" to event-player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_left_click",
+      "name": "On Citizen Left Click",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is left clicked by a player.",
+        "Only is called if NPC is not vulnerable."
+      ],
+      "patterns": [
+        "(citizen|npc) left click"
+      ],
+      "examples": [
+        "on citizen left click:\n\tsend \"You left clicked %event-npc%\" to event-player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_damage_by_block",
+      "name": "On Citizen Damage by Block",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is damaged by a block.",
+        "Example: Lava, Fire"
+      ],
+      "patterns": [
+        "(citizen|npc) damage by [a] block"
+      ],
+      "examples": [
+        "on citizen damage by block:\n\tbroadcast \"%event-npc% took %event-number% damage by %event-block\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_spawn",
+      "name": "On Citizen Spawn",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is spawned."
+      ],
+      "patterns": [
+        "(citizen|npc) spawn"
+      ],
+      "examples": [
+        "on citizen spawn:\n\tcancel event\n\tbroadcast \"You can't spawn a citizen at %event-location%\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_death",
+      "name": "On Citizen Death",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC dies."
+      ],
+      "patterns": [
+        "(citizen|npc) death"
+      ],
+      "examples": [
+        "on citizen death:\n\tbroadcast \"%event-npc% died due to %event-damagecause%\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "citizen_create_by_commandsender",
+      "name": "On Citizen Create by CommandSender",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is created via a command."
+      ],
+      "patterns": [
+        "(citizen|npc) create by [a] command [sender]"
+      ],
+      "examples": [],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_click",
+      "name": "On Citizen Click",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is clicked by a player."
+      ],
+      "patterns": [
+        "(citizen|npc) click"
+      ],
+      "examples": [
+        "on citizen click:\n\tsend \"You clicked %event-npc%\" to event-player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_create_by_player",
+      "name": "On Citizen Create by Player",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is created by a player."
+      ],
+      "patterns": [
+        "(citizen|npc) create by [a] player"
+      ],
+      "examples": [],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_damage",
+      "name": "On Citizen Damage",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is damaged",
+        "Does not include damage by entity or damage by block, use their respective events for that."
+      ],
+      "patterns": [
+        "(citizen|npc) damage"
+      ],
+      "examples": [
+        "on citizen damage:\n\tbroadcast \"%event-npc% took %event-number% damage due to %event-damagecause%\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_despawn",
+      "name": "On Citizen Despawn",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC despawns."
+      ],
+      "patterns": [
+        "(citizen|npc) despawn"
+      ],
+      "examples": [
+        "on citizen despawn:\n\tevent-npc is npc with id 3\n\tcancel event"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "citizen_remove",
+      "name": "On Citizen Remove",
+      "documented": true,
+      "description": [
+        "Called when a Citizens NPC is removed."
+      ],
+      "patterns": [
+        "(citizen|npc) (delete|remove)"
+      ],
+      "examples": [
+        "on citizen remove:\n\tbroadcast \"%event-npc% was removed\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondCitizenHasForcefield",
+      "name": "Citizen Has Forcefield",
+      "documented": true,
+      "description": [
+        "Whether a Citizens NPC has a forcefield."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (has|have) [a] forcefield",
+        "(citizen|npc)[s] %npcs% (do(n't| not|esn't|es not)) (has|have) [a] forcefield"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondEntityIsCitizen",
+      "name": "Entity Is a Citizen",
+      "documented": true,
+      "description": [
+        "Whether an entity is a Citizens NPC."
+      ],
+      "patterns": [
+        "%living entities% (is|are) [a[n]] (citizen|npc)[s]",
+        "%living entities% (is(n't| not)|are(n't|not)) [a[n]] (citizen|npc)[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.1-b2"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenUsesMCAI",
+      "name": "Citizen Uses Minecraft AI",
+      "documented": true,
+      "description": [
+        "Whether a Citizens NPC is using Minecraft's built-in AI or Citizens AI."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (use[s]|(is|are) using) (minecraft|normal) (ai|AI)",
+        "(citizen|npc)[s] %npcs% (is(n't| not) using|are(n't| not) using|do(n't| not) use) (minecraft|normal) (ai|AI)"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.3"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIsTargetable",
+      "name": "Citizen Is Targetable",
+      "documented": true,
+      "description": [
+        "Make a Citizens NPC targetable by other mobs."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (is|can be|are) target(able|ed)",
+        "(citizen|npc)[s] %npcs% (is(n't| not)|are(n't| not)|can('t|not be)) target(able|ed)"
+      ],
+      "examples": [
+        "if last created npc can be targeted:",
+        "\tmake last created npc not targetable"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenCanLoadChunks",
+      "name": "Citizen Can Load Chunks",
+      "documented": true,
+      "description": [
+        "Whether a Citizens NPC can load chunks."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (can|is able to) load chunk[s]",
+        "(citizen|npc)[s] %npcs% (can('t|not| not)|is('nt| not) able to|is unable to) load chunk[s]"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIsCollidable",
+      "name": "Citizen Is Collidable",
+      "documented": true,
+      "description": [
+        "Whether a Citizens NPC is collidable. By entities or fluids."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (is|are) (collidable|pushable) [(with|by) fluids]",
+        "(citizen|npc)[s] %npcs% (are(n't| not)|is(n't| not)) (collidable|pushable) [(with|by) fluids]"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIsPaused",
+      "name": "Citizen Is Paused",
+      "documented": true,
+      "description": [
+        "Whether the navigator of a Citizens NPC is paused."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (is|are) paused",
+        "(citizen|npc)[s] %npcs% (isn't|is not|aren't|are not) paused"
+      ],
+      "examples": [
+        "if all citizens are paused:",
+        "\tunpause all citizens"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIsFlyable",
+      "name": "Citizen Is Flyable",
+      "documented": true,
+      "description": [
+        "Whether a Citizens NPC is flyable."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (is|are|can) fly[able]",
+        "(citizen|npc)[s] %npcs% (is(n't| not)|are(n't| not)|can('t|not| not)) fly[able]"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIsAggressive",
+      "name": "Citizen Is Aggressive",
+      "documented": true,
+      "description": [
+        "Returns the bool of whether the citizen is aggressive."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (is|are) aggressive",
+        "(citizen|npc)[s] %npcs% (is(n't| not)|are(n't| not)) aggressive",
+        "(citizen|npc)[s] %npcs% (is|are) passive"
+      ],
+      "examples": [
+        "if npc with id 3 is aggressive:",
+        "\tbroadcast \"Npc is Aggressive\""
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIsVulnerable",
+      "name": "Citizen Is Vulnerable",
+      "documented": true,
+      "description": [
+        "Returns whether the Citizen can be attacked or not."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (is|are) vulnerable",
+        "(citizen|npc)[s] %npcs% (is|are) protected"
+      ],
+      "examples": [
+        "on citizen right click:",
+        "\tif event-npc is vulnerable:",
+        "\t\tsend \"Please don't hit me.\" to event-player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIsNavigating",
+      "name": "Citizen Is Navigating",
+      "documented": true,
+      "description": [
+        "Returns the bool of whether the citizen is pathfinding."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (is|are) navigating [to %location%]",
+        "(citizen|npc)[s] %npcs% (is(n't| not)|are(n't| not)) navigating [to %location%]"
+      ],
+      "examples": [
+        "if npc with id 1 is navigating:",
+        "\tmake citizen npc with id 1 attack player"
+      ],
+      "since": [
+        "1.0.7, 1.2.3(location)"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIsGlowing",
+      "name": "Citizen Is Glowing",
+      "documented": true,
+      "description": [
+        "Checks whether a Citizens NPC is glowing."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% (is|are) glowing [%chat color, chat colour, chat colours, chat colors%]",
+        "(citizen|npc)[s] %npcs% (is(n't| not)|are(n't| not)) glowing [%chat color, chat colour, chat colours, chat colors%]"
+      ],
+      "examples": [
+        "if {_npc} is glowing:",
+        "\tbroadcast npc glow colour of {_npc}"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "CondCitizenIsOwnedBy",
+      "name": "Citizen is Owned By",
+      "documented": true,
+      "description": [
+        "Returns if a Citizens NPC is owned by a specific player."
+      ],
+      "patterns": [
+        "(citizen|npc)[s] %npcs% is owned by %player%",
+        "(citizen|npc)[s] %npcs% (is(n't| not)) owned by %player%"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.8"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCitizenFlyable",
+      "name": "Make Citizen Flyable",
+      "documented": true,
+      "description": [
+        "Makes a Citizens NPC flyable.",
+        "Some entity types are always flyable (e.g bat), therefore will always be flyable."
+      ],
+      "patterns": [
+        "make (npc|citizen) %npc% [not |un]flyable"
+      ],
+      "examples": [
+        "make citizen npc with id 3 flyable",
+        "wait 4 seconds",
+        "make npc npc with id 3 unflyable"
+      ],
+      "since": [
+        "1.2.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenMinecraftAI",
+      "name": "Make Citizen Use Minecraft AI",
+      "documented": true,
+      "description": [
+        "Changes whether a Citizens NPC uses Minecraft's built-in AI or Citizens AI."
+      ],
+      "patterns": [
+        "(make|set) (npc|citizen)[s] %npcs% [to] use (minecraft|normal) (ai|AI)",
+        "(make|set) (npc|citizen)[s] %npcs% [to] not use (minecraft|normal) (ai|AI)"
+      ],
+      "examples": [
+        "make npcs all citizens use minecraft AI"
+      ],
+      "since": [
+        "1.2.3"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenMirror",
+      "name": "Citizen Mirror",
+      "documented": true,
+      "description": [
+        "Enable/Disable a Citizens NPC's Mirror Trait"
+      ],
+      "patterns": [
+        "enable (npc|citizen)[s] %npcs% mirror [with name] [[and] with equipment]",
+        "disable (npc|citizen)[s] %npcs% mirror"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.8"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffDownloadPlayerSkin",
+      "name": "Download Player Skin",
+      "documented": true,
+      "description": [
+        "Downloads a skin"
+      ],
+      "patterns": [
+        "(download|save) %skin%"
+      ],
+      "examples": [
+        "on join:",
+        "\tdownload player's skin"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCitizenAggressive",
+      "name": "Make Citizen Aggressive",
+      "documented": true,
+      "description": [
+        "Make a Citizens NPC aggressive."
+      ],
+      "patterns": [
+        "make (citizen|npc) %npc% aggressive",
+        "make (citizen|npc) %npc% passive"
+      ],
+      "examples": [
+        "make citizen npc with id 1 aggressive"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenLoadChunks",
+      "name": "Make Citizen Load Chunks",
+      "documented": true,
+      "description": [
+        "Changes whether a citizen will load chunks.",
+        "Temporarily means that it won't continue after server is restarted."
+      ],
+      "patterns": [
+        "make (npc|citizen) %npc% [un]able to load chunks [temporarily]"
+      ],
+      "examples": [
+        "make citizen npc with id 4 able to load chunks"
+      ],
+      "since": [
+        "1.2.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffLockAge",
+      "name": "Lock Citizen Age",
+      "documented": true,
+      "description": [
+        "Stops the aging process of a Citizens NPC"
+      ],
+      "patterns": [
+        "[un]lock %npcs%['s] age",
+        "[un]lock [the] age of %npcs%"
+      ],
+      "examples": [
+        "lock all npcs age",
+        "unlock the age of all citizens"
+      ],
+      "since": [
+        "1.2.3-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenTargetable",
+      "name": "Make Citizen Targetable",
+      "documented": true,
+      "description": [
+        "Make a citizen targetable to other mobs.",
+        "Or you can stop this process."
+      ],
+      "patterns": [
+        "make (citizen|npc) %npc% [[able to] be] target(ed|able) [temporarily]",
+        "make (citizen|npc) %npc% not [[able to] be] target(ed|able) [temporarily]"
+      ],
+      "examples": [
+        "make npc with id 2 targetable",
+        "make npc with id 3 not targetable"
+      ],
+      "since": [
+        "1.2, 1.2.2-b1 (temporary)"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenVulnerable",
+      "name": "Make Citizen Vulnerable",
+      "documented": true,
+      "description": [
+        "Changes whether a Citizens NPC can be attacked or not."
+      ],
+      "patterns": [
+        "make (citizen|npc) %npcs% [in]vulnerable",
+        "make (citizen|npc) %npcs% [un]protected"
+      ],
+      "examples": [
+        "on citizen damage:",
+        "\tmake event-npc invulnerable",
+        "\twait 5 seconds",
+        "\tmake event-npc protected"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffDeleteCitizen",
+      "name": "Delete Citizen",
+      "documented": true,
+      "description": [
+        "Destroy a citizen by id."
+      ],
+      "patterns": [
+        "delete (citizen|npc)[s] %npcs%"
+      ],
+      "examples": [
+        "delete all npcs"
+      ],
+      "since": [
+        "1.0.0, 1.2.2-b1 (multiple)"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenPause",
+      "name": "Pause Citizen",
+      "documented": true,
+      "description": [
+        "Pauses or unpauses the citizens if they are navigating."
+      ],
+      "patterns": [
+        "[un]pause [the] [[citizen|npc] navigation] [of] (npc|citizen)[s] %npcs%"
+      ],
+      "examples": [
+        "if all citizens are paused:",
+        "\tunpause npcs all citizens"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenCollidable",
+      "name": "Make Citizen Collidable",
+      "documented": true,
+      "description": [
+        "Changes whether a Citizens NPC can be collided with by entities or fluids."
+      ],
+      "patterns": [
+        "make (npc|citizen) %npc% [not] (collidable|pushable) [(with|by) fluids]"
+      ],
+      "examples": [
+        "make citizen npc with id 3 not pushable by fluids"
+      ],
+      "since": [
+        "1.2.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenAttack",
+      "name": "Citizen Attack",
+      "documented": true,
+      "description": [
+        "Make a citizen attack an entityWill also stop any pathfinding."
+      ],
+      "patterns": [
+        "make (npc|citizen)[s] %npcs% (attack|fight) %entity%",
+        "stop (npc|citizen)[s] %npcs% from (attacking|fighting) %entity%"
+      ],
+      "examples": [
+        "make npcs all citizens attack player",
+        "wait 5 seconds",
+        "stop citizens all citizens from attacking player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffChangeSkin",
+      "name": "Change Skin",
+      "documented": true,
+      "description": [
+        "Changes the skin of a player."
+      ],
+      "patterns": [
+        "(change|set) %player%['s] skin to %skin%",
+        "(change|set) skin of %player% to %skin%"
+      ],
+      "examples": [
+        "change player's skin to skin from url \"https://www.minecraftskins.com/uploads/skins/2024/12/12/--*ginger-bread-man*----tcer3--22929673.png?v695\""
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffChangeCitizenSkinName",
+      "name": "Set Citizen Skin - Name",
+      "documented": true,
+      "description": [
+        "Set a citizen's skin by name.Only works if citizen is a player."
+      ],
+      "patterns": [
+        "(set|change) (citizen|npc)[s] %npcs%['s] skin to %text%",
+        "(set|change) skin of (citizen|npc)[s] %npcs% to %text%"
+      ],
+      "examples": [
+        "set skin of citizen last spawned npc to \"Nagasonic\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffChangeCitizenSkinURL",
+      "name": "Set Citizen Skin - URL",
+      "documented": true,
+      "description": [
+        "Sets the citizen with the id specified to the skin linked on the url."
+      ],
+      "patterns": [
+        "(change|set) (npc|citizen)[s] %npcs%['s] skin to url %text%",
+        "(change|set) skin of (npc|citizen)[s] %npcs% to url %text%"
+      ],
+      "examples": [
+        "set skin of npc last spawned npc to url \"https://www.minecraftskins.com/uploads/skins/2024/12/12/--*ginger-bread-man*----tcer3--22929673.png?v695\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenPathfind",
+      "name": "Citizen Pathfind",
+      "documented": true,
+      "description": [
+        "Makes the citizen attempt to pathfind to the given location.If that location is linked to an entity, it will not move with the entity."
+      ],
+      "patterns": [
+        "make (citizen|npc)[s] %npcs% (pathfind|move|walk) to[wards] %location% [in [a] [straight] line]"
+      ],
+      "examples": [
+        "make citizens all npcs pathfind to player"
+      ],
+      "since": [
+        "1.0.7, 1.2.2-b1 (straight line)"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenForcefield",
+      "name": "Citizen Forcefield",
+      "documented": true,
+      "description": [
+        "Creates a forcefield around the NPCs with the specified width, height, strength and vertical strength."
+      ],
+      "patterns": [
+        "make %npcs% have %npc forcefield%",
+        "remove forcefield of %npcs%",
+        "remove %npcs%['s] forcefield"
+      ],
+      "examples": [
+        "make all npcs have a forcefield with 10 width and 5 height and with 6 strength and 6 vert strength",
+        "wait 1 minute",
+        "remove forcefield of all npcs"
+      ],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenGlow",
+      "name": "Citizen Start/Stop Glowing",
+      "documented": true,
+      "description": [
+        "Makes a Citizens NPC start or stop glowing, with color."
+      ],
+      "patterns": [
+        "make (npc|citizen)[s] %npcs% (start|stop) glowing [[with colo[u]r] %chat color, chat colour, chat colours, chat colors%]",
+        "(start|stop) (npc|citizen)[s] %npcs% [from] glowing [[with colo[u]r] %chat color, chat colour, chat colours, chat colors%]"
+      ],
+      "examples": [
+        "make citizens all npcs start glowing with color red"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffChangeCitizenSkin",
+      "name": "Set Citizen Skin - Skin",
+      "documented": true,
+      "description": [
+        "Sets the skin of the npc to the given skin."
+      ],
+      "patterns": [
+        "(change|set) (npc|citizen)[s] %npcs%['s] skin to %skin%",
+        "(change|set) skin of (npc|citizen)[s] %npcs% to %skin%"
+      ],
+      "examples": [
+        "set skin of npc last spawned npc to player's skin",
+        "change citizen npc with id 2's skin to player's skin"
+      ],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenBlockBreak",
+      "name": "Make Citizen Break Block",
+      "documented": true,
+      "description": [
+        "Make a Citizens NPC break a block in a radius.",
+        "Radius is how close the npc has to be to break the block."
+      ],
+      "patterns": [
+        "make (npc|citizen) %npc% break %block% [with radius %number%]"
+      ],
+      "examples": [
+        "make npc citizen with id 2 break {_block} with radius 3"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCloneCitizen",
+      "name": "Clone Citizen",
+      "documented": true,
+      "description": [
+        "Clones a citizen and spawns a copy at the given location."
+      ],
+      "patterns": [
+        "(copy|clone) (npc|citizen) %npc% (to|at) %location% [[with] new name %text%]"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.5"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffCitizenMetadataModify",
+      "name": "Modify Citizen Metadata",
+      "documented": true,
+      "description": [
+        "Modify the metadata of a Citizens NPC"
+      ],
+      "patterns": [
+        "(modify|set) [persistent] (citizen|npc) %npc metadata% [metadata] of %npcs% to (%boolean (yes/no)%|%number%)",
+        "(modify|set) %npcs%['s] [persistent] (citizen|npc) %npc metadata% [metadata] to (%boolean (yes/no)%|%number%)"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.7"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffDespawnCitizen",
+      "name": "Despawn/Respawn Citizen",
+      "documented": true,
+      "description": [
+        "Despawn or respawn a citizen."
+      ],
+      "patterns": [
+        "[citizens|npc] despawn %npcs%",
+        "[citizens|npc] respawn %npcs% %direction% %location%"
+      ],
+      "examples": [
+        "despawn all npcs",
+        "wait 2 seconds",
+        "respawn all npcs at player"
+      ],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "EffSpawnCitizen",
+      "name": "Spawn Citizen",
+      "documented": true,
+      "description": [
+        "Spawn a customisable citizen with:",
+        "* Name",
+        "* Direction",
+        "* Location",
+        "* Entity Type"
+      ],
+      "patterns": [
+        "spawn [a[n]] [%entity type%] (citizen|npc) [named %text%] %direction% %location%"
+      ],
+      "examples": [
+        "spawn a zombie citizen named \"Undead\" at spawn"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastCreatedCitizen",
+      "name": "Last Created Citizen",
+      "documented": true,
+      "description": [
+        "The last created citizen.Only applicable if the citizen is created via this addon. Will not save when server restarts."
+      ],
+      "patterns": [
+        "last (spawned|created) (citizen|npc)"
+      ],
+      "examples": [
+        "spawn a zombie citizen named \"Undead\" at spawn",
+        "set {_e} to last created npc"
+      ],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Citizens NPC"
+    },
+    {
+      "id": "ExprAllCitizens",
+      "name": "All Citizens",
+      "documented": true,
+      "description": [
+        "Expression of all citizens."
+      ],
+      "patterns": [
+        "all (citizens|npcs)"
+      ],
+      "examples": [
+        "broadcast all citizens",
+        "loop all citizens:",
+        "\tbroadcast id of loop-value"
+      ],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Citizens NPC"
+    },
+    {
+      "id": "ExprSkinFromURL",
+      "name": "Skin from URL",
+      "documented": true,
+      "description": [
+        "Gets a skin from a url.URL must link directly to an image."
+      ],
+      "patterns": [
+        "skin from url %text%"
+      ],
+      "examples": [
+        "set {_cacti} to skin from url \"http://textures.minecraft.net/texture/2f585b41ca5a1b4ac26f556760ed11307c94f8f8a1ade615bd12ce074f4793\""
+      ],
+      "since": [
+        "1.0.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skin"
+    },
+    {
+      "id": "ExprHeadFromPlayer",
+      "name": "Head from Player",
+      "documented": true,
+      "description": [
+        "Gets a head by player"
+      ],
+      "patterns": [
+        "(head|skull) from %player%",
+        "%player%['s] (head|skull)"
+      ],
+      "examples": [
+        "set helmet of player to head from player"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprHeadFromValue",
+      "name": "Head from Value",
+      "documented": true,
+      "description": [
+        "Gets a head by value."
+      ],
+      "patterns": [
+        "(head|skull) from value %text%"
+      ],
+      "examples": [
+        "set {_cacti} to head from value \"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmY1ODViNDFjYTVhMWI0YWMyNmY1NTY3NjBlZDExMzA3Yzk0ZjhmOGExYWRlNjE1YmQxMmNlMDc0ZjQ3OTMifX19\""
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprHeadFromUUID",
+      "name": "Head from UUID",
+      "documented": true,
+      "description": [
+        "Gets a head by player UUID"
+      ],
+      "patterns": [
+        "(head|skull) from uuid %text%"
+      ],
+      "examples": [
+        "set player's helmet to head from uuid \"%player's uuid%\""
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprHeadFromURL",
+      "name": "Head from URL",
+      "documented": true,
+      "description": [
+        "Gets a head by URL"
+      ],
+      "patterns": [
+        "(head|skull) from url %text%"
+      ],
+      "examples": [
+        "set {_melon} to head from url \"http://textures.minecraft.net/texture/9636dee806ba47a2c40e95b57a12f37de6c2e677f2160132a07e24eeffa6\""
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprHeadFromSkin",
+      "name": "Head from Skin",
+      "documented": true,
+      "description": [
+        "Gets a head by skin."
+      ],
+      "patterns": [
+        "(head|skull) from %skin%"
+      ],
+      "examples": [
+        "set helmet of player to head from player's skin"
+      ],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprSkinFromFile",
+      "name": "Skin from File",
+      "documented": true,
+      "description": [
+        "Creates a skin instance from an image file stored in the skins/ folder within the plugin folder."
+      ],
+      "patterns": [
+        "[slim] skin from file %text%"
+      ],
+      "examples": [
+        "set {skin} to skin from file \"skin.png\""
+      ],
+      "since": [
+        "1.2.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skin"
+    },
+    {
+      "id": "ExprHeadFromName",
+      "name": "Head from Name",
+      "documented": true,
+      "description": [
+        "Gets a head by player name"
+      ],
+      "patterns": [
+        "(head|skull) from name %text%"
+      ],
+      "examples": [
+        "set helmet of player to head from name \"%player's name%\""
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprSkinFromUUID",
+      "name": "Skin from UUID",
+      "documented": true,
+      "description": [
+        "Gets a skin from player's uuid."
+      ],
+      "patterns": [
+        "skin from uuid %text%"
+      ],
+      "examples": [
+        "set {_skin} to skin from uuid \"%player's uuid%\""
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skin"
+    },
+    {
+      "id": "ExprURLInValue",
+      "name": "URL In Value",
+      "documented": true,
+      "description": [
+        "Retrieves the url within a skin value"
+      ],
+      "patterns": [
+        "[skin] url within value %text%"
+      ],
+      "examples": [
+        "set {_skinurl} to skin url within value \"value of player's skin\""
+      ],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCitizenWith",
+      "name": "Citizen With ID",
+      "documented": true,
+      "description": [
+        "Gets the citizen with the given ID"
+      ],
+      "patterns": [
+        "(citizen|npc) with id %number%"
+      ],
+      "examples": [
+        "set {_npc} to citizen with id 2"
+      ],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Citizens NPC"
+    },
+    {
+      "id": "ExprCitizenMetadata",
+      "name": "Citizen Metadata",
+      "documented": true,
+      "description": [
+        "The value of a Citizen's metadata."
+      ],
+      "patterns": [
+        "%npc metadata% (citizen|npc) ([meta]data) of %npc%",
+        "(citizen|npc) ([meta]data) %npc metadata% of %npc%"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.7"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprEnchBookWith",
+      "name": "Enchanted Book With Enchantments",
+      "documented": true,
+      "description": [
+        "Returns an enchanted book with the given enchantments."
+      ],
+      "patterns": [
+        "%item stack% (with|containing) %enchantment types%"
+      ],
+      "examples": [
+        "set {_sharpbook} to enchanted book with sharpness 5"
+      ],
+      "since": [
+        "1.2.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item"
+    },
+    {
+      "id": "ExprSkinWith",
+      "name": "Skin With",
+      "documented": true,
+      "description": [
+        "Used to create a skin."
+      ],
+      "patterns": [
+        "skin with value %text% and signature %text%"
+      ],
+      "examples": [
+        "set {_skin} to skin with value {_value} and signature {_sig}"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skin"
+    },
+    {
+      "id": "ExprHitbox",
+      "name": "Hitbox With",
+      "documented": true,
+      "description": [
+        "A Citizen Hitbox with the given components.",
+        "Scale is a multiplier for the hitbox. For example, if the width was 1 and the height was 2, then if the scale was 2, the hitbox's effective dimenstions would be 2 width and 4 height.",
+        "Default values are:",
+        "- Scale: 1",
+        "- Width: 1",
+        "- Height: 2"
+      ],
+      "patterns": [
+        "[a] hitbox [with scale %number%[,| and]] [[with] width %number%[,| and]] [[with] height %number%]"
+      ],
+      "examples": [
+        "set {_hitbox} to a hitbox with scale 1, width 2 and height 4",
+        "set {_box} to a hitbox:",
+        "\tset hitbox scale to 1",
+        "\tset hitbox width to 1",
+        "\tset hitbox height to 2"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Citizen Hitbox"
+    },
+    {
+      "id": "ExprForcefield",
+      "name": "Forcefield - Create",
+      "documented": true,
+      "description": [
+        "Expression to create a Citizens Forcefield. Default values are 1."
+      ],
+      "patterns": [
+        "[a] forcefield [with width %number%[,| and]] [[with] height %number%[,| and]] [[with] strength %number%[,| and]] [[with] vertical strength %number%]"
+      ],
+      "examples": [
+        "set {_force} to forcefield:",
+        "\tset forcefield width to 3",
+        "\tset forcefield height to 4",
+        "\tset forcefield strength to 1",
+        "\tset forcefield vertical strength to 2",
+        "set {_field} to a forcefield with width 2"
+      ],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Citizen Forcefield"
+    },
+    {
+      "id": "ExprHitboxWidth",
+      "name": "Citizen Hitbox Width",
+      "documented": true,
+      "description": [
+        "The width of a Citizen Hitbox."
+      ],
+      "patterns": [
+        "[the] hitbox width [of %npc hitbox[es]%]",
+        "%npc hitbox[es]%'[s] hitbox width"
+      ],
+      "examples": [
+        "set hitbox width of {_hitbox} to 5"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprCitizenEntityType",
+      "name": "Citizen Entity Type",
+      "documented": true,
+      "description": [
+        "Get the entity type of a citizen",
+        "For most entitytypes, you have to put 'minecraft:' in front of it for it to work."
+      ],
+      "patterns": [
+        "[the] (citizen|npc) entity type of %npcs%",
+        "%npcs%'[s] (citizen|npc) entity type"
+      ],
+      "examples": [
+        "set citizen entity type of last spawned entity to villager"
+      ],
+      "since": [
+        "1.0.4, 1.0.5 (setting)"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprValueOfHead",
+      "name": "Value of Head",
+      "documented": true,
+      "description": [
+        "Gets the value of a head"
+      ],
+      "patterns": [
+        "[the] value of %item stack%",
+        "%item stack%'[s] value"
+      ],
+      "examples": [
+        "broadcast value of {_melon}"
+      ],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprHitboxScale",
+      "name": "Citizen Hitbox Scale",
+      "documented": true,
+      "description": [
+        "The scale/multiplier of a Citizen Hitbox."
+      ],
+      "patterns": [
+        "[the] hitbox scale [of %npc hitbox[es]%]",
+        "%npc hitbox[es]%'[s] hitbox scale"
+      ],
+      "examples": [
+        "set {_box} to a hitbox:",
+        "\tset hitbox width to 1",
+        "\tset hitbox height to 2",
+        "set hitbox scale of {_box} to 2   #Effective size becomes width: 2, height: 4"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprCitizenSkin",
+      "name": "Citizen Skin",
+      "documented": true,
+      "description": [
+        "Returns the skin of a Citizen."
+      ],
+      "patterns": [
+        "[the] (citizen|npc) skin of %npc%",
+        "%npc%'[s] (citizen|npc) skin"
+      ],
+      "examples": [
+        "broadcast the npc skin of {_npc}"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Skin"
+    },
+    {
+      "id": "ExprForcefieldStrength",
+      "name": "Citizen Forcefield Strength",
+      "documented": true,
+      "description": [
+        "The strength of a forcefield"
+      ],
+      "patterns": [
+        "[the] forcefield strength [of %npc forcefield%]",
+        "%npc forcefield%'[s] forcefield strength"
+      ],
+      "examples": [
+        "set forcefield strength of {_forcefield} to 4"
+      ],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprHitboxHeight",
+      "name": "Citizen Hitbox Height",
+      "documented": true,
+      "description": [
+        "The height of a Citizen hitbox."
+      ],
+      "patterns": [
+        "[the] hitbox height [of %npc hitbox[es]%]",
+        "%npc hitbox[es]%'[s] hitbox height"
+      ],
+      "examples": [
+        "set hitbox height of {_box} to 3"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprCitizenGamemode",
+      "name": "Citizen Gamemode",
+      "documented": true,
+      "description": [
+        "The gamemode of a Citizens NPC. Only applicable if the Citizen's entity type is a Player."
+      ],
+      "patterns": [
+        "[the] (citizen|npc) game[ ]mode of %npcs%",
+        "%npcs%'[s] (citizen|npc) game[ ]mode"
+      ],
+      "examples": [
+        "set gamemode of npc with id 3 to creative"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Game Mode"
+    },
+    {
+      "id": "ExprCitizenHitbox",
+      "name": "Citizen Hitbox",
+      "documented": true,
+      "description": [
+        "The hitbox of a Citizens NPC"
+      ],
+      "patterns": [
+        "[the] (citizen|npc) hitbox of %npc%",
+        "%npc%'[s] (citizen|npc) hitbox"
+      ],
+      "examples": [
+        "set {_box} to hitbox of npc with id 3"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Citizen Hitbox"
+    },
+    {
+      "id": "ExprLookClose",
+      "name": "Citizen Look Close",
+      "documented": true,
+      "description": [
+        "The look close trait of the citizen.",
+        "Whether the citizen should or should not look at the closest player."
+      ],
+      "patterns": [
+        "[the] look close [trait] of %npcs%",
+        "%npcs%'[s] look close [trait]"
+      ],
+      "examples": [
+        "set look close trait of {_npc} to true"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprSmelted",
+      "name": "Smelted Form",
+      "documented": true,
+      "description": [
+        "Returns the smelted form of an itemtype.",
+        "If it cannot be smelted, it will return the same itemtype."
+      ],
+      "patterns": [
+        "[the] smelt[ed] [(result|form) of] %item types%",
+        "%item types%'[s] smelted [(result|form)]",
+        "%item types% smelted"
+      ],
+      "examples": [
+        "give player the smelted form of raw iron"
+      ],
+      "since": [
+        "1.2.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprURLOfHead",
+      "name": "URL of Head",
+      "documented": true,
+      "description": [
+        "Gets the URL of a head"
+      ],
+      "patterns": [
+        "[the] url of %item stack%",
+        "%item stack%'[s] url"
+      ],
+      "examples": [
+        "broadcast url of {_head}"
+      ],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCitizenID",
+      "name": "Citizen ID",
+      "documented": true,
+      "description": [
+        "Get the ID of a citizen"
+      ],
+      "patterns": [
+        "[the] id of %npc%",
+        "%npc%'[s] id"
+      ],
+      "examples": [
+        "broadcast all citizens",
+        "loop all citizens:",
+        "\tbroadcast id of loop-value"
+      ],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSkinSignature",
+      "name": "Skin Signature",
+      "documented": true,
+      "description": [
+        "Gets the signature of a skin."
+      ],
+      "patterns": [
+        "[the] [skin] signature of %skin%",
+        "%skin%'[s] [skin] signature"
+      ],
+      "examples": [
+        "broadcast signature of {_skin}"
+      ],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprForcefieldHeight",
+      "name": "Citizen Forcefield Height",
+      "documented": true,
+      "description": [
+        "The height of a forcefield."
+      ],
+      "patterns": [
+        "[the] forcefield height [of %npc forcefield%]",
+        "%npc forcefield%'[s] forcefield height"
+      ],
+      "examples": [
+        "set npc with id 2's npc forcefield height to 3"
+      ],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprCitizenOwner",
+      "name": "Citizen Owner (UUID)",
+      "documented": true,
+      "description": [
+        "The 'owner' of a Citizens NPC, if null, then it is owned by the server, else a player."
+      ],
+      "patterns": [
+        "[the] (citizen|npc) owner [uuid] of %npcs%",
+        "%npcs%'[s] (citizen|npc) owner [uuid]"
+      ],
+      "examples": [],
+      "since": [
+        "1.2.8"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "UUID"
+    },
+    {
+      "id": "ExprForcefieldVertStrength",
+      "name": "Citizen Forcefield Vertical Strength",
+      "documented": true,
+      "description": [
+        "The vertical strength of a Citizen NPC's forcefield."
+      ],
+      "patterns": [
+        "[the] forcefield vertical strength [of %npc forcefield%]",
+        "%npc forcefield%'[s] forcefield vertical strength"
+      ],
+      "examples": [
+        "set citizen forcefield vertical strength of all npcs to 10"
+      ],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprCitizenGravity",
+      "name": "Citizen Gravity",
+      "documented": true,
+      "description": [
+        "Whether the Citizens NPC is affected by gravity"
+      ],
+      "patterns": [
+        "[the] (citizen|npc) gravity of %npcs%",
+        "%npcs%'[s] (citizen|npc) gravity"
+      ],
+      "examples": [
+        "set the npc gravity of all npcs to true"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprForcefieldWidth",
+      "name": "Citizen Forcefield Width",
+      "documented": true,
+      "description": [
+        "The width of a Citizen NPC's forcefield."
+      ],
+      "patterns": [
+        "[the] forcefield width [of %npc forcefield%]",
+        "%npc forcefield%'[s] forcefield width"
+      ],
+      "examples": [
+        "broadcast npc forcefield width of npc with id 3"
+      ],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSkinValue",
+      "name": "Skin Value",
+      "documented": true,
+      "description": [
+        "Gets the texture value of a skin"
+      ],
+      "patterns": [
+        "[the] texture value of %skin%",
+        "%skin%'[s] texture value"
+      ],
+      "examples": [
+        "broadcast value of player's skin"
+      ],
+      "since": [
+        "1.0.7"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCitizenTarget",
+      "name": "Citizen Target",
+      "documented": true,
+      "description": [
+        "The target of a Citizens NPC. Setting is done via the Citizen Attack effect."
+      ],
+      "patterns": [
+        "[the] (citizen|npc) target of %npc%",
+        "%npc%'[s] (citizen|npc) target"
+      ],
+      "examples": [
+        "make {_npc} attack player",
+        "broadcast npc target of {_npc}"
+      ],
+      "since": [
+        "1.2.2"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprPlayerSkin",
+      "name": "Player's Skin",
+      "documented": true,
+      "description": [
+        "Gets the player's skin.Cannot be set, to set, use 'Change Player Skin' effect."
+      ],
+      "patterns": [
+        "[the] skin of %player%",
+        "%player%'[s] skin"
+      ],
+      "examples": [
+        "on join:",
+        "\tset {skins::%player's uuid%} to player's skin"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skin"
+    },
+    {
+      "id": "ExprCitizenNameTagVisibility",
+      "name": "Citizen Nametag Visibility",
+      "documented": true,
+      "description": [
+        "Whether a Citizens NPC's nameplate is visible."
+      ],
+      "patterns": [
+        "[the] (citizen|npc) name[ ][tag|plate] visibility of %npcs%",
+        "%npcs%'[s] (citizen|npc) name[ ][tag|plate] visibility"
+      ],
+      "examples": [
+        "set npc nameplate visibility of all npcs to false"
+      ],
+      "since": [
+        "1.2.5"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprNameOfCitizen",
+      "name": "Citizen Name",
+      "documented": true,
+      "description": [
+        "Get the name of a citizen"
+      ],
+      "patterns": [
+        "[the] (citizen|npc) name of %npcs%",
+        "%npcs%'[s] (citizen|npc) name"
+      ],
+      "examples": [
+        "set citizen name of last created npc to \"Nagasonic\""
+      ],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprOwnerOfHead",
+      "name": "Owner of Head",
+      "documented": true,
+      "description": [
+        "Gets the owner of a player head.Will only work if the head is from a player."
+      ],
+      "patterns": [
+        "[the] owner of %item stack%",
+        "%item stack%'[s] owner"
+      ],
+      "examples": [
+        "broadcast owner of player's tool"
+      ],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprCitizenPose",
+      "name": "Citizen Pose",
+      "documented": true,
+      "description": [
+        "The pose of a Citizens NPC"
+      ],
+      "patterns": [
+        "[the] (citizen|npc) [entity] pose of %npcs%",
+        "%npcs%'[s] (citizen|npc) [entity] pose"
+      ],
+      "examples": [
+        "set npc entity pose of last spawned citizen to crouching"
+      ],
+      "since": [
+        "1.2.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Citizens Entity Pose"
+    },
+    {
+      "id": "ExprActivationRange",
+      "name": "Citizen Activation Range",
+      "documented": true,
+      "description": [
+        "The activation range of a citizen."
+      ],
+      "patterns": [
+        "[the] (citizen|npc) activation range of %npcs%",
+        "%npcs%'[s] (citizen|npc) activation range"
+      ],
+      "examples": [
+        "set npc activation range of {_npc} to 7"
+      ],
+      "since": [
+        "1.2.3-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprCitizenAge",
+      "name": "Citizen Age",
+      "documented": true,
+      "description": [
+        "The age of a citizen.",
+        "- Ordered between -24000 and 0. Any negative integer being a baby, and 0 being an adult."
+      ],
+      "patterns": [
+        "[the] (citizen|npc) age of %npcs%",
+        "%npcs%'[s] (citizen|npc) age"
+      ],
+      "examples": [
+        "set {_age} to npc age of last created citizen",
+        "# BABY",
+        "set npc age of npc with id 2 to -24000"
+      ],
+      "since": [
+        "1.2.3-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprCitizenGlowColor",
+      "name": "Citizen Glow Color",
+      "documented": true,
+      "description": [
+        "The glow color of a Citizens NPC, in the Chat Color class."
+      ],
+      "patterns": [
+        "[the] (citizen|npc) glow colo[u]r of %npcs%",
+        "%npcs%'[s] (citizen|npc) glow colo[u]r"
+      ],
+      "examples": [
+        "set the npc glow colour of all citizens to red"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ],
+      "returnType": "Chat Color"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "npc",
+      "name": "Citizens NPC",
+      "documented": true,
+      "description": [
+        "Represents a Citizens NPC."
+      ],
+      "patterns": [
+        "npc"
+      ],
+      "examples": [
+        "last spawned npc",
+        "delete last spawned npc"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "npcspawnreason",
+      "name": "Citizens Spawn Reason",
+      "documented": true,
+      "description": [
+        "Represents the reasons a Citizen will spawn."
+      ],
+      "patterns": [
+        "respawn, timed respawn, plugin, create, chunk load, command"
+      ],
+      "examples": [
+        "if event-npcspawnreason = chunk load:"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "npcdespawnreason",
+      "name": "Citizens Despawn Reason",
+      "documented": true,
+      "description": [
+        "Represents the reasons a Citizen will despawn."
+      ],
+      "patterns": [
+        "chunk unload, reload, death, plugin, removal, world unload, pending respawn"
+      ],
+      "examples": [
+        "if event-npcdespawnreason = chunk unload:"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "npcentitypose",
+      "name": "Citizens Entity Pose",
+      "documented": true,
+      "description": [
+        "Represents the 'pose' of a Citizens NPC.",
+        "Essentially different animations, depending on the entity type of the NPC."
+      ],
+      "patterns": [
+        "sliding, fall flying, roaring, shooting, digging, sleeping, spin attack, standing, swimming, crouching, dying, croaking, using tongue, long jumping, sniffing, emerging, inhaling, sitting"
+      ],
+      "examples": [
+        "if entity pose of {_npc} is crouch:"
+      ],
+      "since": [
+        "1.2.1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "npcmetadata",
+      "name": "Citizen Metadata",
+      "documented": true,
+      "description": [
+        "Represents the different Metadata keys of a Citizens"
+      ],
+      "patterns": [
+        "remove from playerlist, spawn nodamage ticks, keep chunk loaded, pathfinder open doors, fluid pushable, using held item, knockback, reset yaw on spawn, flyable, death sound, reset pitch on tick, bounding box function, aggressive, tracking range, npc spawning in progress, text display component, pickup items, damage others, silent, hurt sound, nameplate visible, water speed modifier, always use name hologram, hologram renderer, item id, ambient sound, respawn delay, minecart offset, remove from tablist, should save, activation range, collidable, item amount, using offhand item, glowing, villager block trades, default protected, no physics npcmetadatas, packet update delay, item data, jump power supplier, drops items, scoreboard fake team name, use minecraft ai, force packet update, leash protected, swim, disable default stuck action"
+      ],
+      "examples": [
+        "activation_range"
+      ],
+      "since": [
+        "1.2.5"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "npcforcefield",
+      "name": "Citizen Forcefield",
+      "documented": true,
+      "description": [
+        "Represesnts a Citizens Forcefield"
+      ],
+      "patterns": [
+        "npcforcefield"
+      ],
+      "examples": [
+        "set {_force} to forcefield with 5 width with 3 height"
+      ],
+      "since": [
+        "1.2.1-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "npchitbox",
+      "name": "Citizen Hitbox",
+      "documented": true,
+      "description": [
+        "Represesnts a Citizens Hitbox"
+      ],
+      "patterns": [
+        "npchitbox"
+      ],
+      "examples": [
+        "set {_box} to hitbox with scale 4 with height 2 with width 1"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": [
+        "Citizens"
+      ]
+    },
+    {
+      "id": "skin",
+      "name": "Skin",
+      "documented": true,
+      "description": [
+        "Represents a Skin."
+      ],
+      "patterns": [
+        "skin"
+      ],
+      "examples": [
+        "player's skin"
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "chatcolor",
+      "name": "Chat Color",
+      "documented": true,
+      "description": [
+        "Represents a Chat Color, different from Skript's Color class.",
+        "Although not a Citizens type, the only current use is in the Citizen Glow effect."
+      ],
+      "patterns": [
+        "magic, dark green, green, underline, black, yellow, dark red, dark purple, light purple, bold, italic, gold, dark gray, red, aqua, gray, blue, white, reset, strikethrough, dark aqua, dark blue"
+      ],
+      "examples": [
+        "dark gray"
+      ],
+      "since": [
+        "1.2.2-b1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 107,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

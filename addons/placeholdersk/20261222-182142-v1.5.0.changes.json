@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "addon": "placeholdersk",
+  "generation": "20261222-182142-v1.5.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "placeholder_request",
+      "name": "On Placeholder Request"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIdentifier",
+      "name": "Placeholder Identifier"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaceholder",
+      "name": "Value of Placeholder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPrefix",
+      "name": "Placeholder Prefix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResult",
+      "name": "Placeholder Result"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTarget",
+      "name": "Placeholder Target"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

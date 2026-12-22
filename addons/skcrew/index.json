@@ -1,0 +1,55 @@
+{
+  "formatVersion": 1,
+  "slug": "skcrew",
+  "name": "Skcrew",
+  "repo": "sopestk/Skcrew",
+  "latest": "20261222-182142-4.4.2",
+  "generations": [
+    {
+      "id": "20261222-182142-4.4.2",
+      "release": {
+        "tag": "4.4.2",
+        "name": "4.4.2",
+        "url": "https://modrinth.com/plugin/skcrew/version/iOkl62DD",
+        "publishedAt": "2025-07-16T12:52:46.874814Z"
+      },
+      "assetId": 0,
+      "assetName": "Skcrew-4.4.2.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/v9vcNQPK/versions/iOkl62DD/Skcrew-4.4.2.jar",
+      "jarSha256": "ca12e32d8cb4c89131cab89aea88203e8ab9c447261c7284bc439aab7e64beca",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261222-182142-4.4.2.json",
+      "changes": "20261222-182142-4.4.2.changes.json",
+      "changeSummary": {
+        "added": 123,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 123,
+      "plugin": {
+        "name": "Skcrew",
+        "version": "4.4.2",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "floodgate",
+        "ViaVersion"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    }
+  ]
+}

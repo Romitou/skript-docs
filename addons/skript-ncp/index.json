@@ -3,7 +3,53 @@
   "slug": "skript-ncp",
   "name": "Skript-NCP",
   "repo": "squareq/skript-ncp",
+  "latest": "20261222-182142-1.0-PROD",
   "generations": [
+    {
+      "id": "20261222-182142-1.0-PROD",
+      "release": {
+        "tag": "1.0-PROD",
+        "name": "1.0-PROD | First Release",
+        "url": "https://github.com/squareq/skript-ncp/releases/tag/1.0-PROD",
+        "publishedAt": "2025-07-07T03:23:43Z"
+      },
+      "assetId": 270578089,
+      "assetName": "skriptncp.jar",
+      "jarUrl": "https://github.com/squareq/skript-ncp/releases/download/1.0-PROD/skriptncp.jar",
+      "jarSha256": "2e850700674e6972d7513217614ce255534ddbef42b48de12d9d8a55b68518bc",
+      "reason": "retry: fallback images changed",
+      "status": "succeeded",
+      "file": "20261222-182142-1.0-PROD.json",
+      "changes": "20261222-182142-1.0-PROD.changes.json",
+      "changeSummary": {
+        "added": 7,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 7,
+      "plugin": {
+        "name": "Skript-NCP",
+        "version": "1.0-PROD",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "NoCheatPlus"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-182628-1.0-PROD",
       "release": {

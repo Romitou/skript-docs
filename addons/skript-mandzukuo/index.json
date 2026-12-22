@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "slug": "skript-mandzukuo",
+  "name": "Skript-Mandzukuo",
+  "repo": "",
+  "latest": "20261222-182142-1.1",
+  "generations": [
+    {
+      "id": "20261222-182142-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "Skript Mandzukuo 1.1",
+        "url": "https://modrinth.com/plugin/skript-mandzukuo/version/JRpw7viR",
+        "publishedAt": "2026-11-02T18:32:25.750554Z"
+      },
+      "assetId": 0,
+      "assetName": "Skript-Mandzukuo-v1.1.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/6zSAYYQI/versions/JRpw7viR/Skript-Mandzukuo-v1.1.jar",
+      "jarSha256": "a2673eba62bab8465172d4d29ca5fed53cff51ec2a9e95f361b29e36b11afe85",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261222-182142-1.1.json",
+      "changes": "20261222-182142-1.1.changes.json",
+      "changeSummary": {
+        "added": 22,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 22,
+      "plugin": {
+        "name": "Skript-Mandzukuo",
+        "version": "1.1",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "PlaceholderAPI"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    }
+  ]
+}

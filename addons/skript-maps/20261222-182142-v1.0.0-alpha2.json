@@ -1,0 +1,357 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-maps",
+    "version": "1.0.0-alpha2",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffDrawMapContent",
+      "name": "Draw Map Content",
+      "documented": true,
+      "description": [
+        "Draws text or images on a map. Must be used in a map layer section."
+      ],
+      "patterns": [
+        "(draw|render) %types.image/text% on the map at %types.mappixel%"
+      ],
+      "examples": [
+        "set {_img} to the map image from file \"myimage.png\"",
+        "set {_layer} to a new map layer:",
+        "\tdraw {_img} on the map at pixel 0, 0",
+        "\tdraw \"%mapColor(red)%%Hello, world!\" on the map at pixel 40, 60"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDrawMapPixels",
+      "name": "Draw Map Pixels",
+      "documented": true,
+      "description": [
+        "Sets the color of one or more pixels on a map. Must be used in a map layer section."
+      ],
+      "patterns": [
+        "colo[u]r %types.mappixel% on the map [as] %color%"
+      ],
+      "examples": [
+        "set {_layer} to a new map layer:",
+        "\tcolor the pixel at 0, 0 on the map as red"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRenderRect",
+      "name": "Draw Map Rectangle",
+      "documented": true,
+      "description": [
+        "Draws a rectangle on a map. Must be used in a map layer section."
+      ],
+      "patterns": [
+        "colo[u]r [the] pixels witihin %types.mappixel% (and|to) %types.mappixel% on the map [as] %color%",
+        "(draw|render) [a] [solid] rect[angle] (within|from) %types.mappixel% (and|to) %types.mappixel% on the map [with|in|using] %color%"
+      ],
+      "examples": [
+        "set {_layer} to a new map layer:",
+        "\tcolour the pixels within pixel 0, 0 and pixel 127, 127 on the map red",
+        "\tdraw a rectangle from pixel 88, 20 to pixel 40, 40 on the map using red"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRenderLine",
+      "name": "Draw Map Line",
+      "documented": true,
+      "description": [
+        "Draws a line on a map. Must be used in a map layer section."
+      ],
+      "patterns": [
+        "colo[u]r [the] pixels (between|from) %types.mappixel% (and|to) %types.mappixel% on the map [as] %color%",
+        "(draw|render) [a] line (between|from) %types.mappixel% (and|to) %types.mappixel% on the map [with|in|using] %color%"
+      ],
+      "examples": [
+        "set {_layer} to a new map layer:",
+        "\tcolour the pixels between pixel 0, 0 and pixel 127, 127 on the map red",
+        "\tdraw a line from pixel 88, 20 to pixel 40, 20 on the map using red"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRenderOval",
+      "name": "Draw Map Oval",
+      "documented": true,
+      "description": [
+        "Draws an oval or a circle on a map. Must be used in a map layer section."
+      ],
+      "patterns": [
+        "colo[u]r [the] pixels in radius %number% [of|around] %types.mappixel% on the map [as] %color%",
+        "(draw|render) [a] [solid] circle (with|of) radius %number% (at|around) %types.mappixel% on the map [with|in|using] %color%",
+        "(draw|render) [a[n]] [solid] oval (with|of) width %number% and height %number% (at|around) %types.mappixel% on the map [with|in|using] %color%"
+      ],
+      "examples": [
+        "set {_layer} to a new map layer:",
+        "\tcolour the pixels in radius 25 of pixel 127, 127 on the map red",
+        "\tdraw an oval of width 20 and height 30 around pixel 40, 20 on the map using red"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprMapPixel",
+      "name": "Map Pixel",
+      "documented": true,
+      "description": [
+        "Represents the coordinates of a pixel on a map."
+      ],
+      "patterns": [
+        "[the] [map] pixel [at] %number%,[ ]%number%"
+      ],
+      "examples": [
+        "set {_pixel} to the map pixel at 0, 0",
+        "set {_layer} to a new map layer:",
+        "\tcolour the pixel at {_pixel} on the map blue",
+        "\tdraw a rectangle from pixel 100, 100 to {_pixel} on the map using blue"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Map Pixel"
+    },
+    {
+      "id": "ExprMapImage",
+      "name": "Map Image",
+      "documented": true,
+      "description": [
+        "Loads an image from a file. The image must be in the plugins/skript-maps/images folder. Take care not to do this too often, as it can cause lag.",
+        "If `resized` is used, the image will be resized to 128x128 pixels, which is the size of a whole map."
+      ],
+      "patterns": [
+        "[the] [resized] map image [from file|named] %text%"
+      ],
+      "examples": [
+        "set {_img} to the resized map image from file \"myimage.png\"",
+        "set {_layer} to a new map layer:",
+        "\tdraw {_img} on the map at pixel 0, 0"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Image"
+    },
+    {
+      "id": "ExprNewMapView",
+      "name": "New Map View",
+      "documented": true,
+      "description": [
+        "Creates a new empty map view. This is not a map item, but a map view that can be used to render a map.",
+        "To assign this map view to a map item, use `set {_map}'s map view to {_view}`.",
+        "This can also be used to get a map view from its id. If a map view with the given id does not exist, this will return null."
+      ],
+      "patterns": [
+        "[a[n]] [new] [empty] map view [in [world] %world%]",
+        "[a[n]] [new] map view (from|with) id %number%"
+      ],
+      "examples": [
+        "set {_view} to a new map view",
+        "set {_layer} to a new map layer:",
+        "\tcolor pixels within pixel 0, 0 and pixel 127, 127 on the map blue",
+        "add {_layer} to map layers of {_view}",
+        "set {_map}'s map view to {_view}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Map View"
+    },
+    {
+      "id": "ExprMapView",
+      "name": "Map View",
+      "documented": true,
+      "description": [
+        "The map view of an item stack. This can be used the change the properties of a displayed map, or have layers added and removed to change the content of the map.",
+        "If a map item does not yet have a map view, this will return nothing. You can use the \"new map view\" expression instead.",
+        "Be warned, resetting this property may clear the map, or it may cause the map to be completely regenerated as an entirely new map, depending on your server jar."
+      ],
+      "patterns": [
+        "[the] map view of %item stacks%",
+        "%item stacks%'[s] map view"
+      ],
+      "examples": [
+        "set {_map} to a new map",
+        "set {_view} to {_map}'s map view",
+        "set {_view}'s map scale to 2",
+        "set {_map}'s map view to {_view}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Map View"
+    },
+    {
+      "id": "ExprMapViewScale",
+      "name": "Map View Scale",
+      "documented": true,
+      "description": [
+        "The scale of a map view. This is the zoom level of the map, with 0 being the smallest and 4 being the largest.",
+        "This does not affect the pixel size of the map, only the zoom level. The pixel size of the map is always 128x128."
+      ],
+      "patterns": [
+        "[the] map scale of %types.mapview%",
+        "%types.mapview%'[s] map scale"
+      ],
+      "examples": [
+        "set {_map} to a filled map",
+        "set {_view} to a new map view",
+        "set {_view}'s map scale to 2",
+        "set {_map}'s map view to {_view}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprMapLayers",
+      "name": "Map Layers",
+      "documented": true,
+      "description": [
+        "The layers of a map. Each layer can have its own code for drawing on the map, and their contents will be drawn to the map in order.",
+        "This means the last layer will be drawn on top of the others.",
+        "Layers can be added or removed at any time, and their order can be changed by removing and re-adding them."
+      ],
+      "patterns": [
+        "[the] map layers of %types.mapview%",
+        "%types.mapview%'[s] map layers"
+      ],
+      "examples": [
+        "set map layers of {_map-view} to reversed map layers of {_map-view}",
+        "set map layers of {_map-view} to {_layer1}, {_layer2}, {_layer3}",
+        "clear map layers of {_map-view}",
+        "add {_layer} to map layers of {_map-view}",
+        "remove {_layer} from map layers of {_map-view}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Map Layer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecMapLayer",
+      "name": "New Map Layer Section",
+      "documented": true,
+      "description": [
+        "Creates a new map layer. This is not a map item, but a map layer that can be used to render a map.",
+        "The code inside this section will be run every time the map is rendered, which is every five ticks for each map item in a player's inventory and approximately every 50 ticks for each map on an item frame.",
+        "These can add up quickly, so keep your code as efficient as possible inside the section.",
+        "Alternatively, you can use the \"fixed\" tag to render the layer only once per player.",
+        "Also, note that local variables will persist through each render. This allows you to, for example, keep track of how many times the layer has been rendered by adding 1 to a local variable each time."
+      ],
+      "patterns": [
+        "set %~object% to [a] [new] [fixed] map layer"
+      ],
+      "examples": [
+        "set {_layer} to a new map layer:",
+        "\tcolor pixels within pixel 0, 0 and pixel 127, 127 on the map as gold",
+        "add {_layer} to map layers of {_view}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "mappixel",
+      "name": "Map Pixel",
+      "documented": true,
+      "description": [
+        "A pixel on a map."
+      ],
+      "patterns": [
+        "mappixel"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [
+    {
+      "id": "mapColor",
+      "name": "mapColor",
+      "documented": true,
+      "description": [
+        "Returns a map colour string from a color, for use in colouring text on maps. This colour will not be exact, as there is a limited number of colours available on maps."
+      ],
+      "patterns": [
+        "mapColor(color: color)"
+      ],
+      "examples": [
+        "draw \"%mapColor(blue)%text\" at pixel 0, 0 on the map"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "mapColorRGB",
+      "name": "mapColorRGB",
+      "documented": true,
+      "description": [
+        "Returns a map colour string from red, green, and blue values, for use in colouring text on maps. This colour will not be exact, as there is a limited number of colours available on maps."
+      ],
+      "patterns": [
+        "mapColorRGB(red: long, green: long, blue: long)"
+      ],
+      "examples": [
+        "draw \"%mapColorRGB(1, 30, 230)%text\" at pixel 0, 0 on the map"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 15,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "addon": "potatosk",
+  "generation": "20261222-182142-v1.0.2",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondIsWaterlogged",
+      "name": "Block - Is WaterLogged"
+    },
+    {
+      "category": "effect",
+      "id": "EffCommandAsOP",
+      "name": "Command As OP"
+    },
+    {
+      "category": "effect",
+      "id": "EffCommandWithPermission",
+      "name": "Command With Permission"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSmeltedForm",
+      "name": "ItemType - Smelted Form"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,70 @@
+{
+  "formatVersion": 1,
+  "addon": "skgoat",
+  "generation": "20261222-182142-1.1.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "inventory_instant_move",
+      "name": "On Inventory Instant move"
+    },
+    {
+      "category": "event",
+      "id": "inventory_drag-2",
+      "name": "On Inventory Drag"
+    },
+    {
+      "category": "event",
+      "id": "block_spread",
+      "name": "On Block spread"
+    },
+    {
+      "category": "event",
+      "id": "once_at_specific_time",
+      "name": "On Once at specific time"
+    },
+    {
+      "category": "condition",
+      "id": "CondInvClickEvent",
+      "name": "Click affects to top or bottom inventory only"
+    },
+    {
+      "category": "condition",
+      "id": "CondInvDragEvent",
+      "name": "whitelisted slots - on Inventory Drag"
+    },
+    {
+      "category": "expression",
+      "id": "exprInvInstantMove",
+      "name": "Future event inv"
+    },
+    {
+      "category": "expression",
+      "id": "exprBlockSpread",
+      "name": "Source block - (On block spread)"
+    },
+    {
+      "category": "expression",
+      "id": "exprDragSlots",
+      "name": "Dragged slots - (On Inventory Drag)"
+    },
+    {
+      "category": "expression",
+      "id": "exprNextChunk",
+      "name": "Chunks next to chunk at location"
+    },
+    {
+      "category": "expression",
+      "id": "exprChunksBetween",
+      "name": "All chunks between locations"
+    },
+    {
+      "category": "expression",
+      "id": "exprChunksEdge",
+      "name": "Edges of chunk"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

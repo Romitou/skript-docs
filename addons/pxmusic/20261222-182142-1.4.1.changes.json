@@ -1,0 +1,170 @@
+{
+  "formatVersion": 1,
+  "addon": "pxmusic",
+  "generation": "20261222-182142-1.4.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "playing_song_looped",
+      "name": "On Playing Song Looped"
+    },
+    {
+      "category": "event",
+      "id": "playing_song_finish",
+      "name": "On Playing Song Finish"
+    },
+    {
+      "category": "event",
+      "id": "playing_song_note",
+      "name": "On Playing Song Note"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoopPlayingSong",
+      "name": "Loop Playing Song"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopPlayingSong",
+      "name": "Stop Playing Song"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnloopPlayingSong",
+      "name": "Unloop Playing Song"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayAndForgetSong",
+      "name": "Play And Forget Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllPlayingSongs",
+      "name": "All Playing Songs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSongRegistry",
+      "name": "Song Registry"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSongFromImport",
+      "name": "Song From Import"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSongFromNamespace",
+      "name": "Song From Namespace"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaySong",
+      "name": "Play Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNotesOfSong",
+      "name": "Notes Of Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVolumeOfPlayingSong",
+      "name": "Volume Of Playing Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocationOfPlayingSong",
+      "name": "Location Of Playing Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenersOfPlayingSong",
+      "name": "Listeners Of Playing Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPitchOfNote",
+      "name": "Pitch Of Note"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStartOffsetOfPlayingSong",
+      "name": "Start Offset Of Playing Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSongOfPlayingSong",
+      "name": "Song Of Playing Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPitchOfPlayingSong",
+      "name": "Pitch Of Playing Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultSlownessOfSong",
+      "name": "Default Slowness Of Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVolumeOfNote",
+      "name": "Volume Of Note"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSlownessOfPlayingSong",
+      "name": "Slowness Of Playing Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCutoffOfPlayingSong",
+      "name": "Cutoff Of Playing Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultSlownessOfSong-2",
+      "name": "Default Slowness Of Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultPitchOfSong",
+      "name": "Default Pitch Of Song"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSoundOfNote",
+      "name": "Sound Of Note"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultVolumeOfSong",
+      "name": "Default Volume Of Song"
+    },
+    {
+      "category": "type",
+      "id": "note",
+      "name": "Note"
+    },
+    {
+      "category": "type",
+      "id": "endtype",
+      "name": "End Type"
+    },
+    {
+      "category": "type",
+      "id": "playingsong",
+      "name": "Playing Song"
+    },
+    {
+      "category": "type",
+      "id": "song",
+      "name": "Song"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

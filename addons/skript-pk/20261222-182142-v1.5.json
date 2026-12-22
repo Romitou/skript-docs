@@ -1,0 +1,660 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-PK",
+    "version": "1.5",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondIsTempBlock",
+      "name": "Is Temp Block",
+      "documented": true,
+      "description": [
+        "Checks whether a location is occupied by a ProjectKorra TempBlock."
+      ],
+      "patterns": [
+        "%location% is [a] temp[orary] block",
+        "%location% is(n't| not) [a] temp[orary] block"
+      ],
+      "examples": [
+        "# check if the target location is a temporary block",
+        "if location of target is a temporary block:",
+        "# revert the temp block if it exists",
+        "\trevert temporary block at location of target"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondPresetExists",
+      "name": "Check Bending Preset Existence",
+      "documented": true,
+      "description": [
+        "Checks if a bending preset configuration exists. Can verify both player-specific presets and server-wide (external) presets."
+      ],
+      "patterns": [
+        "%player% has preset %text%",
+        "preset %text% exists externally"
+      ],
+      "examples": [
+        "# Check if a player has a personal preset named 'waterstyle'",
+        "if player has preset \"waterstyle\":",
+        "    send \"You have your water moves saved!\"",
+        "# Check if there's a global preset available",
+        "if preset \"basic_firebender\" exists externally:",
+        "    send \"The basic firebender preset is available for use!\""
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffStopAbility",
+      "name": "Stop Ability",
+      "documented": true,
+      "description": [
+        "Ends a running ProjectKorra ability generated through this addon. When used without an argument inside start/progress/remove sections, it stops the active ability instance."
+      ],
+      "patterns": [
+        "stop ability %types.skriptability%",
+        "stop ability"
+      ],
+      "examples": [
+        "# stop the current ability inside an ability section",
+        "stop ability",
+        "# stop the ability that triggered the current event",
+        "stop ability event-ability",
+        "# stop a stored ability instance explicitly",
+        "stop ability {_ability}"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffDeletePreset",
+      "name": "Delete Preset",
+      "documented": true,
+      "description": [
+        "Deletes a preset from a player or removes an external preset.",
+        "Player presets are only deleted for that specific player.",
+        "External presets are completely removed from the server."
+      ],
+      "patterns": [
+        "delete [player['s]] preset %text% from %player%",
+        "delete %player%'s preset %text%",
+        "delete external preset %text%"
+      ],
+      "examples": [
+        "# Delete a player's personal preset",
+        "delete preset \"combo1\" from player",
+        "# Alternative syntax for player presets",
+        "delete player's preset \"watermoves\"",
+        "# Delete an external preset",
+        "delete external preset \"basic\"",
+        "# Delete all presets matching a pattern",
+        "loop all of player's presets:",
+        "    if loop-value starts with \"temp_\":",
+        "        delete preset loop-value from player"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBindPreset",
+      "name": "Bind Preset",
+      "documented": true,
+      "description": [
+        "Binds a preset's abilities to a player.",
+        "Can bind either player-specific presets or external presets.",
+        "The abilities will be bound to the player's hotbar in the order they were added to the preset."
+      ],
+      "patterns": [
+        "bind [player] preset %text% to %player%",
+        "bind external preset %text% to %player%"
+      ],
+      "examples": [
+        "# Bind a player's personal preset",
+        "bind preset \"watermoves\" to player",
+        "# Bind an external preset",
+        "bind external preset \"basic_fire\" to player",
+        "# Bind presets to multiple players",
+        "loop all players:",
+        "    bind external preset \"starter\" to loop-player",
+        "# Bind preset after creating it",
+        "create preset \"combat\" for player with abilities \"FireBlast\", \"AirBlast\"",
+        "bind preset \"combat\" to player"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffToggleBending",
+      "name": "Toggle Player's Bending",
+      "documented": true,
+      "description": [
+        "Enables or disables all bending abilities for a player. When disabled, the player cannot use any bending abilities until re-enabled. Can toggle between states or set to a specific state."
+      ],
+      "patterns": [
+        "toggle %player%'s bending[ to %boolean (yes/no)%]"
+      ],
+      "examples": [
+        "# Toggle between enabled/disabled",
+        "toggle player's bending",
+        "# Force bending to be enabled",
+        "toggle player's bending to true",
+        "# Force bending to be disabled",
+        "toggle player's bending to false",
+        "# Toggle based on a condition",
+        "if player's health is less than 5:",
+        "    toggle player's bending to false"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStartAbility",
+      "name": "Start Ability",
+      "documented": true,
+      "description": [
+        "Launches a registered ProjectKorra ability defined through this addon for a specific player."
+      ],
+      "patterns": [
+        "start ability %text% for %player%"
+      ],
+      "examples": [
+        "# trigger a custom ability for the player",
+        "start ability \"Air Gust\" for player",
+        "# start an ability for the victim of an event",
+        "start ability \"Toss\" for victim"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetAbilityLocation",
+      "name": "Set Ability Location",
+      "documented": true,
+      "description": [
+        "Sets the anchor location for a running ability instance generated through this addon, allowing you to track it independently from the player."
+      ],
+      "patterns": [
+        "set location of %types.skriptability% to %location%"
+      ],
+      "examples": [
+        "# anchor the active event ability to the player's location",
+        "set location of event-ability to location of player",
+        "# move a stored ability instance to a marker location",
+        "set location of {_ability} to {_marker}"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffResetCooldown",
+      "name": "Reset Cooldown",
+      "documented": true,
+      "description": [
+        "Clears a ProjectKorra cooldown for a player, or removes every active cooldown when using the \"all\" variant."
+      ],
+      "patterns": [
+        "reset cooldown %text% (of|for) %player%",
+        "reset all cooldowns (of|for) %player%"
+      ],
+      "examples": [
+        "# remove a specific cooldown from the player",
+        "reset cooldown \"WaterManipulation\" for player",
+        "# clear every active cooldown for the victim",
+        "reset all cooldowns of victim"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRevertTempBlock",
+      "name": "Revert Temp Block",
+      "documented": true,
+      "description": [
+        "Reverts a ProjectKorra TempBlock at a location, optionally specifying the default material."
+      ],
+      "patterns": [
+        "revert [the] temp[orary] block at %location% [to %item type%]"
+      ],
+      "examples": [
+        "# revert a temporary block at a stored location",
+        "revert temporary block at {_loc}",
+        "# revert the block at the player's feet and force it to water",
+        "revert temporary block at player to water"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffClearAbility",
+      "name": "Clear ProjectKorra Ability Binding",
+      "documented": true,
+      "description": [
+        "Removes any bending ability bound to a specified hotbar slot. If no slot number is given, clears the ability from the player's currently selected slot. Use this to remove unwanted abilities from a player's hotbar."
+      ],
+      "patterns": [
+        "clear %player%'s slot [%integer%]"
+      ],
+      "examples": [
+        "# Remove the ability from slot 5",
+        "clear player's slot 5",
+        "# Clear the current selected slot",
+        "clear player's slot",
+        "# Reset all of a player's ability bindings",
+        "loop 9 times:",
+        "    clear player's slot loop-number"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateTempBlock",
+      "name": "Create Temp Block",
+      "documented": true,
+      "description": [
+        "Creates a ProjectKorra TempBlock at the specified location, optionally reverting after a duration."
+      ],
+      "patterns": [
+        "create [a] temp[orary] block at %location% with %item type% [for %time span%]",
+        "create [a] temp[orary] block at %location% with blockdata %block data% [for %time span%]"
+      ],
+      "examples": [
+        "# replace the player's block with stone for five seconds",
+        "create temp block at location of player with stone for 5 seconds",
+        "# use precomputed block data for precise states",
+        "create temp block at {_loc} with blockdata {_data}",
+        "# turn the victim's location into water temporarily",
+        "create temp block at location of victim with water for 2 seconds"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBindAbility",
+      "name": "Bind ProjectKorra Ability",
+      "documented": true,
+      "description": [
+        "Assigns a ProjectKorra bending ability to a specific hotbar slot (1-9) for a player. If no slot is specified, it uses the player's currently selected hotbar slot."
+      ],
+      "patterns": [
+        "bind ability %text% to %player% [slot %integer%]"
+      ],
+      "examples": [
+        "# Bind the EarthBlast ability to slot 5",
+        "bind ability \"EarthBlast\" to player slot 5",
+        "# Bind WaterSpout to the current hotbar slot",
+        "bind ability \"WaterSpout\" to player",
+        "# Create a basic bender setup",
+        "bind ability \"AirBlast\" to player slot 1",
+        "bind ability \"WaterWhip\" to player slot 2",
+        "bind ability \"EarthBlast\" to player slot 3",
+        "bind ability \"FireBlast\" to player slot 4"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreatePreset",
+      "name": "Create Preset",
+      "documented": true,
+      "description": [
+        "Creates a new preset with optional abilities.",
+        "Can create either a player-specific preset or an external preset.",
+        "If a preset with the same name exists, it will be overwritten.",
+        "External presets are available to all players."
+      ],
+      "patterns": [
+        "create [new] preset %text% for %player% [with abilities %texts%]",
+        "create [new] external preset %text% [with abilities %texts%]"
+      ],
+      "examples": [
+        "# Create an empty preset for a player",
+        "create preset \"basic\" for player",
+        "# Create a preset with multiple abilities",
+        "create preset \"watermoves\" for player with abilities \"WaterBlast\", \"WaterSpout\", \"WaterManipulation\"",
+        "# Create an external preset available to all players",
+        "create external preset \"firebender\" with abilities \"FireBlast\", \"FireJet\", \"FireShield\"",
+        "# Update existing preset",
+        "create preset \"combo1\" for player with abilities \"FireBlast\", \"FireBurst\""
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetCooldown",
+      "name": "Set Cooldown",
+      "documented": true,
+      "description": [
+        "Sets a ProjectKorra cooldown for a player. Using a non-positive duration removes the cooldown instead."
+      ],
+      "patterns": [
+        "set cooldown %text% (of|for) %player% to %time span%"
+      ],
+      "examples": [
+        "# give the player five seconds of cooldown on WaterManipulation",
+        "set cooldown \"WaterManipulation\" for player to 5 seconds",
+        "# apply a dynamic cooldown length to the victim",
+        "set cooldown {_ability} of victim to 2 minutes"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprElementOfAbility",
+      "name": "Get Bending Element of Ability",
+      "documented": true,
+      "description": [
+        "Returns the element type (Water, Earth, Fire, Air, Chi, or sub-elements) of a specified ProjectKorra ability. Returns nothing if the ability doesn't exist."
+      ],
+      "patterns": [
+        "element of ability %text%"
+      ],
+      "examples": [
+        "# Get the element of WaterSpout",
+        "set {_element} to element of ability \"WaterSpout\"",
+        "# Check if an ability is from a specific element",
+        "if element of ability \"EarthBlast\" is \"Earth\":",
+        "    send \"That's an earth ability!\""
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprAllPresets",
+      "name": "Get All Bending Presets",
+      "documented": true,
+      "description": [
+        "Returns a list of all preset names. Can return player-specific presets, external (global) presets, or both."
+      ],
+      "patterns": [
+        "all [external] presets [of %player%]"
+      ],
+      "examples": [
+        "# Get all presets of a specific player",
+        "set {_presets::*} to all presets of player",
+        "# Get all global presets",
+        "set {_globalPresets::*} to all external presets",
+        "# Loop through player's presets",
+        "loop all presets of player:",
+        "    send \"You have preset: %loop-value%\""
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBoundAbilities",
+      "name": "Get All Bound Bending Abilities",
+      "documented": true,
+      "description": [
+        "Returns a list of all abilities currently bound to a player's slots (1-9). Empty slots will return an empty string. The returned list is always 9 elements long, representing each slot."
+      ],
+      "patterns": [
+        "%player%'s bound abilities"
+      ],
+      "examples": [
+        "# Store all bound abilities in a list variable",
+        "set {_abilities::*} to player's bound abilities",
+        "# Loop through each slot to display abilities",
+        "loop {_abilities::*}:",
+        "    # Skip empty slots",
+        "    if loop-value is not \"\":",
+        "        send \"Slot %loop-index%: %loop-value%\""
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprToggledBending",
+      "name": "Bending Status",
+      "documented": true,
+      "description": [
+        "Checks if a player's bending is enabled or disabled.",
+        "Returns true if bending is enabled, false if disabled."
+      ],
+      "patterns": [
+        "%player%'s toggled bending"
+      ],
+      "examples": [
+        "# Check if player has bending enabled",
+        "set {_isBendingEnabled} to player's toggled bending",
+        "# Use in conditions",
+        "if player's toggled bending is false:",
+        "    send \"Your bending is currently disabled!\"",
+        "# Store status for multiple players",
+        "loop all players:",
+        "    set {_status::%loop-player%} to loop-player's toggled bending"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprPresetAbilities",
+      "name": "Preset Abilities",
+      "documented": true,
+      "description": [
+        "Gets all abilities from a player's preset or an external preset.",
+        "Returns a list of ability names stored in the preset."
+      ],
+      "patterns": [
+        "abilities (of|from) %player%'s preset %text%",
+        "abilities (of|from) external preset %text%"
+      ],
+      "examples": [
+        "# Get abilities from a player's personal preset named 'basic'",
+        "set {_abilities::*} to abilities of player's preset \"basic\"",
+        "# Get abilities from an external preset named 'waterbender'",
+        "set {_abilities::*} to abilities from external preset \"waterbender\"",
+        "# Loop through preset abilities",
+        "loop abilities of player's preset \"combo1\":",
+        "    send \"%loop-value%\" to player"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprBoundAbility",
+      "name": "Bound Ability",
+      "documented": true,
+      "description": [
+        "Returns the player's currently bound ability or the ability bound to a specific slot.",
+        "If no slot is specified, returns the ability from the current active slot.",
+        "Returns nothing if the slot is empty or invalid."
+      ],
+      "patterns": [
+        "%player%'s bound ability[ in slot %integer%]"
+      ],
+      "examples": [
+        "# Get current bound ability",
+        "set {_ability} to player's bound ability",
+        "# Get ability from specific slot",
+        "set {_slotOne} to player's bound ability in slot 1",
+        "# Check for specific abilities",
+        "if player's bound ability is \"WaterManipulation\":",
+        "    send \"You have WaterManipulation ready!\"",
+        "# Loop through all slots (1-9)",
+        "loop 9 times:",
+        "    set {_slot::%loop-number%} to player's bound ability in slot loop-number"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerCooldownNames",
+      "name": "Active Cooldown Names",
+      "documented": true,
+      "description": [
+        "Lists active ProjectKorra cooldowns for a player in the same order as /bending cooldown view."
+      ],
+      "patterns": [
+        "[the] active cooldowns (of|for) %player%"
+      ],
+      "examples": [
+        "# store the player's active cooldown names",
+        "set {_cooldowns::*} to active cooldowns of player",
+        "# iterate through a victim's active cooldowns",
+        "loop active cooldowns of victim:"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlayerCooldownTimespan",
+      "name": "Remaining Cooldown Timespan",
+      "documented": true,
+      "description": [
+        "Returns the remaining duration of a ProjectKorra cooldown for a player as a timespan. Returns zero when the cooldown is not active."
+      ],
+      "patterns": [
+        "[the] [remaining] cooldown %text% (of|for) %player%"
+      ],
+      "examples": [
+        "# store the remaining time of a cooldown",
+        "set {_remaining} to remaining cooldown \"fireblast\" of player",
+        "# check if a victim still has an active cooldown",
+        "if remaining cooldown \"avatarstate\" of victim is greater than 0:"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprBendableBlocks",
+      "name": "Bendable Blocks",
+      "documented": true,
+      "description": [
+        "Returns recent bendable block sources for a player's element using ProjectKorra's BlockSource logic."
+      ],
+      "patterns": [
+        "[the] bendable blocks of %text% for %player% [within %number% [blocks]]"
+      ],
+      "examples": [
+        "# collect nearby bendable blocks for the player's earth element",
+        "set {_blocks::*} to bendable blocks of \"earth\" for player"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    }
+  ],
+  "sections": [],
+  "structures": [
+    {
+      "id": "StructAbility",
+      "name": "Ability",
+      "documented": true,
+      "description": [
+        "Defines a ProjectKorra ability implemented in Skript."
+      ],
+      "patterns": [
+        "ability \u003c.+\u003e"
+      ],
+      "examples": [
+        "ability AirBurst",
+        "    element: Air",
+        "    description: air ability",
+        "    instructions: Left click to use air burst",
+        "    author: AnxeloK",
+        "    cooldown: 3 seconds",
+        "    start:",
+        "        send \"Started Air Burst\" to player",
+        "    progress:",
+        "        # optional looping logic",
+        "    remove:",
+        "        send \"Air Burst ended\" to player",
+        "on left click:",
+        "    start ability \"AirBurst\" for player"
+      ],
+      "since": [
+        "1.5"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [
+    {
+      "id": "skriptability",
+      "name": "Generated Ability",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skriptability"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 26,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

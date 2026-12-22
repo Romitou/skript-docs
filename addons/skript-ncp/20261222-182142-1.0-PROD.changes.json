@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-ncp",
+  "generation": "20261222-182142-1.0-PROD",
+  "added": [
+    {
+      "category": "event",
+      "id": "any_check_failure",
+      "name": "On any check failure"
+    },
+    {
+      "category": "event",
+      "id": "for_check_failure",
+      "name": "On for check failure"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsExempt",
+      "name": "Player Is Exempt"
+    },
+    {
+      "category": "condition",
+      "id": "CondCannotFreeze",
+      "name": "Player Cannot Freeze"
+    },
+    {
+      "category": "effect",
+      "id": "EffExemptCheck",
+      "name": "Exempt Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprViolationHistory",
+      "name": "Player Violation History"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVLAmt",
+      "name": "Violation Level Amount"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,172 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "jobssk",
+    "version": "1.0.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "player_join_job",
+      "name": "On Player join job",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player join [(a|the)] job [[(with name|named) ]%text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_leave_job",
+      "name": "On Player leave job",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player leave [(a|the)] job [[(with name|named) ]%text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprJob",
+      "name": "Job from ID/Name",
+      "documented": true,
+      "description": [
+        "Returns the Job from its ID or Name."
+      ],
+      "patterns": [
+        "[the] job [(named|with name)] %text%"
+      ],
+      "examples": [
+        "job named \"miner\"",
+        "the job \"farmer\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Job"
+    },
+    {
+      "id": "ExprJobName",
+      "name": "Job Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] jobname of %types.job%",
+        "%types.job%'[s] jobname"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprJobId",
+      "name": "Job Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] id of %types.job%",
+        "%types.job%'[s] id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprJobsOfPlayer",
+      "name": "Jobs Of Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] job[s] (of|from) %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Job"
+    },
+    {
+      "id": "ExprJobDisplayname",
+      "name": "Job Displayname",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] display[name] of %types.job%",
+        "%types.job%'[s] display[name]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprXpOfPlayer",
+      "name": "Xp Of Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "([e]xp) (of|from) %types.job% of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ExprLevelsOfPlayer",
+      "name": "Levels Of Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(level[s]|lvl) (of|from) %types.job% of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "job",
+      "name": "Job",
+      "documented": true,
+      "description": [
+        "Represents Jobs from Jobs Reborn."
+      ],
+      "patterns": [
+        "job"
+      ],
+      "examples": [
+        "on player job join:",
+        "\tbroadcast \"%player% joined the %name of job-event% !\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 10,
+    "ambiguous": 0,
+    "undocumented": 8
+  }
+}

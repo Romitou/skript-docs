@@ -1,0 +1,189 @@
+{
+  "formatVersion": 1,
+  "addon": "skrayfall",
+  "generation": "20261222-182142-1.9.30",
+  "previous": "20261130-152429-1.9.30",
+  "added": [
+    {
+      "category": "condition",
+      "id": "CondCitizenIs",
+      "name": "Citizen is"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsNpcNamed",
+      "name": "Citizen is named"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIs_condition",
+      "name": "Citizen is"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIs_condition_2",
+      "name": "Citizen is"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenToggleCrouch",
+      "name": "Make Citizen Crouch/Uncrouch/Stand"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenVulnerability",
+      "name": "Citizen Invulnerability"
+    },
+    {
+      "category": "effect",
+      "id": "EffGiveLookCloseTrait",
+      "name": "Citizens Look Close Trait"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenSleep",
+      "name": "Citizen Sleep"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenNameVisible",
+      "name": "Citizen Nametag Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteCitizen",
+      "name": "Remove Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenSetCrouch",
+      "name": "Make Citizen Crouch/Uncrouch/Stand"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveLookCloseTrait",
+      "name": "Citizens Look Close Trait"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenSwing",
+      "name": "Make Citizen Swing"
+    },
+    {
+      "category": "effect",
+      "id": "EffDespawnCitizen",
+      "name": "Despawn Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenLookTarget",
+      "name": "Citizen Look Targeting"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetCitizenName",
+      "name": "Set Citizens Name"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenSetMaxHealth",
+      "name": "Citizen Max Health"
+    },
+    {
+      "category": "effect",
+      "id": "EffEquipCitizen",
+      "name": "Equip Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenHold",
+      "name": "Citizen Hold"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenSetSkin",
+      "name": "Change Citizen Skin"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenAttack",
+      "name": "Make Citizen Attack"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenSpeak",
+      "name": "Make Citizen Talk"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenMove",
+      "name": "Move Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffRespawnCitizen",
+      "name": "Respawn Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateCitizen",
+      "name": "Create Citizen"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastCitizen",
+      "name": "Last Created Citizen ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenIdFromEntity",
+      "name": "Citizen ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNameOfCitizen",
+      "name": "Name of Citizen"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGeneralCitizen",
+      "name": "General Citizen"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOwnerOfCitizen",
+      "name": "Citizen Owner"
+    }
+  ],
+  "removed": [
+    {
+      "category": "condition",
+      "id": "CondCoreProtectIsNaturalUnnatural",
+      "name": "Is Natural/Unnatural"
+    },
+    {
+      "category": "condition",
+      "id": "CondCoreProtectIsNaturalUnnatural_condition",
+      "name": "Is Natural/Unnatural"
+    }
+  ],
+  "changed": [
+    {
+      "category": "effect",
+      "id": "AddRemovePlayerFromGroupScore",
+      "name": "Add/Remove Players from Group Scores",
+      "fields": [
+        "patterns"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "AddRemovePlayerFromGroupScore_effect",
+      "name": "Add/Remove Players from Group Scores",
+      "fields": [
+        "patterns"
+      ]
+    }
+  ],
+  "unchanged": 73
+}

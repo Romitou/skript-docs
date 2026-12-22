@@ -1,0 +1,190 @@
+{
+  "formatVersion": 1,
+  "addon": "skelegram",
+  "generation": "20261222-182142-1.1-ALPHA",
+  "added": [
+    {
+      "category": "event",
+      "id": "on_telegram_message",
+      "name": "On On Telegram Message"
+    },
+    {
+      "category": "event",
+      "id": "on_telegram_callback_query",
+      "name": "On On Telegram Callback Query"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramClearAllSessions",
+      "name": "Telegram Clear All Sessions"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramClearSession",
+      "name": "Telegram Clear Session"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramDeleteMessage",
+      "name": "Telegram Delete Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramAnswerCallbackQuery",
+      "name": "Telegram Answer Callback Query"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramBotLogin",
+      "name": "Telegram Bot Login"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramForwardMessage",
+      "name": "Telegram Forward Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramCopyMessage",
+      "name": "Telegram Copy Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramEditMessage",
+      "name": "Telegram Edit Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramReplyMessage",
+      "name": "Telegram Reply Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffTelegramSendMessage",
+      "name": "Telegram Send Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramNewMessage",
+      "name": "Telegram New Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramLastSentMessage",
+      "name": "Telegram Last Sent Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramNewInlineKeyboard",
+      "name": "Telegram New Inline Keyboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramNewInlineButton",
+      "name": "Telegram New Inline Button"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramInlineKeyboardRow",
+      "name": "Telegram Inline Keyboard Row"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramFullName",
+      "name": "Telegram Full Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramText",
+      "name": "Telegram Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramInlineButtonUrl",
+      "name": "Telegram Inline Button Url"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramMessageInlineKeyboard",
+      "name": "Telegram Message Inline Keyboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramChatType",
+      "name": "Telegram Chat Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramId",
+      "name": "Telegram Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramLanguage",
+      "name": "Telegram Language"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramMessageInReplyTo",
+      "name": "Telegram Message In Reply To"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramUsername",
+      "name": "Telegram Username"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramSender",
+      "name": "Telegram Sender"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramCallbackData",
+      "name": "Telegram Callback Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTelegramChat",
+      "name": "Telegram Chat"
+    },
+    {
+      "category": "type",
+      "id": "telegrammessage",
+      "name": "telegram message"
+    },
+    {
+      "category": "type",
+      "id": "telegramuser",
+      "name": "telegram user"
+    },
+    {
+      "category": "type",
+      "id": "telegramchat",
+      "name": "telegram chat"
+    },
+    {
+      "category": "type",
+      "id": "inlinekeyboard",
+      "name": "inline keyboard"
+    },
+    {
+      "category": "type",
+      "id": "inlinebutton",
+      "name": "inline button"
+    },
+    {
+      "category": "type",
+      "id": "callbackquery",
+      "name": "callback query"
+    },
+    {
+      "category": "type",
+      "id": "telegrambot",
+      "name": "telegram bot"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

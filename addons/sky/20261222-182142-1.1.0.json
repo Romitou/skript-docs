@@ -1,0 +1,462 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Sky",
+    "version": "1.1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondWithinIsland",
+      "name": "Island Contains",
+      "documented": true,
+      "description": [
+        "Check if locations are within the islands bounds."
+      ],
+      "patterns": [
+        "%locations% (is|are) (within|on) %types.island%",
+        "%locations% (isn't|is not|aren't|are not) (within|on) %types.island%"
+      ],
+      "examples": [
+        "while player is within player's island:",
+        "\twait a second",
+        "message \"\u00266You have left your own island's boundries.\""
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIslandPurge",
+      "name": "Island Purge Protection",
+      "documented": true,
+      "description": [
+        "Check if islands have purge protection.",
+        "BentoBox or ASkyBlock exclusive"
+      ],
+      "patterns": [
+        "%types.island% (is|are) purge protected",
+        "%types.island% (isn't|is not|aren't|are not) purge protected"
+      ],
+      "examples": [
+        "if island of player is purge protected:",
+        "\tbroadcast \"This island is purge protected\""
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "BentoBox or ASkyBlock"
+      ]
+    }
+  ],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprCreateIsland",
+      "name": "Create Island",
+      "documented": true,
+      "description": [
+        "Creates a new island at a location or at a location and for a player or.",
+        "recreates a new island if the provided expression is an island. BentoBox syntax."
+      ],
+      "patterns": [
+        "[a] new island for %offline player% [with blueprint %text%]",
+        "[a] new island at %location% [for %offline player%]"
+      ],
+      "examples": [
+        "a new island for player with blueprint \"skyblock\"",
+        "a island at {_location} for event-offlineplayer"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "BentoBox"
+      ],
+      "returnType": "Island"
+    },
+    {
+      "id": "ExprIslandAt",
+      "name": "Island At Location",
+      "documented": true,
+      "description": [
+        "Returns the islands found at locations."
+      ],
+      "patterns": [
+        "island[s] at %locations%"
+      ],
+      "examples": [
+        "on break:",
+        "\tif {skyblock::player::%player%::friends::*} doesn't contain owner of island at event-location:",
+        "\t\tcancel the event"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Island"
+    },
+    {
+      "id": "ExprChallenges",
+      "name": "Skyblock Challenges",
+      "documented": true,
+      "description": [
+        "Returns the challenges of a player."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] [(island|sky[ ]block)] challenges (from|of) %players/texts%",
+        "[(all [[of] the]|the)] %players/texts%'[s] [(island|sky[ ]block)] challenges"
+      ],
+      "examples": [
+        "loop skyblock challenges of player:",
+        "\tset {_challenges::%name of loop-challenge%} to completions of loop-challenge",
+        "loop {_challenges::*}:",
+        "\tmessage \"\u00266%loop-index% was completed %loop-value% times!\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Challenge"
+    },
+    {
+      "id": "ExprIslandBiome",
+      "name": "Island Biome",
+      "documented": true,
+      "description": [
+        "Returns the biomes of the islands."
+      ],
+      "patterns": [
+        "[the] [island] biome of %types.island%",
+        "%types.island%'[s] [island] biome"
+      ],
+      "examples": [
+        "set biome of player's island to desert"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Biome"
+    },
+    {
+      "id": "ExprIslandLeaderName",
+      "name": "Island Leader Name",
+      "documented": true,
+      "description": [
+        "Returns the username of the leader."
+      ],
+      "patterns": [
+        "[the] [island] (owner|leader)['s] name of %types.island%",
+        "%types.island%'[s] [island] (owner|leader)['s] name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprIslandLocation",
+      "name": "Island Location",
+      "documented": true,
+      "description": [
+        "Returns the locations of the islands."
+      ],
+      "patterns": [
+        "[the] [island] (center [location]|location) of %types.island%",
+        "%types.island%'[s] [island] (center [location]|location)"
+      ],
+      "examples": [
+        "spawn an iron golem above the center location of player's island"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprIslandOnlineMembers",
+      "name": "Island Online Members",
+      "documented": true,
+      "description": [
+        "Returns the online members of the islands."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] online [island] members (from|of) %types.island%",
+        "[(all [[of] the]|the)] %types.island%'[s] online [island] members"
+      ],
+      "examples": [
+        "on chat:",
+        "\tif {skyblock::player::%player%::memberchat} is true:",
+        "\t\tmessage \"\u0026e[\u0026aIslandChat\u0026e] \u0026r%message%\" to all online memebers of player's island"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprIslandCreationDate",
+      "name": "Island Creation Date",
+      "documented": true,
+      "description": [
+        "Returns the creation date of the islands.",
+        "ASkyBlock exclusive"
+      ],
+      "patterns": [
+        "[the] [island] creation date of %types.island%",
+        "%types.island%'[s] [island] creation date"
+      ],
+      "examples": [
+        "set {_difference} to the difference between now and creation date of {_island}"
+      ],
+      "since": [],
+      "requiredPlugins": [
+        "BentoBox or ASkyBlock"
+      ],
+      "returnType": "Date"
+    },
+    {
+      "id": "ExprChallengeOwner",
+      "name": "Challenge Owner",
+      "documented": true,
+      "description": [
+        "Returns the owner of the challenge."
+      ],
+      "patterns": [
+        "[the] [challenge] owner of %types.challenge%",
+        "%types.challenge%'[s] [challenge] owner"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "ExprIslandName",
+      "name": "Island Name",
+      "documented": true,
+      "description": [
+        "Returns the names of the islands."
+      ],
+      "patterns": [
+        "[the] [island] name of %types.island%",
+        "%types.island%'[s] [island] name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprIslandLevel",
+      "name": "Island Level",
+      "documented": true,
+      "description": [
+        "Returns the level of the islands."
+      ],
+      "patterns": [
+        "[the] [island] level of %types.island%",
+        "%types.island%'[s] [island] level"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprIslandSpawnPoint",
+      "name": "Island Spawnpoint",
+      "documented": true,
+      "description": [
+        "Returns the spawnpoints of the islands."
+      ],
+      "patterns": [
+        "[the] [island] (spawn|warp)[ ]point of %types.island%",
+        "%types.island%'[s] [island] (spawn|warp)[ ]point"
+      ],
+      "examples": [
+        "teleport player to spawn point of player's island"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprChallengeCompletions",
+      "name": "Challenge Completions",
+      "documented": true,
+      "description": [
+        "Returns the amount of completions a challenge has been done."
+      ],
+      "patterns": [
+        "[the] [challenge] completions of %types.challenge%",
+        "%types.challenge%'[s] [challenge] completions"
+      ],
+      "examples": [
+        "loop skyblock challenges of player:",
+        "\tset {_challenges::%name of loop-challenge%} to completions of loop-challenge",
+        "loop {_challenges::*}:",
+        "\tmessage \"\u00266%loop-index% was completed %loop-value% times!\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprChallengeName",
+      "name": "Challenge Name",
+      "documented": true,
+      "description": [
+        "Returns the name of the challenge."
+      ],
+      "patterns": [
+        "[the] [challenge] name of %types.challenge%",
+        "%types.challenge%'[s] [challenge] name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprIslandLeader",
+      "name": "Island Leader",
+      "documented": true,
+      "description": [
+        "Returns the leader of the islands."
+      ],
+      "patterns": [
+        "[the] [island] (owner|leader) of %types.island%",
+        "%types.island%'[s] [island] (owner|leader)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprIslandMembers",
+      "name": "Island Members",
+      "documented": true,
+      "description": [
+        "Returns the members of the islands."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] [island] members (from|of) %types.island%",
+        "[(all [[of] the]|the)] %types.island%'[s] [island] members"
+      ],
+      "examples": [
+        "loop members of player's island:",
+        "\tif name of loop-offlineplayer is string-argument:",
+        "\t\tteleport string-argument parsed as player to center location of player's island"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprIslands",
+      "name": "Islands Of World",
+      "documented": true,
+      "description": [
+        "Returns the islands of the defined worlds."
+      ],
+      "patterns": [
+        "[the] islands (in|of) %worlds%",
+        "%worlds%'[s] islands"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Island"
+    },
+    {
+      "id": "ExprPlayerTrustedIslands",
+      "name": "Player Trusted Islands",
+      "documented": true,
+      "description": [
+        "Returns all the islands the players are trusted on."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] trusted islands (from|of) %offline players%",
+        "[(all [[of] the]|the)] %offline players%'[s] trusted islands"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Offline Player"
+    },
+    {
+      "id": "ExprPlayerHome",
+      "name": "Player Island Home",
+      "documented": true,
+      "description": [
+        "Returns the island homes of the players."
+      ],
+      "patterns": [
+        "[island] home[s] of %offline players%",
+        "%offline players%'[s] [island] home[s]"
+      ],
+      "examples": [
+        "teleport player-argument to island home of player"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprIslandOfPlayer",
+      "name": "Player Island",
+      "documented": true,
+      "description": [
+        "Returns the islands of the players."
+      ],
+      "patterns": [
+        "[the] island[s] of %offline players% [in %world%]",
+        "%offline players%'[s] island[s] [in %world%]"
+      ],
+      "examples": [
+        "set {_island} to player's island"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Island"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "documented": true,
+      "description": [
+        "Represents a Skyblock challenge."
+      ],
+      "patterns": [
+        "challenge"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "island",
+      "name": "Island",
+      "documented": true,
+      "description": [
+        "Represents a Skyblock island."
+      ],
+      "patterns": [
+        "island"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 24,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

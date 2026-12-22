@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "addon": "skmaze",
+  "generation": "20261222-182142-1.1.0",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ExprMaze",
+      "name": "Maze - Create"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMazeEntranceExit",
+      "name": "Maze Entrance/Exit"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCellOffset",
+      "name": "Cell Offset"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCells",
+      "name": "Cells of Maze"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCellType",
+      "name": "Cell Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCellColumnRow",
+      "name": "Cell Column/Row"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEscapeRoute",
+      "name": "Maze Escape Route"
+    },
+    {
+      "category": "type",
+      "id": "maze",
+      "name": "Maze"
+    },
+    {
+      "category": "type",
+      "id": "cell",
+      "name": "Cell"
+    },
+    {
+      "category": "type",
+      "id": "celltype",
+      "name": "Cell Type"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

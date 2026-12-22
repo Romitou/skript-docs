@@ -1,0 +1,185 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-orm",
+  "generation": "20261222-182142-v1.4.2",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffRollbackTransaction",
+      "name": "Rollback Database Transaction"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetDefaultConnection",
+      "name": "Make Database Connection The Default"
+    },
+    {
+      "category": "effect",
+      "id": "EffUseConnection",
+      "name": "Use Database Connection"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisconnect",
+      "name": "Disconnect Database"
+    },
+    {
+      "category": "effect",
+      "id": "EffSelectManyUnfiltered",
+      "name": "Select Many Entities Without A Filter"
+    },
+    {
+      "category": "effect",
+      "id": "EffSelectOneUnfiltered",
+      "name": "Select One Entity Without A Filter"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteCommand",
+      "name": "Execute Raw Command"
+    },
+    {
+      "category": "effect",
+      "id": "EffSelectById",
+      "name": "Select Entity By ID Without A Colon"
+    },
+    {
+      "category": "effect",
+      "id": "EffInsertOneFromVariable",
+      "name": "Insert One Entity From A Variable Without A Colon"
+    },
+    {
+      "category": "effect",
+      "id": "EffInsertManyFromVariable",
+      "name": "Insert Many Entities From A Variable Without A Colon"
+    },
+    {
+      "category": "effect",
+      "id": "EffInsertIfAbsentFromVariable",
+      "name": "Insert Entity If Absent From A Variable Without A Colon"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteUpdate",
+      "name": "Execute Raw Update"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteUnfiltered",
+      "name": "Delete Entities Without A Colon"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteQuery",
+      "name": "Execute Raw Query"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteById",
+      "name": "Delete One Entity By ID Without A Colon"
+    },
+    {
+      "category": "effect",
+      "id": "EffSelectPageUnfiltered",
+      "name": "Select Page Without A Filter"
+    },
+    {
+      "category": "effect",
+      "id": "EffUpsertByIdFromVariable",
+      "name": "Upsert One Entity By ID From A Variable Without A Colon"
+    },
+    {
+      "category": "effect",
+      "id": "EffUpdateByIdFromVariable",
+      "name": "Update One Entity By ID From A Variable Without A Colon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastDatabaseError",
+      "name": "Last Database Error"
+    },
+    {
+      "category": "section",
+      "id": "SecInConnection",
+      "name": "In Database Connection"
+    },
+    {
+      "category": "section",
+      "id": "SecRegisterTable",
+      "name": "Register Database Table"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateConnection",
+      "name": "Create Database Connection"
+    },
+    {
+      "category": "section",
+      "id": "SecSelectMany",
+      "name": "Select Many Entities"
+    },
+    {
+      "category": "section",
+      "id": "SecSelectOne",
+      "name": "Select One Entity"
+    },
+    {
+      "category": "section",
+      "id": "SecTransaction",
+      "name": "Database Transaction"
+    },
+    {
+      "category": "section",
+      "id": "SecSelectById",
+      "name": "Select Entity By ID"
+    },
+    {
+      "category": "section",
+      "id": "SecDeleteById",
+      "name": "Delete Entity By ID"
+    },
+    {
+      "category": "section",
+      "id": "SecDelete",
+      "name": "Delete Entities"
+    },
+    {
+      "category": "section",
+      "id": "SecInsertMany",
+      "name": "Insert Many Entities"
+    },
+    {
+      "category": "section",
+      "id": "SecInsertOne",
+      "name": "Insert One Entity"
+    },
+    {
+      "category": "section",
+      "id": "SecInsertIfAbsent",
+      "name": "Insert Entity If Absent"
+    },
+    {
+      "category": "section",
+      "id": "SecUpdate",
+      "name": "Update Entities"
+    },
+    {
+      "category": "section",
+      "id": "SecSelectPage",
+      "name": "Select Page"
+    },
+    {
+      "category": "section",
+      "id": "SecUpdateById",
+      "name": "Update Entity By ID"
+    },
+    {
+      "category": "section",
+      "id": "SecUpsertById",
+      "name": "Upsert Entity By ID"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

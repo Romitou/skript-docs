@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "slug": "websk",
+  "name": "WebSK",
+  "repo": "jensjeflensje/websk",
+  "latest": "20261222-182142-1.2.1",
+  "generations": [
+    {
+      "id": "20261222-182142-1.2.1",
+      "release": {
+        "tag": "1.2.1",
+        "name": "Release 1.2.1",
+        "url": "https://github.com/jensjeflensje/websk/releases/tag/1.2.1",
+        "publishedAt": "2021-12-11T13:45:30Z"
+      },
+      "assetId": 51542729,
+      "assetName": "websk.jar",
+      "jarUrl": "https://github.com/jensjeflensje/websk/releases/download/1.2.1/websk.jar",
+      "jarSha256": "1d14b1ccce0ee5ba46c9586d751e3482dbab814a3a7ba0a579b4f72671fb799e",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261222-182142-1.2.1.json",
+      "changes": "20261222-182142-1.2.1.changes.json",
+      "changeSummary": {
+        "added": 14,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 14,
+      "plugin": {
+        "name": "WebSK",
+        "version": "1.2.1",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    }
+  ]
+}

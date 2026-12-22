@@ -1,0 +1,155 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-packet",
+  "generation": "20261222-182142-3.0.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "packet_event_-_skript-packet",
+      "name": "On Packet Event - Skript-Packet"
+    },
+    {
+      "category": "condition",
+      "id": "IsBukkitMaterial",
+      "name": "Is Bukkit Material"
+    },
+    {
+      "category": "condition",
+      "id": "IsFromClient",
+      "name": "Is from client"
+    },
+    {
+      "category": "condition",
+      "id": "IsFromServer",
+      "name": "Is from server"
+    },
+    {
+      "category": "condition",
+      "id": "IsJavaList",
+      "name": "Is Java List"
+    },
+    {
+      "category": "condition",
+      "id": "IsNMS",
+      "name": "Is MMS"
+    },
+    {
+      "category": "effect",
+      "id": "EffReceivePacket",
+      "name": "Receive Packet"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendPacket",
+      "name": "Send Packet"
+    },
+    {
+      "category": "effect",
+      "id": "EffUpdateEntity",
+      "name": "Packet Update Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewDataWatcher",
+      "name": "DataWatcher"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketFields",
+      "name": "Packet Fields"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDataWatcherIndex",
+      "name": "DataWatcher Index"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNMS",
+      "name": "NMS"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewPacket",
+      "name": "New Packet"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketField",
+      "name": "Packet Field"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketMeta",
+      "name": "Packet Meta"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityFromID",
+      "name": "Entity From ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnum",
+      "name": "Enum"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFromMaterial",
+      "name": "Item from Material"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNumberAs",
+      "name": "Number As"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNumbersAsArray",
+      "name": "Number As Array"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDataWatcherIndexes",
+      "name": "DataWatcher Indexes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketClone",
+      "name": "Clone of Packet"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketFieldsClasses",
+      "name": "Packet Fields Classes"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPacketType",
+      "name": "Packettype"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBukkitMaterial",
+      "name": "Bukkit Material"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityID",
+      "name": "ID of Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPair",
+      "name": "NMS Pair"
+    },
+    {
+      "category": "type",
+      "id": "packettype",
+      "name": "PacketType"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

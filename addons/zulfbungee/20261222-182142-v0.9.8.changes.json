@@ -1,0 +1,170 @@
+{
+  "formatVersion": 1,
+  "addon": "zulfbungee",
+  "generation": "20261222-182142-v0.9.8",
+  "added": [
+    {
+      "category": "event",
+      "id": "proxy_player_kick",
+      "name": "On Proxy Player Kick"
+    },
+    {
+      "category": "event",
+      "id": "proxy_player_switch_server",
+      "name": "On Proxy Player Switch Server"
+    },
+    {
+      "category": "event",
+      "id": "proxy_player_connect",
+      "name": "On Proxy Player Connect"
+    },
+    {
+      "category": "event",
+      "id": "proxy_player_disconnect",
+      "name": "On Proxy Player Disconnect"
+    },
+    {
+      "category": "event",
+      "id": "server_message",
+      "name": "On Server Message"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsProxyPlayerOnline",
+      "name": "Proxy Player Online"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsServerOnline",
+      "name": "Proxy Server Online"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasProxyPlayerPermission",
+      "name": "Proxy Player Has Permission"
+    },
+    {
+      "category": "effect",
+      "id": "EffProxyBroadcast",
+      "name": "Broadcast"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerSendMessage",
+      "name": "Send Proxy Player message"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerChangeServer",
+      "name": "Send Proxy Player to Proxy Server"
+    },
+    {
+      "category": "effect",
+      "id": "EffProxyPlayerKick",
+      "name": "Kick Proxy Player"
+    },
+    {
+      "category": "effect",
+      "id": "EffProxyServerExecute",
+      "name": "Proxy Server Execute Command"
+    },
+    {
+      "category": "effect",
+      "id": "EffProxyPlayerExecute",
+      "name": "Proxy Player Execute Command"
+    },
+    {
+      "category": "effect",
+      "id": "EffServerSendMessage",
+      "name": "Proxy Server receive message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecNetworkVariable",
+      "name": "Sec Network Variable"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCurrentProxyServer",
+      "name": "Current Proxy Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerMessageData",
+      "name": "Server Message Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPreviousServer",
+      "name": "Previous Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyServers",
+      "name": "Proxy Servers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkVariable",
+      "name": "Network Variable"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyServerPlayers",
+      "name": "Proxy Server Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyPlayerVirtualHost",
+      "name": "Proxy Player Virtual Host"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyPlayerUUID",
+      "name": "Proxy Player UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerServer",
+      "name": "Player Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyPlayerIP",
+      "name": "Proxy Player IP"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyServerName",
+      "name": "Proxy Server Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyServerMaxPlayers",
+      "name": "Proxy Server Max Players"
+    },
+    {
+      "category": "section",
+      "id": "SecNetworkVariable",
+      "name": "Network Variable"
+    },
+    {
+      "category": "type",
+      "id": "proxyplayer",
+      "name": "Proxy Player"
+    },
+    {
+      "category": "type",
+      "id": "proxyserver",
+      "name": "Proxy Server"
+    },
+    {
+      "category": "type",
+      "id": "networkvariable",
+      "name": "Network Variable"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "addon": "skjvm",
+  "generation": "20261222-182142-2.0.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffEndJava",
+      "name": "End Java"
+    },
+    {
+      "category": "effect",
+      "id": "EffRunJv",
+      "name": "Run Jv"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetVar",
+      "name": "Set Var"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetVar",
+      "name": "Get Var"
+    },
+    {
+      "category": "section",
+      "id": "SecExecuteJava",
+      "name": "Execute Java"
+    },
+    {
+      "category": "section",
+      "id": "SecJavaCallback",
+      "name": "Java Callback"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

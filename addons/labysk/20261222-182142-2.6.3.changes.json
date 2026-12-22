@@ -1,0 +1,200 @@
+{
+  "formatVersion": 1,
+  "addon": "labysk",
+  "generation": "20261222-182142-2.6.3",
+  "added": [
+    {
+      "category": "event",
+      "id": "labymod_join_event",
+      "name": "On Labymod Join Event"
+    },
+    {
+      "category": "effect",
+      "id": "ResetRPCEff",
+      "name": "Reset RPC Eff"
+    },
+    {
+      "category": "effect",
+      "id": "UnmutePlayerEff",
+      "name": "Unmute Player Eff"
+    },
+    {
+      "category": "effect",
+      "id": "BlockAddonListEff",
+      "name": "Block Addon List Eff"
+    },
+    {
+      "category": "effect",
+      "id": "PermissionEff",
+      "name": "Permission Eff"
+    },
+    {
+      "category": "effect",
+      "id": "SendActionEff",
+      "name": "Send Action Eff"
+    },
+    {
+      "category": "effect",
+      "id": "DisableAddonEff",
+      "name": "Disable Addon Eff"
+    },
+    {
+      "category": "effect",
+      "id": "CountryTabEff",
+      "name": "Country Tab Eff"
+    },
+    {
+      "category": "effect",
+      "id": "SetBadgeEff",
+      "name": "Set Badge Eff"
+    },
+    {
+      "category": "effect",
+      "id": "OpenVCEff",
+      "name": "Open VC Eff"
+    },
+    {
+      "category": "effect",
+      "id": "CameraStateEff",
+      "name": "Camera State Eff"
+    },
+    {
+      "category": "effect",
+      "id": "OpenInputEff",
+      "name": "Open Input Eff"
+    },
+    {
+      "category": "effect",
+      "id": "NPCRandomEmoteEff",
+      "name": "NPC Random Emote Eff"
+    },
+    {
+      "category": "effect",
+      "id": "RemoveSubtitleEff",
+      "name": "Remove Subtitle of player"
+    },
+    {
+      "category": "effect",
+      "id": "AddDefaultRPCEff",
+      "name": "Add Default RPC Eff"
+    },
+    {
+      "category": "effect",
+      "id": "ServerBannerEff",
+      "name": "Set server banner (Link to image)"
+    },
+    {
+      "category": "effect",
+      "id": "PlayingGamemodeEff",
+      "name": "Show playing gamemode"
+    },
+    {
+      "category": "effect",
+      "id": "SendMarkerEff",
+      "name": "Send Marker Eff"
+    },
+    {
+      "category": "effect",
+      "id": "SendBadgeEff",
+      "name": "Send Badge Eff"
+    },
+    {
+      "category": "effect",
+      "id": "AddTimerRPCEff",
+      "name": "Add Timer RPC Eff"
+    },
+    {
+      "category": "effect",
+      "id": "RecommendAddonEff",
+      "name": "Addon request"
+    },
+    {
+      "category": "effect",
+      "id": "EconomyEff",
+      "name": "Set Economy Display"
+    },
+    {
+      "category": "effect",
+      "id": "CreateBadgeEff",
+      "name": "Create Badge Eff"
+    },
+    {
+      "category": "effect",
+      "id": "AddEndTimeRPCEff",
+      "name": "Add End Time RPC Eff"
+    },
+    {
+      "category": "effect",
+      "id": "NPCEmoteEff",
+      "name": "NPC Emote Eff"
+    },
+    {
+      "category": "effect",
+      "id": "MutePlayerEff",
+      "name": "Mute Player Eff"
+    },
+    {
+      "category": "effect",
+      "id": "SendToServerEff",
+      "name": "Send player to server"
+    },
+    {
+      "category": "effect",
+      "id": "NPCEff",
+      "name": "NPC Eff"
+    },
+    {
+      "category": "effect",
+      "id": "ActionMenuEff",
+      "name": "Action Menu Eff"
+    },
+    {
+      "category": "effect",
+      "id": "SetSubtitleEff",
+      "name": "Set the Subtitle of player"
+    },
+    {
+      "category": "effect",
+      "id": "CreateInputEff",
+      "name": "Create Input Eff"
+    },
+    {
+      "category": "effect",
+      "id": "SendMarkerLocationEff",
+      "name": "Send Marker Location Eff"
+    },
+    {
+      "category": "expression",
+      "id": "GetBlockedAddonsExpression",
+      "name": "Get Blocked Addons Expression"
+    },
+    {
+      "category": "expression",
+      "id": "GetLabymodVersionExpression",
+      "name": "Get Labymod Version Expression"
+    },
+    {
+      "category": "expression",
+      "id": "GetPlayerInputExpression",
+      "name": "Get Player Input Expression"
+    },
+    {
+      "category": "expression",
+      "id": "GetMuteReasonExpression",
+      "name": "Get Mute Reason Expression"
+    },
+    {
+      "category": "expression",
+      "id": "GetInstalledAddonsExpression",
+      "name": "Get Installed Addons Expression"
+    },
+    {
+      "category": "expression",
+      "id": "GetMuteTimeExpression",
+      "name": "Get Mute Time Expression"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

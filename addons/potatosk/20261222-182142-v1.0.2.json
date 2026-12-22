@@ -1,0 +1,102 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "PotatoSK",
+    "version": "1.0.2",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondIsWaterlogged",
+      "name": "Block - Is WaterLogged",
+      "documented": true,
+      "description": [
+        "Checks whether a block is waterlogged."
+      ],
+      "patterns": [
+        "%blocks% (is|are) waterlogged",
+        "%blocks% (isn't|is not|aren't|are not) waterlogged"
+      ],
+      "examples": [
+        "if target block is waterlogged:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCommandAsOP",
+      "name": "Command As OP",
+      "documented": true,
+      "description": [
+        "Make a Player execute a command with a permission"
+      ],
+      "patterns": [
+        "[execute] %players% command[s] %texts% (as [a[n]] op[erator]|with all permissions)",
+        "(let|make) %players% execute [command[s]] %texts% (as [a[n]] op[erator]|with all permissions)"
+      ],
+      "examples": [
+        "make player execute command \"/op %player%\" as op",
+        "make player execute commands (\"/gamemode survival\" and \"/op %player%\") as op"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCommandWithPermission",
+      "name": "Command With Permission",
+      "documented": true,
+      "description": [
+        "Make a Player execute a command with a permission"
+      ],
+      "patterns": [
+        "[execute] %players% command[s] %texts% with permission[s] %texts%",
+        "(let|make) %players% execute [command[s]] %texts% with permission[s] %texts%"
+      ],
+      "examples": [
+        "make player execute command \"/op %player%\" with permission \"minecraft.command.op\"",
+        "#Supports multiple commands and/or permissions",
+        "make player execute commands (\"/gamemode survival\" and \"/op %player%\") with permissions (\"minecraft.command.gamemode\" and \"minecraft.command.op\")"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprSmeltedForm",
+      "name": "ItemType - Smelted Form",
+      "documented": true,
+      "description": [
+        "returns smelt result of items, returns the same item if it cannot be smelted"
+      ],
+      "patterns": [
+        "smelt[ed] [(result|form) of] %item types%",
+        "%item types%'[s] smelted [(result|form)]",
+        "%item types% smelted"
+      ],
+      "examples": [
+        "on mine:",
+        "\tgive player (smelted (drops of event-block using (player's tool)))"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 4,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

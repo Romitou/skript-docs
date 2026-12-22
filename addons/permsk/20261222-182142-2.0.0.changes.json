@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "addon": "permsk",
+  "generation": "20261222-182142-2.0.0",
+  "added": [
+    {
+      "category": "effect",
+      "id": "EffCreateGroup",
+      "name": "Create Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerPrimaryGroup",
+      "name": "Primary Group of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllGroups",
+      "name": "Groups of server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupWeight",
+      "name": "Weight of Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupRank",
+      "name": "Rank of Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupInheritedGroups",
+      "name": "Inherited Groups of Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerGroups",
+      "name": "Groups of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerPrefix",
+      "name": "Prefix of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupSuffix",
+      "name": "Suffix of Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupPrefix",
+      "name": "Prefix of Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupMembers",
+      "name": "Members of group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerPrefix-2",
+      "name": "Prefix of Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupExpireDate",
+      "name": "Expire Date of Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupPerms",
+      "name": "Permissions of Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerPerms",
+      "name": "Permissions of Player"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

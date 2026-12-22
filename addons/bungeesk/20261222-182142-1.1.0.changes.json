@@ -1,0 +1,230 @@
+{
+  "formatVersion": 1,
+  "addon": "bungeesk",
+  "generation": "20261222-182142-1.1.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "client_connect",
+      "name": "On client connect"
+    },
+    {
+      "category": "event",
+      "id": "client_disconnect",
+      "name": "On client disconnect"
+    },
+    {
+      "category": "event",
+      "id": "bungee_message_receive",
+      "name": "On bungee message receive"
+    },
+    {
+      "category": "event",
+      "id": "server_switch",
+      "name": "On server switch"
+    },
+    {
+      "category": "event",
+      "id": "bungee_player_leave",
+      "name": "On bungee player leave"
+    },
+    {
+      "category": "event",
+      "id": "bungee_player_join",
+      "name": "On bungee player join"
+    },
+    {
+      "category": "condition",
+      "id": "CondClientConnected",
+      "name": "Is bungeecord connected"
+    },
+    {
+      "category": "condition",
+      "id": "ScopeConnectToServer",
+      "name": "Connect to server"
+    },
+    {
+      "category": "condition",
+      "id": "CondBungeePlayerConnected",
+      "name": "Is bungee player connected"
+    },
+    {
+      "category": "effect",
+      "id": "EffRetrieveScripts",
+      "name": "Retrieve scripts"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartConnection",
+      "name": "Start new connection"
+    },
+    {
+      "category": "effect",
+      "id": "EffBroadcastMessageToNetwork",
+      "name": "Broadcast message to the network"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeBungeePlayerExecuteCommand",
+      "name": "Make BungeePlayer execute command"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendCustomBungeeMessage",
+      "name": "Send custom bungee message to a server"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendMessage",
+      "name": "Send message to bungee player"
+    },
+    {
+      "category": "effect",
+      "id": "EffKickBungeePlayer",
+      "name": "Kick bungee player"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendBungeePlayerToServer",
+      "name": "Send bungee player to server"
+    },
+    {
+      "category": "effect",
+      "id": "EffBroadcastMessageToServer",
+      "name": "Broadcast message to server"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteCommand",
+      "name": "Execute console command"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendActionBar",
+      "name": "Send action bar message"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendTitle",
+      "name": "Send Bungeecord title to bungee player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPastServer",
+      "name": "Server switch event past server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllBungeeServers",
+      "name": "All of the bungee servers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastConnection",
+      "name": "Last created area"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllBungeePlayers",
+      "name": "All of the bungee players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlobalVariables",
+      "name": "Global variables stored on the Bungeecord"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerFromName",
+      "name": "Bungee player from name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeeServerFromName",
+      "name": "Bungee server from its name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllPlayersOnServer",
+      "name": "All of the bungee players on specific server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerFromUuid",
+      "name": "Bungee player from uuid"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeeServerFromAddress",
+      "name": "Get a bungee server from its address and port"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerServer",
+      "name": "Server of bungee player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPort",
+      "name": "Port of connection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAddress",
+      "name": "Address of connection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPortOfBungeeServer",
+      "name": "Bungee port of bungee server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerUuid",
+      "name": "UUID of bungee player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPassword",
+      "name": "Password of connection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerIP",
+      "name": "IP address of BungeePlayer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMOTDOfBungeeServer",
+      "name": "Bungee motd of bungee server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAddressOfBungeeServer",
+      "name": "Bungee address of bungee server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNameOfBungeeServer",
+      "name": "Bungee name of bungee server"
+    },
+    {
+      "category": "type",
+      "id": "bungeeconn",
+      "name": "Bungee connection"
+    },
+    {
+      "category": "type",
+      "id": "bungeeplayer",
+      "name": "Bungee player"
+    },
+    {
+      "category": "type",
+      "id": "bungeeserver",
+      "name": "Bungee player"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,520 @@
+{
+  "formatVersion": 1,
+  "addon": "skwhy",
+  "generation": "20261222-182142-1.5.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "[api]_api_request",
+      "name": "On [API] API Request"
+    },
+    {
+      "category": "event",
+      "id": "block_change_packet",
+      "name": "On Block Change Packet"
+    },
+    {
+      "category": "condition",
+      "id": "NavigationHasRealEntity",
+      "name": "[Navigation] Has Real Entity"
+    },
+    {
+      "category": "effect",
+      "id": "SendUpdate",
+      "name": "[Fake Display] Send Metadata Update"
+    },
+    {
+      "category": "effect",
+      "id": "DeleteChunkPath",
+      "name": "[ChunkPath] Delete Chunk Path"
+    },
+    {
+      "category": "effect",
+      "id": "Mirror",
+      "name": "[Fake Display] Mirror Transformation"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyLongNavigation",
+      "name": "[Long Navigation] Destroy Navigation"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyGroup",
+      "name": "[Fake Display] Destroy Display Group"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyCosmetique",
+      "name": "[Fake Display] Destroy Cosmetic"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyNavigation",
+      "name": "[Navigation] Destroy Navigation"
+    },
+    {
+      "category": "effect",
+      "id": "SecretHide",
+      "name": "Secretly Hide Entity"
+    },
+    {
+      "category": "effect",
+      "id": "RegisterChunkPath",
+      "name": "[ChunkPath] Register Chunk Path"
+    },
+    {
+      "category": "effect",
+      "id": "SetCosmetiqueTailRotation",
+      "name": "[Fake Display] Set Cosmetic Tail Rotation"
+    },
+    {
+      "category": "effect",
+      "id": "SecretReveal",
+      "name": "Secretly Reveal Entity"
+    },
+    {
+      "category": "effect",
+      "id": "SecretDestroy",
+      "name": "Secretly Destroy Entity"
+    },
+    {
+      "category": "effect",
+      "id": "DeleteCosmetiquePart",
+      "name": "[Fake Display] Delete Cosmetic Part"
+    },
+    {
+      "category": "effect",
+      "id": "SendAdvancementNotification",
+      "name": "Send Advancement Notification"
+    },
+    {
+      "category": "effect",
+      "id": "SetGroupDirection",
+      "name": "[Fake Display] Set Group Direction"
+    },
+    {
+      "category": "effect",
+      "id": "ReplyToRequest",
+      "name": "[API] Reply To Request"
+    },
+    {
+      "category": "effect",
+      "id": "MountGroup",
+      "name": "[Fake Display] Mount Group"
+    },
+    {
+      "category": "effect",
+      "id": "SetGroupRotation",
+      "name": "[Fake Display] Set Group Rotation"
+    },
+    {
+      "category": "effect",
+      "id": "SetCosmetiquePart",
+      "name": "[Fake Display] Set Cosmetic Part"
+    },
+    {
+      "category": "expression",
+      "id": "PreviousLastFormat",
+      "name": "Previous Last Format"
+    },
+    {
+      "category": "expression",
+      "id": "GenerateId",
+      "name": "Generate ID"
+    },
+    {
+      "category": "expression",
+      "id": "MatchedText",
+      "name": "Matched Text"
+    },
+    {
+      "category": "expression",
+      "id": "ReplacedText",
+      "name": "Replaced Text"
+    },
+    {
+      "category": "expression",
+      "id": "RequestContent",
+      "name": "[API] Request Content"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayNumber",
+      "name": "[Fake Display] Display Numeric Properties"
+    },
+    {
+      "category": "expression",
+      "id": "PathCostRuleCreate",
+      "name": "[ChunkPath] Path Cost Rule Creation"
+    },
+    {
+      "category": "expression",
+      "id": "ChunkPathLocations",
+      "name": "[ChunkPath] Locations"
+    },
+    {
+      "category": "expression",
+      "id": "NavigationEntity",
+      "name": "[Navigation] Entity"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayBlockData",
+      "name": "[Fake Display] Display Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "GroupDisplays",
+      "name": "[Fake Display] Group Displays"
+    },
+    {
+      "category": "expression",
+      "id": "TrackedEntities",
+      "name": "Tracked Entities"
+    },
+    {
+      "category": "expression",
+      "id": "NavigationNumber",
+      "name": "[Navigation] Numeric Properties"
+    },
+    {
+      "category": "expression",
+      "id": "NavigationType",
+      "name": "[Navigation] Pathfinding Type"
+    },
+    {
+      "category": "expression",
+      "id": "PathCostRuleTags",
+      "name": "[ChunkPath] Path Cost Rule Tags"
+    },
+    {
+      "category": "expression",
+      "id": "FutureDirection",
+      "name": "Future Direction"
+    },
+    {
+      "category": "expression",
+      "id": "ChunkPathChunk",
+      "name": "[ChunkPath] Chunk"
+    },
+    {
+      "category": "expression",
+      "id": "CosmetiqueTail",
+      "name": "[Fake Display] Cosmetic Tail Physics"
+    },
+    {
+      "category": "expression",
+      "id": "ChunkPathLinkedChunks",
+      "name": "[ChunkPath] Linked Chunks"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationLocation",
+      "name": "[Long Navigation] Locations"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayScale",
+      "name": "[Fake Display] Display Scale / Translation"
+    },
+    {
+      "category": "expression",
+      "id": "NavigationLocation",
+      "name": "[Navigation] Location / Destination"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationPlayers",
+      "name": "[Long Navigation] Viewers"
+    },
+    {
+      "category": "expression",
+      "id": "PathCostRuleCost",
+      "name": "[ChunkPath] Path Cost Rule Cost"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayFromReal",
+      "name": "[Fake Display] Display From Real Entity"
+    },
+    {
+      "category": "expression",
+      "id": "AnyBookContent",
+      "name": "Content of Any Book"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationForceChunks",
+      "name": "[Long Navigation] Force Chunk Loading"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationStatus",
+      "name": "[Long Navigation] Status"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayText",
+      "name": "[Fake Display] Display Text Content"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationRules",
+      "name": "[Long Navigation] Path Cost Rules"
+    },
+    {
+      "category": "expression",
+      "id": "ChunkPathOf",
+      "name": "[ChunkPath] Chunk Path Record"
+    },
+    {
+      "category": "expression",
+      "id": "ChunkPathWorld",
+      "name": "[ChunkPath] World"
+    },
+    {
+      "category": "expression",
+      "id": "GroupLocation",
+      "name": "[Fake Display] Group Location"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayItem",
+      "name": "[Fake Display] Display Item"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayColor",
+      "name": "[Fake Display] Display Background Color"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationNumber",
+      "name": "[Long Navigation] Numeric Properties"
+    },
+    {
+      "category": "expression",
+      "id": "EntityTrackers",
+      "name": "Entity Trackers"
+    },
+    {
+      "category": "expression",
+      "id": "CosmetiqueSelfVisibility",
+      "name": "[Fake Display] Cosmetic Self Visibility"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationDoors",
+      "name": "[Long Navigation] Can Open Doors"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationEntity",
+      "name": "[Long Navigation] Entity"
+    },
+    {
+      "category": "expression",
+      "id": "GroupTransformation",
+      "name": "[Fake Display] Group Transformation"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationCostSmoothing",
+      "name": "[Long Navigation] Cost Smoothing"
+    },
+    {
+      "category": "expression",
+      "id": "BodyYaw",
+      "name": "Body Yaw"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayRotation",
+      "name": "[Fake Display] Display Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayBoolean",
+      "name": "[Fake Display] Display See Through"
+    },
+    {
+      "category": "expression",
+      "id": "DisplayId",
+      "name": "[Fake Display] Display Entity ID / UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ChunkPathNumber",
+      "name": "[ChunkPath] Numeric Properties"
+    },
+    {
+      "category": "expression",
+      "id": "CosmetiqueScale",
+      "name": "[Fake Display] Cosmetic Scale"
+    },
+    {
+      "category": "expression",
+      "id": "NavigationPlayers",
+      "name": "[Navigation] Viewers"
+    },
+    {
+      "category": "expression",
+      "id": "MatchedGroup",
+      "name": "Matched Group"
+    },
+    {
+      "category": "expression",
+      "id": "EntityId",
+      "name": "Entity ID"
+    },
+    {
+      "category": "expression",
+      "id": "NavigationVector",
+      "name": "[Navigation] Hitbox"
+    },
+    {
+      "category": "expression",
+      "id": "GroupPlayers",
+      "name": "[Fake Display] Group Viewers"
+    },
+    {
+      "category": "expression",
+      "id": "ChunkPathAllOf",
+      "name": "[ChunkPath] All Chunk Paths"
+    },
+    {
+      "category": "expression",
+      "id": "CloneDisplays",
+      "name": "[Fake Display] Clone Displays"
+    },
+    {
+      "category": "expression",
+      "id": "PathCostRuleBlocks",
+      "name": "[ChunkPath] Path Cost Rule Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationBlocks",
+      "name": "[Long Navigation] Path Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "SplitRegex",
+      "name": "Split with Regex"
+    },
+    {
+      "category": "expression",
+      "id": "GatePathLocations",
+      "name": "[ChunkPath] Gate Path Locations"
+    },
+    {
+      "category": "expression",
+      "id": "GroupCreate",
+      "name": "[Fake Display] Create Display Group"
+    },
+    {
+      "category": "expression",
+      "id": "TailPartCreate",
+      "name": "[Fake Display] Create Tail Part"
+    },
+    {
+      "category": "expression",
+      "id": "CosmetiqueCreate",
+      "name": "[Fake Display] Create Cosmetic"
+    },
+    {
+      "category": "expression",
+      "id": "NavigationCreate",
+      "name": "[Navigation] Creation"
+    },
+    {
+      "category": "expression",
+      "id": "LongNavigationCreate",
+      "name": "[Long Navigation] Creation"
+    },
+    {
+      "category": "section",
+      "id": "CreateTextSection",
+      "name": "[Fake Display] Create Fake Text Display"
+    },
+    {
+      "category": "section",
+      "id": "CreateItemSection",
+      "name": "[Fake Display] Create Fake Item Display"
+    },
+    {
+      "category": "section",
+      "id": "CreateBlockSection",
+      "name": "[Fake Display] Create Fake Block Display"
+    },
+    {
+      "category": "section",
+      "id": "ReplaceRegexSection",
+      "name": "Replace with Regex (Section)"
+    },
+    {
+      "category": "type",
+      "id": "cosmetique",
+      "name": "[Fake Display] Cosmetique"
+    },
+    {
+      "category": "type",
+      "id": "blockdisplay",
+      "name": "[Fake Display] Block Display"
+    },
+    {
+      "category": "type",
+      "id": "itemdisplay",
+      "name": "[Fake Display] Item Display"
+    },
+    {
+      "category": "type",
+      "id": "textdisplay",
+      "name": "[Fake Display] Text Display"
+    },
+    {
+      "category": "type",
+      "id": "displaygroup",
+      "name": "[Fake Display] Display Group"
+    },
+    {
+      "category": "type",
+      "id": "tailpart",
+      "name": "[Fake Display] Tail Part"
+    },
+    {
+      "category": "type",
+      "id": "navigation",
+      "name": "[Navigation] Type"
+    },
+    {
+      "category": "type",
+      "id": "apirequest",
+      "name": "[API] API Request"
+    },
+    {
+      "category": "type",
+      "id": "chunkpathrecord",
+      "name": "[ChunkPath] Chunk Path Record"
+    },
+    {
+      "category": "type",
+      "id": "pathcostrule",
+      "name": "[ChunkPath] Path Cost Rule"
+    },
+    {
+      "category": "type",
+      "id": "longnavigation",
+      "name": "[Long Navigation] Type"
+    },
+    {
+      "category": "type",
+      "id": "displaydata",
+      "name": "[Fake Display] Display Data"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,110 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skworldguard",
+    "version": "2.3.542",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffDeleteRegion",
+      "name": "Delete Region",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "delete region %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAddMember",
+      "name": "Add Member",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add %text% as member to region %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveOwner",
+      "name": "Remove Owner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove %text% as owner from region %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAddOwner",
+      "name": "Add Owner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add %text% as owner to region %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveMember",
+      "name": "Remove Member",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove %text% from region %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetFlag",
+      "name": "Set Flag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set flag %text% of region %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCreateRegion",
+      "name": "Create Region",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create region %text% from %location% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 7,
+    "ambiguous": 0,
+    "undocumented": 7
+  }
+}

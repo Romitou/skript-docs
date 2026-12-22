@@ -3,7 +3,59 @@
   "slug": "skhttp",
   "name": "SkHttp",
   "repo": "NikitaRTN/SkHttp-Rework",
+  "latest": "20261222-182142-v1.6.1",
   "generations": [
+    {
+      "id": "20261222-182142-v1.6.1",
+      "release": {
+        "tag": "v1.6.1",
+        "name": "v1.6.1",
+        "url": "https://github.com/NikitaRTN/SkHttp-Rework/releases/tag/v1.6.1",
+        "publishedAt": "2026-09-03T03:44:11Z"
+      },
+      "assetId": 542150471,
+      "assetName": "SkHttp-1.6.1.jar",
+      "jarUrl": "https://github.com/NikitaRTN/SkHttp-Rework/releases/download/v1.6.1/SkHttp-1.6.1.jar",
+      "jarSha256": "62cbd6b76fb75239e95484ea18778954274b545443829d84e2f28337b9a2e285",
+      "reason": "retry: fallback images changed",
+      "status": "succeeded",
+      "file": "20261222-182142-v1.6.1.json",
+      "changes": "20261222-182142-v1.6.1.changes.json",
+      "changeSummary": {
+        "added": 70,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 70,
+      "plugin": {
+        "name": "SkHttp",
+        "version": "1.6.1",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+      "minecraft": "1.21.11",
+      "skript": "2.14.3",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3"
+        }
+      ],
+      "dependencies": [
+        "SkJson"
+      ],
+      "warnings": [
+        "SkHttp did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-181713-v1.6.1",
       "release": {

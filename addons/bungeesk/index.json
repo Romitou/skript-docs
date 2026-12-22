@@ -1,0 +1,63 @@
+{
+  "formatVersion": 1,
+  "slug": "bungeesk",
+  "name": "BungeeSK",
+  "repo": "ZorgBtw/BungeeSK",
+  "latest": "20261222-182142-1.1.0",
+  "generations": [
+    {
+      "id": "20261222-182142-1.1.0",
+      "release": {
+        "tag": "1.1.0",
+        "name": "🔥 1.1.0 | The big update",
+        "url": "https://github.com/ZorgBtw/BungeeSK/releases/tag/1.1.0",
+        "publishedAt": "2021-07-22T12:44:37Z"
+      },
+      "assetId": 40823155,
+      "assetName": "BungeeSK.jar",
+      "jarUrl": "https://github.com/ZorgBtw/BungeeSK/releases/download/1.1.0/BungeeSK.jar",
+      "jarSha256": "274ccb555c68f7ed4f18aa079cf4ca84bc6d1a5079b99a356c90c7c9ba9eaa2e",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261222-182142-1.1.0.json",
+      "changes": "20261222-182142-1.1.0.changes.json",
+      "changeSummary": {
+        "added": 44,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 44,
+      "plugin": {
+        "name": "BungeeSK",
+        "version": "1.1.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+      "minecraft": "1.21.11",
+      "skript": "2.14.3",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [
+        "BungeeSK did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "BungeeSK did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-22T18:21:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    }
+  ]
+}

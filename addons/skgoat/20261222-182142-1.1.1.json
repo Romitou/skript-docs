@@ -1,0 +1,252 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkGoat",
+    "version": "1.0",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "inventory_instant_move",
+      "name": "On Inventory Instant move",
+      "documented": true,
+      "description": [
+        "It's called when you drag shift clicked item to move."
+      ],
+      "patterns": [
+        "inventory instant move[ing]"
+      ],
+      "examples": [
+        "on inventory instant move:"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "inventory_drag-2",
+      "name": "On Inventory Drag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "inventory drag[ing]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "block_spread",
+      "name": "On Block spread",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block spread[ing]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "once_at_specific_time",
+      "name": "On Once at specific time",
+      "documented": true,
+      "description": [
+        "It's called only once time at specific time"
+      ],
+      "patterns": [
+        "[the] once at [specific time] %time%"
+      ],
+      "examples": [
+        "once at 6:00:"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondInvClickEvent",
+      "name": "Click affects to top or bottom inventory only",
+      "documented": true,
+      "description": [
+        "You can specify top or bottom inventory"
+      ],
+      "patterns": [
+        "%slot% affects [the] (top|bot[tom]) %inventory%",
+        "%slot% does(n't| not) affects [the] (top|bot[tom]) %inventory%"
+      ],
+      "examples": [
+        "on inventory click:",
+        "\tif event-inventory = (metadata tag \"test\" of player):",
+        "\t\tif event-slot affects the top event-inventory:",
+        "\t\t\tcancel event"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondInvDragEvent",
+      "name": "whitelisted slots - on Inventory Drag",
+      "documented": true,
+      "description": [
+        "You can check if the dragged slots contains your specified whitelisted slots."
+      ],
+      "patterns": [
+        "%integers% exclude slots %integers% of %inventory%",
+        "%integers% include slots %integers% of %inventory%"
+      ],
+      "examples": [
+        "on inventory drag:",
+        "\tevent-slots contain slots 1, 2, 3 of event-inventory:",
+        "\t\tsend true to event-player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "exprInvInstantMove",
+      "name": "Future event inv",
+      "documented": true,
+      "description": [
+        "Get inventory to which the item is moved"
+      ],
+      "patterns": [
+        "[the] future [event-]inventory"
+      ],
+      "examples": [
+        "on inventory click:",
+        "\tsend future event-inventory"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Inventory"
+    },
+    {
+      "id": "exprBlockSpread",
+      "name": "Source block - (On block spread)",
+      "documented": true,
+      "description": [
+        "The block from which it spreading"
+      ],
+      "patterns": [
+        "[the] [event-]source"
+      ],
+      "examples": [
+        "on block spread:",
+        "\tsend event-source"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "exprDragSlots",
+      "name": "Dragged slots - (On Inventory Drag)",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[the] [event-]slots",
+        "[the] [event-]slot"
+      ],
+      "examples": [
+        "on inventory drag:",
+        "\tsend event-slots",
+        "\tsend event-slot"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "exprNextChunk",
+      "name": "Chunks next to chunk at location",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[all] chunks (directly attached|next [directly attached]) to %chunk%"
+      ],
+      "examples": [
+        "on player move:\n    execute player command \"chunk\"\n\ncommand setCH:\n    trigger:\n        set {chunks::*} to chunks next directly attached to player's chunk\n\n\ncommand chunk:\n    trigger:\n        {chunks::*} contains player's chunk:\n            send \"\u0026acorrect\"\n            send player's chunk\n        else:\n            send \"\u0026cincorrect \u0026f%player's chunk%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "exprChunksBetween",
+      "name": "All chunks between locations",
+      "documented": true,
+      "description": [
+        "It's gets the chunks between those locations"
+      ],
+      "patterns": [
+        "all chunks between %location% and %location%"
+      ],
+      "examples": [
+        "command test-chunk:\n    trigger:\n        set {_l2} to player's location\n        add 10 to {_l2}'s x-coord\n        add 10 to {_l2}'s z-coord\n\n        set {a::*} to all chunks between player's location and {_l2}\n        send {a::*} to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chunk"
+    },
+    {
+      "id": "exprChunksEdge",
+      "name": "Edges of chunk",
+      "documented": true,
+      "description": [
+        "You can get the block's of edges of the Chunk"
+      ],
+      "patterns": [
+        "[the] (border|edges) of %chunk% [%player%]"
+      ],
+      "examples": [
+        "command get chunk border:",
+        "\ttrigger:",
+        "\t\tloop border of player's chunk:",
+        "\t\t\tloop-value"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Block"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 12,
+    "ambiguous": 0,
+    "undocumented": 2
+  }
+}

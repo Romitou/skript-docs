@@ -1,0 +1,216 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkMaze",
+    "version": "1.1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprMaze",
+      "name": "Maze - Create",
+      "documented": true,
+      "description": [
+        "Create a new maze. Height/Width needs to be greater than 3 and should be odd numbers.",
+        "The first pattern (just size) will create a maze with the same height/width."
+      ],
+      "patterns": [
+        "[a] [new] maze with size %number%",
+        "[a] [new] maze with height %number% and width %number%"
+      ],
+      "examples": [
+        "set {_maze} to new maze with height 11 and width 15",
+        "set {_maze} to new maze with size 15"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Maze"
+    },
+    {
+      "id": "ExprMazeEntranceExit",
+      "name": "Maze Entrance/Exit",
+      "documented": true,
+      "description": [
+        "Represents the entrance/exit cells of a maze."
+      ],
+      "patterns": [
+        "[the] (entrance|exit) cell of %mazes%",
+        "%mazes%'[s] (entrance|exit) cell"
+      ],
+      "examples": [
+        "set {_exit} to exit cell of {_maze}"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Cell"
+    },
+    {
+      "id": "ExprCellOffset",
+      "name": "Cell Offset",
+      "documented": true,
+      "description": [
+        "Get the offset of a cell in Vector form."
+      ],
+      "patterns": [
+        "[the] cell offset of %cells%",
+        "%cells%'[s] cell offset"
+      ],
+      "examples": [
+        "set {_off} to cell offset of {_cell}"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Vector"
+    },
+    {
+      "id": "ExprCells",
+      "name": "Cells of Maze",
+      "documented": true,
+      "description": [
+        "Get a list of cells of a maze."
+      ],
+      "patterns": [
+        "cells of %mazes%"
+      ],
+      "examples": [
+        "set {_cells::*} to cells of {_maze}"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Cell"
+    },
+    {
+      "id": "ExprCellType",
+      "name": "Cell Type",
+      "documented": true,
+      "description": [
+        "Represents the type of a cell."
+      ],
+      "patterns": [
+        "[the] cell type of %cells%",
+        "%cells%'[s] cell type"
+      ],
+      "examples": [
+        "loop cells of {_maze}:",
+        "\tif cell type of loop-cell = wall:"
+      ],
+      "since": [
+        "INSERT VERSION"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Cell Type"
+    },
+    {
+      "id": "ExprCellColumnRow",
+      "name": "Cell Column/Row",
+      "documented": true,
+      "description": [
+        "Represents the column/row of a cell (essentially the offset from the base)."
+      ],
+      "patterns": [
+        "[the] cell (column|row) of %cells%",
+        "%cells%'[s] cell (column|row)"
+      ],
+      "examples": [
+        "set {_r} to cell row of {_cell}"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprEscapeRoute",
+      "name": "Maze Escape Route",
+      "documented": true,
+      "description": [
+        "Represents the cells that make up the route from entrance to exit of a maze."
+      ],
+      "patterns": [
+        "escape (route|cells) of %mazes%"
+      ],
+      "examples": [
+        "set {_escape::*} to escape route of {_maze}"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Cell"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "maze",
+      "name": "Maze",
+      "documented": true,
+      "description": [
+        "Represents a maze object."
+      ],
+      "patterns": [
+        "maze"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "cell",
+      "name": "Cell",
+      "documented": true,
+      "description": [
+        "Represents a cell in a maze."
+      ],
+      "patterns": [
+        "cell"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "celltype",
+      "name": "Cell Type",
+      "documented": true,
+      "description": [
+        "Represents the type of a cell."
+      ],
+      "patterns": [
+        "escape, passage, wall"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 10,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

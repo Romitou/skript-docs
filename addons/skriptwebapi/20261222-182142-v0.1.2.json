@@ -1,0 +1,502 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SKeb",
+    "version": "0.1.2",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "http_request_received",
+      "name": "On HTTP request received",
+      "documented": true,
+      "description": [
+        "Fires when HTTP request received"
+      ],
+      "patterns": [
+        "[skeb] http request [received]"
+      ],
+      "examples": [
+        "on http request received:\n    set {_request} to event-httpexchange\n    set {_method} to http request method of {_request}\n    set {_body} to http request body of {_request}\n    set {_userAgent} to http request {_request} request header value from key \"User-Agent\"\n    set {_path} to http request context path of {_request}\n    broadcast \"HTTP REQUEST!\"\n    broadcast \"METHOD: %{_method}%\"\n    broadcast \"BDOY: %{_body}%\"\n    broadcast \"UA: %{_userAgent}%\"\n    broadcast \"Context: %{_path}%\"\n    reply {_request} with body \"{\"\"body\"\":\"\"body\"\"}\" and response code 200"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "async_web_request_response",
+      "name": "On Async web request response",
+      "documented": true,
+      "description": [
+        "Fires when web request response received"
+      ],
+      "patterns": [
+        "[skeb] [async] web request response"
+      ],
+      "examples": [
+        "on web request response:\n    set {_response} to event-httpresponse\n    set {_body} to body of {_response}\n    set {_method} to request method of {_response}\n    broadcast \"server: %{_response}'s header value from key \"server\"%\"\n    broadcast \"1: %{_body}%\"\n    broadcast \"2: %status code of {_response}%\"\n    broadcast \"3: %request method of {_response}%\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffStopHttpServer",
+      "name": "Stop http server",
+      "documented": true,
+      "description": [
+        "Stops http server"
+      ],
+      "patterns": [
+        "[skeb] stop http server"
+      ],
+      "examples": [
+        "stop http server"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAsyncWebRequest",
+      "name": "Send a async web request",
+      "documented": true,
+      "description": [
+        "Send a async web request to specified URL.\nResponse can be obtain from HttpResponseEvent."
+      ],
+      "patterns": [
+        "[skeb] send [async] web request [(using|with)] %types.httprequest%"
+      ],
+      "examples": [
+        "command asyncpatch:\n    trigger:\n        set {_request} to new http request with method \"PATCH\"\n        set {_request}'s target url to \"https://domain/\"\n        set {_request}'s header \"Custom\" to \"Test\"\n        set {_request}'s header \"Content-Type\" to \"application/json\"\n        set {_request}'s header \"User-Agent\" to \"SkriptWebAPI/0.1.0\"\n        set {_request}'s body to \"{\"\"json\"\":\"\"test\"\"}\"\n        send async web request with {_request}on web request response:\n    set {_response} to event-httpresponse\n    set {_body} to body of {_response}\n    set {_method} to request method of {_response}\n    broadcast \"server: %{_response}'s header value from key \"server\"%\"\n    broadcast \"1: %{_body}%\"\n    broadcast \"2: %status code of {_response}%\"\n    broadcast \"3: %request method of {_response}%\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetWebRequestURL",
+      "name": "Set web request URL",
+      "documented": true,
+      "description": [
+        "Set web request URL as you specified."
+      ],
+      "patterns": [
+        "[skeb] set %types.httprequest%['s] [target] (url|host) to %text%"
+      ],
+      "examples": [
+        "set {_request} to new http request with method \"PATCH\"\nset {_request}'s target url to \"https://domain/\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStartHttpServer",
+      "name": "Start http server",
+      "documented": true,
+      "description": [
+        "Start http server with custom port and context"
+      ],
+      "patterns": [
+        "[skeb] start http server [(in|on) port %integer%] [[(and|with)] context %text%]"
+      ],
+      "examples": [
+        "start http server in port 9000 with context \"/\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveHttpResponseHeader",
+      "name": "Remove value from response header",
+      "documented": true,
+      "description": [
+        "Removes header value from HTTP request."
+      ],
+      "patterns": [
+        "[skeb] remove [the] (http|api) response %types.httpexchange%['s] header %text%"
+      ],
+      "examples": [
+        "on http request received:\n    set {_request} to event-httpexchange\n    remove http response {_request}'s header \"Header-Key\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRemoveHeaderValue",
+      "name": "Remove header value",
+      "documented": true,
+      "description": [
+        "Removes header value from web request"
+      ],
+      "patterns": [
+        "[skeb] remove [the] %types.httprequest%['s] (header|header properties|header prop) %text%"
+      ],
+      "examples": [
+        "set {_request} to new http request with method \"PUT\"\nset {_request}'s target url to \"https://httpbin.org/put\"\nset {_request}'s header \"Custom\" to \"Test\"\nremove {_request}'s header \"Custom\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetWebRequestBody",
+      "name": "Set web request body",
+      "documented": true,
+      "description": [
+        "Set web request body to specified string"
+      ],
+      "patterns": [
+        "[skeb] set %types.httprequest%['s] (body|contents) to %text%"
+      ],
+      "examples": [
+        "set {_request} to new http request with method \"PATCH\"\nset {_request}'s target url to \"https://domain/\"\nset {_request}'s header \"Custom\" to \"Test\"\nset {_request}'s header \"Content-Type\" to \"application/json\"\nset {_request}'s header \"User-Agent\" to \"SkriptWebAPI/0.1.0\"\nset {_request}'s body to \"{\"\"json\"\":\"\"test\"\"}\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetWebRequestMethod",
+      "name": "Set web request method",
+      "documented": true,
+      "description": [
+        "Set web request method as you specified.\nSupported basic methods and custom methods"
+      ],
+      "patterns": [
+        "[skeb] set %types.httprequest%['s] [request] method to %text%"
+      ],
+      "examples": [
+        "set {_request} to new http requestset {_request}'s request method to \"PATCH\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetHttpResponseHeader",
+      "name": "Set http response header",
+      "documented": true,
+      "description": [
+        "Set HTTP response header to as you specified."
+      ],
+      "patterns": [
+        "[skeb] set [the] (http|api) response %types.httpexchange%['s] header %text% to %text%"
+      ],
+      "examples": [
+        "on http request received:\n    set {_request} to event-httpexchange\n    set http response {_request}'s header \"Custom\" to \"Custom header\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSetHeaderValue",
+      "name": "Set web request header value",
+      "documented": true,
+      "description": [
+        "Set the web request header to specified key and value"
+      ],
+      "patterns": [
+        "[skeb] set [the] %types.httprequest/types.httpresponse%['s] (header|header properties|header prop) %text% to %objects%"
+      ],
+      "examples": [
+        "set {_request} to new http request with method \"GET\"\nset {_request}'s target url to \"https://domain/\"\nset {_request}'s header \"Custom\" to \"Test\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendHttpResponse",
+      "name": "Response to web request",
+      "documented": true,
+      "description": [
+        "Responses request with custom body and response code.\nIf not specify the response code, It will response with a 500."
+      ],
+      "patterns": [
+        "[skeb] [reply|response] %types.httpexchange% [to [the] request sender] [(with|and) body %text%] [(with|and) response code %integer%]"
+      ],
+      "examples": [
+        "on http request received:\n    set {_request} to event-httpexchange\n    reply {_request} with body \"{\"\"body\"\":\"\"body\"\"}\" and response code 200"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprWebRequest",
+      "name": "Send web request",
+      "documented": true,
+      "description": [
+        "Send a normal web request.\nThis method will cause lag spike.\nIf you encountered the lag spike, please use async web request instead."
+      ],
+      "patterns": [
+        "[skeb] response of %types.httprequest%"
+      ],
+      "examples": [
+        "set {_request} to new http request with method \"PATCH\"\nset {_request}'s target url to \"https://domain\"\nset {_request}'s header \"Custom\" to \"Test\"\nset {_request}'s header \"Content-Type\" to \"application/json\"\nset {_request}'s header \"User-Agent\" to \"SkriptWebAPI/0.1.0\"\nset {_request}'s body to \"{\"\"json\"\":\"\"test\"\"}\"\nset {_response} to response of {_request}\nset {_body} to body of {_response}\nbroadcast \"server: %{_response}'s header value from key \"server\"%\"\nbroadcast \"Body: %{_body}%\"\nbroadcast \"Status code: %status code of {_response}%\"\nbroadcast \"Request method: %request method of {_response}%\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "httpresponse"
+    },
+    {
+      "id": "ExprGetResponseBody",
+      "name": "Retrieve body from web request response",
+      "documented": true,
+      "description": [
+        "Retrieve body from web request response"
+      ],
+      "patterns": [
+        "[skeb] body of %types.httpresponse%"
+      ],
+      "examples": [
+        "on web request response:\n    set {_response} to event-httpresponse\n    set {_body} to body of {_response}"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetNewHTTPRequest",
+      "name": "Retrieve the new web request instance",
+      "documented": true,
+      "description": [
+        "Retrieve the new web request instance.\nYou can specify request method. If you don't specified It will use GET as default method\nPatch method is not supported."
+      ],
+      "patterns": [
+        "[skeb] new http request [with method %text%]"
+      ],
+      "examples": [
+        "set {_request} to new http request with method \"PUT\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "httprequest"
+    },
+    {
+      "id": "ExprGetResponseCode",
+      "name": "Retrieve body from web request response",
+      "documented": true,
+      "description": [
+        "Retrieve body from web request response"
+      ],
+      "patterns": [
+        "[skeb] (response|status) code of %types.httpresponse%"
+      ],
+      "examples": [
+        "on web request response:\n    set {_response} to event-httpresponse\n    set {_statusCode} to status code of {_response}"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprGetHTTPRequestMethod",
+      "name": "Get HTTP request method",
+      "documented": true,
+      "description": [
+        "Retrieves request method from HTTP request"
+      ],
+      "patterns": [
+        "[skeb] (http|api) request method of %types.httpexchange%"
+      ],
+      "examples": [
+        "on http request received:\n    set {_request} to event-httpexchange\n    set {_method} to http request method of {_request}"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetHTTPRequestRemoteIP",
+      "name": "Get HTTP Request Remote IP",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skeb] (http|api) (remote|requester|client) ip [address] of %types.httpexchange%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetHTTPRequestBody",
+      "name": "Get HTTP request body",
+      "documented": true,
+      "description": [
+        "Retrieves body from HTTP request"
+      ],
+      "patterns": [
+        "[skeb] (http|api) request (content|body) of %types.httpexchange%"
+      ],
+      "examples": [
+        "on http request received:\n    set {_request} to event-httpexchange\n    set {_body} to http request body of {_request}"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetRequestMethod",
+      "name": "Get request method",
+      "documented": true,
+      "description": [
+        "Get request method of web request/response"
+      ],
+      "patterns": [
+        "[skeb] request method of  %types.httprequest/types.httpresponse%"
+      ],
+      "examples": [
+        "on web request response:\n    set {_response} to event-httpresponse\n    set {_method} to request method of {_response}"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetHTTPRequestContextPath",
+      "name": "Get HTTP request context path",
+      "documented": true,
+      "description": [
+        "Retrieves context path from HTTP request"
+      ],
+      "patterns": [
+        "[skeb] (http|api) request (context path|context|path|contextpath) of %types.httpexchange%"
+      ],
+      "examples": [
+        "on http request received:\n    set {_request} to event-httpexchange\n    set {_path} to http request context path of {_request}"
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetHTTPRequestHeaderValue",
+      "name": "Get HTTP request header value",
+      "documented": true,
+      "description": [
+        "Retrieves header value from HTTP request"
+      ],
+      "patterns": [
+        "[skeb] (http|api) request %types.httpexchange%['s] [request] header value from key %text%"
+      ],
+      "examples": [
+        "on http request received:\n    set {_request} to event-httpexchange\n    set {_userAgent} to http request {_request}'s header value from key \"User-Agent\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGetHeaderValue",
+      "name": "Get header value",
+      "documented": true,
+      "description": [
+        "Get header value from web request/response"
+      ],
+      "patterns": [
+        "[sekb] %types.httprequest/types.httpresponse%['s] header value from key %text%"
+      ],
+      "examples": [
+        "on web request response:\n    set {_response} to event-httpresponse\n    set {_server} to {_response}'s header value from key \"server\""
+      ],
+      "since": [
+        "0.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "httprequest",
+      "name": "httprequest",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "Http request instance"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "httpresponse",
+      "name": "httpresponse",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "Http response instance"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "httpheader",
+      "name": "httpheader",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "Http headers instance"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 27,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

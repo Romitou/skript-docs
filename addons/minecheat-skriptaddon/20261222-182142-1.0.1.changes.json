@@ -1,0 +1,185 @@
+{
+  "formatVersion": 1,
+  "addon": "minecheat-skriptaddon",
+  "generation": "20261222-182142-1.0.1",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ExprPaginatedRecords",
+      "name": "Paginated Records"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestNextPage",
+      "name": "Request Next Page"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAccessToken",
+      "name": "Access Token"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestNickname",
+      "name": "Request Nickname"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestUUID",
+      "name": "Request UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUserEmail",
+      "name": "User Email"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUserNickName",
+      "name": "User Nick Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUserAvatar",
+      "name": "User Avatar"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupId",
+      "name": "Group Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAccessToken_expression",
+      "name": "Access Token"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaginatedSearch",
+      "name": "Paginated Search"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupDescription",
+      "name": "Group Description"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecordSevereness",
+      "name": "Record Severeness"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaginatedTotalPage",
+      "name": "Paginated Total Page"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUserId",
+      "name": "User Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecordWriter",
+      "name": "Record Writer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecordWritten",
+      "name": "Record Written"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupName",
+      "name": "Group Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaginatedSearchType",
+      "name": "Paginated Search Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUserMinecraft",
+      "name": "User Minecraft"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecordGroup",
+      "name": "Record Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecordUsername",
+      "name": "Record Username"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAccessTokenTokenType",
+      "name": "Access Token Token Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaginatedLimit",
+      "name": "Paginated Limit"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecordGroupId",
+      "name": "Record Group Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecordId",
+      "name": "Record Id"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAccessTokenScope",
+      "name": "Access Token Scope"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecordUUID",
+      "name": "Record UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecordShortDescription",
+      "name": "Record Short Description"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaginatedPage",
+      "name": "Paginated Page"
+    },
+    {
+      "category": "type",
+      "id": "accesstoken",
+      "name": "accesstoken"
+    },
+    {
+      "category": "type",
+      "id": "minecheatuser",
+      "name": "minecheatuser"
+    },
+    {
+      "category": "type",
+      "id": "minecheatgroup",
+      "name": "minecheatgroup"
+    },
+    {
+      "category": "type",
+      "id": "minecheatgrouprecord",
+      "name": "minecheatgrouprecord"
+    },
+    {
+      "category": "type",
+      "id": "paginatedgrouprecord",
+      "name": "paginatedgrouprecord"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

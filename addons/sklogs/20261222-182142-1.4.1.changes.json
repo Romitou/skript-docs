@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "addon": "sklogs",
+  "generation": "20261222-182142-1.4.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "log",
+      "name": "On Log"
+    },
+    {
+      "category": "effect",
+      "id": "EffLogMessage",
+      "name": "Log Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastLogMessage",
+      "name": "Last Logged Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLogMessage",
+      "name": "Logged Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLogLevel",
+      "name": "Log Level"
+    },
+    {
+      "category": "type",
+      "id": "loglevel",
+      "name": "Log Level"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

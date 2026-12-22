@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-anvilgui",
+  "generation": "20261222-182142-1.4",
+  "added": [
+    {
+      "category": "event",
+      "id": "on_anvilgui_close",
+      "name": "On On AnvilGUI Close"
+    },
+    {
+      "category": "event",
+      "id": "on_anvilgui_click",
+      "name": "On On AnvilGUI Click"
+    },
+    {
+      "category": "effect",
+      "id": "EffOpenAnvilGUI",
+      "name": "Open Anvil GUI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewAnvilGUI",
+      "name": "New Anvil GUI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGUITitle",
+      "name": "Anvil GUI Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGUIText",
+      "name": "Anvil GUI Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGUIItemOutput",
+      "name": "Anvil GUI Item Output"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGUIItemRight",
+      "name": "Anvil GUI Item Right"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGUIItemLeft",
+      "name": "Anvil GUI Item Left"
+    },
+    {
+      "category": "type",
+      "id": "virtualanvil",
+      "name": "anvil gui"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

@@ -1,0 +1,691 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkGrpc",
+    "version": "0.0.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondMetadataKeyIsSet",
+      "name": "gRPC Metadata Key Is Set",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[g]rpc metadata key[s] %types.grpcmetadatakey% (is|are) set in %types.grpcmetadata%",
+        "[g]rpc metadata key[s] %types.grpcmetadatakey% (isn't|is not|aren't|are not) set in %types.grpcmetadata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffReturnGrpcResponse",
+      "name": "Return gRPC Response",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "return [g]rpc response[s] %types.protobufmessage%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffReturnCallCredentialsResult",
+      "name": "gRPC Return Call Credentials Result",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "return [[g]rpc] call credentials result %types.grpcmetadata/types.grpcstatus%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShutdownChannel",
+      "name": "Shutdown gRPC Channel",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "(shutdown|close) [g]rpc channel %types.grpcchannel%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStartServer",
+      "name": "Start gRPC Server",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "start [g]rpc server %types.grpcserver%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShutdownServer",
+      "name": "Shutdown gRPC Server",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "(shutdown|close) [g]rpc server %types.grpcserver%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAttachToClientCall",
+      "name": "Attach to gRPC Client Call",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "attach %types.grpcmetadata/types.grpccalloptions% to [intercepted] client call"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAttachToServerCall",
+      "name": "Attach to gRPC Server Call",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "attach %types.grpccontext% to [intercepted] server call"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCloseServerCall",
+      "name": "Close gRPC Server Call",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "close [intercepted] server call with [status] %types.grpcstatus% and [trailers] %types.grpcmetadata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffCompleteStream",
+      "name": "Complete gRPC Stream",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "(complete|close) [g]rpc stream %types.grpcstream% [with error %types.grpcstatus%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSendStreamMessage",
+      "name": "Send gRPC Stream Message",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "send %types.protobufmessage% (on|to) [g]rpc stream %types.grpcstream%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprCurrentContext",
+      "name": "Current gRPC Context",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "current [g]rpc context"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Context"
+    },
+    {
+      "id": "ExprServerInterceptor",
+      "name": "gRPC Server Interceptor",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[[g]rpc] server interceptor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Server Interceptor"
+    },
+    {
+      "id": "ExprInsecureChannelCredentials",
+      "name": "Insecure gRPC Channel Credentials",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "insecure [[g]rpc] channel credentials"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Channel Credentials"
+    },
+    {
+      "id": "ExprCallOptions",
+      "name": "gRPC Call Options",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[[g]rpc] call options"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Call Options"
+    },
+    {
+      "id": "ExprClientInterceptor",
+      "name": "gRPC Client Interceptor",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[[g]rpc] client interceptor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Client Interceptor"
+    },
+    {
+      "id": "ExprNewMetadata",
+      "name": "New gRPC Metadata",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[new] [g]rpc metadata"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Metadata"
+    },
+    {
+      "id": "ExprCallCredentials",
+      "name": "gRPC Call Credentials",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[async] [[g]rpc] call credentials"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Call Credentials"
+    },
+    {
+      "id": "ExprNewChannel",
+      "name": "New gRPC Channel",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[new] [g]rpc channel"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Channel"
+    },
+    {
+      "id": "ExprInsecureServerCredentials",
+      "name": "Insecure gRPC Server Credentials",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "insecure [[g]rpc] server credentials"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Server Credentials"
+    },
+    {
+      "id": "ExprMetadataKeys",
+      "name": "gRPC Metadata Keys",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[all] [g]rpc metadata keys (in|of) %types.grpcmetadata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Metadata Key"
+    },
+    {
+      "id": "ExprTlsChannelCredentials",
+      "name": "TLS gRPC Channel Credentials",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "(tls|ssl) [[g]rpc] channel credentials [trusting [root] cert[ificate] %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Channel Credentials"
+    },
+    {
+      "id": "ExprNewServer",
+      "name": "New gRPC Server",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[new] [g]rpc server with service[s] %*texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Server"
+    },
+    {
+      "id": "ExprTlsServerCredentials",
+      "name": "TLS gRPC Server Credentials",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "(tls|ssl) [[g]rpc] server credentials using cert[ificate] [chain] %text% [and] [private] key %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Server Credentials"
+    },
+    {
+      "id": "ExprGrpcStatus",
+      "name": "gRPC Status",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[g]rpc status %types.grpcstatuscode% [with description %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Status"
+    },
+    {
+      "id": "ExprContextKeyValue",
+      "name": "gRPC Context Key Value",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "value of [g]rpc context key %types.grpccontextkey% [in %types.grpccontext%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprMetadataValue",
+      "name": "gRPC Metadata Value",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[g]rpc metadata value[s] of %types.grpcmetadatakey% in %types.grpcmetadata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprNewContextKey",
+      "name": "New gRPC Context Key",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[new] [g]rpc context key %text% [with default [value] %object%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Context Key"
+    },
+    {
+      "id": "ExprAsyncRpcStream",
+      "name": "Async gRPC Request Stream",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[async] [request] stream for [g]rpc %*text% using %types.grpcchannel% [with %types.grpccalloptions%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Stream"
+    },
+    {
+      "id": "ExprContextWithKeyValue",
+      "name": "gRPC Context With Key Value",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[new] g[rpc] context from %types.grpccontext% with %types.grpccontextkey% set to %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Context"
+    },
+    {
+      "id": "ExprRpcResponse",
+      "name": "gRPC Response",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "response[s] of [g]rpc %*text% for [request] %types.protobufmessage% using %types.grpcchannel% [with %types.grpccalloptions%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Protobuf Message"
+    },
+    {
+      "id": "ExprGrpcStatusCode",
+      "name": "gRPC Status Code",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[the] code of %types.grpcstatus%",
+        "%types.grpcstatus%'[s] code"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gRPC Status Code"
+    },
+    {
+      "id": "ExprGrpcStatusDescription",
+      "name": "gRPC Status Description",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[the] description of %types.grpcstatus%",
+        "%types.grpcstatus%'[s] description"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecRpcHandler",
+      "name": "gRPC Handler",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[g]rpc %*text% handler for %types.grpcserver%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecAsyncRpc",
+      "name": "Async gRPC Request",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[async] [g]rpc %*text% for [request] %types.protobufmessage% using %types.grpcchannel% [with %types.grpccalloptions%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "grpcchannel",
+      "name": "gRPC Channel",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcchannel"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcchannelcredentials",
+      "name": "gRPC Channel Credentials",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcchannelcredentials"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpccalloptions",
+      "name": "gRPC Call Options",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpccalloptions"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpccallcredentials",
+      "name": "gRPC Call Credentials",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpccallcredentials"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcclientinterceptor",
+      "name": "gRPC Client Interceptor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcclientinterceptor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcmethoddescriptor",
+      "name": "gRPC Method Descriptor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcmethoddescriptor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcrequestinfo",
+      "name": "gRPC Request Info",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcrequestinfo"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcstream",
+      "name": "gRPC Stream",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcstream"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcstatus",
+      "name": "gRPC Status",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcstatus"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcstatuscode",
+      "name": "gRPC Status Code",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "out_of_range, internal, unavailable, permission_denied, aborted, invalid_argument, data_loss, unknown, resource_exhausted, unauthenticated, unimplemented, cancelled, already_exists, ok, not_found, deadline_exceeded, failed_precondition"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpccontext",
+      "name": "gRPC Context",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpccontext"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpccontextkey",
+      "name": "gRPC Context Key",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpccontextkey"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcmetadata",
+      "name": "gRPC Metadata",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcmetadata"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcmetadatakey",
+      "name": "gRPC Metadata Key",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcmetadatakey"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcserver",
+      "name": "gRPC Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcserver"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcservercredentials",
+      "name": "gRPC Server Credentials",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcservercredentials"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcserverinterceptor",
+      "name": "gRPC Server Interceptor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcserverinterceptor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "grpcservercall",
+      "name": "gRPC Server Call",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "grpcservercall"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 53,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

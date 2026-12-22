@@ -1,0 +1,170 @@
+{
+  "formatVersion": 1,
+  "addon": "skcoapi",
+  "generation": "20261222-182142-v0.3.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "logging_action",
+      "name": "On Logging Action"
+    },
+    {
+      "category": "condition",
+      "id": "CondLoggingSucceeded",
+      "name": "Logging Succeeded"
+    },
+    {
+      "category": "condition",
+      "id": "CondEnabled",
+      "name": "CoreProtect Is Enabled"
+    },
+    {
+      "category": "condition",
+      "id": "CondRolledBack",
+      "name": "Is Rolled Back"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlaced",
+      "name": "Has Placed/Built"
+    },
+    {
+      "category": "condition",
+      "id": "CondRemoved",
+      "name": "Has Broken/Removed"
+    },
+    {
+      "category": "effect",
+      "id": "EffTestAPI",
+      "name": "Test CoreProtect API"
+    },
+    {
+      "category": "effect",
+      "id": "EffPurge",
+      "name": "Purge CoreProtect Data"
+    },
+    {
+      "category": "effect",
+      "id": "EffLogCommand",
+      "name": "Log Executed"
+    },
+    {
+      "category": "effect",
+      "id": "EffLogChat",
+      "name": "Log Said"
+    },
+    {
+      "category": "effect",
+      "id": "EffLogInteraction",
+      "name": "Log Interaction"
+    },
+    {
+      "category": "effect",
+      "id": "EffLogContainerTransaction",
+      "name": "Log Container Transaction"
+    },
+    {
+      "category": "effect",
+      "id": "EffLogPlacement",
+      "name": "Log Placement"
+    },
+    {
+      "category": "effect",
+      "id": "EffLogRemoval",
+      "name": "Log Broke/Removed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResults",
+      "name": "Results"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAPIVersion",
+      "name": "CoreProtect API Version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPreLogUserName",
+      "name": "User/Player Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprQueueLookup",
+      "name": "Lookup Queue"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionLookup",
+      "name": "Lookup Sessions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockLookup",
+      "name": "Lookup On Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActionString",
+      "name": "Action String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerName",
+      "name": "User/Player Name of Log"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoggedBlockData",
+      "name": "Logged Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockType",
+      "name": "Block Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActionId",
+      "name": "Action ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockLocation",
+      "name": "Block Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDate",
+      "name": "Date"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoggedWorldName",
+      "name": "Logged World Name"
+    },
+    {
+      "category": "section",
+      "id": "EffSecRollback",
+      "name": "Rollback"
+    },
+    {
+      "category": "section",
+      "id": "EffSecLookup",
+      "name": "Lookup"
+    },
+    {
+      "category": "section",
+      "id": "EffSecRestore",
+      "name": "Restore"
+    },
+    {
+      "category": "type",
+      "id": "coreprotectlog",
+      "name": "CoreProtect Log"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

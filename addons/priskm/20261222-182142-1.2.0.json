@@ -1,0 +1,315 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "PriSKm",
+    "version": "1.2.0",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "thunder_state_change",
+      "name": "On Thunder State Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[on] thunder [state] change",
+        "[on] change [state [of]] thunder"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "player_inventory_craft",
+      "name": "On Player Inventory Craft",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[on] craft[ing] in player[[']s] inv[entory]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "vault_display_item-2",
+      "name": "On Vault Display Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[on] vault display[ing] item",
+        "[on] display[ing] vault item"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "IsBlockClipping",
+      "name": "Is Block Clipping",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% is (block clipping|clipping through blocks)",
+        "%player% is not (block clipping|clipping through blocks)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CanBreakBlock",
+      "name": "Can Break Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stack% can break %block%",
+        "%item stack% can( not|[']t) break %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "ServerPing",
+      "name": "Server Ping",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "ping server %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PlayerBreakBlock",
+      "name": "Player Break Block",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(make|force) %player% [to] break [block] %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ServerExpr",
+      "name": "Server Expr",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.server"
+    },
+    {
+      "id": "MaximumAir",
+      "name": "Maximum Air",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] max[imum] air of %living entity%",
+        "[the] %living entity%['s] max[imum] air"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ServerPlayerCount",
+      "name": "Server Player Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player count of %server%",
+        "%server%['s] player count"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "DripstoneThickness",
+      "name": "Dripstone Thickness",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [dripstone] thickness of %block%",
+        "%block%['s] [dripstone] thickness"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "types.dripstonethickness"
+    },
+    {
+      "id": "ServerMOTD",
+      "name": "Server MOTD",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "motd of %server%",
+        "%server%['s] motd"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "EntityEyeHeight",
+      "name": "Entity Eye Height",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] eye height of %entity%",
+        "[the] %entity%['s] eye height"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    },
+    {
+      "id": "ServerVersion",
+      "name": "Server Version",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "version of %server%",
+        "%server%['s] version"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "PlayerEnderPearls",
+      "name": "Player Ender Pearls",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [ender] pearl[s] of %player%",
+        "[the] %player%['s] [ender] pearl[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Projectile"
+    },
+    {
+      "id": "ServerMaxCount",
+      "name": "Server Max Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "max[imum] player[s] [count] of %server%",
+        "%server%['s] max[imum] player[s] [count]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ServerOnline",
+      "name": "Server Online",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "online [status] of %server%",
+        "%server%['s] online [status]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ServerPingTime",
+      "name": "Server Ping Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "ping [time] of %server%",
+        "%server%['s] ping [time]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number"
+    },
+    {
+      "id": "ThunderState",
+      "name": "Thunder State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] thunder state of %world%",
+        "%world%['s] thunder state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "SwimmingState",
+      "name": "Swimming State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] swim[ming] state of %player%",
+        "[the] %player%['s] swim[ming] state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "PickupState",
+      "name": "Pickup State",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [item] pick[ ]up state of %player%",
+        "[the] %player%['s] [item] pick[ ]up state"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 21,
+    "ambiguous": 0,
+    "undocumented": 21
+  }
+}

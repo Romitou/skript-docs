@@ -1,0 +1,777 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "repack",
+    "version": "1.1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "repack_join",
+      "name": "On Repack Join",
+      "documented": true,
+      "description": [
+        "Fires once a joining player's client has loaded the resource pack (or refused it, failed, timed out, or was never sent one). The normal join event fires before the pack, so use this for GUIs, screen effects and custom blocks. The repack join reason is loaded, failed, timeout or not sent."
+      ],
+      "patterns": [
+        "repack join"
+      ],
+      "examples": [
+        "on repack join:"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "custom_block_action",
+      "name": "On Custom Block Action",
+      "documented": true,
+      "description": [
+        "Fires for everything that happens to a custom block's proxy block: break, explode, piston, burn and more."
+      ],
+      "patterns": [
+        "custom block break start [of %texts%]",
+        "custom block break [of %texts%]",
+        "custom block explode [of %texts%]",
+        "custom block piston [of %texts%]",
+        "custom block burn [of %texts%]",
+        "custom block entity change [of %texts%]",
+        "custom block entity interact [of %texts%]",
+        "custom block fade [of %texts%]",
+        "custom block fluid [of %texts%]",
+        "custom block bucket [of %texts%]",
+        "custom block grow [of %texts%]",
+        "custom block physics [of %texts%]",
+        "custom block broken by block [of %texts%]"
+      ],
+      "examples": [
+        "on custom block explode of \"table\":"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "custom_block_interact",
+      "name": "On Custom Block Interact",
+      "documented": true,
+      "description": [
+        "Fires when a player clicks a custom block."
+      ],
+      "patterns": [
+        "custom block (interact|click) [of %texts%]"
+      ],
+      "examples": [
+        "on custom block interact of \"table\":"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    },
+    {
+      "id": "custom_gui_action",
+      "name": "On Custom GUI Action",
+      "documented": true,
+      "description": [
+        "Fires when an `event: name` action of a GUI file runs."
+      ],
+      "patterns": [
+        "custom gui action [of %texts%]"
+      ],
+      "examples": [
+        "on custom gui action of \"buy\":"
+      ],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondPlayerEffects",
+      "name": "Player Has Pack / Can See Screen Effects",
+      "documented": true,
+      "description": [
+        "Checks whether a player has loaded the Repack resource pack, or whether their client can show screen effects (ripples, shake, impact frames).",
+        "Screen effects need the pack loaded on a 1.21.6 or newer client, and Fabulous! graphics before 26.3."
+      ],
+      "patterns": [
+        "%players% (has|have) [loaded] [the] repack pack",
+        "%players% (hasn't|has not|haven't|have not|doesn't have|does not have|don't have|do not have) [loaded] [the] repack pack",
+        "%players% (can|are able to) see [repack] screen effects",
+        "%players% (can't|cannot|can not|are not able to) see [repack] screen effects"
+      ],
+      "examples": [
+        "if player has the repack pack:",
+        "if player does not have the repack pack:",
+        "if victim can see screen effects:",
+        "if player can't see screen effects:"
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsCustomBlock",
+      "name": "Is Custom Block",
+      "documented": true,
+      "description": [
+        "Checks whether a block is a Repack custom block, optionally one with a given id."
+      ],
+      "patterns": [
+        "%blocks% (is|are) [a] custom block[s] [with id %text%]",
+        "%blocks% (isn't|is not|aren't|are not) [a] custom block[s] [with id %text%]"
+      ],
+      "examples": [
+        "if event-block is a custom block:",
+        "if target block is a custom block with id \"table\":",
+        "if event-block is not a custom block:"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffRemoveCustomBlock",
+      "name": "Remove Custom Block",
+      "documented": true,
+      "description": [
+        "Removes the custom block at locations, without dropping anything."
+      ],
+      "patterns": [
+        "remove [the] custom block[s] at %locations%"
+      ],
+      "examples": [
+        "remove custom block at player's target block"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffRegisterCustomBlock",
+      "name": "Register Custom Block",
+      "documented": true,
+      "description": [
+        "Registers a custom block for this run of the server (it is not saved), unregisters one, or reads the block files again."
+      ],
+      "patterns": [
+        "register [a] custom block %text% [(with|using) model %text%]",
+        "unregister [a] custom block %text%",
+        "reload custom blocks"
+      ],
+      "examples": [
+        "register custom block \"temp\" using model \"table\"",
+        "unregister custom block \"temp\"",
+        "reload custom blocks"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffBlockAnimation",
+      "name": "Play Block Animation",
+      "documented": true,
+      "description": [
+        "Plays a Blockbench animation of a custom block's model on the block at a location, or stops it. The mode says how it repeats: loop, once (then settles back into the model's own pose) or hold (stays in the last pose).",
+        "Not saved: the block goes back to its idle animation or pose when it is shown again."
+      ],
+      "patterns": [
+        "play [the] animation %text% [as (loop|once|hold)] on [the] custom block[s] at %locations%",
+        "stop [the] animation of [the] custom block[s] at %locations%"
+      ],
+      "examples": [
+        "play the animation \"spin\" on the custom block at player's target block",
+        "play the animation \"open\" as once on the custom block at {_spot}",
+        "stop the animation of the custom block at {_spot}"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffGui",
+      "name": "Custom GUI Effects",
+      "documented": true,
+      "description": [
+        "Opens, closes and refreshes custom GUIs, removes their slots, pauses and resumes a player's GUI code, and cancels a close.",
+        "Pausing holds the open and close code and slot actions of a player's GUIs while you switch screens, so the old one's close code does not run. Always resume."
+      ],
+      "patterns": [
+        "(open|show|display) [[custom] gui] %types.customgui% (to|for) %players%",
+        "close [custom] gui (of|for) %players%",
+        "(pause|resume) [custom] gui [events] (of|for) %players%",
+        "refresh [[custom] gui] %types.customgui%",
+        "(unmake|unformat|remove) [the] [custom] gui slot[s] %integers/texts% [in %types.customgui%]",
+        "(unmake|unformat|remove) all [[of] the] [custom] gui slots [in %types.customgui%]",
+        "(cancel|uncancel) [the] [custom] gui clos(e|ing)",
+        "(open|show|display) [custom] gui %text% (to|for) %players%"
+      ],
+      "examples": [
+        "open custom gui \"shop\" to player",
+        "open the last created custom gui to player",
+        "close custom gui for player",
+        "refresh custom gui {_gui}",
+        "unmake custom gui slot \"a\"",
+        "pause custom gui events of player",
+        "resume custom gui events of player",
+        "create a custom gui with a chest with 3 rows:",
+        "    run on custom gui close:",
+        "        cancel custom gui closing"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSkybox",
+      "name": "Set Skybox",
+      "documented": true,
+      "description": [
+        "Makes players see a skybox from the skyboxes folder, hides their skybox, or goes back to the one that fits where they are. Not saved: it lasts until they leave.",
+        "Needs the pack loaded on a 1.21.6 or newer client."
+      ],
+      "patterns": [
+        "set %players%'[s] skybox to %text%",
+        "hide %players%'[s] skybox",
+        "reset %players%'[s] skybox"
+      ],
+      "examples": [
+        "set player's skybox to \"stars\"",
+        "hide player's skybox",
+        "reset player's skybox"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffPlaceCustomBlock",
+      "name": "Place Custom Block",
+      "documented": true,
+      "description": [
+        "Places a custom block at locations, facing a yaw (the placing player's yaw by default)."
+      ],
+      "patterns": [
+        "place [a] custom block %text% at %locations% [facing %number%]"
+      ],
+      "examples": [
+        "place custom block \"table\" at player's location",
+        "place custom block \"table\" at block above player's target block facing player's yaw"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEditCustomBlock",
+      "name": "Edit Custom Block",
+      "documented": true,
+      "description": [
+        "Creates a custom block from a model in the models folder, or changes a block file: any option of a block file, its item, its recipe.",
+        "Changes are saved to plugins/Repack/blocks/\u003cid\u003e.yml and loaded at once. A problem with a value is written to the console."
+      ],
+      "patterns": [
+        "create [a] custom block %text% (with|using) model %text%",
+        "set custom block %text%'s option %text% to %objects%",
+        "set custom block %text%'s item to %item type%",
+        "set custom block %text%'s item to %item type% without [the] block['s] model",
+        "set custom block %text%'s recipe to %item types% [with amount %number%]",
+        "clear custom block %text%'s item",
+        "clear custom block %text%'s recipe"
+      ],
+      "examples": [
+        "create custom block \"chair\" with model \"chair\"",
+        "set custom block \"chair\"'s option \"breaking.time\" to 2",
+        "set custom block \"chair\"'s item to a stick",
+        "set custom block \"chair\"'s recipe to 4 oak planks and a stick",
+        "clear custom block \"chair\"'s recipe"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffEditCustomItem",
+      "name": "Edit Custom Item",
+      "documented": true,
+      "description": [
+        "Creates, registers or changes a custom item: its name, lore, glint, base item, model, or any option of its item file.",
+        "The base item of `create` is an item type, so `emerald named \"Ruby\"` makes an emerald based item that is called Ruby. `create` writes plugins/Repack/items/\u003cid\u003e.yml, replacing an item that already has the id. `register` only lasts until the next reload."
+      ],
+      "patterns": [
+        "create [a] custom item %text% [(with|using) base item %item type%] [named %text%] [(and|with) model %text%]",
+        "register [a] custom item %text% (with|using) base %text% [(and|with) model %text%]",
+        "unregister [a] custom item %text%",
+        "set custom item %text%'s name to %text%",
+        "set custom item %text%'s lore to %texts%",
+        "set custom item %text%'s glint to %boolean (yes/no)%",
+        "set custom item %text%'s base to %text%",
+        "set custom item %text%'s model to %text%",
+        "set custom item %text%'s option %text% to %objects%",
+        "clear custom item %text%'s (name|lore|model)"
+      ],
+      "examples": [
+        "create custom item \"ruby\" with base item emerald",
+        "create custom item \"ruby\" with base item emerald named \"\u0026cRuby\"",
+        "set custom item \"ruby\"'s name to \"\u0026cRuby\"",
+        "set custom item \"ruby\"'s lore to \"\u00267A shiny stone\" and \"\u00267found deep down\"",
+        "set custom item \"ruby\"'s glint to true",
+        "clear custom item \"ruby\"'s lore"
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffSpawnRipple",
+      "name": "Spawn Ripple",
+      "documented": true,
+      "description": [
+        "Spawns a ripple in the world that distorts the screen of players who have the pack, in a color (hex) and growing to a radius in blocks over a number of ticks. Up to 256 ripples show at once."
+      ],
+      "patterns": [
+        "spawn [a] ripple at %locations% with colo[u]r %text% radius %number% lasting %number% tick[s]"
+      ],
+      "examples": [
+        "spawn a ripple at victim's location with color \"55CCFF\" radius 6 lasting 30 ticks"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffImpactScene",
+      "name": "Impact Scene",
+      "documented": true,
+      "description": [
+        "Builds a named scene of focus points, plays it for players, or clears it. A scene is also loaded from plugins/Repack/impacts/\u003cid\u003e.yml."
+      ],
+      "patterns": [
+        "add [a|an] %text% focus [point[s]] [of size %number%] [angled %number% degrees] at %locations% to [the] impact scene %text%",
+        "clear [the] impact scene %text%",
+        "(play|show) [the] impact scene %text% for %players% [lasting %number% tick[s]] [in colo[u]r %text%]"
+      ],
+      "examples": [
+        "add a \"radial\" focus point of size 4 at player's location to the impact scene \"boom\"",
+        "play the impact scene \"boom\" for player lasting 4 ticks in color \"FFFFFF\"",
+        "clear the impact scene \"boom\""
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffShake",
+      "name": "Screen Shake",
+      "documented": true,
+      "description": [
+        "Shakes players' screens at a strength from 0 to 1 for a number of ticks, fading out. Rate (how fast it jitters), balance (up and down against sideways; 0.5 is even) and roll (how much it turns the picture) are optional, each 0 to 1.",
+        "Needs the pack loaded on a 1.21.6 or newer client (Fabulous! graphics before 26.3), and the repack.distortion.shake permission for the command."
+      ],
+      "patterns": [
+        "shake %players%'[s] screen with strength %number% for %number% tick[s] [at rate %number%] [with balance %number%] [with roll %number%]",
+        "stop shaking %players%'[s] screen"
+      ],
+      "examples": [
+        "shake player's screen with strength 0.5 for 20 ticks",
+        "shake victim's screen with strength 0.6 for 12 ticks at rate 0.8 with balance 0.3 with roll 0.5",
+        "stop shaking player's screen"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffImpact",
+      "name": "Impact Frame",
+      "documented": true,
+      "description": [
+        "Plays a short black and white impact frame on players' screens: focus points of a type (radial, explosion, lightning, splotch, slash, lines, shatter, stretched) pointing at locations. More focus points can be added to the frame that is running.",
+        "Needs the pack loaded on a 1.21.6 or newer client (Fabulous! graphics before 26.3)."
+      ],
+      "patterns": [
+        "(play|show) [a|an] impact frame for %players% lasting %number% tick[s] [in colo[u]r %text%] with [a|an] %text% focus [point[s]] [of size %number%] [angled %number% degrees] at %locations%",
+        "add [a|an] %text% focus [point[s]] [of size %number%] [angled %number% degrees] at %locations% to [the] impact frame of %players%",
+        "stop [the] impact frame[s] of %players%"
+      ],
+      "examples": [
+        "play an impact frame for player lasting 4 ticks with an \"explosion\" focus point of size 6 at player's location",
+        "add a \"lightning\" focus point of size 8 at player's location to the impact frame of player",
+        "stop the impact frame of player"
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTextRule",
+      "name": "Text Rule",
+      "documented": true,
+      "description": [
+        "Registers a text rule: text drawn in the rule's marker color is moved to an anchor of the screen (like the middle bottom), with an offset, scale and color. Or unregisters rules. Needs a pack build and push to take effect."
+      ],
+      "patterns": [
+        "register [a] text rule %text% (at|anchored to) [the] %text% [offset %number%, %number%] [from [the] %text%] [scaled %number%] [colo[u]red %text%]",
+        "unregister [the] text rule[s] %texts%"
+      ],
+      "examples": [
+        "register a text rule \"myscript:mana\" at \"bottom center\" offset -91, -40 from \"top center\" colored \"55AAFF\"",
+        "unregister the text rule \"myscript:mana\""
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprRipples",
+      "name": "Active / Maximum Ripples",
+      "documented": true,
+      "description": [
+        "How many ripples are showing, and the most that can show at once (256)."
+      ],
+      "patterns": [
+        "[the] number of active ripples",
+        "[the] max[imum] number of ripples"
+      ],
+      "examples": [
+        "send \"%the number of active ripples% of %the maximum number of ripples% ripples are in use.\" to player"
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprCustomBlockIds",
+      "name": "Custom Block IDs",
+      "documented": true,
+      "description": [
+        "The ids of all custom blocks."
+      ],
+      "patterns": [
+        "[all [of the]] custom block ids"
+      ],
+      "examples": [
+        "send \"Custom blocks: %all custom block ids%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGuiIds",
+      "name": "Custom GUI IDs",
+      "documented": true,
+      "description": [
+        "The ids of all custom GUIs: the files in the guis folder (not templates) and the ones registered by id."
+      ],
+      "patterns": [
+        "[all [of the]] custom gui ids"
+      ],
+      "examples": [
+        "send \"GUIs: %all custom gui ids%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprRepackJoinReason",
+      "name": "Repack Join Reason",
+      "documented": true,
+      "description": [
+        "Why an `on repack join` event fired: \"loaded\", or the reason the pack did not load (failed, timed out, none is sent)."
+      ],
+      "patterns": [
+        "[the] repack join reason"
+      ],
+      "examples": [
+        "on repack join:",
+        "    send \"Pack: %the repack join reason%\" to player"
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTextRuleMarker",
+      "name": "Text Rule Marker",
+      "documented": true,
+      "description": [
+        "The marker color text must be drawn in for a text rule to move it, as a color code to put in front of the text. Empty when there is no such rule."
+      ],
+      "patterns": [
+        "[the] text rule marker [colo[u]r] of %text%"
+      ],
+      "examples": [
+        "set {_marker} to the text rule marker of \"myscript:mana\"",
+        "send \"%{_marker}%Mana 20/20\" to player"
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGuiLayout",
+      "name": "Custom GUI Layout / Title",
+      "documented": true,
+      "description": [
+        "The layout (one text per row, a character per slot) or the title of a custom GUI. Both can be set. Slots stay defined when the layout changes, so setting a layout can bring slots into view. A new title applies the next time the GUI opens."
+      ],
+      "patterns": [
+        "[custom] gui (layout|shape)[s] of %types.customgui%",
+        "%types.customgui%'[s] [custom] gui (layout|shape)[s]",
+        "custom gui (title|name) of %types.customgui%",
+        "%types.customgui%'[s] custom gui (title|name)"
+      ],
+      "examples": [
+        "set custom gui layout of {_gui} to \"#########\" and \"#   a   #\" and \"#########\"",
+        "set custom gui title of {_gui} to \"\u00266Shop\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCustomBlockId",
+      "name": "Custom Block Id",
+      "documented": true,
+      "description": [
+        "The Repack id of a custom block, or nothing when the block is not one."
+      ],
+      "patterns": [
+        "[the] custom block id of %block%",
+        "%block%'s custom block id"
+      ],
+      "examples": [
+        "send \"Custom block id: %custom block id of event-block%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprGuiEvent",
+      "name": "Custom GUI Click Values",
+      "documented": true,
+      "description": [
+        "In a slot's code, the slot that was clicked: its index, its layout character, and the `tags` of its slot. In a custom gui action event, what a dialog or anvil collected (`the gui input \"amount\"`, or `the gui input` for an anvil's text)."
+      ],
+      "patterns": [
+        "[the] gui slot (index|number)",
+        "[the] gui slot id",
+        "[the] gui input [%text%]",
+        "[the] gui slot tag %text%"
+      ],
+      "examples": [
+        "send \"slot %gui slot index%, character %gui slot id%\" to player",
+        "send \"price: %gui slot tag \"price\"%\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprGui",
+      "name": "Custom GUI",
+      "documented": true,
+      "description": [
+        "A custom GUI: the one the code is about (the last created, or the one a click happened in), one by its id (a GUI made in code, or a copy of a file in the guis folder), or the one a player has open."
+      ],
+      "patterns": [
+        "[the] (last[ly] [created]|current) custom gui",
+        "[the] custom gui with id[entifier] %text%",
+        "[the] custom gui of %player%"
+      ],
+      "examples": [
+        "set {_gui} to the custom gui with id \"shop\"",
+        "open the last created custom gui to player",
+        "close the custom gui of player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Custom GUI"
+    },
+    {
+      "id": "ExprRepackIds",
+      "name": "Repack IDs",
+      "documented": true,
+      "description": [
+        "Lists of ids: custom items, skyboxes, the animations of a custom block's model, text rules and impact scenes."
+      ],
+      "patterns": [
+        "[all [of the]] custom item ids",
+        "[all [of the]] skybox ids",
+        "[all [of the]] animations of [the] custom block %text%",
+        "[all [of the]] text rule ids",
+        "[all [of the]] impact scene ids"
+      ],
+      "examples": [
+        "send \"Items: %all custom item ids%\" to player",
+        "send \"Skies: %all skybox ids%\" to player",
+        "send \"Animations: %all animations of custom block \"table\"%\" to player"
+      ],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCustomBlockItem",
+      "name": "Custom Block / Item Item",
+      "documented": true,
+      "description": [
+        "The item that places a custom block, or a custom item, in an amount."
+      ],
+      "patterns": [
+        "[the] custom block item %text% [(x|times) %number%]",
+        "[the] custom item %text% [(x|times) %number%]"
+      ],
+      "examples": [
+        "give player custom block item \"table\" x 2",
+        "give player custom item \"ruby\" x 3"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Type"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecGuiRun",
+      "name": "Custom GUI Open / Close Code",
+      "documented": true,
+      "description": [
+        "Code a custom GUI runs when it opens or closes, written inside the `create custom gui` section. `cancel custom gui closing` in the close code keeps the screen open."
+      ],
+      "patterns": [
+        "run (on|when) [custom] gui (open|close)"
+      ],
+      "examples": [
+        "create a custom gui with a chest with 3 rows:",
+        "    run on custom gui close:",
+        "        send \"Come back soon!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecMakeSlot",
+      "name": "Make Custom GUI Slot",
+      "documented": true,
+      "description": [
+        "Puts an item in the slots a layout character stands for (a text), in a slot number, or in the next free slot. With a colon, the code inside runs when the slot is clicked. A slot is locked unless it says removable."
+      ],
+      "patterns": [
+        "(make|format) [the] [custom] gui slot[s] %integers/texts% [in %types.customgui%] (with|to) [(removable|stealable)] %item type%",
+        "(make|format) [the] next [custom] gui slot [in %types.customgui%] (with|to) [(removable|stealable)] %item type%"
+      ],
+      "examples": [
+        "make custom gui slot \"a\" with diamond named \"\u0026bBuy\":",
+        "    send \"slot %gui slot index%\" to player",
+        "make next custom gui slot with emerald",
+        "make custom gui slot 13 with removable air"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SecCreateGui",
+      "name": "Create Custom GUI",
+      "documented": true,
+      "description": [
+        "Creates a custom GUI: a chest, hopper, dispenser or dropper with a layout, or a copy of a GUI file or template. Code inside the section fills it in with `make custom gui slot` and `run on custom gui open/close`. Open it with `open ... to player`."
+      ],
+      "patterns": [
+        "create [a] [new] custom gui [with id[entifier] %text%] with [a] (chest|hopper|dispenser|dropper) [[inventory] with %number% row[s]] [(named|titled) %text%] [(and|with) (layout|shape) %texts%] [(and|with) removable items]",
+        "create [a] [new] custom gui [with id[entifier] %text%] from [template] %text% [(named|titled) %text%]"
+      ],
+      "examples": [
+        "create a custom gui with id \"shop\" with a chest with 3 rows named \"\u00266Shop\" with layout \"#########\", \"#  a b  #\" and \"####c####\":",
+        "    make custom gui slot \"#\" with gray stained glass pane named \" \"",
+        "    make custom gui slot \"a\" with diamond named \"\u0026bBuy\":",
+        "        give player a diamond",
+        "open the last created custom gui to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "customgui",
+      "name": "Custom GUI",
+      "documented": true,
+      "description": [
+        "A screen made by Repack: a chest, hopper, dispenser or dropper with slots, built with `create custom gui`, or one of the files in the guis folder."
+      ],
+      "patterns": [
+        "customgui"
+      ],
+      "examples": [
+        "set {_gui} to custom gui with id \"shop\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 34,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "formatVersion": 1,
+  "addon": "skonic",
+  "generation": "20261222-182142-1.2.8",
+  "previous": "20261130-152429-1.2.8",
+  "added": [
+    {
+      "category": "event",
+      "id": "citizen_create",
+      "name": "On Citizen Create"
+    },
+    {
+      "category": "event",
+      "id": "citizen_damage_by_entity",
+      "name": "On Citizen Damage by Entity"
+    },
+    {
+      "category": "event",
+      "id": "citizen_right_click",
+      "name": "On Citizen Right Click"
+    },
+    {
+      "category": "event",
+      "id": "citizen_left_click",
+      "name": "On Citizen Left Click"
+    },
+    {
+      "category": "event",
+      "id": "citizen_damage_by_block",
+      "name": "On Citizen Damage by Block"
+    },
+    {
+      "category": "event",
+      "id": "citizen_spawn",
+      "name": "On Citizen Spawn"
+    },
+    {
+      "category": "event",
+      "id": "citizen_death",
+      "name": "On Citizen Death"
+    },
+    {
+      "category": "event",
+      "id": "citizen_create_by_commandsender",
+      "name": "On Citizen Create by CommandSender"
+    },
+    {
+      "category": "event",
+      "id": "citizen_click",
+      "name": "On Citizen Click"
+    },
+    {
+      "category": "event",
+      "id": "citizen_create_by_player",
+      "name": "On Citizen Create by Player"
+    },
+    {
+      "category": "event",
+      "id": "citizen_damage",
+      "name": "On Citizen Damage"
+    },
+    {
+      "category": "event",
+      "id": "citizen_despawn",
+      "name": "On Citizen Despawn"
+    },
+    {
+      "category": "event",
+      "id": "citizen_remove",
+      "name": "On Citizen Remove"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenHasForcefield",
+      "name": "Citizen Has Forcefield"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsCitizen",
+      "name": "Entity Is a Citizen"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenUsesMCAI",
+      "name": "Citizen Uses Minecraft AI"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsTargetable",
+      "name": "Citizen Is Targetable"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenCanLoadChunks",
+      "name": "Citizen Can Load Chunks"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsCollidable",
+      "name": "Citizen Is Collidable"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsPaused",
+      "name": "Citizen Is Paused"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsFlyable",
+      "name": "Citizen Is Flyable"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsAggressive",
+      "name": "Citizen Is Aggressive"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsVulnerable",
+      "name": "Citizen Is Vulnerable"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsNavigating",
+      "name": "Citizen Is Navigating"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsGlowing",
+      "name": "Citizen Is Glowing"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsOwnedBy",
+      "name": "Citizen is Owned By"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenFlyable",
+      "name": "Make Citizen Flyable"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenMinecraftAI",
+      "name": "Make Citizen Use Minecraft AI"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenMirror",
+      "name": "Citizen Mirror"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenAggressive",
+      "name": "Make Citizen Aggressive"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenLoadChunks",
+      "name": "Make Citizen Load Chunks"
+    },
+    {
+      "category": "effect",
+      "id": "EffLockAge",
+      "name": "Lock Citizen Age"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenTargetable",
+      "name": "Make Citizen Targetable"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenVulnerable",
+      "name": "Make Citizen Vulnerable"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteCitizen",
+      "name": "Delete Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenPause",
+      "name": "Pause Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenCollidable",
+      "name": "Make Citizen Collidable"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenAttack",
+      "name": "Citizen Attack"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeCitizenSkinName",
+      "name": "Set Citizen Skin - Name"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeCitizenSkinURL",
+      "name": "Set Citizen Skin - URL"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenPathfind",
+      "name": "Citizen Pathfind"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenForcefield",
+      "name": "Citizen Forcefield"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenGlow",
+      "name": "Citizen Start/Stop Glowing"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeCitizenSkin",
+      "name": "Set Citizen Skin - Skin"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenBlockBreak",
+      "name": "Make Citizen Break Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloneCitizen",
+      "name": "Clone Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenMetadataModify",
+      "name": "Modify Citizen Metadata"
+    },
+    {
+      "category": "effect",
+      "id": "EffDespawnCitizen",
+      "name": "Despawn/Respawn Citizen"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnCitizen",
+      "name": "Spawn Citizen"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastCreatedCitizen",
+      "name": "Last Created Citizen"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllCitizens",
+      "name": "All Citizens"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenWith",
+      "name": "Citizen With ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenMetadata",
+      "name": "Citizen Metadata"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitbox",
+      "name": "Hitbox With"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefield",
+      "name": "Forcefield - Create"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitboxWidth",
+      "name": "Citizen Hitbox Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenEntityType",
+      "name": "Citizen Entity Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitboxScale",
+      "name": "Citizen Hitbox Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenSkin",
+      "name": "Citizen Skin"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefieldStrength",
+      "name": "Citizen Forcefield Strength"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitboxHeight",
+      "name": "Citizen Hitbox Height"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenGamemode",
+      "name": "Citizen Gamemode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenHitbox",
+      "name": "Citizen Hitbox"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLookClose",
+      "name": "Citizen Look Close"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenID",
+      "name": "Citizen ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefieldHeight",
+      "name": "Citizen Forcefield Height"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenOwner",
+      "name": "Citizen Owner (UUID)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefieldVertStrength",
+      "name": "Citizen Forcefield Vertical Strength"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenGravity",
+      "name": "Citizen Gravity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefieldWidth",
+      "name": "Citizen Forcefield Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenTarget",
+      "name": "Citizen Target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenNameTagVisibility",
+      "name": "Citizen Nametag Visibility"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNameOfCitizen",
+      "name": "Citizen Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenPose",
+      "name": "Citizen Pose"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivationRange",
+      "name": "Citizen Activation Range"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenAge",
+      "name": "Citizen Age"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenGlowColor",
+      "name": "Citizen Glow Color"
+    },
+    {
+      "category": "type",
+      "id": "npc",
+      "name": "Citizens NPC"
+    },
+    {
+      "category": "type",
+      "id": "npcspawnreason",
+      "name": "Citizens Spawn Reason"
+    },
+    {
+      "category": "type",
+      "id": "npcdespawnreason",
+      "name": "Citizens Despawn Reason"
+    },
+    {
+      "category": "type",
+      "id": "npcentitypose",
+      "name": "Citizens Entity Pose"
+    },
+    {
+      "category": "type",
+      "id": "npcmetadata",
+      "name": "Citizen Metadata"
+    },
+    {
+      "category": "type",
+      "id": "npcforcefield",
+      "name": "Citizen Forcefield"
+    },
+    {
+      "category": "type",
+      "id": "npchitbox",
+      "name": "Citizen Hitbox"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 23
+}

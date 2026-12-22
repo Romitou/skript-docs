@@ -1,0 +1,360 @@
+{
+  "formatVersion": 1,
+  "addon": "skhttp",
+  "generation": "20261222-182142-v1.6.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "websocket_binary_event",
+      "name": "On Websocket Binary Event"
+    },
+    {
+      "category": "event",
+      "id": "websocket_open_event",
+      "name": "On Websocket Open Event"
+    },
+    {
+      "category": "event",
+      "id": "websocket_pong_event",
+      "name": "On Websocket Pong Event"
+    },
+    {
+      "category": "event",
+      "id": "websocket_text_event",
+      "name": "On Websocket Text Event"
+    },
+    {
+      "category": "event",
+      "id": "websocket_error_event",
+      "name": "On Websocket Error Event"
+    },
+    {
+      "category": "event",
+      "id": "websocket_close_event",
+      "name": "On Websocket Close Event"
+    },
+    {
+      "category": "event",
+      "id": "websocket_ping_event",
+      "name": "On Websocket Ping Event"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonHas",
+      "name": "Json - Has Element"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInputOutputClosed",
+      "name": "Is Input/Output Closed"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsHttpClientTerminated",
+      "name": "Is Terminated"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloseHttpClient",
+      "name": "Close Http Client"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendWebsocketRequest",
+      "name": "Websocket Request"
+    },
+    {
+      "category": "effect",
+      "id": "EffWebsocketAbort",
+      "name": "Websocket Abort"
+    },
+    {
+      "category": "effect",
+      "id": "EffServerLifecycle",
+      "name": "Http Server Lifecycle"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveServerEndpoint",
+      "name": "Remove Server Endpoint"
+    },
+    {
+      "category": "effect",
+      "id": "EffDownloadFile",
+      "name": "Download file from URL"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendDiscordWebhook",
+      "name": "Send Discord Webhook"
+    },
+    {
+      "category": "effect",
+      "id": "EffExchangeRespond",
+      "name": "Exchange Respond"
+    },
+    {
+      "category": "effect",
+      "id": "EffPublishHttpSite",
+      "name": "Publish Http Site"
+    },
+    {
+      "category": "effect",
+      "id": "EffWebsocketSendStatus",
+      "name": "Websocket Send Status"
+    },
+    {
+      "category": "effect",
+      "id": "EffJsonEdit",
+      "name": "Json - Json Edit"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastResponse",
+      "name": "Last Http Response"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastHttpExchange",
+      "name": "Last Http Exchange"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastWebsocket",
+      "name": "Last Http Websocket"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastHttpContext",
+      "name": "Last Http Context"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventExchange",
+      "name": "HTTP Exchange"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventResponse",
+      "name": "Event Response"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastHttpServer",
+      "name": "Last Http Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHttpClient",
+      "name": "New HTTP Client"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewJson",
+      "name": "Json - New Json Object/Array"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewHttpServer",
+      "name": "New Http Server"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParameterByKey",
+      "name": "HTTP Parameter by Key"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedField",
+      "name": "Embed Field"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedFooter",
+      "name": "Embed Footer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetJson",
+      "name": "Json - Get Object from Json"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExchangeAttribute",
+      "name": "HTTP Attribute by Key"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadersByKey",
+      "name": "HTTP Header By Key"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedAuthor",
+      "name": "Embed Author"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURL",
+      "name": "Http Url"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExchangeProtocol",
+      "name": "HTTP Protocol"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHttpContextServer",
+      "name": "Http Server from Http Context"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBody",
+      "name": "Response/Request Body"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMethod",
+      "name": "Http Method"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHttpContextPath",
+      "name": "Http Path"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStatusCode",
+      "name": "Response Status Code"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHttpAddress",
+      "name": "Http Address"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVersion",
+      "name": "Http Version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPreviousResponse",
+      "name": "Previous HTTP Response"
+    },
+    {
+      "category": "section",
+      "id": "SecWebhookBuilder",
+      "name": "Discord Webhook Builder"
+    },
+    {
+      "category": "section",
+      "id": "SecEmbedBuilder",
+      "name": "Discord Webhook Embed Builder"
+    },
+    {
+      "category": "section",
+      "id": "SecRequestBuilder",
+      "name": "HTTP Request Builder"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateEndpoint",
+      "name": "Create Endpoint"
+    },
+    {
+      "category": "section",
+      "id": "SecHttpClientBuilder",
+      "name": "HTTP Client Builder"
+    },
+    {
+      "category": "section",
+      "id": "EffSecSendHttpRequest",
+      "name": "Send Http Request"
+    },
+    {
+      "category": "section",
+      "id": "SecWebsocketRequestBuilder",
+      "name": "Send Websocket Builder"
+    },
+    {
+      "category": "type",
+      "id": "discordwebhook",
+      "name": "Discord Webhook"
+    },
+    {
+      "category": "type",
+      "id": "discordembed",
+      "name": "Discord Embed"
+    },
+    {
+      "category": "type",
+      "id": "discordfooter",
+      "name": "Discord Footer"
+    },
+    {
+      "category": "type",
+      "id": "discordauthor",
+      "name": "Discord Author"
+    },
+    {
+      "category": "type",
+      "id": "discordfield",
+      "name": "Discord Field"
+    },
+    {
+      "category": "type",
+      "id": "httpclient",
+      "name": "Http Client"
+    },
+    {
+      "category": "type",
+      "id": "httprequest",
+      "name": "Http Request"
+    },
+    {
+      "category": "type",
+      "id": "httpresponse",
+      "name": "Http Response"
+    },
+    {
+      "category": "type",
+      "id": "jsonobject",
+      "name": "Json Object"
+    },
+    {
+      "category": "type",
+      "id": "jsonarray",
+      "name": "Json Array"
+    },
+    {
+      "category": "type",
+      "id": "httpcontext",
+      "name": "Http Context"
+    },
+    {
+      "category": "type",
+      "id": "httpexchange",
+      "name": "Http Exchange"
+    },
+    {
+      "category": "type",
+      "id": "httphandler",
+      "name": "Http Handler"
+    },
+    {
+      "category": "type",
+      "id": "httpserver",
+      "name": "Http Server"
+    },
+    {
+      "category": "type",
+      "id": "websocket",
+      "name": "Websocket"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

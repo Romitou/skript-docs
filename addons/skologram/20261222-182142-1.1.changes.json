@@ -1,0 +1,145 @@
+{
+  "formatVersion": 1,
+  "addon": "skologram",
+  "generation": "20261222-182142-1.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "decentholograms_-_on_click",
+      "name": "On DecentHolograms - On Click"
+    },
+    {
+      "category": "condition",
+      "id": "ConditionHoloExist",
+      "name": "DecentHolograms - Exists"
+    },
+    {
+      "category": "condition",
+      "id": "ConditionHoloToggle",
+      "name": "DecentHolograms - Toggle"
+    },
+    {
+      "category": "effect",
+      "id": "EffectHoloDelete",
+      "name": "DecentHolograms - Delete"
+    },
+    {
+      "category": "effect",
+      "id": "EffectHoloEditLine",
+      "name": "DecentHolograms - Edit Line"
+    },
+    {
+      "category": "effect",
+      "id": "EffectHoloEditPage",
+      "name": "DecentHolograms - Edit Page"
+    },
+    {
+      "category": "effect",
+      "id": "EffectHoloMove",
+      "name": "DecentHolograms - Move"
+    },
+    {
+      "category": "effect",
+      "id": "EffectHoloRealignLine",
+      "name": "DecentHolograms - Realign Lines"
+    },
+    {
+      "category": "effect",
+      "id": "EffectHoloSave",
+      "name": "DecentHolograms - Save"
+    },
+    {
+      "category": "effect",
+      "id": "EffectHoloToggle",
+      "name": "DecentHolograms - Toggle"
+    },
+    {
+      "category": "effect",
+      "id": "EffectHoloUpdate",
+      "name": "DecentHolograms - Update"
+    },
+    {
+      "category": "effect",
+      "id": "EffectHoloVisibility",
+      "name": "DecentHolograms - Visibility"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloFromName",
+      "name": "Decent Holograms - Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloAll",
+      "name": "DecentHolograms - All Holograms"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloAllLines",
+      "name": "DecentHolograms - All Lines"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloAllPages",
+      "name": "DecentHolograms - All Pages"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloLine",
+      "name": "DecentHolograms - Line"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloPage",
+      "name": "DecentHolograms - Page"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloFacing",
+      "name": "DecentHolograms - Facing"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloID",
+      "name": "DecentHolograms - ID"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloLocation",
+      "name": "DecentHolograms - Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExpressionHoloName",
+      "name": "DecentHolograms - Name"
+    },
+    {
+      "category": "section",
+      "id": "SectionHoloClone",
+      "name": "DecentHolograms - Clone"
+    },
+    {
+      "category": "section",
+      "id": "SectionHoloCreate",
+      "name": "DecentHolograms - Create"
+    },
+    {
+      "category": "type",
+      "id": "hologram",
+      "name": "hologram"
+    },
+    {
+      "category": "type",
+      "id": "hologramclicktype",
+      "name": "hologramclicktype"
+    },
+    {
+      "category": "type",
+      "id": "hologrampage",
+      "name": "DecentHolograms - Page"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

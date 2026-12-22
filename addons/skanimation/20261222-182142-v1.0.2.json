@@ -1,0 +1,237 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkAnimation",
+    "version": "1.0.1",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffApplyAnimation",
+      "name": "Apply Animation",
+      "documented": true,
+      "description": [
+        "Applies a previously created animation onto an existing armor stand entity"
+      ],
+      "patterns": [
+        "animate %living entities% (using|with) [animation] %animation%"
+      ],
+      "examples": [
+        "animate target entity of player with animation named \"waving\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAnimateEntity",
+      "name": "Animate ArmorStand",
+      "documented": true,
+      "description": [
+        "Animate an armor stand pose to match a rotation with duration of time to animate, optionally from zero"
+      ],
+      "patterns": [
+        "[async] animate %armor stands% [pose|rotation] of %living entities% (using|with|to match) %rotation% with duration %time span% [from zero]"
+      ],
+      "examples": [
+        "animate left arm pose of clicked entity using rotation(-120, -45, 0) with duration 0.5 from zero",
+        "wait 0.5 seconds",
+        "loop 2 times:",
+        "\tanimate left arm pose of clicked entity to match rotation(-150, -45, 0) with duration 0.25",
+        "\twait 0.25 seconds",
+        "\tanimate left arm pose of clicked entity to match rotation(-120, -45, 0) with duration 0.25",
+        "\twait 0.25 seconds"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllAnimations",
+      "name": "All Animations",
+      "documented": true,
+      "description": [
+        "Retrieve all the animations or animation keys"
+      ],
+      "patterns": [
+        "all [[of] the] animations",
+        "all [[of] the] animation keys"
+      ],
+      "examples": [
+        "set {_animationNames::*} to all animation keys"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprAnimation",
+      "name": "Animation from id",
+      "documented": true,
+      "description": [
+        "Get an animation from an id that it was saved to"
+      ],
+      "patterns": [
+        "animation [named|with (id|name)] %text%"
+      ],
+      "examples": [
+        "set {_wavingAnimation} to animation named \"waving\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Animation"
+    },
+    {
+      "id": "ExprArmorStandRotation",
+      "name": "ArmorStand Pose",
+      "documented": true,
+      "description": [
+        "Allows you to get/change an armor stand's limb positions"
+      ],
+      "patterns": [
+        "[the] %armor poses% (rotation|pose) of %living entities%",
+        "%living entities%'[s] %armor poses% (rotation|pose)"
+      ],
+      "examples": [
+        "broadcast \"Left Arm: %left arm pose of clicked entity%\"",
+        "set right arm rotation of clicked entity to rotation(-120,45,0)",
+        "add rotation(-30,0,0) to right arm pose of clicked entity",
+        "remove rotation(0,45,0) from right arm rotation of clicked entity",
+        "reset left arm pose of clicked entity"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Rotations"
+    }
+  ],
+  "sections": [],
+  "structures": [
+    {
+      "id": "StructAnimation",
+      "name": "Create Animation",
+      "documented": true,
+      "description": [
+        "Create an animation base that can be applied to entities at a later date"
+      ],
+      "patterns": [
+        "(register|create) [a] [new] animation [[named|with (id|name)] [%text%]]"
+      ],
+      "examples": [
+        "register animation \"wave\"",
+        "\tvariable: {animations::wave} # variable reference optional",
+        "\tanimation:",
+        "\t\tanimate left leg of entity using rotation(0,0,-120) with duration 1 second from zero",
+        "\t\twait a second",
+        "\t\tloop 3 times:",
+        "\t\t\tanimate left leg of entity using rotation(0,0,-120) with duration 0.5 second",
+        "\t\t\twait 0.5 seconds",
+        "\t\t\tanimate left leg of entity using rotation(0,0,-90) with duration 0.5 second",
+        "\t\t\twait 0.5 seconds",
+        "\t\tanimate left leg of entity using rotation(0,0,0) with duration 1 second"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "types": [
+    {
+      "id": "armorstandpose",
+      "name": "Armor Stand Poses",
+      "documented": true,
+      "description": [
+        "Represents the poses of an armor stand"
+      ],
+      "patterns": [
+        "right arm armor stand poses, left leg armor stand poses, left arm armor stand poses, body armor stand poses, right leg armor stand poses, head armor stand poses"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "animation",
+      "name": "Animation",
+      "documented": true,
+      "description": [
+        "Represents an animation class that was registered via the structure"
+      ],
+      "patterns": [
+        "animation"
+      ],
+      "examples": [
+        "set {_animation} to animation \"waving\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "rotation",
+      "name": "Rotations",
+      "documented": true,
+      "description": [
+        "Represents a rotation angle of a armor stand limb, these values are between 0-360 and match how minecraft do poses"
+      ],
+      "patterns": [
+        "rotation"
+      ],
+      "examples": [
+        "set {_rotation} to rotation(10,10,10)",
+        "set {_rotation} to left arm pose of clicked entity"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "functions": [
+    {
+      "id": "rotation_function",
+      "name": "rotation",
+      "documented": true,
+      "description": [
+        "Creates a new rotation"
+      ],
+      "patterns": [
+        "rotation(x: number, y: number, z: number)"
+      ],
+      "examples": [
+        "set {_rotation} to rotation(-150,-45,0)"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Rotations"
+    }
+  ],
+  "warnings": [
+    "The id \"rotation\" is used in categories type and function: the function one is renamed \"rotation_function\"."
+  ],
+  "stats": {
+    "total": 10,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}
