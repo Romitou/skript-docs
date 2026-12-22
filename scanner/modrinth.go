@@ -144,6 +144,13 @@ func pickModrinthFile(addon TrackedAddon, v ModrinthVersion) (ModrinthFile, erro
 	if best == nil {
 		return ModrinthFile{}, fmt.Errorf("Modrinth version %s has no jar", v.VersionNumber)
 	}
+	// A version may list two files of the same name, hence the same URL: the CDN then serves the last
+	// one uploaded, which is listed last. Its own published sha512 is the one to check.
+	for i := range v.Files {
+		if f := &v.Files[i]; f.URL == best.URL && sha512Pattern.MatchString(f.Hashes["sha512"]) {
+			best = f
+		}
+	}
 	return *best, nil
 }
 

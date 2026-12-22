@@ -160,3 +160,21 @@ func TestFileSHA512(t *testing.T) {
 		t.Errorf("got %s, %v", got, err)
 	}
 }
+
+// SkriptModuleLoader 1.3.0: a primary file replaced by another upload of the same name.
+func TestModrinthReplacedFile(t *testing.T) {
+	url := modrinthCDN + "2CquA8vO/versions/4xwzBeEb/SML.jar"
+	file := func(sha string, primary bool) ModrinthFile {
+		return ModrinthFile{URL: url, Filename: "SML.jar", Primary: primary, Size: 6304, Hashes: map[string]string{"sha512": strings.Repeat(sha, 128)}}
+	}
+	v := ModrinthVersion{ProjectID: "2CquA8vO", VersionNumber: "1.3.0", Files: []ModrinthFile{file("a", true), file("b", false)}}
+	got, err := pickModrinthFile(TrackedAddon{Slug: "sml"}, v)
+	if err != nil || got.Hashes["sha512"] != strings.Repeat("b", 128) {
+		t.Errorf("the last upload is the one served: %+v %v", got, err)
+	}
+	// A replacement without a valid checksum never wins: the download is then refused by its sha512.
+	v.Files[1].Hashes["sha512"] = "nope"
+	if got, _ := pickModrinthFile(TrackedAddon{Slug: "sml"}, v); got.Hashes["sha512"] != strings.Repeat("a", 128) {
+		t.Errorf("a file without sha512 must not be picked: %+v", got)
+	}
+}
