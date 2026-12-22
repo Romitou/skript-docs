@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "date": "2026-12-22",
-  "tracked": 118,
+  "tracked": 150,
   "documented": 80,
   "syntaxes": 3701,
   "pending": [
@@ -10,12 +10,27 @@
       "errorCode": "TARGET_NOT_ENABLED"
     },
     {
+      "slug": "bungeesk"
+    },
+    {
+      "slug": "dirtyleaderboards"
+    },
+    {
       "slug": "diskuise",
       "errorCode": "TARGET_NOT_ENABLED"
     },
     {
+      "slug": "displayentityutils"
+    },
+    {
+      "slug": "fslinky"
+    },
+    {
       "slug": "graphisk",
       "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "illusion"
     },
     {
       "slug": "jobssk",
@@ -24,6 +39,9 @@
     {
       "slug": "labysk",
       "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "minecheat-skriptaddon"
     },
     {
       "slug": "morkazsk",
@@ -38,6 +56,9 @@
       "errorCode": "TARGET_NOT_ENABLED"
     },
     {
+      "slug": "notesk"
+    },
+    {
       "slug": "nyskriptsa",
       "errorCode": "TARGET_NOT_ENABLED"
     },
@@ -50,16 +71,31 @@
       "errorCode": "TARGET_NOT_ENABLED"
     },
     {
+      "slug": "potatosk"
+    },
+    {
       "slug": "priskm",
       "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "pxmusic"
     },
     {
       "slug": "quickshop-skript",
       "errorCode": "MISSING_DEPENDENCY"
     },
     {
+      "slug": "repack"
+    },
+    {
+      "slug": "schema-validator"
+    },
+    {
       "slug": "skacket",
       "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skanimation"
     },
     {
       "slug": "skbettermodel",
@@ -72,6 +108,9 @@
     {
       "slug": "skcoapi",
       "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skcrew"
     },
     {
       "slug": "skdragon",
@@ -90,6 +129,9 @@
       "errorCode": "TARGET_NOT_ENABLED"
     },
     {
+      "slug": "skgoat"
+    },
+    {
       "slug": "skgrpc",
       "errorCode": "MISSING_DEPENDENCY"
     },
@@ -102,12 +144,30 @@
       "errorCode": "TARGET_NOT_ENABLED"
     },
     {
+      "slug": "skjvm"
+    },
+    {
+      "slug": "sklogs"
+    },
+    {
       "slug": "sklunar",
       "errorCode": "TARGET_NOT_ENABLED"
     },
     {
+      "slug": "skmaze"
+    },
+    {
       "slug": "skologram",
       "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skommand"
+    },
+    {
+      "slug": "skprotobuf"
+    },
+    {
+      "slug": "skquery"
     },
     {
       "slug": "skript-anvilgui",
@@ -118,6 +178,12 @@
       "errorCode": "MISSING_DEPENDENCY"
     },
     {
+      "slug": "skript-luckperms"
+    },
+    {
+      "slug": "skript-mandzukuo"
+    },
+    {
       "slug": "skript-maps",
       "errorCode": "TARGET_NOT_ENABLED"
     },
@@ -126,8 +192,14 @@
       "errorCode": "MISSING_DEPENDENCY"
     },
     {
+      "slug": "skript-orm"
+    },
+    {
       "slug": "skript-packet",
       "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skript-pk"
     },
     {
       "slug": "skript-towny",
@@ -138,12 +210,27 @@
       "errorCode": "MISSING_DEPENDENCY"
     },
     {
+      "slug": "skript-worldedit-fawe-addon"
+    },
+    {
       "slug": "skriptmail",
       "errorCode": "TARGET_NOT_ENABLED"
     },
     {
+      "slug": "skriptpdc"
+    },
+    {
       "slug": "skriptsa",
       "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skriptwebapi"
+    },
+    {
+      "slug": "skwhy"
+    },
+    {
+      "slug": "skworldguard"
     },
     {
       "slug": "sky",
@@ -155,6 +242,15 @@
     {
       "slug": "unsafe-skript",
       "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "voskript"
+    },
+    {
+      "slug": "websk"
+    },
+    {
+      "slug": "zulfbungee"
     }
   ],
   "excluded": 93,

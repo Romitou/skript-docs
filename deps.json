@@ -457,6 +457,12 @@
       "note": "PlaceholderAPI 2.12.3, Modrinth"
     },
     {
+      "name": "ProjectKorra",
+      "url": "https://github.com/ProjectKorra/ProjectKorra/releases/download/v1.12.0/ProjectKorra-1.12.0.jar",
+      "sha256": "d5fdb36eae27c51893b619584ba74a654febeeddf8394c3d5718d0f37c129c6e",
+      "note": "ProjectKorra 1.12.0, GitHub release"
+    },
+    {
       "name": "ProtocolLib",
       "url": "https://github.com/dmulloy2/ProtocolLib/releases/download/5.4.0/ProtocolLib.jar",
       "sha256": "ee2e7ab9b5386f2d103081c4d108e61b1035df2ca692b53d6e2409fb1f5caccf",
