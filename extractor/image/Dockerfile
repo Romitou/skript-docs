@@ -19,15 +19,18 @@
 ARG JAVA_VERSION=25
 ARG PAPER_VERSION=26.3
 ARG SKRIPT_VERSION=2.17.1
+# exporter, or exporter-legacy for a Skript older than 2.14 (fallback-images.json)
+ARG EXPORTER=exporter
 
 # --- The exporter plugin -------------------------------------------------------------------------
 FROM maven:3.9-eclipse-temurin-21 AS exporter
 ARG SKRIPT_VERSION
+ARG EXPORTER
 ARG HTTPS_PROXY
 COPY image/build-env.sh /usr/local/bin/build-env.sh
 WORKDIR /build
-COPY exporter/pom.xml .
-COPY exporter/src src
+COPY ${EXPORTER}/pom.xml .
+COPY ${EXPORTER}/src src
 RUN --mount=type=secret,id=extra_ca --mount=type=cache,target=/root/.m2 \
     . build-env.sh && mvn -q -B package -Dskript.version="${SKRIPT_VERSION}"
 
@@ -77,7 +80,7 @@ RUN --mount=type=secret,id=extra_ca . build-env.sh \
     && mkdir -p /opt/skmc \
     && cd /opt/server \
     && SKMC_EXPORT_MODE=baseline SKMC_EXPORT_BASELINE=/opt/skmc/baseline.json \
-       java -Xmx1G -Dcom.mojang.eula.agree=true -jar paper.jar --nogui \
+       java -Xmx1G -Dcom.mojang.eula.agree=true -DPaper.IgnoreJavaVersion=true -jar paper.jar --nogui \
     && test -s /opt/skmc/baseline.json \
     && rm -rf world world_nether world_the_end logs crash-reports usercache.json \
     && printf 'minecraft=%s\nskript=%s\n' "${PAPER_VERSION}" "${SKRIPT_VERSION}" > /opt/skmc/versions \

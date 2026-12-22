@@ -1,7 +1,8 @@
 name: Extractor images
 
-# Builds one extractor image per entry of extractor/images.json (Paper + Skript + the exporter, see
-# extractor/image/Dockerfile), checks it on the test add-on, and publishes it on GHCR. Pull requests
+# Builds one extractor image per entry of extractor/images.json and fallback-images.json (Paper +
+# Skript + the exporter, see extractor/image/Dockerfile), checks it on the test add-on, and publishes
+# it on GHCR. Pull requests
 # only build and check.
 on:
   push:
@@ -27,7 +28,7 @@ jobs:
           persist-credentials: false
       - id: list
         run: |
-          echo "images=$(jq -c .images extractor/images.json)" >> "$GITHUB_OUTPUT"
+          echo "images=$(jq -cs 'map(.images) | add' extractor/images.json extractor/fallback-images.json)" >> "$GITHUB_OUTPUT"
           echo "repository=$(jq -r .repository extractor/images.json)" >> "$GITHUB_OUTPUT"
 
   build:
@@ -59,11 +60,13 @@ jobs:
           JAVA_VERSION: ${{ matrix.image.java }}
           PAPER_VERSION: ${{ matrix.image.minecraft }}
           SKRIPT_VERSION: ${{ matrix.image.skript }}
+          EXPORTER: ${{ matrix.image.exporter || 'exporter' }}
         run: |
           docker build -t "$IMAGE" \
             --build-arg JAVA_VERSION="$JAVA_VERSION" \
             --build-arg PAPER_VERSION="$PAPER_VERSION" \
             --build-arg SKRIPT_VERSION="$SKRIPT_VERSION" \
+            --build-arg EXPORTER="$EXPORTER" \
             --label org.opencontainers.image.source="https://github.com/$GITHUB_REPOSITORY" \
             -f extractor/image/Dockerfile extractor
 

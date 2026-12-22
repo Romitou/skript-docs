@@ -1,0 +1,9 @@
+{
+  "images": [
+    { "minecraft": "1.21.11", "java": "25", "skript": "2.14.3", "exporter": "exporter" },
+    { "minecraft": "1.21.4", "java": "21", "skript": "2.10.2", "exporter": "exporter-legacy" },
+    { "minecraft": "1.20.4", "java": "21", "skript": "2.8.7", "exporter": "exporter-legacy" },
+    { "minecraft": "1.19.4", "java": "17", "skript": "2.7.3", "exporter": "exporter-legacy" },
+    { "minecraft": "1.16.5", "java": "11", "skript": "2.6.4", "exporter": "exporter-legacy" }
+  ]
+}

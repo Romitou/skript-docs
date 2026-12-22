@@ -27,6 +27,14 @@ if [ -d /input/libraries ]; then
     rm -f "$work/libraries"
     cp -R /opt/server/libraries "$work/libraries"
     cp -R /input/libraries/. "$work/libraries/"
+    # Without Maven's record of the repository a file came from, any repository's request finds it:
+    # a plugin's own loader may name another one than Paper's "central".
+    find "$work/libraries" -name _remote.repositories -delete
+fi
+
+# Files the dependencies would download when they start (deps.json, files), under plugins/.
+if [ -d /input/files/plugins ]; then
+    cp -R /input/files/plugins/. "$work/plugins/"
 fi
 
 found=0
@@ -43,7 +51,7 @@ fi
 cd "$work"
 status=0
 java -Xms256M -Xmx"${SKMC_HEAP:-1G}" -XX:+UseSerialGC -Dcom.mojang.eula.agree=true \
-    -Dpaper.disableChannelLimit=true -jar paper.jar --nogui </dev/null || status=$?
+    -Dpaper.disableChannelLimit=true -DPaper.IgnoreJavaVersion=true -jar paper.jar --nogui </dev/null || status=$?
 
 output="${SKMC_EXPORT_OUTPUT:-/output/export.json}"
 if [ ! -s "$output" ]; then

@@ -18,6 +18,9 @@
              Paper/Skript versions it runs with. -->
         <paper.api.version>1.21.11-R0.1-SNAPSHOT</paper.api.version>
         <skript.version>2.17.1</skript.version>
+        <paper.group>io.papermc.paper</paper.group>
+        <api.version>1.21</api.version>
+        <buildDirectory>${project.basedir}/target</buildDirectory>
     </properties>
 
     <repositories>
@@ -33,7 +36,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>io.papermc.paper</groupId>
+            <groupId>${paper.group}</groupId>
             <artifactId>paper-api</artifactId>
             <version>${paper.api.version}</version>
             <scope>provided</scope>
@@ -52,7 +55,21 @@
         </dependency>
     </dependencies>
 
+    <profiles>
+        <!-- The fallback images (extractor/fallback-images.json) older than Skript 2.14. -->
+        <profile>
+            <id>legacy</id>
+            <properties>
+                <maven.compiler.release>8</maven.compiler.release>
+                <paper.api.version>1.16.5-R0.1-SNAPSHOT</paper.api.version>
+                <paper.group>com.destroystokyo.paper</paper.group>
+                <api.version>1.13</api.version>
+            </properties>
+        </profile>
+    </profiles>
+
     <build>
+        <directory>${buildDirectory}</directory>
         <finalName>skmc-test-addon</finalName>
         <resources>
             <resource>

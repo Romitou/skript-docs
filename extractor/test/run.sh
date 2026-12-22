@@ -4,6 +4,9 @@
 #
 #   extractor/test/run.sh [image]          (default skript-docs-extractor:26.3-skript2.17.1)
 #
+# The test add-on is compiled against the image's own Skript, and for Java 8 on a Skript older than
+# 2.14 (the fallback images), as add-ons of that time were.
+#
 # Needs Docker, Maven (to build the test add-on) and Python 3. Used by .github/workflows/images.yml.
 set -euo pipefail
 
@@ -12,11 +15,17 @@ IMAGE="${1:-skript-docs-extractor:26.3-skript2.17.1}"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
-(cd "$HERE/../test-addon" && mvn -q -B package)
+skript="$(docker image inspect -f '{{index .Config.Labels "fr.skript-mc.extractor.skript"}}' "$IMAGE")"
+profile=()
+if [ "$(printf '%s\n' "$skript" 2.14 | sort -V | head -1)" != 2.14 ]; then
+  profile=(-Plegacy)
+fi
+# A build folder of its own: several images may be checked at once.
+(cd "$HERE/../test-addon" && mvn -q -B package -Dskript.version="$skript" -DbuildDirectory="$WORK/target" ${profile[@]+"${profile[@]}"})
 mkdir -p "$WORK/input" "$WORK/output"
 chmod 0755 "$WORK" "$WORK/input"
 chmod 0777 "$WORK/output"
-cp "$HERE/../test-addon/target/skmc-test-addon.jar" "$WORK/input/"
+cp "$WORK/target/skmc-test-addon.jar" "$WORK/input/"
 
 # Same sandbox as scanner/run.go (DockerArgs).
 docker run --rm --network none --read-only \
@@ -63,7 +72,8 @@ assert kind["id"] == "skmctestthing" and kind["name"] == "Skmc Test Thing", kind
 for category in ("conditions", "sections", "structures", "functions"):
     assert export[category] == [], f"{category}: {export[category]}"
 stats = export["stats"]
-# The event is on SimpleEvent with a Paper event: attributed without other proof, and counted.
-assert stats["total"] == 4 and stats["undocumented"] == 1 and stats["ambiguous"] == 1, stats
-print(f"OK: {stats['total']} elements of {export['source']['plugin']} on Minecraft {export['source']['minecraftVersion']}")
+# The event is on SimpleEvent with a Paper event: attributed without other proof, and counted (some
+# Skript versions record the class that registered it, which settles it).
+assert stats["total"] == 4 and stats["undocumented"] == 1 and stats["ambiguous"] in (0, 1), stats
+print(f"OK: {stats['total']} elements of {export['source']['plugin']} on Minecraft {export['source']['minecraftVersion']}, Skript {export['source']['skriptVersion']}")
 PY
