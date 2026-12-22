@@ -1089,14 +1089,20 @@
     {
       "slug": "skbridge",
       "name": "SkBridge",
-      "repo": "Ashalinux/SkBridge",
+      "repo": "gh-hamza/SkBridge",
       "tracked": true,
-      "latest": null,
-      "last": {
-        "generation": "20261130-181713-v1.0_revision",
+      "latest": {
+        "generation": "20261222-182542-v1.0_revision",
         "release": "v1.0_revision",
-        "status": "failed",
-        "errorCode": "TARGET_NOT_ENABLED"
+        "file": "addons/skbridge/20261222-182542-v1.0_revision.json",
+        "syntaxCount": 8,
+        "jarSha256": "e2d5ddecd97a8d3b61b374891f68e32ca9d89c1674d097e5a07a55da99298cdd",
+        "generatedAt": "2026-12-22T18:25:42Z"
+      },
+      "last": {
+        "generation": "20261222-182542-v1.0_revision",
+        "release": "v1.0_revision",
+        "status": "succeeded"
       }
     },
     {
@@ -1229,19 +1235,19 @@
     {
       "slug": "skdialogs",
       "name": "SkDialogs",
-      "repo": "ch99q/skdialogs",
+      "repo": "ristlow/skdialogs",
       "tracked": true,
       "latest": {
-        "generation": "20261222-135659-1.2.1",
-        "release": "1.2.1",
-        "file": "addons/skdialogs/20261222-135659-1.2.1.json",
+        "generation": "20261222-182542-v1.2.1",
+        "release": "v1.2.1",
+        "file": "addons/skdialogs/20261222-182542-v1.2.1.json",
         "syntaxCount": 14,
         "jarSha256": "98ebf0a916fe62e3a3581c54283cb7b5f657468bd9fc77810f32d84ebb116af4",
-        "generatedAt": "2026-12-22T13:56:59Z"
+        "generatedAt": "2026-12-22T18:25:42Z"
       },
       "last": {
-        "generation": "20261222-135659-1.2.1",
-        "release": "1.2.1",
+        "generation": "20261222-182542-v1.2.1",
+        "release": "v1.2.1",
         "status": "succeeded"
       }
     },
@@ -2880,18 +2886,18 @@
     {
       "slug": "skvote",
       "name": "SkVote",
-      "repo": "Ashalinux/SkVote",
+      "repo": "gh-hamza/SkVote",
       "tracked": true,
       "latest": {
-        "generation": "20261130-143943-v1.0",
+        "generation": "20261222-182542-v1.0",
         "release": "v1.0",
-        "file": "addons/skvote/20261130-143943-v1.0.json",
+        "file": "addons/skvote/20261222-182542-v1.0.json",
         "syntaxCount": 1,
         "jarSha256": "ccc1d79c2f6dc630ee9a1512dec2c1a233655a4aa9eeffef82a86d029ba7a182",
-        "generatedAt": "2026-11-30T14:39:43Z"
+        "generatedAt": "2026-12-22T18:25:42Z"
       },
       "last": {
-        "generation": "20261130-143943-v1.0",
+        "generation": "20261222-182542-v1.0",
         "release": "v1.0",
         "status": "succeeded"
       }

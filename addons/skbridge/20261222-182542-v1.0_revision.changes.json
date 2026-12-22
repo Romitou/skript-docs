@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "addon": "skbridge",
+  "generation": "20261222-182542-v1.0_revision",
+  "added": [
+    {
+      "category": "event",
+      "id": "vote",
+      "name": "On Vote"
+    },
+    {
+      "category": "event",
+      "id": "luckperms_group_update",
+      "name": "On LuckPerms Group Update"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetNameTag",
+      "name": "Set Name Tag"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLpGroup",
+      "name": "Lp Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLpSuffix",
+      "name": "Lp Suffix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLpGroupDisplayName",
+      "name": "Lp Group Display Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLpWeight",
+      "name": "Lp Weight"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLpPrefix",
+      "name": "Lp Prefix"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

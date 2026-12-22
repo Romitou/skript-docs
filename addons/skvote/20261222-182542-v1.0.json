@@ -1,0 +1,38 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkVote",
+    "version": "1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "online_vote",
+      "name": "On Online Vote",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "online vote"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [],
+  "expressions": [],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 1,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

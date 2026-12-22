@@ -18,9 +18,9 @@ Au 2026-12-22 :
 | | |
 |---|---|
 | Add-ons suivis (`addons.json`) | 150 |
-| Documentés | 149 |
-| En attente ou en échec | 1 |
-| Syntaxes publiées | 6420 |
+| Documentés | 150 |
+| En attente ou en échec | 0 |
+| Syntaxes publiées | 6428 |
 | Exclus (`excluded.json`) | 93 |
 | — aucun jar publié (`no-public-jar`) | 70 |
 | — dépend d'un plugin payant ou introuvable (`unavailable-dependency`) | 8 |

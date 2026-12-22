@@ -1,0 +1,129 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkBridge",
+    "version": "1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "vote",
+      "name": "On Vote",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "vote"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "luckperms_group_update",
+      "name": "On LuckPerms Group Update",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms group update"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffSetNameTag",
+      "name": "Set Name Tag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set name tag of %player% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLpGroup",
+      "name": "Lp Group",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms group of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLpSuffix",
+      "name": "Lp Suffix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms suffix of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLpGroupDisplayName",
+      "name": "Lp Group Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms display name of group of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprLpWeight",
+      "name": "Lp Weight",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms weight of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprLpPrefix",
+      "name": "Lp Prefix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms prefix of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 8,
+    "ambiguous": 0,
+    "undocumented": 8
+  }
+}

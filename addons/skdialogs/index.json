@@ -2,9 +2,53 @@
   "formatVersion": 1,
   "slug": "skdialogs",
   "name": "SkDialogs",
-  "repo": "ch99q/skdialogs",
-  "latest": "20261222-135659-1.2.1",
+  "repo": "ristlow/skdialogs",
+  "latest": "20261222-182542-v1.2.1",
   "generations": [
+    {
+      "id": "20261222-182542-v1.2.1",
+      "release": {
+        "tag": "v1.2.1",
+        "name": "v1.2.1",
+        "url": "https://github.com/ristlow/skdialogs/releases/tag/v1.2.1",
+        "publishedAt": "2026-12-16T13:38:12Z"
+      },
+      "assetId": 890647691,
+      "assetName": "skdialogs-1.2.1.jar",
+      "jarUrl": "https://github.com/ristlow/skdialogs/releases/download/v1.2.1/skdialogs-1.2.1.jar",
+      "jarSha256": "98ebf0a916fe62e3a3581c54283cb7b5f657468bd9fc77810f32d84ebb116af4",
+      "reason": "new release",
+      "status": "succeeded",
+      "file": "20261222-182542-v1.2.1.json",
+      "changes": "20261222-182542-v1.2.1.changes.json",
+      "changeSummary": {
+        "previous": "20261222-135659-1.2.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 14
+      },
+      "syntaxCount": 14,
+      "plugin": {
+        "name": "SkDialogs",
+        "version": "1.2.1",
+        "apiVersion": "1.21.8"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-22T18:25:42Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-135659-1.2.1",
       "release": {

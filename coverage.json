@@ -2,14 +2,9 @@
   "formatVersion": 1,
   "date": "2026-12-22",
   "tracked": 150,
-  "documented": 149,
-  "syntaxes": 6420,
-  "pending": [
-    {
-      "slug": "skbridge",
-      "errorCode": "TARGET_NOT_ENABLED"
-    }
-  ],
+  "documented": 150,
+  "syntaxes": 6428,
+  "pending": [],
   "excluded": 93,
   "excludedByReason": {
     "incompatible": 7,
