@@ -7,10 +7,249 @@
       "note": "Apollo-Bukkit 1.3.0, Modrinth"
     },
     {
+      "name": "BentoBox",
+      "url": "https://cdn.modrinth.com/data/aBVLHiAW/versions/l7UigVr6/BentoBox-3.26.0.jar",
+      "sha256": "bfbdd91cfcde5a47b17ba1bd79a2672f4dc469187707a5040775acc2e7c202fa",
+      "note": "BentoBox 3.26.0, Modrinth, Java 25"
+    },
+    {
+      "name": "BetterModel",
+      "url": "https://cdn.modrinth.com/data/4h8rX3rt/versions/D1u2AGPf/BetterModel-2.1.0-paper.jar",
+      "sha256": "3193a469805511cb176ce4afb657d9a2b502e29a237a998a995c5fdd23a264d8",
+      "libraries": [
+        "com.vdurmont:semver4j:3.1.0",
+        "io.github.toxicity188:dynamicuv:1.2.2",
+        "com.github.ben-manes.caffeine:caffeine:3.2.3"
+      ],
+      "files": [
+        {
+          "path": "plugins/BetterModel/.libs/org/jetbrains/kotlin/kotlin-stdlib/2.3.10/kotlin-stdlib-2.3.10.jar",
+          "url": "https://repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.3.10/kotlin-stdlib-2.3.10.jar",
+          "sha256": "f61662c6d3a2f8ef5bd34362a02d877772c39f393cd394feb259dfaf7f4d8437"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/org/bstats/bstats-bukkit/3.2.1/bstats-bukkit-3.2.1.jar",
+          "url": "https://repo1.maven.org/maven2/org/bstats/bstats-bukkit/3.2.1/bstats-bukkit-3.2.1.jar",
+          "sha256": "9506152619165f4aa7df9768d755f3c2c9ff8e95a3ccc5ded34cb49b87b50dd4"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/org/bstats/bstats-base/3.2.1/bstats-base-3.2.1.jar",
+          "url": "https://repo1.maven.org/maven2/org/bstats/bstats-base/3.2.1/bstats-base-3.2.1.jar",
+          "sha256": "ea9af6291004e1e7b1ae820105c48803f513ffdd0229edfd5f2402ea7e8ff9a0"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/org/incendo/cloud-paper/2.0.0-beta.14/cloud-paper-2.0.0-beta.14.jar",
+          "url": "https://repo1.maven.org/maven2/org/incendo/cloud-paper/2.0.0-beta.14/cloud-paper-2.0.0-beta.14.jar",
+          "sha256": "3ad9c690ebb5fc9c048d992d852805f5f02227273785d563ef57eab14a22779c"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/org/incendo/cloud-brigadier/2.0.0-beta.14/cloud-brigadier-2.0.0-beta.14.jar",
+          "url": "https://repo1.maven.org/maven2/org/incendo/cloud-brigadier/2.0.0-beta.14/cloud-brigadier-2.0.0-beta.14.jar",
+          "sha256": "4c2c0418052dc4317cd7efe75ba355fe5f77faae015aad2410c801e498e37506"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/org/incendo/cloud-bukkit/2.0.0-beta.14/cloud-bukkit-2.0.0-beta.14.jar",
+          "url": "https://repo1.maven.org/maven2/org/incendo/cloud-bukkit/2.0.0-beta.14/cloud-bukkit-2.0.0-beta.14.jar",
+          "sha256": "7e7ef3667ad7ef1d49967c8c5dd21a6f80c36c695696a409ceaabd7239720485"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/org/incendo/cloud-core/2.0.0/cloud-core-2.0.0.jar",
+          "url": "https://repo1.maven.org/maven2/org/incendo/cloud-core/2.0.0/cloud-core-2.0.0.jar",
+          "sha256": "f78352c5730340b868216faabf5bc0349c5622bfc8db6f49ce66bf533a51883e"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/org/incendo/cloud-services/2.0.0/cloud-services-2.0.0.jar",
+          "url": "https://repo1.maven.org/maven2/org/incendo/cloud-services/2.0.0/cloud-services-2.0.0.jar",
+          "sha256": "f660b3768142c8e10e15290827c33db8bae3a458faa6a5bbe7b30d86fa9a8e30"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/io/leangen/geantyref/geantyref/2.0.1/geantyref-2.0.1.jar",
+          "url": "https://repo1.maven.org/maven2/io/leangen/geantyref/geantyref/2.0.1/geantyref-2.0.1.jar",
+          "sha256": "386b535c079be7d65ddbe0ad9c00955155b7862225aa92b4c6553ab2b1ea95f9"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/gg/moonflower/molang-compiler/3.1.1.19/molang-compiler-3.1.1.19.jar",
+          "url": "https://maven.blamejared.com/gg/moonflower/molang-compiler/3.1.1.19/molang-compiler-3.1.1.19.jar",
+          "sha256": "08567ae5964242a7cffa93697cd63de60078d8dd375fb89ce426a390a7634100"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/org/ow2/asm/asm/9.7/asm-9.7.jar",
+          "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm/9.7/asm-9.7.jar",
+          "sha256": "adf46d5e34940bdf148ecdd26a9ee8eea94496a72034ff7141066b3eea5c4e9d"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/org/ow2/asm/asm-commons/9.7/asm-commons-9.7.jar",
+          "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-commons/9.7/asm-commons-9.7.jar",
+          "sha256": "389bc247958e049fc9a0408d398c92c6d370c18035120395d4cba1d9d9304b7a"
+        },
+        {
+          "path": "plugins/BetterModel/.libs/me/lucko/jar-relocator/1.7/jar-relocator-1.7.jar",
+          "url": "https://repo1.maven.org/maven2/me/lucko/jar-relocator/1.7/jar-relocator-1.7.jar",
+          "sha256": "6f7d1184e17a90788797e3b9b2e34b87ff9e02bd623851052d78709071c3bb82"
+        }
+      ],
+      "note": "BetterModel 2.1.0, Modrinth, MIT (skBetterModel refuses 3.x)"
+    },
+    {
+      "name": "BKCommonLib",
+      "url": "https://cdn.modrinth.com/data/rTg6ckWb/versions/lpunhIFN/BKCommonLib-2.0.6-2110.jar",
+      "sha256": "8081868bec55a18a01c7f34d12b3f68eee54732b9fe49c0483374ff98abbdb01",
+      "java": 8,
+      "note": "BKCommonLib 2.0.6, Modrinth"
+    },
+    {
+      "name": "Citizens",
+      "url": "https://ci.citizensnpcs.co/job/Citizens2/4287/artifact/dist/target/Citizens-2.0.45-b4287.jar",
+      "sha256": "35cbb4c4e987c149f7db4b38ef56452cf3887081d0475f275ac217e79555c3ce",
+      "files": [
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-text-minimessage/4.26.1/adventure-text-minimessage-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-text-minimessage/4.26.1/adventure-text-minimessage-4.26.1.jar",
+          "sha256": "1d43451e9af473252dc8af3e8084238d5ce68ad43af0e3b7383eb3d4b63fff9f"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-api/4.26.1/adventure-api-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-api/4.26.1/adventure-api-4.26.1.jar",
+          "sha256": "551e536b9ea868f30e72c7900a309b35124ee7d4889fa3b3aed0910299751a26"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-key/4.26.1/adventure-key-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-key/4.26.1/adventure-key-4.26.1.jar",
+          "sha256": "eec172d63db77b40eb7abeeb25f65eedea89bd30264d057b68b12fecb731be5e"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+          "sha256": "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+          "sha256": "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-platform-bukkit/4.4.1/adventure-platform-bukkit-4.4.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-platform-bukkit/4.4.1/adventure-platform-bukkit-4.4.1.jar",
+          "sha256": "cdcb3a66abbf9e393614db5deb27f841117c5b5b7ef52753a2c846fd46c9cdf1"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-platform-api/4.4.1/adventure-platform-api-4.4.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-platform-api/4.4.1/adventure-platform-api-4.4.1.jar",
+          "sha256": "ec604628c2b7c165ea74c1fcb3a2d0f03359c2c77a14960e3a0bc2e379670ac2"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-text-serializer-bungeecord/4.4.1/adventure-text-serializer-bungeecord-4.4.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-text-serializer-bungeecord/4.4.1/adventure-text-serializer-bungeecord-4.4.1.jar",
+          "sha256": "e1bc376c6dc7a2100016015735ce4ccc534d2b26bf5ab82aac751c5032056c39"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-text-serializer-legacy/4.26.1/adventure-text-serializer-legacy-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-text-serializer-legacy/4.26.1/adventure-text-serializer-legacy-4.26.1.jar",
+          "sha256": "721107bc213572454df1bfbe438dba630e30457550c750b7a154b35dc3264aa8"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-nbt/4.26.1/adventure-nbt-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-nbt/4.26.1/adventure-nbt-4.26.1.jar",
+          "sha256": "f26ef6bff5fcdd817902b4dfd353561d98cb131b4ecb67341ff00ef2ed1336f8"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-text-serializer-gson/4.26.1/adventure-text-serializer-gson-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-text-serializer-gson/4.26.1/adventure-text-serializer-gson-4.26.1.jar",
+          "sha256": "e4a908dedc4acb4305083d916d362ddc2b21ecf452d577a0be665280bddae9fc"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-text-serializer-json/4.26.1/adventure-text-serializer-json-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-text-serializer-json/4.26.1/adventure-text-serializer-json-4.26.1.jar",
+          "sha256": "55c64b4333d5d2968a0125b8f29dae7cfba15392d5f99f78dbaea711cb0d4dc2"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/option/1.1.0/option-1.1.0.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/option/1.1.0/option-1.1.0.jar",
+          "sha256": "97b69b4b17dfe02217c9131ad342564cbc9aebd04c75eb689639b5f78fd4b11c"
+        },
+        {
+          "path": "plugins/Citizens/lib/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+          "url": "https://repo1.maven.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+          "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-text-serializer-commons/4.26.1/adventure-text-serializer-commons-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-text-serializer-commons/4.26.1/adventure-text-serializer-commons-4.26.1.jar",
+          "sha256": "66527fef559da4d91cda692491034f903d5b01e835de1b091edfbb6b51cee5a2"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-text-serializer-gson-legacy-impl/4.26.1/adventure-text-serializer-gson-legacy-impl-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-text-serializer-gson-legacy-impl/4.26.1/adventure-text-serializer-gson-legacy-impl-4.26.1.jar",
+          "sha256": "6eab1f13b59957ecdf9c5573c6791a14da53d0286fc4351b584b415946c8f80c"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-text-serializer-json-legacy-impl/4.26.1/adventure-text-serializer-json-legacy-impl-4.26.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-text-serializer-json-legacy-impl/4.26.1/adventure-text-serializer-json-legacy-impl-4.26.1.jar",
+          "sha256": "cbe618e2ec55a4e77955afdeb72a2ff01dc309790c9562ae4c539bf30fe58b91"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-platform-facet/4.4.1/adventure-platform-facet-4.4.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-platform-facet/4.4.1/adventure-platform-facet-4.4.1.jar",
+          "sha256": "20f8e6db34d722a4acccbedcc9b6c02e8ee6b3cab9350b06ab3d1c0b0b8b454f"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/kyori/adventure-platform-viaversion/4.4.1/adventure-platform-viaversion-4.4.1.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/adventure-platform-viaversion/4.4.1/adventure-platform-viaversion-4.4.1.jar",
+          "sha256": "df463083060a51403df0cfe3e08e3c8890103bfc707e9235f6279e87c619753f"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/megavex/scoreboard-library-api/2.8.2/scoreboard-library-api-2.8.2.jar",
+          "url": "https://repo1.maven.org/maven2/net/megavex/scoreboard-library-api/2.8.2/scoreboard-library-api-2.8.2.jar",
+          "sha256": "ac33cb9a54516e7852358513e2e6a05ab075dcfb1f8d7980e100db57bea0d658"
+        },
+        {
+          "path": "plugins/Citizens/lib/net/megavex/scoreboard-library-implementation/2.8.2/scoreboard-library-implementation-2.8.2.jar",
+          "url": "https://repo1.maven.org/maven2/net/megavex/scoreboard-library-implementation/2.8.2/scoreboard-library-implementation-2.8.2.jar",
+          "sha256": "da3939719decf0ec0a102bde2461e90bcd2d1d20c00f61e0580df1d9dd0f65b3"
+        },
+        {
+          "path": "plugins/Citizens/lib/org/ow2/asm/asm/9.2/asm-9.2.jar",
+          "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm/9.2/asm-9.2.jar",
+          "sha256": "b9d4fe4d71938df38839f0eca42aaaa64cf8b313d678da036f0cb3ca199b47f5"
+        },
+        {
+          "path": "plugins/Citizens/lib/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar",
+          "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar",
+          "sha256": "be4ce53138a238bb522cd781cf91f3ba5ce2f6ca93ec62d46a162a127225e0a6"
+        },
+        {
+          "path": "plugins/Citizens/lib/me/lucko/jar-relocator/1.5/jar-relocator-1.5.jar",
+          "url": "https://repo1.maven.org/maven2/me/lucko/jar-relocator/1.5/jar-relocator-1.5.jar",
+          "sha256": "d03e9e33df602a911814d0f27609eda370dfd3281919d455ab2e5a86d8f4a08b"
+        }
+      ],
+      "note": "Citizens 2.0.45 build 4287, the author's Jenkins (which only keeps recent builds), Java 25; files: the libraries it downloads when it starts, Maven Central"
+    },
+    {
+      "name": "CMILib",
+      "url": "https://github.com/Zrips/CMILib/releases/download/1.5.7.0/CMILib1.5.7.0.jar",
+      "sha256": "1f4ac7e28927599f2090dd10dccad160b211241678702dbd097fc1756648b857",
+      "note": "CMILib 1.5.7.0, GitHub release; required by Jobs"
+    },
+    {
       "name": "CoreProtect",
       "url": "https://cdn.modrinth.com/data/Lu3KuzdV/versions/3sehX6Sg/CoreProtect-CE-24.1.jar",
       "sha256": "a2acef7c06ef201355cef07d591a6055dfed358ad768faaaaaf4e276865ecc97",
       "note": "CoreProtect CE 24.1, Modrinth"
+    },
+    {
+      "name": "DecentHolograms",
+      "url": "https://cdn.modrinth.com/data/w02MKsTg/versions/fbE7wARc/DecentHolograms-2.10.2.jar",
+      "sha256": "99bc2b7b0af7846cc45d5800ea0acfae6846d479e048b8e5995c5afa53df27be",
+      "java": 8,
+      "minecraft": "1.21.11",
+      "note": "DecentHolograms 2.10.2, Modrinth"
+    },
+    {
+      "name": "DecentHolograms",
+      "url": "https://cdn.modrinth.com/data/w02MKsTg/versions/uWtIDnMK/DecentHolograms-2.8.9.jar",
+      "sha256": "ac4579adb3d70395853f053e2b75ced0b302da2d0fbd3034498b44ff5c1331b0",
+      "note": "DecentHolograms 2.8.9, Modrinth, GPL-3.0, for the fallback images"
     },
     {
       "name": "Essentials",
@@ -52,10 +291,134 @@
       "note": "FunnyGuilds 5.0.0 (MC 1.21.5 - 26.x), Hangar"
     },
     {
+      "name": "Jobs",
+      "url": "https://github.com/Zrips/Jobs/releases/download/v5.2.6.3/Jobs5.2.6.3.jar",
+      "sha256": "ab0c1605641134bfe39cbdffa12fa30988c1bce236d8f0c2ef68816921e15059",
+      "note": "Jobs Reborn 5.2.6.3, GitHub release"
+    },
+    {
+      "name": "LibsDisguises",
+      "url": "https://github.com/libraryaddict/LibsDisguises/releases/download/v26.12.15/LibsDisguises-26.12.15-Github.jar",
+      "sha256": "3efcd58e71189191fa0d7e9aca5dd50e21f012b5597b89d4cd11494be2b45905",
+      "java": 17,
+      "requires": [
+        "packetevents"
+      ],
+      "note": "LibsDisguises 26.12.15 (free build), GitHub release"
+    },
+    {
       "name": "LuckPerms",
       "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar",
       "sha256": "49cecb66fa1fd22a133039a490e9c1e5095a238e7cd66eb9d2a16fe6c897550d",
-      "note": "LuckPerms 5.5.71 (Bukkit), Modrinth"
+      "files": [
+        {
+          "path": "plugins/LuckPerms/libs/asm-9.8.jar",
+          "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.jar",
+          "sha256": "876eab6a83daecad5ca67eb9fcabb063c97b5aeb8cf1fca7a989ecde17522051"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/asm-commons-9.8.jar",
+          "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar",
+          "sha256": "3301a1c1cb4c59fcc5292648dac1d7c5aed4c0f067dfbe88873b8cdfe77404f4"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/jar-relocator-1.7.jar",
+          "url": "https://repo1.maven.org/maven2/me/lucko/jar-relocator/1.7/jar-relocator-1.7.jar",
+          "sha256": "6f7d1184e17a90788797e3b9b2e34b87ff9e02bd623851052d78709071c3bb82"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/adventure-4.21.1.jar",
+          "url": "https://repo1.maven.org/maven2/me/lucko/adventure-api/4.21.1/adventure-api-4.21.1.jar",
+          "sha256": "910265674814c5d4d1464b244f8dea8b2da4a6df6ceb9e0bbc1d27aa808fe981"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/adventure-platform-4.21.1.jar",
+          "url": "https://repo1.maven.org/maven2/me/lucko/adventure-platform-api/4.21.1/adventure-platform-api-4.21.1.jar",
+          "sha256": "2a4f089043156bd21305f0b7ca872971742267d0b037d5717968ca503f08d27d"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/adventure-platform-bukkit-4.21.1.jar",
+          "url": "https://repo1.maven.org/maven2/me/lucko/adventure-platform-bukkit/4.21.1/adventure-platform-bukkit-4.21.1.jar",
+          "sha256": "35f7f00677d3fcc73a569b264dc6973ef724bfd4f8bcf243f3769db740bcbdaa"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/event-3.0.0.jar",
+          "url": "https://repo1.maven.org/maven2/net/kyori/event-api/3.0.0/event-api-3.0.0.jar",
+          "sha256": "ca3bdd4dd03292d97788511014b1c2dea630c2deff0db09ded973c4384a521a8"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/caffeine-3.2.0.jar",
+          "url": "https://repo1.maven.org/maven2/com/github/ben-manes/caffeine/caffeine/3.2.0/caffeine-3.2.0.jar",
+          "sha256": "ec411dfdf0c03f25218648ce89861630b71680e5858a9a7278ebac8e55cab3d7"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/okio-1.17.6.jar",
+          "url": "https://repo1.maven.org/maven2/com/squareup/okio/okio/1.17.6/okio-1.17.6.jar",
+          "sha256": "8e88b055523cc80613dfb844d598740e10ada62f4bd98304cdd140c5854cc3b6"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/okhttp-3.14.9.jar",
+          "url": "https://repo1.maven.org/maven2/com/squareup/okhttp3/okhttp/3.14.9/okhttp-3.14.9.jar",
+          "sha256": "2570fab55515cbf881d7a4ceef49fc515490bc027057e666776a2832465aeca0"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/bytebuddy-1.15.11.jar",
+          "url": "https://repo1.maven.org/maven2/net/bytebuddy/byte-buddy/1.15.11/byte-buddy-1.15.11.jar",
+          "sha256": "fa08998aae1e7bdae83bde0712c50e8444d71c0e0c196bb2247ade8d4ad0eb90"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/commodore-2.2.jar",
+          "url": "https://repo1.maven.org/maven2/me/lucko/commodore/2.2/commodore-2.2.jar",
+          "sha256": "86667703f49ff0bbeb4fde5bb93945370744059dfa5fd2acf1228e4b56fb7f6f"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/commodore-file-1.0.jar",
+          "url": "https://repo1.maven.org/maven2/me/lucko/commodore-file/1.0/commodore-file-1.0.jar",
+          "sha256": "57dfbe772a7d45bcc3e032ced91f6ea45f19f2fe5259ab325fca1ca98440328c"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/h2-driver-2.1.214.jar",
+          "url": "https://repo1.maven.org/maven2/com/h2database/h2/2.1.214/h2-2.1.214.jar",
+          "sha256": "d623cdc0f61d218cf549a8d09f1c391ff91096116b22e2475475fce4fbe72bd0"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/hikari-6.3.0.jar",
+          "url": "https://repo1.maven.org/maven2/com/zaxxer/HikariCP/6.3.0/HikariCP-6.3.0.jar",
+          "sha256": "07c6344059af30a135144209c7c8bd666b8823124422ec859864d209d4ab7ca1"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/configurate-core-3.7.3.jar",
+          "url": "https://repo1.maven.org/maven2/org/spongepowered/configurate-core/3.7.3/configurate-core-3.7.3.jar",
+          "sha256": "d3a47758356207ce16b529074ee755f1348fc45d5e4320b27da6fc2fb3efa363"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/configurate-yaml-3.7.3.jar",
+          "url": "https://repo1.maven.org/maven2/org/spongepowered/configurate-yaml/3.7.3/configurate-yaml-3.7.3.jar",
+          "sha256": "6b4e2f4642e18a022a886fe0755bcaedcd58881409ee4d6afe404db12f4e543b"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/snakeyaml-1.33.jar",
+          "url": "https://repo1.maven.org/maven2/org/yaml/snakeyaml/1.33/snakeyaml-1.33.jar",
+          "sha256": "11ff459788f0a2d781f56a4a86d7e69202cebacd0273d5269c4ae9f02f3fd8f0"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/configurate-hocon-3.7.3.jar",
+          "url": "https://repo1.maven.org/maven2/org/spongepowered/configurate-hocon/3.7.3/configurate-hocon-3.7.3.jar",
+          "sha256": "7bf503a5b22b59d24d07ac8c157b6b3a79cd9f79e9b664affc9f27e3ab903cdb"
+        },
+        {
+          "path": "plugins/LuckPerms/libs/hocon-config-1.4.1.jar",
+          "url": "https://repo1.maven.org/maven2/com/typesafe/config/1.4.1/config-1.4.1.jar",
+          "sha256": "4c0aa7e223c75c8840c41fc183d4cd3118140a1ee503e3e08ce66ed2794c948f"
+        }
+      ],
+      "note": "LuckPerms 5.5.71 (Bukkit), Modrinth; files: the libraries it downloads when it starts, Maven Central"
+    },
+    {
+      "name": "LunaChat",
+      "url": "https://cdn.modrinth.com/data/gr738FKw/versions/VnKre5xb/LunaChat.jar",
+      "sha256": "9d93fb68241ade87f37ef0288814bd87208c93618374abd0ac9313a89913cbc4",
+      "note": "LunaChat 3.0.20, Modrinth"
     },
     {
       "name": "MysticLib",
@@ -68,6 +431,12 @@
       "url": "https://cdn.modrinth.com/data/NLuc7Jjh/versions/ionz4v5c/MythicMobs-5.14.0.jar",
       "sha256": "664ae11591ed8d78638a711eeb95af18ecd776d032c8da6eb24888704f9efefc",
       "note": "MythicMobs 5.14.0, Modrinth"
+    },
+    {
+      "name": "NoCheatPlus",
+      "url": "https://ci.codemc.io/job/Updated-NoCheatPlus/job/Updated-NoCheatPlus/315/artifact/target/NoCheatPlus.jar",
+      "sha256": "29c60ff5fb876ffa101a39376eaa2bab3ed629fe26c644afea1d9a8fce37a6c1",
+      "note": "NoCheatPlus 3.17.1 build 315 (Updated-NoCheatPlus fork), CodeMC Jenkins"
     },
     {
       "name": "NoteBlockAPI",
@@ -94,6 +463,13 @@
       "note": "ProtocolLib 5.4.0, GitHub release (listed on Hangar)"
     },
     {
+      "name": "QuickShop",
+      "url": "https://github.com/PotatoCraft-Studio/QuickShop-Reremake/releases/download/5.1.2.5/QuickShop.jar",
+      "sha256": "35810feaf367555205dac3a9f3737a85654eadf19c2392bb91e2328474a86a7f",
+      "java": 8,
+      "note": "QuickShop-Reremake 5.1.2.5, GitHub release"
+    },
+    {
       "name": "SkBee",
       "url": "https://cdn.modrinth.com/data/a0tlbHZO/versions/bTBlzhGZ/SkBee-3.25.4.jar",
       "sha256": "44374330e85978c56cc52022baf3998b7b6aaa87aef9353df866336ca67e9b8a",
@@ -106,10 +482,30 @@
       "note": "SkJson 6.0.0, GitHub release, Java 25"
     },
     {
+      "name": "SkProtobuf",
+      "url": "https://github.com/OfficialDonut/SkProtobuf/releases/download/0.0.3/SkProtobuf-0.0.3-all.jar",
+      "sha256": "458b580554badcfcc03bfcdac48c7e9d644611355cd120fb20a34733899ca124",
+      "note": "SkProtobuf 0.0.3, GitHub release"
+    },
+    {
       "name": "skript-reflect",
       "url": "https://github.com/SkriptLang/skript-reflect/releases/download/v2.6.3/skript-reflect-2.6.3.jar",
       "sha256": "0b422b828e17aac9e8417b6876924c1dcc221f6a065fb0a21b00da07fc298877",
-      "note": "skript-reflect 2.6.3, GitHub release"
+      "note": "skript-reflect 2.6.3, GitHub release",
+      "skript": "2.14"
+    },
+    {
+      "name": "skript-reflect",
+      "skript": "2.10",
+      "url": "https://github.com/SkriptLang/skript-reflect/releases/download/v2.6/skript-reflect-2.6.jar",
+      "sha256": "8c472149d64148aba055355e9f1e27e5bf45ad97e3ab3df200d34395c33275c1",
+      "note": "skript-reflect 2.6, GitHub release, for the fallback images"
+    },
+    {
+      "name": "skript-reflect",
+      "url": "https://github.com/SkriptLang/skript-reflect/releases/download/v2.4/skript-reflect.jar",
+      "sha256": "e229df3e4dcbcf76781bbd71a36b3315f116863a54e7f65ac53538e27f808524",
+      "note": "skript-reflect 2.4, GitHub release, for the fallback images"
     },
     {
       "name": "TAB",
@@ -122,6 +518,12 @@
       "url": "https://cdn.modrinth.com/data/Vs77PB2W/versions/pra46LOM/Towny-0.103.2.0.jar",
       "sha256": "c8d7d59984eaf2606fce4192e860f7f969f3384e5a51b26b97225efbbe747c70",
       "note": "Towny 0.103.2.0, Modrinth"
+    },
+    {
+      "name": "Train_Carts",
+      "url": "https://cdn.modrinth.com/data/7xgugLBo/versions/UuY7dxuK/TrainCarts-2.0.5-1787.jar",
+      "sha256": "b0c023a2d9c8164dcab64354d9584df9acc9f5ad980215d961ee2e0b6be2e964",
+      "note": "TrainCarts 2.0.5, Modrinth"
     },
     {
       "name": "Vault",
