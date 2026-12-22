@@ -124,6 +124,9 @@ func MakePlan(ctx context.Context, github *GitHub, modrinth *Modrinth, tracked [
 // version. The same version on both stays the GitHub release (its generations stay current);
 // when one source fails, the other answers.
 func latestVersion(ctx context.Context, github *GitHub, modrinth *Modrinth, addon TrackedAddon) (Release, Asset, string, error) {
+	if addon.Repo == "" {
+		return latestModrinth(ctx, modrinth, addon)
+	}
 	rel, asset, ghErr := latestGitHub(ctx, github, addon)
 	if addon.Modrinth == "" {
 		return rel, asset, "", ghErr

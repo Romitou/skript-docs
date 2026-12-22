@@ -130,7 +130,9 @@ func runValidate(ctx context.Context, args []string) error {
 			}
 		}
 		for _, a := range tracked {
-			check(a, a.Repo, github.RepoExists(ctx, a.Repo))
+			if a.Repo != "" {
+				check(a, a.Repo, github.RepoExists(ctx, a.Repo))
+			}
 			if a.Modrinth != "" {
 				check(a, "modrinth:"+a.Modrinth, modrinth.ProjectExists(ctx, a.Modrinth))
 			}

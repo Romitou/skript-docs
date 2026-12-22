@@ -112,6 +112,7 @@ func TestMakePlanModrinth(t *testing.T) {
 	for _, slug := range []string{"newer", "same", "older", "nojar", "github"} {
 		tracked = append(tracked, TrackedAddon{Slug: slug, Name: slug, Repo: "o/" + slug, Modrinth: slug})
 	}
+	tracked = append(tracked, TrackedAddon{Slug: "norepo", Name: "norepo", Modrinth: "older"})
 	plan, err := MakePlan(context.Background(), &GitHub{HTTP: http.DefaultClient}, &Modrinth{HTTP: http.DefaultClient}, tracked, PlanOptions{Data: t.TempDir(), Toolchain: "t"})
 	if err != nil {
 		t.Fatal(err)
@@ -127,6 +128,9 @@ func TestMakePlanModrinth(t *testing.T) {
 		if j := got[slug]; j.Release.Tag != "v1.0" || j.JarSHA512 != "" || !strings.HasPrefix(j.JarURL, "https://github.com/o/"+slug+"/") {
 			t.Errorf("%s: the GitHub release must be used: %+v", slug, j)
 		}
+	}
+	if j := got["norepo"]; j.Release.Tag != "0.9" || j.Repo != "" || j.JarSHA512 == "" {
+		t.Errorf("without a repository, Modrinth's version is used: %+v", j)
 	}
 	if !strings.Contains(loaders, `"paper"`) || !strings.Contains(loaders, `"spigot"`) {
 		t.Errorf("versions must be filtered on server loaders, got %q", loaders)
@@ -148,6 +152,14 @@ func TestTrackedModrinthSlug(t *testing.T) {
 	os.WriteFile(path, []byte(`{"addons":[{"slug":"a","name":"A","repo":"o/a","modrinth":"../x"}]}`), 0o644)
 	if _, err := LoadTracked(path); err == nil || !strings.Contains(err.Error(), "Modrinth") {
 		t.Errorf("an invalid Modrinth slug must be refused, got %v", err)
+	}
+	os.WriteFile(path, []byte(`{"addons":[{"slug":"a","name":"A","modrinth":"addon"}]}`), 0o644)
+	if _, err := LoadTracked(path); err != nil {
+		t.Errorf("an add-on published on Modrinth only: %v", err)
+	}
+	os.WriteFile(path, []byte(`{"addons":[{"slug":"a","name":"A"}]}`), 0o644)
+	if _, err := LoadTracked(path); err == nil {
+		t.Error("an add-on without repository nor Modrinth project must be refused")
 	}
 }
 

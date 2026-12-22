@@ -12,7 +12,7 @@ import (
 type TrackedAddon struct {
 	Slug        string `json:"slug"`                  // folder under addons/, and the key consumers match on
 	Name        string `json:"name"`                  // display name
-	Repo        string `json:"repo"`                  // owner/name on github.com
+	Repo        string `json:"repo"`                  // owner/name on github.com; empty when only on Modrinth
 	Modrinth    string `json:"modrinth,omitempty"`    // Modrinth project slug: versions come from there
 	Asset       string `json:"asset,omitempty"`       // regexp picking the jar when a release has several
 	Prereleases bool   `json:"prereleases,omitempty"` // also document pre-releases
@@ -48,8 +48,9 @@ func LoadTracked(path string) ([]TrackedAddon, error) {
 		if strings.TrimSpace(a.Name) == "" {
 			problems = append(problems, where+": name is empty")
 		}
-		if !repoPattern.MatchString(a.Repo) {
-			problems = append(problems, where+": repo must be owner/name")
+		// Without a repository, the versions come from Modrinth alone.
+		if !repoPattern.MatchString(a.Repo) && (a.Repo != "" || a.Modrinth == "") {
+			problems = append(problems, where+": repo must be owner/name (or empty, with modrinth)")
 		}
 		if a.Modrinth != "" && !modrinthSlugPattern.MatchString(a.Modrinth) {
 			problems = append(problems, where+": invalid Modrinth project slug")

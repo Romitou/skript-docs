@@ -52,7 +52,7 @@ Une ligne dans [`addons.json`](addons.json), par pull request :
 |---|---|
 | `slug` | Dossier sous `addons/` et clé des consommateurs : minuscules, chiffres et tirets, unique. |
 | `name` | Nom affiché. |
-| `repo` | Dépôt GitHub public, `owner/name`, qui publie le jar dans ses releases. |
+| `repo` | Dépôt GitHub public, `owner/name`, qui publie le jar dans ses releases. Facultatif avec `modrinth`, pour un add-on sans dépôt public (`repo` est alors vide dans les données). |
 | `modrinth` | Facultatif : slug du projet sur [Modrinth](https://modrinth.com), quand l'add-on y est publié (voir [Modrinth](#modrinth)). |
 | `asset` | Facultatif : expression régulière choisissant le jar quand une release en contient plusieurs. Par défaut, tous les `.jar` sauf `-sources`/`-javadoc`, et le plus gros (souvent la version « shaded ») s'il en reste plusieurs ; sur Modrinth, le fichier principal de la version. |
 | `prereleases` | Facultatif, `false` par défaut : documenter aussi les pré-versions (bêtas et alphas sur Modrinth). Sans release stable, la dernière pré-version est documentée de toute façon. |
