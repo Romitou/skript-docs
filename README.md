@@ -9,6 +9,36 @@ dernière release d'un add-on est lancé dans un serveur Paper + Skript jetable,
 plugin d'export qui écrit ce que l'add-on a réellement enregistré. Les motifs construits à
 l'exécution (helpers, constantes, fichiers de langue, enregistrement conditionnel…) sont donc exacts.
 
+## Couverture
+
+<!-- coverage:start (écrit par `scanner coverage`, ne pas modifier à la main) -->
+
+Au 2026-12-22 :
+
+| | |
+|---|---|
+| Add-ons suivis (`addons.json`) | 118 |
+| Documentés | 80 |
+| En attente ou en échec | 38 |
+| Syntaxes publiées | 3701 |
+| Exclus (`excluded.json`) | 93 |
+| — aucun jar publié (`no-public-jar`) | 70 |
+| — dépend d'un plugin payant ou introuvable (`unavailable-dependency`) | 8 |
+| — abandonné ou défectueux, incompatible avec toutes les images (`incompatible`) | 7 |
+| — n'enregistre aucune syntaxe Skript (`not-an-addon`) | 6 |
+| — exige un service réseau au démarrage (`needs-service`) | 2 |
+
+<!-- coverage:end -->
+
+Le détail, avec la liste des add-ons en attente, est dans `coverage.json`. Un add-on est
+« documenté » quand sa **dernière** génération a réussi. Ce tableau est réécrit à chaque passage.
+
+[`excluded.json`](excluded.json) liste les add-ons examinés puis écartés d'`addons.json`, chacun avec
+sa raison (`reason`, `detail`), le code d'erreur rencontré (`errorCode`, `NO_RELEASE` sans aucune
+release), la date de la décision et une preuve (`evidence` : extrait du journal ou lien). Un add-on
+exclu n'est plus examiné : s'il publie une version utilisable, déplacer son entrée vers
+`addons.json`.
+
 ## Ajouter un add-on
 
 Une ligne dans [`addons.json`](addons.json), par pull request :
@@ -26,6 +56,7 @@ Une ligne dans [`addons.json`](addons.json), par pull request :
 | `modrinth` | Facultatif : slug du projet sur [Modrinth](https://modrinth.com), quand l'add-on y est publié (voir [Modrinth](#modrinth)). |
 | `asset` | Facultatif : expression régulière choisissant le jar quand une release en contient plusieurs. Par défaut, tous les `.jar` sauf `-sources`/`-javadoc`, et le plus gros (souvent la version « shaded ») s'il en reste plusieurs ; sur Modrinth, le fichier principal de la version. |
 | `prereleases` | Facultatif, `false` par défaut : documenter aussi les pré-versions (bêtas et alphas sur Modrinth). Sans release stable, la dernière pré-version est documentée de toute façon. |
+| `requires` | Facultatif : noms de plugins de `deps.json` sans lesquels l'add-on ne s'active pas, quand son `plugin.yml` ne le dit pas. Ils sont traités comme des dépendances obligatoires. |
 
 La CI vérifie le fichier et l'existence des dépôts. Si l'add-on dépend d'autres plugins, les ajouter
 à [`deps.json`](#dépendances-depsjson). Retirer une ligne arrête les générations ; l'historique reste
@@ -50,7 +81,8 @@ addons/<slug>/index.json                   l'historique des générations de l'a
 addons/<slug>/<génération>.json            les syntaxes produites par une génération réussie
 addons/<slug>/<génération>.changes.json    ce qui a changé depuis la génération réussie précédente
 addons/<slug>/<génération>.log             fin du journal du serveur d'une génération en échec
-addons.json, deps.json                     configuration (voir plus haut et plus bas)
+addons.json, excluded.json, deps.json      configuration (voir plus haut et plus bas)
+coverage.json                              combien d'add-ons sont documentés, en attente, exclus
 status.json                                mois du dernier passage
 ```
 
@@ -85,7 +117,8 @@ de la plus récente à la plus ancienne. Pour chacune : `id`, `release` (`tag`, 
 `prerelease`, `publishedAt`), `assetId`, `assetName`, `jarUrl`, `jarSha256`, `reason` (pourquoi
 elle a eu lieu), `status` (`succeeded` | `failed`), `errorCode`, `errorMessage`, `file`, `log`,
 `syntaxCount`, `plugin` (`name`, `version`, `apiVersion` du `plugin.yml`), `image`, `minecraft`,
-`skript`, `dependencies` (plugins installés à côté), `warnings`, `generatedAt`, et pour une
+`skript` (l'image retenue), `attempts` (les images essayées, dans l'ordre : `image`, et `errorCode`
+pour celles qui ont échoué), `dependencies` (plugins installés à côté), `warnings`, `generatedAt`, et pour une
 génération réussie `changes` (son changelog) et `changeSummary` (`previous`, `added`, `removed`,
 `changed`, `unchanged`).
 
@@ -160,20 +193,24 @@ Une nouvelle génération a lieu quand :
 - le jar de la release a été remplacé ;
 - les images d'extraction ont changé (`extractor/images.json` : nouvelle version de Skript ou de
   Minecraft), y compris pour une release déjà générée avec succès ;
-- la dernière génération a échoué et `deps.json` a changé (une dépendance manquante a été ajoutée) ;
+- la dernière génération a échoué et `deps.json` ou `extractor/fallback-images.json` a changé (une
+  dépendance manquante ou une image plus ancienne a été ajoutée) ;
 - la dernière génération a réussi sans une dépendance facultative, désormais dans `deps.json` ;
 - elle est demandée : onglet *Actions* → *Extract syntaxes* → *Run workflow*, avec le `slug` d'un
   add-on et `force`.
 
 Rien d'autre : une génération n'est jamais refaite pour rien. Chaque passage en lance au plus 20 ;
-la suite attend le suivant.
+la suite attend le suivant. À la main, *Run workflow* accepte un autre plafond (`max`, jusqu'à 999 ;
+GitHub limite une matrice à 256 tâches).
 
 | Dossier | Rôle |
 |---|---|
-| `scanner/` | Programme Go : `validate`, `plan`, `extract`, `publish`. |
+| `scanner/` | Programme Go : `validate`, `plan`, `extract`, `publish`, `changes`, `coverage`. |
 | `extractor/exporter/` | Plugin Bukkit chargé dans le serveur : exporte les syntaxes de l'add-on cible puis arrête le serveur. |
+| `extractor/exporter-legacy/` | Le même pour les versions de Skript antérieures à la 2.14 (Java 8, ancienne API d'enregistrement). |
 | `extractor/image/` | Image Docker : Paper + Skript patchés à la construction, référence de Skript enregistrée, démarrage hors ligne. |
-| `extractor/images.json` | Les images (Minecraft, Java, Skript), lues par les workflows et le scanner. |
+| `extractor/images.json` | Les images principales (Minecraft, Java, Skript), lues par les workflows et le scanner. |
+| `extractor/fallback-images.json` | Les images de repli, plus anciennes, pour les add-ons que les principales ne font pas tourner. |
 | `extractor/test-addon/`, `extractor/test/run.sh` | Add-on minimal et test de bout en bout d'une image. |
 | `.github/workflows/extract.yml` | Le cycle ci-dessus. |
 | `.github/workflows/images.yml` | Construit, teste et publie les images sur GHCR. |
@@ -195,11 +232,41 @@ Seul cas sans preuve : un élément bâti sur une classe générique de Skript (
 
 ### Choix de l'image
 
-Une image par entrée d'`extractor/images.json`. Le scanner prend la plus ancienne qui satisfait
-l'`api-version` de l'add-on (Paper garde les vieux plugins mais retire des API avec le temps), puis
-la suivante si Paper refuse le plugin ou s'il ne s'active pas. Les images dont la Java est trop
-ancienne pour les classes de l'add-on ou de ses dépendances sont écartées d'office (un jar compilé
-pour Java 25 ne se charge pas sur Java 21) ; les classes de `META-INF/versions` ne comptent pas.
+Les **images principales** (`extractor/images.json`) ont la dernière version de Skript. Beaucoup
+d'add-ons ne sont plus mis à jour et ne s'activent que sur un serveur plus ancien : les **images de
+repli** (`extractor/fallback-images.json`) sont là pour eux.
+
+| Image | Minecraft | Java | Skript | Exporter |
+|---|---|---|---|---|
+| principale | 26.3 | 25 | 2.17.1 | `exporter` |
+| principale | 1.21.11 | 21 | 2.17.1 | `exporter` |
+| repli | 1.21.11 | 25 | 2.14.3 | `exporter` |
+| repli | 1.21.4 | 21 | 2.10.2 | `exporter-legacy` |
+| repli | 1.20.4 | 21 | 2.8.7 | `exporter-legacy` |
+| repli | 1.19.4 | 17 | 2.7.3 | `exporter-legacy` |
+| repli | 1.16.5 | 11 | 2.6.4 | `exporter-legacy` |
+
+L'ordre des essais est toujours le même :
+
+1. les images principales, au plus deux : la plus ancienne qui satisfait l'`api-version` de l'add-on
+   (Paper garde les vieux plugins mais retire des API avec le temps), puis la suivante ;
+2. les images de repli, de la version de Skript la plus récente à la plus ancienne.
+
+La première image qui exporte au moins une syntaxe est retenue. Le scanner passe à la suivante quand
+Paper refuse le plugin (`TARGET_NOT_FOUND`), qu'il ne s'active pas (`TARGET_NOT_ENABLED`),
+n'enregistre rien (`NO_SYNTAX`) ou arrête le serveur (`CONTAINER_FAILED`) ; toute autre erreur d'une
+image principale est définitive. Si toutes échouent, la génération garde l'erreur de la première, et
+le `.log` contient la fin du journal de chacune. L'ensemble des essais d'un add-on est borné
+(`SCANNER_TOTAL_TIMEOUT`, 10 minutes). La génération dit quelle image a été retenue (`image`) et
+lesquelles ont été essayées (`attempts`).
+
+Sont écartées d'office les images dont le Minecraft est plus ancien que l'`api-version`, dont la Java
+est trop ancienne pour les classes de l'add-on ou de ses dépendances (un jar compilé pour Java 25 ne
+se charge pas sur Java 21 ; les classes de `META-INF/versions` ne comptent pas), ou pour lesquelles
+`deps.json` n'a pas de version d'une dépendance obligatoire.
+
+Modifier `fallback-images.json` ne relance que les add-ons dont la dernière génération a échoué,
+alors que modifier `images.json` les relance tous.
 
 ## Sécurité
 
@@ -238,7 +305,20 @@ seulement leur lien et leur sha256, téléchargés quand un add-on en a besoin.
 }
 ```
 
-`name` est le `name` du `plugin.yml` du plugin (et `provides` ses autres noms). Pour le sha256 :
+`name` est le `name` du `plugin.yml` du plugin (et `provides` ses autres noms). Les autres champs sont
+facultatifs :
+
+| Champ | |
+|---|---|
+| `requires` | Autres plugins de `deps.json` à installer avec lui. |
+| `minecraft`, `skript` | Version la plus ancienne de Minecraft ou de Skript avec laquelle ce jar fonctionne. |
+| `java` | Version de Java la plus ancienne avec laquelle il fonctionne, quand ses classes ne le disent pas bien (classes récentes facultatives dans un jar compatible Java 8). |
+| `libraries` | Bibliothèques Maven qu'il demande à Paper par son code (chargeur d'un `paper-plugin.yml`) et non par `libraries:`. |
+| `files` | Fichiers qu'il téléchargerait lui-même au démarrage : `path` (sous `plugins/`), `url`, `sha256`. |
+
+Un même `name` peut avoir **plusieurs entrées**, pour servir des images différentes : la première qui
+convient à l'image est installée. Mettre donc la plus récente d'abord, avec son minimum. Pour le
+sha256 :
 
 ```bash
 curl -fsSL "$URL" | sha256sum
@@ -247,8 +327,11 @@ curl -fsSL "$URL" | sha256sum
 Une dépendance obligatoire absente fait échouer la génération (`MISSING_DEPENDENCY`) ; une
 dépendance facultative absente donne un avertissement (les syntaxes qui en dépendent manquent).
 Modifier `deps.json` relance les add-ons dont la dernière génération a échoué. Un lien sur
-`github.com` peut passer par les hôtes où GitHub sert ses fichiers de release ; tout autre lien reste
-limité à son propre hôte.
+`github.com` peut passer par les hôtes où GitHub sert ses fichiers de release, et un lien sur
+`ci.codemc.io` par `ci-resources.codemc.io` ; tout autre lien reste limité à son propre hôte. Préférer
+une release GitHub ou Modrinth : certains plugins (Citizens, NoCheatPlus) n'existent que sur le
+Jenkins de leur auteur, qui peut supprimer ses anciens builds (la génération échoue alors, le sha256
+empêchant tout remplacement silencieux).
 
 ### Bibliothèques (`libraries:` du `plugin.yml`)
 
@@ -274,12 +357,20 @@ bibliothèques au plus, sans intervalle de versions ; un échec donne `LIBRARY_D
 
 Modifier `extractor/images.json`. Le workflow d'images reconstruit, recalcule la référence de
 Skript, teste et publie ; les passages suivants produisent une nouvelle génération de chaque add-on
-avec les nouvelles images (20 par passage).
+avec les nouvelles images (20 par passage). Quand la nouvelle version de Skript retire une API encore
+utilisée, garder l'ancienne dans `extractor/fallback-images.json` (`exporter` à partir de Skript 2.14,
+`exporter-legacy` avant).
 
 ### En local
 
 ```bash
 docker build -t skript-docs-extractor:26.3-skript2.17.1 -f extractor/image/Dockerfile extractor
+```
+
+Une image de repli prend ses versions en arguments :
+
+```bash
+docker build -t skript-docs-extractor:1.20.4-skript2.8.7 --build-arg PAPER_VERSION=1.20.4 --build-arg JAVA_VERSION=21 --build-arg SKRIPT_VERSION=2.8.7 --build-arg EXPORTER=exporter-legacy -f extractor/image/Dockerfile extractor
 ```
 
 ```bash
@@ -305,7 +396,8 @@ SCANNER_IMAGE_REPOSITORY=skript-docs-extractor ./scanner-bin extract --job "$(jq
 `plan` et `validate --check-repos` lisent `GITHUB_TOKEN` s'il est défini (limite de l'API GitHub) ;
 `validate --check-repos` vérifie aussi que les projets Modrinth existent.
 Variables d'`extract` : `SCANNER_IMAGE_REPOSITORY` (images locales), `SCANNER_ALLOWED_HOSTS` (hôtes
-de téléchargement, ceux de GitHub et `cdn.modrinth.com` par défaut), `SCANNER_MAX_JAR_MB` (64), `SCANNER_TIMEOUT` (4m),
+de téléchargement, ceux de GitHub et `cdn.modrinth.com` par défaut), `SCANNER_MAX_JAR_MB` (64), `SCANNER_TIMEOUT` (4m, par image),
+`SCANNER_TOTAL_TIMEOUT` (10m, toutes les images d'un add-on),
 `SCANNER_MEMORY` (1536m), `SCANNER_CPUS` (2), `SCANNER_DOCKER_RUNTIME` (par exemple `runsc`),
 `SCANNER_MAVEN_IMAGE` (`maven:3.9-eclipse-temurin-21`) et `SCANNER_MAVEN_DOCKER_ARGS` (arguments de
 `docker run` en plus pour Maven, derrière un proxy par exemple).
@@ -321,7 +413,7 @@ de téléchargement, ceux de GitHub et `cdn.modrinth.com` par défaut), `SCANNER
 | `MISSING_DEPENDENCY`, `DEPENDENCY_CHECKSUM` | Une dépendance obligatoire manque à `deps.json`, ou son jar ne correspond plus au sha256. |
 | `LIBRARY_DOWNLOAD_FAILED` | Une bibliothèque du `plugin.yml` n'a pas pu être téléchargée (ou ses coordonnées ne sont pas acceptées). |
 | `NO_COMPATIBLE_IMAGE` | L'`api-version` demande une version de Minecraft, ou les classes une version de Java, plus récente que toutes les images. |
-| `TARGET_NOT_FOUND`, `TARGET_NOT_ENABLED` | Paper a refusé le plugin, ou il ne s'est pas activé : voir le `.log`. |
+| `TARGET_NOT_FOUND`, `TARGET_NOT_ENABLED` | Paper a refusé le plugin, ou il ne s'est pas activé, sur toutes les images essayées : voir le `.log`. |
 | `TIMEOUT`, `CONTAINER_FAILED`, `NO_OUTPUT`, `INVALID_OUTPUT`, `EXPORT_CRASHED` | Le serveur ou l'export a échoué : voir le `.log`. |
 | `BASELINE_MISSING`, `BASELINE_MISMATCH` | Image mal construite. |
 | `INVALID_EXPORT`, `NO_SYNTAX` | L'export a été refusé à la publication, ou il est vide. |

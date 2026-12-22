@@ -1,0 +1,934 @@
+{
+  "excluded": [
+    {
+      "slug": "bcd-sklib",
+      "name": "BCD-skLib",
+      "repo": "squareq/skLib",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/squareq/skLib/releases"
+    },
+    {
+      "slug": "benta",
+      "name": "Benta",
+      "repo": "BentaPayments/Minecraft-Addon",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/BentaPayments/Minecraft-Addon/releases"
+    },
+    {
+      "slug": "biomessk",
+      "name": "BiomesSK",
+      "repo": "Outspending/BiomesSK",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Outspending/BiomesSK/releases"
+    },
+    {
+      "slug": "biskuit",
+      "name": "Biskuit",
+      "repo": "UnderscoreTud/Biskuit",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/UnderscoreTud/Biskuit/releases"
+    },
+    {
+      "slug": "bloodsky",
+      "name": "BloodSky",
+      "repo": "ItsTheSky/BloodSky",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/ItsTheSky/BloodSky/releases"
+    },
+    {
+      "slug": "casterability",
+      "name": "CasterAbility",
+      "repo": "qmftm/CasterAbility",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/qmftm/CasterAbility/releases"
+    },
+    {
+      "slug": "clientglow",
+      "name": "ClientGlow",
+      "repo": "spermak328/skript-clientglow",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/spermak328/skript-clientglow/releases"
+    },
+    {
+      "slug": "core",
+      "name": "Core",
+      "repo": "DDbrother9999/WildCore",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/DDbrother9999/WildCore/releases"
+    },
+    {
+      "slug": "cosmeticscorebridge",
+      "name": "CosmeticsCoreBridge",
+      "repo": "CosinePlugin/CosmeticsCoreBridge",
+      "reason": "unavailable-dependency",
+      "detail": "Dépend de CosmeticsCore, plugin payant sans jar public.",
+      "errorCode": "MISSING_DEPENDENCY",
+      "date": "2026-12-22",
+      "evidence": "plugin.yml : depend: Skript, CosmeticsCore, LuckPerms"
+    },
+    {
+      "slug": "dreamnetwork-skript",
+      "name": "DreamNetwork-Skript",
+      "repo": "DreamNetworkCloud/DreamNetwork-Skript",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ; un jar est seulement committé dans ses sources (target/), que le scanner ne lit pas.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/DreamNetworkCloud/DreamNetwork-Skript/releases"
+    },
+    {
+      "slug": "ecosk",
+      "name": "EcoSK",
+      "repo": "supercrafter100/EcoSK",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/supercrafter100/EcoSK/releases"
+    },
+    {
+      "slug": "heartfulcpvp",
+      "name": "HeartfulCPvP",
+      "repo": "Nodoka4318/HeartfulCPvP",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Nodoka4318/HeartfulCPvP/releases"
+    },
+    {
+      "slug": "heartfulcpvp-bridge-host",
+      "name": "HeartfulCPvP-Bridge-Host",
+      "repo": "HeartfulCPvP/Bridge-Host",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/HeartfulCPvP/Bridge-Host/releases"
+    },
+    {
+      "slug": "heartfulcpvp-data-api",
+      "name": "HeartfulCPvP-Data-API",
+      "repo": "Nodoka4318/HeartfulCPvP-Data-API",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Nodoka4318/HeartfulCPvP-Data-API/releases"
+    },
+    {
+      "slug": "hiantplugin",
+      "name": "HiantPlugin",
+      "repo": "HiantNetwork/HiantPlugin",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/HiantNetwork/HiantPlugin/releases"
+    },
+    {
+      "slug": "inlinejavablocks",
+      "name": "InlineJavaBlocks",
+      "repo": "ImmortalWhisper/JavaToSkript",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/ImmortalWhisper/JavaToSkript/releases"
+    },
+    {
+      "slug": "labymodsk",
+      "name": "LabyModSK",
+      "repo": "ItzHoffe/LabyModSK",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/ItzHoffe/LabyModSK/releases"
+    },
+    {
+      "slug": "loyalskriptaddon",
+      "name": "LoyalSkriptAddon",
+      "repo": "RenanPlay13013/LoyalSkriptAddon",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/RenanPlay13013/LoyalSkriptAddon/releases"
+    },
+    {
+      "slug": "lunachat-skript",
+      "name": "LunaChat-Skript",
+      "repo": "nennneko5787/LunaChat-Skript",
+      "reason": "incompatible",
+      "detail": "Son jar embarque une copie de LunaChat, qui entre en conflit avec le vrai plugin : il ne s'active sur aucune image.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "java.lang.ClassCastException: class com.github.ucchyocean.lc3.LunaChatBukkit cannot be cast to class com.github.ucchyocean.lc3.LunaChatBukkit"
+    },
+    {
+      "slug": "lunarskript",
+      "name": "LunarSkript",
+      "repo": "al3xwarrior/LunarSkript",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/al3xwarrior/LunarSkript/releases"
+    },
+    {
+      "slug": "marskrebirth",
+      "name": "MarSkRebirth",
+      "repo": "Marquez77/MarSkRebirth",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Marquez77/MarSkRebirth/releases"
+    },
+    {
+      "slug": "mingsk",
+      "name": "MingSk",
+      "repo": "mingcraft/MingSk",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/mingcraft/MingSk/releases"
+    },
+    {
+      "slug": "mmoskriptbridge",
+      "name": "MMOSkriptBridge",
+      "repo": "AkrienAkrich/MMO-Skript-Bridge",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ; un jar est seulement committé dans ses sources (dist/MMOSkriptBridge-1.1.0-beta.3.jar), que le scanner ne lit pas.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/AkrienAkrich/MMO-Skript-Bridge/releases"
+    },
+    {
+      "slug": "mundosk-async",
+      "name": "MundoSK-Async",
+      "repo": "projects-gg/MundoSK-Async",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/projects-gg/MundoSK-Async/releases"
+    },
+    {
+      "slug": "mythicenchantsskript",
+      "name": "MythicEnchantsSkript",
+      "repo": "finder1793/MythicEnchantsSkript",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/finder1793/MythicEnchantsSkript/releases"
+    },
+    {
+      "slug": "naddon",
+      "name": "nAddon",
+      "repo": "movingemoji/nAddon",
+      "reason": "incompatible",
+      "detail": "Écrit pour Minecraft 1.8 (NMS v1_8_R3), plus ancien que toutes les images.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "plugin.yml : api-version: 1.8"
+    },
+    {
+      "slug": "nova",
+      "name": "Nova",
+      "repo": "OmeWillem/Nova",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/OmeWillem/Nova/releases"
+    },
+    {
+      "slug": "npcsk",
+      "name": "NPCSk",
+      "repo": "A248/NPCSk",
+      "reason": "unavailable-dependency",
+      "detail": "Dépend d'UniversalRegistryPlugin, dont aucune release n'a été trouvée (le dépôt A248/UniversalRegistry redirige vers A248/Omnibus, sans jar).",
+      "errorCode": "MISSING_DEPENDENCY",
+      "date": "2026-12-22",
+      "evidence": "plugin.yml : depend: [UniversalRegistryPlugin, Skript]"
+    },
+    {
+      "slug": "partysk",
+      "name": "PartySK",
+      "repo": "dejotek/PartySK",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/dejotek/PartySK/releases"
+    },
+    {
+      "slug": "pixelskscoreboard",
+      "name": "PixelSkScoreboard",
+      "repo": "BirdsNS/SkScoreboard",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/BirdsNS/SkScoreboard/releases"
+    },
+    {
+      "slug": "plosk",
+      "name": "Plosk",
+      "repo": "ReportCardsMC/Plosk",
+      "reason": "unavailable-dependency",
+      "detail": "Ne s'active pas sans PlotSquared 6, dont le jar est payant (SpigotMC) et absent de ses releases GitHub.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/romitou/skript-docs/blob/main/addons/plosk/20261130-180749-1.1.1.log"
+    },
+    {
+      "slug": "poask",
+      "name": "PoaSK",
+      "repo": "Ekpoa/PoaSK",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Ekpoa/PoaSK/releases"
+    },
+    {
+      "slug": "pwingskriptaddon",
+      "name": "PwingSkriptAddon",
+      "repo": "finder1793/PwingSkriptAddon",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/finder1793/PwingSkriptAddon/releases"
+    },
+    {
+      "slug": "pwvault",
+      "name": "PWVault",
+      "repo": "Srar-Git/PWVault",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Srar-Git/PWVault/releases"
+    },
+    {
+      "slug": "rediskript",
+      "name": "RediSkript",
+      "repo": "Tominous/RediSkript",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Tominous/RediSkript/releases"
+    },
+    {
+      "slug": "securitysk",
+      "name": "SecuritySK",
+      "repo": "Norbiros/SecuritySK",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Norbiros/SecuritySK/releases"
+    },
+    {
+      "slug": "serverinstances",
+      "name": "ServerInstances",
+      "repo": "Skungee/ServerInstancesSkript",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Skungee/ServerInstancesSkript/releases"
+    },
+    {
+      "slug": "skanada",
+      "name": "Skanada",
+      "repo": "DRAGNIL68/Skanada",
+      "reason": "incompatible",
+      "detail": "Son jar est incomplet : la bibliothèque jMonkeyEngine qu'il utilise n'y est pas et n'est pas déclarée.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "Caused by: java.lang.ClassNotFoundException: com.jme3.math.Quaternion"
+    },
+    {
+      "slug": "skbase",
+      "name": "SKbase",
+      "repo": "Cirvam/SKbase",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Cirvam/SKbase/releases"
+    },
+    {
+      "slug": "skchzzk",
+      "name": "skChzzk",
+      "repo": "as7ar/skChzzk",
+      "reason": "needs-service",
+      "detail": "Interroge api.github.com à l'activation et échoue sans réseau.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "java.net.UnknownHostException: api.github.com"
+    },
+    {
+      "slug": "skdata",
+      "name": "SkData",
+      "repo": "glsoo/SkData",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/glsoo/SkData/releases"
+    },
+    {
+      "slug": "skdb",
+      "name": "SkDB",
+      "repo": "Foxyg3n/SkDB",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Foxyg3n/SkDB/releases"
+    },
+    {
+      "slug": "skfawe",
+      "name": "SkFAWE",
+      "repo": "sorya17/SkriptWorldEdit",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/sorya17/SkriptWorldEdit/releases"
+    },
+    {
+      "slug": "skgame",
+      "name": "SkGame",
+      "repo": "vesely-jiri/SkGame",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/vesely-jiri/SkGame/releases"
+    },
+    {
+      "slug": "skglow",
+      "name": "SkGlow",
+      "repo": "MinecraftMan1013number2/skGlow",
+      "reason": "unavailable-dependency",
+      "detail": "Dépend d'eGlow, vendu sur BuiltByBit ; aucun jar public trouvé.",
+      "errorCode": "MISSING_DEPENDENCY",
+      "date": "2026-12-22",
+      "evidence": "plugin.yml : depend: [ Skript, eGlow ]"
+    },
+    {
+      "slug": "skgrind",
+      "name": "SkGrind",
+      "repo": "zhaojzn/skGrind",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/zhaojzn/skGrind/releases"
+    },
+    {
+      "slug": "skinity",
+      "name": "SkiNity",
+      "repo": "rise2477/SkiNity",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/rise2477/SkiNity/releases"
+    },
+    {
+      "slug": "sklitebans",
+      "name": "SkLiteBans",
+      "repo": "bluelhf/SkLiteBans",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/bluelhf/SkLiteBans/releases"
+    },
+    {
+      "slug": "skloha",
+      "name": "SkLoha",
+      "repo": "qloha/SkLoha",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/qloha/SkLoha/releases"
+    },
+    {
+      "slug": "skmessenger",
+      "name": "SkMessenger",
+      "repo": "Nuutrai/SkMessenger",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Nuutrai/SkMessenger/releases"
+    },
+    {
+      "slug": "skmore",
+      "name": "SkMore",
+      "repo": "tarna/SkMore",
+      "reason": "not-an-addon",
+      "detail": "S'active, mais n'appelle jamais son enregistrement de syntaxes.",
+      "errorCode": "NO_SYNTAX",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/romitou/skript-docs/blob/main/addons/skmore/20261130-181713-0.1.0.log"
+    },
+    {
+      "slug": "skneko",
+      "name": "SkNeko",
+      "repo": "nennneko5787/SkNeko",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/nennneko5787/SkNeko/releases"
+    },
+    {
+      "slug": "skoop",
+      "name": "skoop",
+      "repo": "CDX-1/skoop",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/CDX-1/skoop/releases"
+    },
+    {
+      "slug": "skope",
+      "name": "Skope",
+      "repo": "Zettovec/Skope",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Zettovec/Skope/releases"
+    },
+    {
+      "slug": "skrage",
+      "name": "SkRage",
+      "repo": "akon1248/SkRage",
+      "reason": "incompatible",
+      "detail": "Conflit avec un type de Skript 2.14 et plus ; sur les versions précédentes, exige les classes internes de Minecraft 1.12.2, plus ancien que toutes les images.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "java.lang.NoClassDefFoundError: net/minecraft/server/v1_12_R1/Entity"
+    },
+    {
+      "slug": "skript-bedrock",
+      "name": "skript-bedrock",
+      "repo": "CedricRev/skript-bedrock",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/CedricRev/skript-bedrock/releases"
+    },
+    {
+      "slug": "skript-bounds",
+      "name": "skript-bounds",
+      "repo": "sovdeeth/skript-bounds",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/sovdeeth/skript-bounds/releases"
+    },
+    {
+      "slug": "skript-bstats",
+      "name": "Skript-bStats",
+      "repo": "Dere-Wah/Skript-bStats",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Dere-Wah/Skript-bStats/releases"
+    },
+    {
+      "slug": "skript-catchup",
+      "name": "Skript-CatchUp",
+      "repo": "SkCatchUp/Skript-CatchUp",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/SkCatchUp/Skript-CatchUp/releases"
+    },
+    {
+      "slug": "skript-citizens",
+      "name": "skript-citizens",
+      "repo": "nylhus/skript-citizens",
+      "reason": "incompatible",
+      "detail": "Utilise une API retirée de Skript après la 2.14, alors que les seules versions de Citizens encore téléchargeables exigent Minecraft 26.2 ou plus, où cette version de Skript ne tourne pas.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "java.lang.NoSuchMethodError: 'void ch.njol.skript.registrations.EventValues.registerEventValue(java.lang.Class, java.lang.Class, ch.njol.skript.util.Getter, int)'"
+    },
+    {
+      "slug": "skript-discord",
+      "name": "skript-discord",
+      "repo": "Ankoki/skript-discord",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Ankoki/skript-discord/releases"
+    },
+    {
+      "slug": "skript-economy",
+      "name": "skript-economy",
+      "repo": "MrScopes/skript-economy",
+      "reason": "not-an-addon",
+      "detail": "Fournisseur d'économie pour Vault, sans syntaxe Skript.",
+      "errorCode": "NO_SYNTAX",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/romitou/skript-docs/blob/main/addons/skript-economy/20261130-182628-v0.3.0-alpha.log"
+    },
+    {
+      "slug": "skript-fantasies",
+      "name": "skript-fantasies",
+      "repo": "mzcydev/skript-fantasies",
+      "reason": "not-an-addon",
+      "detail": "Le jar publié ne contient aucune classe de syntaxe.",
+      "errorCode": "NO_SYNTAX",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/romitou/skript-docs/blob/main/addons/skript-fantasies/20261130-182628-1.0-SNAPSHOT.log"
+    },
+    {
+      "slug": "skript-hudkit",
+      "name": "Skript-HudKit",
+      "repo": "RATR2/skript-hudkit",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/RATR2/skript-hudkit/releases"
+    },
+    {
+      "slug": "skript-io",
+      "name": "skript-io",
+      "repo": "SkriptLang/skript-io",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/SkriptLang/skript-io/releases"
+    },
+    {
+      "slug": "skript-itemsadder",
+      "name": "skript-itemsadder",
+      "repo": "Marmur2020/skript-itemsadder",
+      "reason": "unavailable-dependency",
+      "detail": "Dépend d'ItemsAdder, plugin payant sans jar public.",
+      "errorCode": "MISSING_DEPENDENCY",
+      "date": "2026-12-22",
+      "evidence": "plugin.yml : depend: [Skript, ItemsAdder]"
+    },
+    {
+      "slug": "skript-nbt",
+      "name": "skript-nbt",
+      "repo": "Sparky200/skript-nbt",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Sparky200/skript-nbt/releases"
+    },
+    {
+      "slug": "skript-nexo",
+      "name": "skript-nexo",
+      "repo": "finder1793/skript-nexo",
+      "reason": "unavailable-dependency",
+      "detail": "Dépend de Nexo ; aucun jar public trouvé.",
+      "errorCode": "MISSING_DEPENDENCY",
+      "date": "2026-12-22",
+      "evidence": "plugin.yml : depend: [Skript, Nexo]"
+    },
+    {
+      "slug": "skript-playground",
+      "name": "skript-playground",
+      "repo": "Ankoki/skript-playground",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Ankoki/skript-playground/releases"
+    },
+    {
+      "slug": "skript-redis",
+      "name": "Skript-Redis",
+      "repo": "ThebigTijn/Skript-Redis",
+      "reason": "needs-service",
+      "detail": "Se connecte à un serveur Redis à l'activation et s'arrête s'il n'y en a pas.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "redis.clients.jedis.exceptions.JedisConnectionException: Failed to connect to any host resolved for DNS name."
+    },
+    {
+      "slug": "skript-repeat",
+      "name": "Skript-Repeat",
+      "repo": "acrylic-style/Skript-Repeat",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/acrylic-style/Skript-Repeat/releases"
+    },
+    {
+      "slug": "skript-spawner",
+      "name": "skript-spawner",
+      "repo": "Burbulinis/skript-spawner",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Burbulinis/skript-spawner/releases"
+    },
+    {
+      "slug": "skript-tebex",
+      "name": "skript-tebex",
+      "repo": "CJH3139/skript-tebex",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/CJH3139/skript-tebex/releases"
+    },
+    {
+      "slug": "skript-typemeta-generator",
+      "name": "skript-typemeta-generator",
+      "repo": "nlaocs/skript-typemeta-generator",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/nlaocs/skript-typemeta-generator/releases"
+    },
+    {
+      "slug": "skript-worlds",
+      "name": "skript-worlds",
+      "repo": "ReportCardsMC/skript-worlds",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/ReportCardsMC/skript-worlds/releases"
+    },
+    {
+      "slug": "skriptadvancements",
+      "name": "SkriptAdvancements",
+      "repo": "erenkarakal/SkriptAdvancements",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/erenkarakal/SkriptAdvancements/releases"
+    },
+    {
+      "slug": "skriptlanguage",
+      "name": "SkriptLanguage",
+      "repo": "JakeGBLP/SkriptLanguage-Addon",
+      "reason": "incompatible",
+      "detail": "Ne fonctionne que sous Windows : chemin de configuration écrit avec des antislashs.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "java.nio.file.NoSuchFileException: plugins\\SkriptLanguage\\config.yml"
+    },
+    {
+      "slug": "skriptmoduleloader",
+      "name": "SkriptModuleLoader",
+      "repo": "ReCasted69/SkriptModuleLoader",
+      "reason": "not-an-addon",
+      "detail": "Charge des modules écrits en Skript, sans enregistrer de syntaxe.",
+      "errorCode": "NO_SYNTAX",
+      "date": "2026-12-22",
+      "evidence": "[SkriptModuleLoader] Starting SkriptModuleLoader v1.3.0 (aucune syntaxe exportée sur quatre images)"
+    },
+    {
+      "slug": "skriptnetworkaddon",
+      "name": "SkriptNetworkAddon",
+      "repo": "MrFadeFancy/skriptnetwork",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ; un jar est seulement committé dans ses sources (build/libs/), que le scanner ne lit pas.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/MrFadeFancy/skriptnetwork/releases"
+    },
+    {
+      "slug": "skriptplaceholderbridge",
+      "name": "SkriptPlaceholderBridge",
+      "repo": "13shoot/skript-placeholder-bridge",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/13shoot/skript-placeholder-bridge/releases"
+    },
+    {
+      "slug": "skriptplus",
+      "name": "SkriptPlus",
+      "repo": "NotSoDelayed/SkriptPlus",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/NotSoDelayed/SkriptPlus/releases"
+    },
+    {
+      "slug": "skriptships",
+      "name": "SkriptShips",
+      "repo": "Minecraft-Ships/ShipsSkript",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Minecraft-Ships/ShipsSkript/releases"
+    },
+    {
+      "slug": "skriptskills",
+      "name": "SkriptSkills",
+      "repo": "Y-RyuZU/SkriptSkills",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Y-RyuZU/SkriptSkills/releases"
+    },
+    {
+      "slug": "skron",
+      "name": "Skron",
+      "repo": "Olyno/Skron",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Olyno/Skron/releases"
+    },
+    {
+      "slug": "skscraft",
+      "name": "skScraft",
+      "repo": "scraft-official/skScraft",
+      "reason": "unavailable-dependency",
+      "detail": "Ne s'active pas sans BungeeBridgeC, dont aucun jar public n'a été trouvé.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/romitou/skript-docs/blob/main/addons/skscraft/20261130-183344-1.5.log"
+    },
+    {
+      "slug": "skstorage",
+      "name": "SkStorage",
+      "repo": "Losin6450/SkStorage",
+      "reason": "not-an-addon",
+      "detail": "Son jar embarque une copie complète de Skript et enregistre ses syntaxes dans cette copie : le vrai Skript n'en reçoit aucune.",
+      "errorCode": "NO_SYNTAX",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/romitou/skript-docs/blob/main/addons/skstorage/20261130-183344-1.0.log"
+    },
+    {
+      "slug": "skzilla",
+      "name": "skZilla",
+      "repo": "bubzilla/skZilla",
+      "reason": "not-an-addon",
+      "detail": "Le jar publié ne contient qu'une classe principale, sans syntaxe.",
+      "errorCode": "NO_SYNTAX",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/romitou/skript-docs/blob/main/addons/skzilla/20261130-183344-tag.log"
+    },
+    {
+      "slug": "slimelink",
+      "name": "SlimeLink",
+      "repo": "danielmillar/SlimeLink",
+      "reason": "unavailable-dependency",
+      "detail": "Exige un serveur AdvancedSlimePaper (un fork de Paper, pas un plugin) à la place de Paper.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "[SlimeLink] AdvancedSlimePaper is not installed! Disabling plugin."
+    },
+    {
+      "slug": "socketcommunicateaddon",
+      "name": "SocketCommunicateAddon",
+      "repo": "Marquez77/SocketCommunicateAddon",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/Marquez77/SocketCommunicateAddon/releases"
+    },
+    {
+      "slug": "superlib",
+      "name": "SUPERLIB",
+      "repo": "TUCAOEVER/SUPERLIB",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/TUCAOEVER/SUPERLIB/releases"
+    },
+    {
+      "slug": "tcc-plugin",
+      "name": "tcc-plugin",
+      "repo": "AlepandoCR/tcc-plugin",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ni pré-release, et aucun projet Modrinth correspondant n'a été trouvé : aucun jar à documenter.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/AlepandoCR/tcc-plugin/releases"
+    },
+    {
+      "slug": "vixio",
+      "name": "Vixio",
+      "repo": "iBlitzkriegi/Vixio",
+      "reason": "incompatible",
+      "detail": "Lit des champs internes de Skript par réflexion : ne s'active sur aucune image, de Skript 2.6.4 à 2.17.1.",
+      "errorCode": "TARGET_NOT_ENABLED",
+      "date": "2026-12-22",
+      "evidence": "java.lang.NullPointerException: Cannot invoke \"java.util.HashMap.put(Object, Object)\" because \"me.iblitzkriegi.vixio.util.skript.EnumMapper.LANG_MAP\" is null"
+    },
+    {
+      "slug": "ykey-skript",
+      "name": "YKey-Skript",
+      "repo": "dudurtg2/YKeySkript",
+      "reason": "no-public-jar",
+      "detail": "Le dépôt n'a aucune release ; un jar est seulement committé dans ses sources (target/), que le scanner ne lit pas.",
+      "errorCode": "NO_RELEASE",
+      "date": "2026-12-22",
+      "evidence": "https://github.com/dudurtg2/YKeySkript/releases"
+    }
+  ]
+}

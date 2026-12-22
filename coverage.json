@@ -1,0 +1,168 @@
+{
+  "formatVersion": 1,
+  "date": "2026-12-22",
+  "tracked": 118,
+  "documented": 80,
+  "syntaxes": 3701,
+  "pending": [
+    {
+      "slug": "beamer",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "diskuise",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "graphisk",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "jobssk",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "labysk",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "morkazsk",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "mysticplaceholders",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "mythicskriptaddon",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "nyskriptsa",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "permsk",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "placeholdersk",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "priskm",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "quickshop-skript",
+      "errorCode": "MISSING_DEPENDENCY"
+    },
+    {
+      "slug": "skacket",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skbettermodel",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skbridge",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skcoapi",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skdragon",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skelegram",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skellett",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skemail",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skgrpc",
+      "errorCode": "MISSING_DEPENDENCY"
+    },
+    {
+      "slug": "skhttp",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skjade",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "sklunar",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skologram",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skript-anvilgui",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skript-citizenmodern",
+      "errorCode": "MISSING_DEPENDENCY"
+    },
+    {
+      "slug": "skript-maps",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skript-ncp",
+      "errorCode": "MISSING_DEPENDENCY"
+    },
+    {
+      "slug": "skript-packet",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skript-towny",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skript-traincarts",
+      "errorCode": "MISSING_DEPENDENCY"
+    },
+    {
+      "slug": "skriptmail",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "skriptsa",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "sky",
+      "errorCode": "TARGET_NOT_ENABLED"
+    },
+    {
+      "slug": "tuske"
+    },
+    {
+      "slug": "unsafe-skript",
+      "errorCode": "TARGET_NOT_ENABLED"
+    }
+  ],
+  "excluded": 93,
+  "excludedByReason": {
+    "incompatible": 7,
+    "needs-service": 2,
+    "no-public-jar": 70,
+    "not-an-addon": 6,
+    "unavailable-dependency": 8
+  }
+}
