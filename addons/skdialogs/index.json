@@ -3,8 +3,46 @@
   "slug": "skdialogs",
   "name": "SkDialogs",
   "repo": "ch99q/skdialogs",
-  "latest": "20261216-171005-v1.2.1",
+  "latest": "20261222-135659-1.2.1",
   "generations": [
+    {
+      "id": "20261222-135659-1.2.1",
+      "release": {
+        "tag": "1.2.1",
+        "name": "1.2.1",
+        "url": "https://modrinth.com/plugin/skdialogs/version/FW7IpDyu",
+        "publishedAt": "2026-12-16T13:38:22.435693Z"
+      },
+      "assetId": 0,
+      "assetName": "skdialogs-1.2.1.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/yT5bcbmf/versions/FW7IpDyu/skdialogs-1.2.1.jar",
+      "jarSha256": "98ebf0a916fe62e3a3581c54283cb7b5f657468bd9fc77810f32d84ebb116af4",
+      "reason": "new release",
+      "status": "succeeded",
+      "file": "20261222-135659-1.2.1.json",
+      "changes": "20261222-135659-1.2.1.changes.json",
+      "changeSummary": {
+        "previous": "20261216-171005-v1.2.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 14
+      },
+      "syntaxCount": 14,
+      "plugin": {
+        "name": "SkDialogs",
+        "version": "1.2.1",
+        "apiVersion": "1.21.8"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-22T13:56:59Z",
+      "toolchain": "c72422bbecacb6c0",
+      "depsHash": "a91cb9ea250fa926"
+    },
     {
       "id": "20261216-171005-v1.2.1",
       "release": {
