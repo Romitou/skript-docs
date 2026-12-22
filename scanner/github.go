@@ -169,9 +169,11 @@ func PickAsset(addon TrackedAddon, rel Release) (Asset, error) {
 	}
 	prefix := "https://github.com/" + addon.Repo + "/releases/download/"
 	var best *Asset
+	elsewhere := ""
 	for i := range rel.Assets {
 		a := &rel.Assets[i]
 		if !strings.HasPrefix(a.DownloadURL, prefix) {
+			elsewhere = a.DownloadURL
 			continue
 		}
 		if pattern != nil {
@@ -186,6 +188,9 @@ func PickAsset(addon TrackedAddon, rel Release) (Asset, error) {
 		}
 	}
 	if best == nil {
+		if elsewhere != "" {
+			return Asset{}, fmt.Errorf("release %s belongs to another repository (renamed? update addons.json): %s", rel.TagName, elsewhere)
+		}
 		return Asset{}, fmt.Errorf("release %s has no jar", rel.TagName)
 	}
 	return *best, nil

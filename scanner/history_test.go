@@ -65,6 +65,10 @@ func TestLatestReleaseAndPickAsset(t *testing.T) {
 	}
 	// The newest release decides, even without a jar: an older one is not the latest.
 	noJar := []Release{{TagName: "v5"}, releases[2]}
+	renamed := Release{TagName: "v6", Assets: []Asset{asset(9, "A.jar", 1, "new/r")}}
+	if _, err := PickAsset(TrackedAddon{Repo: "o/r"}, renamed); err == nil || !strings.Contains(err.Error(), "another repository") {
+		t.Errorf("a renamed repository must be refused and named: %v", err)
+	}
 	if _, _, err := LatestRelease(TrackedAddon{Repo: "o/r"}, noJar); err == nil || !strings.Contains(err.Error(), "v5 has no jar") {
 		t.Errorf("expected the newest release's error, got %v", err)
 	}
