@@ -1,6 +1,7 @@
 package main
 
 import (
+	"archive/zip"
 	"context"
 	"encoding/json"
 	"fmt"
@@ -81,8 +82,9 @@ func TestCatalog(t *testing.T) {
 		writeJar(t, jar, descriptors[entry.Name])
 		return jar, nil
 	}
+	image := Image{Minecraft: "1.21.11", Java: 21}
 	res, err := catalog.Resolve(context.Background(), PluginInfo{Name: "MyAddon", Depend: []string{"Skript", "SkBee"},
-		SoftDepend: []string{"Vault", "WorldGuard", "ProtocolLib", "Broken"}}, dir, fetch)
+		SoftDepend: []string{"Vault", "WorldGuard", "ProtocolLib", "Broken"}}, image, dir, fetch)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -92,10 +94,10 @@ func TestCatalog(t *testing.T) {
 	if !slices.Equal(res.MissingSoft, []string{"WorldGuard", "Broken (download failed)"}) || len(res.MissingHard) != 0 {
 		t.Errorf("missing %v %v", res.MissingHard, res.MissingSoft)
 	}
-	if _, err := catalog.Resolve(context.Background(), PluginInfo{Name: "X", Depend: []string{"Broken"}}, dir, fetch); !isFailure(err, "DEPENDENCY_CHECKSUM") {
+	if _, err := catalog.Resolve(context.Background(), PluginInfo{Name: "X", Depend: []string{"Broken"}}, image, dir, fetch); !isFailure(err, "DEPENDENCY_CHECKSUM") {
 		t.Errorf("a hard dependency that cannot be fetched must fail, got %v", err)
 	}
-	res, _ = catalog.Resolve(context.Background(), PluginInfo{Name: "Y", Depend: []string{"Citizens"}}, dir, fetch)
+	res, _ = catalog.Resolve(context.Background(), PluginInfo{Name: "Y", Depend: []string{"Citizens"}}, image, dir, fetch)
 	if !slices.Equal(res.MissingHard, []string{"Citizens"}) {
 		t.Errorf("missing hard %v", res.MissingHard)
 	}
@@ -191,6 +193,9 @@ func TestDependencyHosts(t *testing.T) {
 	if got := dependencyHosts("https://cdn.modrinth.com/data/x/y.jar"); !slices.Equal(got, []string{"cdn.modrinth.com"}) {
 		t.Errorf("any other link allows its own host only, got %v", got)
 	}
+	if got := dependencyHosts("https://ci.codemc.io/job/x/1/artifact/y.jar"); !slices.Equal(got, []string{"ci.codemc.io", "ci-resources.codemc.io"}) {
+		t.Errorf("CodeMC redirects to its resources host, got %v", got)
+	}
 }
 
 func TestLibraries(t *testing.T) {
@@ -227,5 +232,192 @@ func TestLibraries(t *testing.T) {
 	}
 	if err := FetchLibraries(context.Background(), Config{}, []string{"a:b:[1,2)"}, t.TempDir()); !isFailure(err, "LIBRARY_DOWNLOAD_FAILED") {
 		t.Errorf("a version range must be refused, got %v", err)
+	}
+}
+
+func TestFallbackImages(t *testing.T) {
+	dir := t.TempDir()
+	main, fallback := filepath.Join(dir, "images.json"), filepath.Join(dir, "fallback-images.json")
+	os.WriteFile(main, []byte(`{"repository":"r","images":[{"minecraft":"26.3","java":"25","skript":"2.17.1"},
+		{"minecraft":"1.21.11","java":"21","skript":"2.17.1"},{"minecraft":"26.4","java":"25","skript":"2.17.1"}]}`), 0o644)
+	if images, err := LoadAllImages(main, fallback, ""); err != nil || len(images) != 3 {
+		t.Fatalf("a missing fallback file means none: %+v %v", images, err)
+	}
+	os.WriteFile(fallback, []byte(`{"images":[{"minecraft":"1.16.5","java":"17","skript":"2.6.4"},
+		{"minecraft":"1.21.11","java":"21","skript":"2.14.3"},{"minecraft":"1.20.4","java":"21","skript":"2.8.7"}]}`), 0o644)
+	images, err := LoadAllImages(main, fallback, "")
+	if err != nil {
+		t.Fatal(err)
+	}
+	refs := func(images []Image) string {
+		var out []string
+		for _, image := range images {
+			out = append(out, strings.TrimPrefix(image.Ref, "r:"))
+		}
+		return strings.Join(out, " ")
+	}
+	// The two closest main images, then the fallbacks, newest Skript first.
+	for _, c := range []struct {
+		api          string
+		classVersion int
+		want         string
+	}{
+		{"", 0, "1.21.11-skript2.17.1 26.3-skript2.17.1 1.21.11-skript2.14.3 1.20.4-skript2.8.7 1.16.5-skript2.6.4"},
+		{"1.20", 0, "1.21.11-skript2.17.1 26.3-skript2.17.1 1.21.11-skript2.14.3 1.20.4-skript2.8.7"},
+		{"1.13", 65, "1.21.11-skript2.17.1 26.3-skript2.17.1 1.21.11-skript2.14.3 1.20.4-skript2.8.7"},
+		{"26.1", 0, "26.3-skript2.17.1 26.4-skript2.17.1"},
+	} {
+		if got := refs(Attempts(ForClassVersion(Candidates(images, c.api), c.classVersion))); got != c.want {
+			t.Errorf("api %q class %d:\n got %s\nwant %s", c.api, c.classVersion, got, c.want)
+		}
+	}
+	os.WriteFile(fallback, []byte(`{"images":[{"minecraft":"26.3","java":"25","skript":"2.17.1"}]}`), 0o644)
+	if _, err := LoadAllImages(main, fallback, ""); err == nil {
+		t.Error("an image listed twice must be refused")
+	}
+}
+
+func TestTryImages(t *testing.T) {
+	images := []Image{
+		{Ref: "main1", Minecraft: "1.21.11", Skript: "2.17.1"}, {Ref: "main2", Minecraft: "26.3", Skript: "2.17.1"},
+		{Ref: "old1", Minecraft: "1.20.4", Skript: "2.8.7", Fallback: true}, {Ref: "old2", Minecraft: "1.16.5", Skript: "2.6.4", Fallback: true},
+	}
+	const full, empty = `{"stats":{"total":3}}`, `{"stats":{"total":0}}`
+	always := func() bool { return true }
+	for name, c := range map[string]struct {
+		outcomes []string // an export, or an error code
+		inTime   func() bool
+		image    string
+		code     string
+		tried    int
+		export   string
+	}{
+		"first":              {[]string{full}, always, "main1", "", 1, full},
+		"old Skript":         {[]string{"TARGET_NOT_ENABLED", "TARGET_NOT_ENABLED", full}, always, "old1", "", 3, full},
+		"empty, then found":  {[]string{empty, empty, empty, full}, always, "old2", "", 4, full},
+		"empty everywhere":   {[]string{empty, empty, empty, empty}, always, "main1", "", 4, empty},
+		"fallback may crash": {[]string{"TARGET_NOT_ENABLED", "TARGET_NOT_ENABLED", "CONTAINER_FAILED", full}, always, "old2", "", 4, full},
+		"all fail":           {[]string{"TARGET_NOT_ENABLED", "TARGET_NOT_FOUND", "TIMEOUT", "TARGET_NOT_ENABLED"}, always, "main1", "TARGET_NOT_ENABLED", 4, ""},
+		"other failure":      {[]string{"TARGET_NOT_ENABLED", "TIMEOUT"}, always, "main2", "TIMEOUT", 2, ""},
+		"out of time":        {[]string{"TARGET_NOT_ENABLED"}, func() bool { return false }, "main1", "TARGET_NOT_ENABLED", 1, ""},
+	} {
+		result := &Result{}
+		var setups []Setup
+		for _, image := range images {
+			setups = append(setups, Setup{Image: image})
+		}
+		log, export, err := tryImages(setups, "X", result, c.inTime, func(i int, setup Setup) (RunResult, error) {
+			image := setup.Image
+			if outcome := c.outcomes[i]; !strings.HasPrefix(outcome, "{") {
+				return RunResult{Log: "log of " + image.Ref}, fail(outcome, "x")
+			}
+			return RunResult{Log: "log of " + image.Ref, Export: []byte(c.outcomes[i])}, nil
+		})
+		if (c.code == "") != (err == nil) || (err != nil && !isFailure(err, c.code)) {
+			t.Errorf("%s: error %v, want %q", name, err, c.code)
+		}
+		if result.Image != c.image || len(result.Attempts) != c.tried || string(export) != c.export {
+			t.Errorf("%s: image %s, attempts %+v, export %s", name, result.Image, result.Attempts, export)
+		}
+		if err != nil && !strings.Contains(log, "log of main1") {
+			t.Errorf("%s: the log must hold every attempt's: %s", name, log)
+		}
+	}
+	long := joinLogs([]string{"a\n" + strings.Repeat("x", 1<<20), "b\n" + strings.Repeat("y", 1<<20)})
+	if len(long) > maxLogBytes || !strings.HasPrefix(long, "a\n") || !strings.Contains(long, "\nb\n") {
+		t.Errorf("joined logs: %d bytes", len(long))
+	}
+}
+
+func TestDependencyVersions(t *testing.T) {
+	dir := t.TempDir()
+	path := filepath.Join(dir, "deps.json")
+	sha := strings.Repeat("a", 64)
+	os.WriteFile(path, []byte(fmt.Sprintf(`{"plugins":[
+		{"name":"Citizens","url":"https://example.com/new.jar","sha256":"%[1]s"},
+		{"name":"Citizens","url":"https://example.com/old.jar","sha256":"%[1]s","files":[{"path":"plugins/Citizens/lib/a.jar","url":"https://example.com/a.jar","sha256":"%[1]s"}]},
+		{"name":"Recent","url":"https://example.com/recent.jar","sha256":"%[1]s","minecraft":"1.21","skript":"2.14","requires":["Undeclared"]}]}`, sha)), 0o644)
+	catalog, err := LoadCatalog(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	fetch := func(ctx context.Context, entry CatalogEntry, dir string) (string, error) {
+		jar := filepath.Join(dir, filepath.Base(entry.URL))
+		api := map[string]string{"new.jar": "1.21", "old.jar": "1.13", "recent.jar": "1.13"}[filepath.Base(entry.URL)]
+		writeJar(t, jar, "name: "+entry.Name+"\napi-version: '"+api+"'\n")
+		return jar, nil
+	}
+	resolve := func(minecraft string) Resolution {
+		res, err := catalog.Resolve(context.Background(), PluginInfo{Name: "X", Depend: []string{"Citizens"}, SoftDepend: []string{"Recent"}},
+			Image{Minecraft: minecraft, Skript: "2.17.1", Java: 21}, dir, fetch)
+		if err != nil {
+			t.Fatal(err)
+		}
+		return res
+	}
+	if res := resolve("1.21.11"); filepath.Base(res.Jars[0]) != "new.jar" || len(res.Jars) != 2 || len(res.Files) != 0 {
+		t.Errorf("recent image: %+v", res)
+	}
+	if res := resolve("1.21.11"); !slices.Equal(res.MissingSoft, []string{"Undeclared"}) {
+		t.Errorf("an entry's requires must be resolved too: %+v", res)
+	}
+	if res := resolve("1.19.4"); filepath.Base(res.Jars[0]) != "old.jar" || !slices.Equal(res.UnfitSoft, []string{"Recent"}) || len(res.Files) != 1 {
+		t.Errorf("old image: %+v", res)
+	}
+	java := Image{Minecraft: "1.21.11", Skript: "2.17.1", Java: 7}
+	fetchJava8 := func(ctx context.Context, entry CatalogEntry, dir string) (string, error) {
+		jar := filepath.Join(dir, "java8.jar")
+		file, _ := os.Create(jar)
+		defer file.Close()
+		zw := zip.NewWriter(file)
+		w, _ := zw.Create("plugin.yml")
+		w.Write([]byte("name: Recent\n"))
+		w, _ = zw.Create("A.class")
+		w.Write([]byte{0xCA, 0xFE, 0xBA, 0xBE, 0, 0, 0, 52})
+		return jar, zw.Close()
+	}
+	if res, err := catalog.Resolve(context.Background(), PluginInfo{Name: "X", SoftDepend: []string{"Recent"}}, java, dir, fetchJava8); err != nil || len(res.Jars) != 0 {
+		t.Errorf("a jar the image's Java cannot load: %+v %v", res, err)
+	}
+	catalog.Plugins[2].Java = 7
+	if res, _ := catalog.Resolve(context.Background(), PluginInfo{Name: "X", SoftDepend: []string{"Recent"}}, java, dir, fetchJava8); len(res.Jars) != 1 {
+		t.Errorf("the entry's java wins over its newest class: %+v", res)
+	}
+	java.Skript = "2.8.7"
+	if res, _ := catalog.Resolve(context.Background(), PluginInfo{Name: "X", SoftDepend: []string{"Recent"}}, java, dir, fetchJava8); len(res.Jars) != 0 {
+		t.Errorf("an entry for a newer Skript: %+v", res)
+	}
+	for _, bad := range []string{"plugins/../x", "/plugins/x", "libraries/x", "plugins/a/../../x"} {
+		if (CatalogFile{Path: bad, URL: "https://example.com/a", SHA256: sha}).valid() {
+			t.Errorf("%q must be refused", bad)
+		}
+	}
+
+	images := []Image{{Ref: "a", Minecraft: "1.21.11"}, {Ref: "b", Minecraft: "26.3"}, {Ref: "c", Minecraft: "1.16.5", Fallback: true}}
+	refs := func(byRef map[string]Resolution) (string, error) {
+		setups, err := resolveSetups(images, "X", func(image Image) (Resolution, error) { return byRef[image.Ref], nil })
+		var out string
+		for _, setup := range setups {
+			out += setup.Image.Ref
+		}
+		return out, err
+	}
+	hard, soft := Resolution{UnfitHard: []string{"D"}}, Resolution{UnfitSoft: []string{"D"}}
+	for _, c := range []struct {
+		byRef map[string]Resolution
+		want  string
+	}{
+		{nil, "abc"}, {map[string]Resolution{"a": soft, "c": soft}, "bc"}, {map[string]Resolution{"a": soft, "b": soft}, "abc"},
+		{map[string]Resolution{"a": hard, "c": hard}, "b"},
+	} {
+		if got, err := refs(c.byRef); err != nil || got != c.want {
+			t.Errorf("%+v: got %q %v, want %q", c.byRef, got, err, c.want)
+		}
+	}
+	if _, err := refs(map[string]Resolution{"a": hard, "b": hard, "c": hard}); !isFailure(err, "NO_COMPATIBLE_IMAGE") {
+		t.Errorf("a required dependency that runs nowhere: %v", err)
+	}
+	if _, err := refs(map[string]Resolution{"a": {MissingHard: []string{"D"}}}); !isFailure(err, "MISSING_DEPENDENCY") {
+		t.Errorf("a missing required dependency: %v", err)
 	}
 }

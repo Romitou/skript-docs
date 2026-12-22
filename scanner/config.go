@@ -14,6 +14,8 @@ type Config struct {
 	AllowedHosts []string
 	MaxJarBytes  int64
 	Timeout      time.Duration
+	// TotalTimeout bounds the attempts on successive images: none starts after it.
+	TotalTimeout time.Duration
 	Runtime      string
 	Memory       string
 	CPUs         string
@@ -63,6 +65,9 @@ func LoadConfig() (Config, error) {
 	cfg.MaxJarBytes = int64(maxMB) << 20
 	if cfg.Timeout, err = time.ParseDuration(env("SCANNER_TIMEOUT", "4m")); err != nil {
 		errs = append(errs, fmt.Errorf("SCANNER_TIMEOUT: %w", err))
+	}
+	if cfg.TotalTimeout, err = time.ParseDuration(env("SCANNER_TOTAL_TIMEOUT", "10m")); err != nil {
+		errs = append(errs, fmt.Errorf("SCANNER_TOTAL_TIMEOUT: %w", err))
 	}
 	return cfg, errors.Join(errs...)
 }

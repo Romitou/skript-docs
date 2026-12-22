@@ -14,6 +14,7 @@ import (
 type PlanOptions struct {
 	Data      string // repository root (addons/ lives there)
 	Toolchain string // hash of images.json
+	Fallbacks string // hash of fallback-images.json
 	DepsHash  string // hash of deps.json
 	Only      string // one addon slug (workflow_dispatch), empty for all
 	Force     bool   // generate again even when nothing changed
@@ -23,8 +24,8 @@ type PlanOptions struct {
 
 // Decide tells whether the latest release needs a new generation, given the add-on's newest one:
 // a new release, or a new jar on the same release; new extractor images (the syntaxes a Skript
-// version sees may differ); after a failure, a changed deps.json (a missing dependency may have
-// been added); after a success, an optional dependency it lacked now in deps.json (the syntaxes
+// version sees may differ); after a failure, changed fallback images, or a changed deps.json (a
+// missing dependency may have been added); after a success, an optional dependency it lacked now in deps.json (the syntaxes
 // it registers with it were missing); or forced. Nothing else: a generation is never repeated for
 // nothing.
 func Decide(index AddonIndex, rel Release, asset Asset, opts PlanOptions) (string, bool) {
@@ -41,6 +42,8 @@ func Decide(index AddonIndex, rel Release, asset Asset, opts PlanOptions) (strin
 		return "forced", true
 	case last.Toolchain != opts.Toolchain:
 		return "new extractor images", true
+	case last.Status == "failed" && last.Fallbacks != opts.Fallbacks:
+		return "retry: fallback images changed", true
 	case last.Status == "failed" && last.DepsHash != opts.DepsHash:
 		return "retry: deps.json changed", true
 	case last.DepsHash != opts.DepsHash && opts.Catalog.HasAny(missingOptional(last)):
@@ -73,7 +76,7 @@ func missingOptional(g Generation) []string {
 // MakePlan lists the generations to run. A repository GitHub cannot answer for, or whose latest
 // release has no jar, is skipped and reported on stderr: the others still get done.
 func MakePlan(ctx context.Context, github *GitHub, modrinth *Modrinth, tracked []TrackedAddon, opts PlanOptions) (Plan, error) {
-	plan := Plan{Toolchain: opts.Toolchain, DepsHash: opts.DepsHash, Jobs: []Job{}}
+	plan := Plan{Toolchain: opts.Toolchain, Fallbacks: opts.Fallbacks, DepsHash: opts.DepsHash, Jobs: []Job{}}
 	sorted := append([]TrackedAddon(nil), tracked...)
 	sort.Slice(sorted, func(i, j int) bool { return sorted[i].Slug < sorted[j].Slug })
 	if opts.Only != "" {
@@ -106,7 +109,7 @@ func MakePlan(ctx context.Context, github *GitHub, modrinth *Modrinth, tracked [
 		plan.Jobs = append(plan.Jobs, Job{
 			AddonSlug: addon.Slug, AddonName: addon.Name, Repo: addon.Repo,
 			Release: ReleaseInfo{Tag: rel.TagName, Name: rel.Name, URL: rel.HTMLURL, Prerelease: rel.Prerelease, PublishedAt: rel.PublishedAt},
-			AssetID: asset.ID, AssetName: asset.Name, JarURL: asset.DownloadURL, JarSHA512: sha512, Reason: reason,
+			AssetID: asset.ID, AssetName: asset.Name, JarURL: asset.DownloadURL, JarSHA512: sha512, Reason: reason, Requires: addon.Requires,
 		})
 		if opts.Max > 0 && len(plan.Jobs) >= opts.Max {
 			fmt.Fprintf(os.Stderr, "plan: %d jobs, the rest waits for the next run\n", opts.Max)

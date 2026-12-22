@@ -15,6 +15,7 @@ type Image struct {
 	Skript    string
 	Java      int // the image's Java version: the newest class files it runs
 	Ref       string
+	Fallback  bool // from fallback-images.json: only tried once the main images failed
 }
 
 // MaxClassVersion is the newest class file version the image's Java runs (Java 21: 65).
@@ -30,6 +31,7 @@ type ImagesFile struct {
 		Minecraft string `json:"minecraft"`
 		Java      string `json:"java"`
 		Skript    string `json:"skript"`
+		Exporter  string `json:"exporter,omitempty"` // fallback images: the exporter's folder (images workflow)
 	} `json:"images"`
 }
 
@@ -75,6 +77,70 @@ func LoadImages(path, repository string) ([]Image, error) {
 		return compareVersions(images[i].Minecraft, images[j].Minecraft) < 0
 	})
 	return images, nil
+}
+
+// LoadAllImages reads images.json, then the fallback images (extractor/fallback-images.json): older
+// Minecraft and Skript versions, for the add-ons the main images cannot run. They come after the
+// main ones, the newest Skript first (the closest to what the add-on would meet today), then the
+// newest Minecraft. A missing file means no fallback.
+func LoadAllImages(path, fallbackPath, repository string) ([]Image, error) {
+	images, err := LoadImages(path, repository)
+	if err != nil {
+		return nil, err
+	}
+	if _, err := os.Stat(fallbackPath); os.IsNotExist(err) {
+		return images, nil
+	}
+	if repository == "" {
+		var file ImagesFile
+		if err := readJSON(path, &file); err != nil {
+			return nil, err
+		}
+		repository = file.Repository // the fallback file does not repeat it
+	}
+	fallbacks, err := LoadImages(fallbackPath, repository)
+	if err != nil {
+		return nil, err
+	}
+	sort.SliceStable(fallbacks, func(i, j int) bool {
+		if c := compareVersions(fallbacks[i].Skript, fallbacks[j].Skript); c != 0 {
+			return c > 0
+		}
+		return compareVersions(fallbacks[i].Minecraft, fallbacks[j].Minecraft) > 0
+	})
+	refs := map[string]bool{}
+	for _, image := range images {
+		refs[image.Ref] = true
+	}
+	for _, image := range fallbacks {
+		if refs[image.Ref] {
+			return nil, fmt.Errorf("%s: %s is listed twice", fallbackPath, image.Ref)
+		}
+		refs[image.Ref] = true
+		image.Fallback = true
+		images = append(images, image)
+	}
+	return images, nil
+}
+
+// maxMainImages is how many main images are tried: the closest to the add-on's api-version and the
+// next one.
+const maxMainImages = 2
+
+// Attempts bounds the candidates to what one extraction tries, in order: the first main images,
+// then every fallback image.
+func Attempts(candidates []Image) []Image {
+	var out []Image
+	main := 0
+	for _, image := range candidates {
+		if !image.Fallback {
+			if main++; main > maxMainImages {
+				continue
+			}
+		}
+		out = append(out, image)
+	}
+	return out
 }
 
 // ForClassVersion keeps the images whose Java runs class files of that version (0: any).

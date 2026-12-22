@@ -6,7 +6,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    paths: ["scanner/**", "addons.json", "deps.json", "extractor/images.json", ".github/workflows/ci.yml"]
+    paths: ["scanner/**", "addons.json", "excluded.json", "deps.json", "extractor/images.json", "extractor/fallback-images.json", ".github/workflows/ci.yml"]
 
 permissions:
   contents: read
@@ -27,7 +27,7 @@ jobs:
           cache-dependency-path: scanner/go.sum
       - run: go vet ./...
       - run: go test ./...
-      - name: Check addons.json, deps.json and images.json
+      - name: Check addons.json, excluded.json, deps.json and the images
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: go run . validate --check-repos --addons ../addons.json --deps ../deps.json --images ../extractor/images.json

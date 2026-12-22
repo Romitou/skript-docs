@@ -14,7 +14,7 @@ import (
 
 const (
 	maxResultBytes = 1 << 20
-	maxLogBytes    = 16 << 10
+	maxLogBytes    = 48 << 10
 )
 
 var (
@@ -106,11 +106,13 @@ func publishOne(data string, plan Plan, planned map[string]Job, done map[string]
 		Image:        clean(result.Image, 255),
 		Minecraft:    clean(result.Minecraft, 32),
 		Skript:       clean(result.Skript, 32),
+		Attempts:     cleanAttempts(result.Attempts),
 		Dependencies: lines(result.Dependencies, 50),
 		Warnings:     lines(result.Warnings, maxWarnings),
 		GeneratedAt:  now.UTC().Truncate(time.Second),
 		Toolchain:    plan.Toolchain,
 		DepsHash:     plan.DepsHash,
+		Fallbacks:    plan.Fallbacks,
 	}
 	if jarSHAPattern.MatchString(result.JarSHA256) {
 		gen.JarSHA256 = result.JarSHA256
@@ -186,6 +188,21 @@ func publishOne(data string, plan Plan, planned map[string]Job, done map[string]
 		return line + " (" + job.Reason + ")", nil
 	}
 	return fmt.Sprintf("%s %s: failed, %s (%s)", job.AddonSlug, job.Release.Tag, gen.ErrorCode, job.Reason), nil
+}
+
+// cleanAttempts bounds the attempts of a result, untrusted like the rest of it.
+func cleanAttempts(attempts []Attempt) []Attempt {
+	var out []Attempt
+	for _, a := range attempts {
+		if len(out) == 20 {
+			break
+		}
+		if a.ErrorCode != "" && !errorCodePattern.MatchString(a.ErrorCode) {
+			a.ErrorCode = "UNKNOWN"
+		}
+		out = append(out, Attempt{Image: clean(a.Image, 255), ErrorCode: a.ErrorCode})
+	}
+	return out
 }
 
 // writeRootIndex rebuilds index.json from every addons/<slug>/index.json. An add-on removed from

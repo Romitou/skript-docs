@@ -5,13 +5,15 @@
 //	scanner extract  --job JSON --out DIR
 //	scanner publish  --plan plan.json --results DIR
 //	scanner changes
+//	scanner coverage
 //
 // validate checks addons.json, deps.json and images.json; plan lists the tracked add-ons whose
 // latest GitHub release needs a new generation; extract runs one in a throwaway, network-less
 // Paper + Skript container; publish checks the results and adds them under addons/ as new
-// generations, each with its changelog; changes writes the changelogs older generations lack. The
-// workflow runs extract in a job with no write
-// access: it executes the add-on's code. publish, which may commit, never does.
+// generations, each with its changelog; changes writes the changelogs older generations lack;
+// coverage writes coverage.json and the README's coverage section, as publish does. The workflow
+// runs extract in a job with no write access: it executes the add-on's code. publish, which may
+// commit, never does.
 package main
 
 import (
@@ -22,6 +24,7 @@ import (
 	"fmt"
 	"os"
 	"os/signal"
+	"path/filepath"
 	"strings"
 	"syscall"
 	"time"
@@ -45,6 +48,8 @@ func main() {
 		err = runPublish(os.Args[2:])
 	case "changes":
 		err = runChanges(os.Args[2:])
+	case "coverage":
+		err = runCoverage(os.Args[2:])
 	default:
 		usage()
 	}
@@ -55,22 +60,40 @@ func main() {
 }
 
 func usage() {
-	fmt.Fprintln(os.Stderr, "usage: scanner validate|plan|extract|publish|changes [flags] (see the README)")
+	fmt.Fprintln(os.Stderr, "usage: scanner validate|plan|extract|publish|changes|coverage [flags] (see the README)")
 	os.Exit(2)
 }
 
 // Paths shared by the commands, relative to the repository root.
 type paths struct {
-	data, tracked, images, deps string
+	data, tracked, excluded, images, fallbacks, deps string
 }
 
 func pathFlags(fs *flag.FlagSet) *paths {
 	p := &paths{}
 	fs.StringVar(&p.data, "data", ".", "repository root (addons/, index.json)")
 	fs.StringVar(&p.tracked, "addons", "addons.json", "tracked add-ons")
+	fs.StringVar(&p.excluded, "excluded", "", "excluded add-ons (default: excluded.json next to --addons)")
 	fs.StringVar(&p.images, "images", "extractor/images.json", "extractor images")
+	fs.StringVar(&p.fallbacks, "fallback-images", "", "fallback extractor images (default: fallback-images.json next to --images)")
 	fs.StringVar(&p.deps, "deps", "deps.json", "dependency catalog")
 	return p
+}
+
+// fallbackImages is the fallback-images.json to read, next to images.json unless told otherwise.
+func (p *paths) fallbackImages() string {
+	if p.fallbacks != "" {
+		return p.fallbacks
+	}
+	return filepath.Join(filepath.Dir(p.images), "fallback-images.json")
+}
+
+// excludedFile is the excluded.json to read, next to addons.json unless told otherwise.
+func (p *paths) excludedFile() string {
+	if p.excluded != "" {
+		return p.excluded
+	}
+	return filepath.Join(filepath.Dir(p.tracked), "excluded.json")
 }
 
 func runValidate(ctx context.Context, args []string) error {
@@ -83,10 +106,14 @@ func runValidate(ctx context.Context, args []string) error {
 	if err != nil {
 		return err
 	}
+	excluded, err := LoadExcluded(p.excludedFile(), tracked)
+	if err != nil {
+		return err
+	}
 	if _, err := LoadCatalog(p.deps); err != nil {
 		return err
 	}
-	if _, err := LoadImages(p.images, ""); err != nil {
+	if _, err := LoadAllImages(p.images, p.fallbackImages(), ""); err != nil {
 		return err
 	}
 	if *checkRepos {
@@ -112,7 +139,7 @@ func runValidate(ctx context.Context, args []string) error {
 			return fmt.Errorf("repositories:\n  %s", strings.Join(failed, "\n  "))
 		}
 	}
-	fmt.Printf("%d add-ons tracked, configuration valid\n", len(tracked))
+	fmt.Printf("%d add-ons tracked, %d excluded, configuration valid\n", len(tracked), len(excluded))
 	return nil
 }
 
@@ -133,11 +160,11 @@ func runPlan(ctx context.Context, args []string) error {
 	if err != nil {
 		return err
 	}
-	if _, err := LoadImages(p.images, ""); err != nil {
+	if _, err := LoadAllImages(p.images, p.fallbackImages(), ""); err != nil {
 		return err
 	}
 	plan, err := MakePlan(ctx, NewGitHub(), NewModrinth(), tracked, PlanOptions{
-		Data: p.data, Toolchain: fileHash(p.images), DepsHash: fileHash(p.deps),
+		Data: p.data, Toolchain: fileHash(p.images), Fallbacks: fileHash(p.fallbackImages()), DepsHash: fileHash(p.deps),
 		Only: strings.TrimSpace(*only), Force: *force, Max: *max, Catalog: catalog,
 	})
 	if err != nil {
@@ -177,7 +204,7 @@ func runExtract(ctx context.Context, args []string) error {
 	if err != nil {
 		return err
 	}
-	images, err := LoadImages(p.images, env("SCANNER_IMAGE_REPOSITORY", ""))
+	images, err := LoadAllImages(p.images, p.fallbackImages(), env("SCANNER_IMAGE_REPOSITORY", ""))
 	if err != nil {
 		return err
 	}
@@ -213,7 +240,39 @@ func runPublish(args []string) error {
 	for _, line := range summary {
 		fmt.Println(line)
 	}
+	if err != nil {
+		return err
+	}
+	_, err = updateCoverage(p, tracked)
 	return err
+}
+
+func runCoverage(args []string) error {
+	fs := flag.NewFlagSet("coverage", flag.ExitOnError)
+	p := pathFlags(fs)
+	_ = fs.Parse(args)
+	tracked, err := LoadTracked(p.tracked)
+	if err != nil {
+		return err
+	}
+	c, err := updateCoverage(p, tracked)
+	if err != nil {
+		return err
+	}
+	fmt.Printf("%d of %d add-ons documented, %d syntaxes, %d excluded\n", c.Documented, c.Tracked, c.Syntaxes, c.Excluded)
+	return nil
+}
+
+func updateCoverage(p *paths, tracked []TrackedAddon) (Coverage, error) {
+	excluded, err := LoadExcluded(p.excludedFile(), tracked)
+	if err != nil {
+		return Coverage{}, err
+	}
+	c, err := MakeCoverage(p.data, tracked, excluded)
+	if err != nil {
+		return c, err
+	}
+	return c, WriteCoverage(p.data, c)
 }
 
 func runChanges(args []string) error {

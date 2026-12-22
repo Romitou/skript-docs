@@ -33,12 +33,14 @@ type Job struct {
 	JarURL    string      `json:"jarUrl"`
 	JarSHA512 string      `json:"jarSha512,omitempty"` // Modrinth's checksum of the jar, checked by extract
 	Reason    string      `json:"reason"`
+	Requires  []string    `json:"requires,omitempty"` // undeclared dependencies (addons.json)
 }
 
 // Plan is the output of `scanner plan`, handed to `scanner publish`: only results matching a
 // planned job are published.
 type Plan struct {
 	Toolchain string `json:"toolchain"`
+	Fallbacks string `json:"fallbacks,omitempty"` // hash of extractor/fallback-images.json
 	DepsHash  string `json:"depsHash"`
 	Jobs      []Job  `json:"jobs"`
 }
@@ -74,11 +76,13 @@ type Generation struct {
 	Image         string         `json:"image,omitempty"`
 	Minecraft     string         `json:"minecraft,omitempty"`
 	Skript        string         `json:"skript,omitempty"`
+	Attempts      []Attempt      `json:"attempts,omitempty"` // the images tried, in order
 	Dependencies  []string       `json:"dependencies"`
 	Warnings      []string       `json:"warnings"`
 	GeneratedAt   time.Time      `json:"generatedAt"`
-	Toolchain     string         `json:"toolchain"` // hash of extractor/images.json
-	DepsHash      string         `json:"depsHash"`  // hash of deps.json
+	Toolchain     string         `json:"toolchain"`           // hash of extractor/images.json
+	Fallbacks     string         `json:"fallbacks,omitempty"` // hash of extractor/fallback-images.json
+	DepsHash      string         `json:"depsHash"`            // hash of deps.json
 }
 
 // AddonIndex is addons/<slug>/index.json.

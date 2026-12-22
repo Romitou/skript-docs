@@ -16,6 +16,9 @@ type TrackedAddon struct {
 	Modrinth    string `json:"modrinth,omitempty"`    // Modrinth project slug: versions come from there
 	Asset       string `json:"asset,omitempty"`       // regexp picking the jar when a release has several
 	Prereleases bool   `json:"prereleases,omitempty"` // also document pre-releases
+	// Requires are the plugins the add-on does not enable without, though its plugin.yml does not
+	// say so (or calls them optional): names of deps.json.
+	Requires []string `json:"requires,omitempty"`
 }
 
 type TrackedFile struct {

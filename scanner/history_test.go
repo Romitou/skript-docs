@@ -114,8 +114,8 @@ func TestDecide(t *testing.T) {
 	if got := missingOptional(lacking); !slices.Equal(got, []string{"TAB", "Vault"}) {
 		t.Errorf("missingOptional: %v", got)
 	}
-	withTab := Catalog{byName: map[string]int{"tab": 0}}
-	withOther := Catalog{byName: map[string]int{"luckperms": 0}}
+	withTab := Catalog{byName: map[string][]int{"tab": {0}}}
+	withOther := Catalog{byName: map[string][]int{"luckperms": {0}}}
 	check("optional dependency added", with(lacking), PlanOptions{Toolchain: "t1", DepsHash: "d2", Catalog: withTab}, true)
 	check("other dependency added", with(lacking), PlanOptions{Toolchain: "t1", DepsHash: "d2", Catalog: withOther}, false)
 	check("optional dependency, deps.json unchanged", with(lacking), PlanOptions{Toolchain: "t1", DepsHash: "d1", Catalog: withTab}, false)

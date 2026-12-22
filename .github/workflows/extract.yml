@@ -21,6 +21,10 @@ on:
         description: "Generate again even when nothing changed"
         type: boolean
         default: false
+      max:
+        description: "Generations at most in this run (the schedule: 20)"
+        required: false
+        default: "20"
 
 concurrency:
   group: extract
@@ -56,9 +60,11 @@ jobs:
         env:
           ADDON: ${{ inputs.addon }}
           FORCE: ${{ inputs.force }}
+          MAX: ${{ inputs.max || '20' }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          args=(--github-output "$GITHUB_OUTPUT")
+          [[ "$MAX" =~ ^[0-9]{1,3}$ ]] || { echo "max: not a number" >&2; exit 1; }
+          args=(--github-output "$GITHUB_OUTPUT" --max "$MAX")
           if [ -n "$ADDON" ]; then args+=(--addon "$ADDON"); fi
           if [ "$FORCE" = "true" ]; then args+=(--force); fi
           "$RUNNER_TEMP/scanner" plan "${args[@]}" > plan.json
@@ -104,7 +110,7 @@ jobs:
         run: |
           repository="$(jq -r .repository extractor/images.json)"
           logged_in=false
-          for tag in $(jq -r '.images[] | "\(.minecraft)-skript\(.skript)"' extractor/images.json); do
+          for tag in $(jq -r '.images[] | "\(.minecraft)-skript\(.skript)"' extractor/images.json extractor/fallback-images.json); do
             if ! docker pull -q "$repository:$tag"; then
               if [ "$logged_in" = false ]; then
                 echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
@@ -168,7 +174,7 @@ jobs:
 
       - name: Commit
         run: |
-          git add index.json status.json addons
+          git add index.json status.json coverage.json README.md addons
           if git diff --cached --quiet; then
             echo "Nothing changed"
             exit 0
