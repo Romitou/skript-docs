@@ -13,7 +13,7 @@ l'exécution (helpers, constantes, fichiers de langue, enregistrement conditionn
 
 <!-- coverage:start (écrit par `scanner coverage`, ne pas modifier à la main) -->
 
-Au 2026-12-22 :
+Au 2026-12-23 :
 
 | | |
 |---|---|
