@@ -52,10 +52,15 @@ def only(category):
     assert len(items) == 1, f"{category}: expected one element of the test add-on, got {[i['id'] for i in items]}"
     return items[0]
 
-effect = only("effects")
+assert len(export["effects"]) == 2, [i["id"] for i in export["effects"]]
+effect = next(i for i in export["effects"] if i["id"] == "EffTestShout")
 assert effect["id"] == "EffTestShout" and effect["name"] == "Skmc Test Shout", effect
 assert effect["patterns"] == ["skmc test shout %text%"] and effect["since"] == ["1.0"], effect
 assert effect["examples"] == ['skmc test shout "hello"'] and effect["documented"], effect
+
+# A class generated at runtime, whose class loader is no plugin's, is attributed through what it extends.
+generated = next(i for i in export["effects"] if i["id"] == "EffTestGenerated")
+assert generated["patterns"] == ["skmc test generated"] and not generated["documented"], generated
 
 expression = only("expressions")
 assert expression["id"] == "ExprTestAnswer" and expression["name"] == "Test Answer", expression
@@ -74,6 +79,6 @@ for category in ("conditions", "sections", "structures", "functions"):
 stats = export["stats"]
 # The event is on SimpleEvent with a Paper event: attributed without other proof, and counted (some
 # Skript versions record the class that registered it, which settles it).
-assert stats["total"] == 4 and stats["undocumented"] == 1 and stats["ambiguous"] in (0, 1), stats
+assert stats["total"] == 5 and stats["undocumented"] == 2 and stats["ambiguous"] in (0, 1), stats
 print(f"OK: {stats['total']} elements of {export['source']['plugin']} on Minecraft {export['source']['minecraftVersion']}, Skript {export['source']['skriptVersion']}")
 PY

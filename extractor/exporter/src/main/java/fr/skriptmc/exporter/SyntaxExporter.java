@@ -272,14 +272,19 @@ final class SyntaxExporter {
         return shared ? Owner.SHARED : Owner.SKRIPT;
     }
 
+    /**
+     * The plugin that provides a class. A class an add-on generates when it starts (DiSky builds most of its
+     * events so) has a class loader of its own, that belongs to no plugin: the plugin is then the one of the
+     * class it extends.
+     */
     private static Plugin providedBy(Class<?> c) {
-        if (c == null)
-            return null;
-        try {
-            return JavaPlugin.getProvidingPlugin(c);
-        } catch (IllegalArgumentException | IllegalStateException e) { // JDK, Bukkit or server class
-            return null;
+        for (Class<?> current = c; current != null; current = current.getSuperclass()) {
+            try {
+                return JavaPlugin.getProvidingPlugin(current);
+            } catch (IllegalArgumentException | IllegalStateException e) { // JDK, Bukkit, server or generated class
+            }
         }
+        return null;
     }
 
     /** True when the element belongs to the target, counting the ambiguous ones. */

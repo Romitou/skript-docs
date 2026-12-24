@@ -226,6 +226,8 @@ tout, Skript compris). L'exporter :
 2. attribue le reste avec l'origine que Skript enregistre et le plugin dont le class loader fournit
    les classes de l'élément. Ce qui vient d'un autre plugin (une dépendance elle-même add-on) est
    écarté, comme les hooks de Skript (Vault, WorldGuard…).
+   Une classe que l'add-on fabrique au démarrage (DiSky construit ainsi la plupart de ses événements)
+   n'appartient à aucun plugin : elle est attribuée par la classe dont elle hérite.
 
 Seul cas sans preuve : un élément bâti sur une classe générique de Skript (`SimpleEvent` avec un
 événement Bukkit/Paper). Il est gardé et compté dans `stats.ambiguous`.
