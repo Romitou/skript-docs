@@ -167,6 +167,8 @@ fabriquées d'après les motifs, avec le vrai add-on (`SyntaxProbe.java`) : rien
   on lui en donne de seules ;
 - `body` : `required` pour une section, `optional` si elle s'emploie aussi sans rien dessous ;
 - `returns`, `changers` : le type rendu, et les types acceptés par chaque modification possible ;
+- `declared`, dans un motif : il n'accepte, dans ses expressions régulières (ou ses textes, s'il n'en a pas), que
+  des noms déclarés par une structure de l'add-on, une classe par exemple.
 - `onlyIn` : les seuls événements où la syntaxe marche. Un `id` d'événement de cet add-on, ou
   `skript:` et celui d'un événement de Skript, `skript:#command`, `skript:#function`, `skript:#section`
   (seulement sous une section de l'add-on) ;

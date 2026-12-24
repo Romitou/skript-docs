@@ -57,6 +57,9 @@ type ParsingPattern struct {
 	Pattern string `json:"pattern"`
 	// Single is whether the expression gives a single value, when it is given single ones.
 	Single *bool `json:"single,omitempty"`
+	// Declared is whether it only accepts, for its regular expressions (or its texts when it has none), names
+	// that a structure of the add-on declares.
+	Declared bool `json:"declared,omitempty"`
 }
 
 var changeModes = map[string]bool{"set": true, "add": true, "remove": true, "remove_all": true, "delete": true, "reset": true}
@@ -68,7 +71,7 @@ func (p *Parsing) sanitized(eventRefs map[string]string) *Parsing {
 	out := &Parsing{Returns: clean(p.Returns, 128), Literals: p.Literals}
 	for _, pattern := range p.Patterns {
 		if text := clean(pattern.Pattern, maxLineLength); text != "" && len(out.Patterns) < maxPatternsPerItem {
-			out.Patterns = append(out.Patterns, ParsingPattern{Pattern: text, Single: pattern.Single})
+			out.Patterns = append(out.Patterns, ParsingPattern{Pattern: text, Single: pattern.Single, Declared: pattern.Declared})
 		}
 	}
 	if p.Body == "required" || p.Body == "optional" {

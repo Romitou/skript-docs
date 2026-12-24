@@ -65,6 +65,11 @@ final class SyntaxProbe implements Work {
     /** For the search of the events a syntax works in, where each one is parsed hundreds of times. */
     private static final int MAX_SEARCH_LINES = 4;
     private static final int MAX_CONSTANTS = 500;
+    /** Written nowhere: a syntax that only accepts it once a structure declares it looks names up. */
+    private static final String NAME = "Skmcname";
+    /** What may be under a structure that declares a name, for its fields to have that name too. */
+    private static final List<String> BODIES = List.of("\n\t" + NAME + ": object", "\n\tpublic " + NAME + ": object",
+        "\n\tpublic static " + NAME + ": object", "");
     private static final String LOAD = "script_loadunload";
 
     private final Queue<BooleanSupplier> steps = new ArrayDeque<>();
@@ -117,6 +122,14 @@ final class SyntaxProbe implements Work {
             if (load != null && !(info instanceof SyntaxInfo.Structure<?>) && !(info instanceof BukkitSyntaxInfos.Event<?>)
                 && !Section.class.isAssignableFrom(info.type()) && !SectionExpression.class.isAssignableFrom(info.type()))
                 steps.add(once(() -> probe(subject)));
+        }
+        List<String> structures = subjects.stream().map(Subject::info).filter(SyntaxInfo.Structure.class::isInstance)
+            .flatMap(info -> info.patterns().stream()).toList();
+        for (Subject subject : subjects) {
+            SyntaxInfo<?> info = subject.info();
+            if (load != null && !structures.isEmpty() && !(info instanceof SyntaxInfo.Structure<?>)
+                && !(info instanceof BukkitSyntaxInfos.Event<?>) && !Section.class.isAssignableFrom(info.type()))
+                steps.add(once(() -> declared(subject, structures)));
         }
     }
 
@@ -342,6 +355,32 @@ final class SyntaxProbe implements Work {
         return false;
     }
 
+    /** Finds the patterns whose name has to be declared by a structure of the add-on: "new instance of <name>". */
+    private void declared(Subject subject, List<String> structures) {
+        JsonArray patterns = subject.json().getAsJsonObject("parsing").getAsJsonArray("patterns");
+        for (int i = 0; i < patterns.size(); i++) {
+            JsonObject json = patterns.get(i).getAsJsonObject();
+            List<String> lines = PatternSamples.naming(json.get("pattern").getAsString(), NAME, SAMPLES);
+            if (lines.isEmpty() || accepts(subject.info(), lines))
+                continue;
+            boolean[] accepted = {false};
+            for (String structure : structures) {
+                for (String header : PatternSamples.naming(structure, NAME, 1)) {
+                    for (String body : BODIES) {
+                        if (!accepted[0])
+                            ExampleChecker.check(header + ":" + body + "\n", () -> accepted[0] = accepts(subject.info(), lines));
+                    }
+                }
+            }
+            if (accepted[0])
+                json.addProperty("declared", true);
+        }
+    }
+
+    private boolean accepts(SyntaxInfo<?> info, List<String> lines) {
+        return lines.stream().anyMatch(line -> parse(info, line, load) != null);
+    }
+
     /** Parses lines in a place, and records what the parsed expressions say of themselves. */
     private boolean learn(Subject subject, List<List<String>> lines, Place place) {
         JsonObject parsing = subject.json().getAsJsonObject("parsing");
@@ -402,8 +441,10 @@ final class SyntaxProbe implements Work {
     /** Runs a part of the parsing as in a script, in the given event. Null when it fails. */
     private <T> T in(Place place, Supplier<T> action) {
         ParserInstance parser = ParserInstance.get();
+        boolean active = parser.isActive(); // a script of ExampleChecker
         try (RetainingLogHandler ignored = SkriptLogger.startRetainingLog()) {
-            parser.setActive(script);
+            if (!active)
+                parser.setActive(script);
             try {
                 parser.setCurrentEvent(place.name(), place.events());
                 if (!currentSections.isEmpty())
@@ -413,7 +454,8 @@ final class SyntaxProbe implements Work {
                 return null;
             } finally {
                 parser.deleteCurrentEvent();
-                parser.setInactive();
+                if (!active)
+                    parser.setInactive();
             }
         }
     }

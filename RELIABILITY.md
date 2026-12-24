@@ -3,7 +3,7 @@
 Le moteur du site (SkriptStandalone) ne contient pas les add-ons : il ne connaît que les exports de ce
 dépôt. Ce tableau compare ses réponses à celles des vrais add-ons, le 24 décembre 2026.
 
-**Sur 5333 scripts et 61 add-ons : 99 % des scripts justes sont acceptés, 95 % des scripts faux sont refusés.**
+**Sur 5216 scripts et 61 add-ons : 98 % des scripts justes sont acceptés, 97 % des scripts faux sont refusés.**
 
 ## Lire le tableau
 
@@ -16,13 +16,13 @@ add-on, installé sur un serveur Paper, a dit s'il l'accepte ; le moteur répond
 
 | Add-on | Scripts | Justes acceptés (erreurs à tort) | Faux refusés (erreurs manquées) |
 |---|---:|---:|---:|
-| **Total** | 5333 | 99 % (24) | 95 % (196) |
+| **Total** | 5216 | 98 % (24) | 97 % (101) |
 | lusk | 470 | 99 % (3) | 92 % (16) |
-| disky | 360 | 99 % (1) | 96 % (7) |
 | displayentityutils | 320 | 100 % (0) | 100 % (0) |
 | skonic | 274 | 99 % (1) | 100 % (0) |
 | funnyskaddon | 271 | 87 % (9) | 100 % (0) |
 | skcrew | 271 | 100 % (0) | 91 % (18) |
+| disky | 243 | 98 % (1) | 94 % (12) |
 | skdragonrecode | 232 | 100 % (0) | 96 % (7) |
 | skript-particle | 213 | 98 % (1) | 100 % (0) |
 | skript-advancements | 211 | 100 % (0) | 96 % (8) |
@@ -32,18 +32,18 @@ add-on, installé sur un serveur Paper, a dit s'il l'accepte ; le moteur répond
 | skjson | 155 | 100 % (0) | 100 % (0) |
 | hippo | 151 | 50 % (1) | 100 % (0) |
 | skript-pk | 150 | 100 % (0) | 100 % (0) |
-| oopsk | 119 | 100 % (0) | 58 % (49) |
+| oopsk | 119 | 100 % (0) | 99 % (1) |
 | sklambda | 112 | 100 % (0) | 77 % (14) |
 | skitch | 87 | 100 % (0) | 100 % (0) |
 | skript-yaml | 83 | 100 % (0) | 89 % (7) |
-| skent | 78 | 100 % (0) | 37 % (12) |
+| skent | 78 | 100 % (0) | 100 % (0) |
 | skript-worldguard | 77 | 94 % (1) | 100 % (0) |
 | xiaojie-gui | 77 | 97 % (2) | 100 % (0) |
 | skript-worldedit | 76 | 100 % (0) | 100 % (0) |
 | repack | 75 | 97 % (1) | 100 % (0) |
 | sky | 68 | 100 % (0) | 100 % (0) |
 | skript-gui | 67 | 100 % (0) | 84 % (8) |
-| classysk | 64 | 100 % (0) | 34 % (41) |
+| classysk | 64 | 100 % (0) | 98 % (1) |
 | skript-orm | 64 | 100 % (0) | 100 % (0) |
 | skessentials | 61 | 100 % (0) | 100 % (0) |
 | skgull | 57 | 100 % (0) | 100 % (0) |
@@ -83,6 +83,10 @@ add-on, installé sur un serveur Paper, a dit s'il l'accepte ; le moteur répond
 
 - Le moteur a été corrigé en regardant une partie de ces mêmes scripts : sur d'autres scripts, le résultat peut
   être moins bon.
+- Les 9 écarts de funnyskaddon viennent d'exemples mal écrits (`%""AC4U"" guild lives%`), que l'add-on accepte sans les
+  comprendre. Celui que nous avons exécuté sur un vrai serveur plante. Le moteur continue de les refuser.
+- Un nom que l'add-on fait déclarer (classe, modèle, champ) est cherché dans le seul script donné, comme les
+  fonctions : s'il est déclaré dans un autre fichier, le moteur le signale à tort.
 - Un même exemple donne souvent plusieurs scripts : ils ne sont pas indépendants, et un seul défaut peut compter
   plusieurs fois.
 - 18 add-ons ont moins de 20 scripts : leur pourcentage ne dit presque rien. Au plus 200 scripts refusés sont comparés

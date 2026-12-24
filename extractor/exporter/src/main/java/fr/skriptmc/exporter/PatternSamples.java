@@ -7,6 +7,7 @@ import ch.njol.skript.patterns.OptionalPatternElement;
 import ch.njol.skript.patterns.ParseTagPatternElement;
 import ch.njol.skript.patterns.PatternCompiler;
 import ch.njol.skript.patterns.PatternElement;
+import ch.njol.skript.patterns.RegexPatternElement;
 import ch.njol.skript.patterns.SkriptPattern;
 import ch.njol.skript.patterns.TypePatternElement;
 
@@ -47,6 +48,26 @@ final class PatternSamples {
      * time. None when it needs something that cannot be made up, a regular expression for instance.
      */
     static List<String> of(String pattern, int count) {
+        return of(pattern, count, null);
+    }
+
+    /**
+     * The same, with a name wherever the pattern takes one: in its regular expressions or, when it has none, as
+     * its texts. None when it takes no name.
+     */
+    static List<String> naming(String pattern, String name, int count) {
+        List<String> samples = of(pattern, count, new Name(name, false));
+        samples.removeIf(sample -> !sample.contains(name));
+        if (samples.isEmpty()) {
+            samples = of(pattern, count, new Name(name, true));
+            samples.removeIf(sample -> !sample.contains(name));
+        }
+        return samples;
+    }
+
+    private record Name(String name, boolean asText) { }
+
+    private static List<String> of(String pattern, int count, Name name) {
         Set<String> samples = new LinkedHashSet<>();
         PatternElement first;
         try {
@@ -58,7 +79,7 @@ final class PatternSamples {
         for (int i = 0; i < count * 3 && samples.size() < count; i++) {
             StringBuilder line = new StringBuilder();
             try {
-                write(first, line, i, random);
+                write(first, line, i, random, name);
             } catch (Unwritable e) {
                 continue;
             } catch (ReflectiveOperationException e) {
@@ -71,25 +92,35 @@ final class PatternSamples {
         return new ArrayList<>(samples);
     }
 
-    private static void write(PatternElement first, StringBuilder line, int mode, Random random) throws Unwritable, ReflectiveOperationException {
+    private static void write(PatternElement first, StringBuilder line, int mode, Random random, Name name) throws Unwritable, ReflectiveOperationException {
         for (PatternElement element = first; element != null; element = (PatternElement) NEXT.get(element)) {
             switch (element) {
                 case LiteralPatternElement literal -> line.append(literal.toString().replaceAll("\\\\(.)", "$1"));
-                case GroupPatternElement group -> write(group.getPatternElement(), line, mode, random);
+                case GroupPatternElement group -> write(group.getPatternElement(), line, mode, random, name);
                 case OptionalPatternElement optional -> {
                     if (mode == 0 ? false : mode == 1 || random.nextBoolean())
-                        write(optional.getPatternElement(), line, mode, random);
+                        write(optional.getPatternElement(), line, mode, random, name);
                 }
                 case ChoicePatternElement choice -> {
                     List<PatternElement> choices = choice.getPatternElements();
                     int chosen = mode == 0 ? 0 : mode == 1 ? choices.size() - 1 : random.nextInt(choices.size());
-                    write(choices.get(chosen), line, mode, random);
+                    write(choices.get(chosen), line, mode, random, name);
                 }
-                case TypePatternElement type -> line.append(value(type));
+                case TypePatternElement type -> line.append(name != null && name.asText() && isText(type) ? '"' + name.name() + '"' : value(type));
+                case RegexPatternElement regex when name != null -> {
+                    // written <...> by itself
+                    if (!name.name().matches(regex.toString().replaceAll("^<|>$", "")))
+                        throw new Unwritable();
+                    line.append(name.name());
+                }
                 case ParseTagPatternElement ignored -> { }
                 default -> throw new Unwritable();
             }
         }
+    }
+
+    private static boolean isText(TypePatternElement type) {
+        return type.toString().replaceAll("[%*~-]|@.*", "").matches("strings?");
     }
 
     private static String value(TypePatternElement type) throws Unwritable {

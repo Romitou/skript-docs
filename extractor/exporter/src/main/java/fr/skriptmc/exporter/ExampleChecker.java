@@ -271,6 +271,11 @@ final class ExampleChecker implements Work {
     }
 
     private static List<String> check(String code) {
+        return check(code, () -> { });
+    }
+
+    /** The same, and does something while the structures of the script are loaded, unless it has errors. */
+    static List<String> check(String code, Runnable whileLoaded) {
         ParserInstance parser = ParserInstance.get();
         List<Structure> structures = new ArrayList<>();
         List<Structure> loaded = new ArrayList<>();
@@ -307,6 +312,8 @@ final class ExampleChecker implements Work {
                 }
                 if (structures.isEmpty())
                     errors.add("Nothing in it is a structure (event, command...).");
+                else if (log.getErrors().isEmpty())
+                    whileLoaded.run();
             } catch (IOException | RuntimeException | LinkageError | StackOverflowError e) {
                 errors.add(CRASH + e);
             } finally {
