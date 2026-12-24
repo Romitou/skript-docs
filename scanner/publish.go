@@ -123,7 +123,11 @@ func publishOne(data string, plan Plan, planned map[string]Job, done map[string]
 	if result.Status == "succeeded" {
 		rawExport, err := readLimited(filepath.Join(dir, "export.json"), 32<<20)
 		if err == nil {
-			export, err = Sanitize(rawExport)
+			if isSkript(job.AddonSlug) {
+				export, err = SanitizeSkript(rawExport)
+			} else {
+				export, err = Sanitize(rawExport)
+			}
 		}
 		switch {
 		case err != nil:
@@ -208,7 +212,7 @@ func cleanAttempts(attempts []Attempt) []Attempt {
 // writeRootIndex rebuilds index.json from every addons/<slug>/index.json. An add-on removed from
 // addons.json keeps its history, marked untracked.
 func writeRootIndex(data string, tracked []TrackedAddon) error {
-	isTracked := map[string]bool{}
+	isTracked := map[string]bool{skriptSlug: true} // generated from the images, not addons.json
 	for _, a := range tracked {
 		isTracked[a.Slug] = true
 	}

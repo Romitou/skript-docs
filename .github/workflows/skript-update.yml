@@ -1,0 +1,141 @@
+name: Skript update
+
+# Looks every day for a new stable release of Skript (SkriptLang/Skript). When there is one, and its
+# jar is on repo.skriptlang.org (where the images download it), it builds the main extractor images
+# with it, checks them (test add-on, Skript's own export), and opens a pull request moving
+# extractor/images.json to that version, with the result of the checks.
+#
+# Merging the pull request rebuilds and publishes the images (images.yml); the next extraction then
+# generates Skript's syntaxes for the new version (addons/skript) and every add-on again on it.
+#
+# A pull request opened with the workflow's token starts no other workflow: the checks are run
+# here instead. The repository must allow it (Settings > Actions > General > "Allow GitHub Actions
+# to create and approve pull requests").
+on:
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: skript-update
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Look for a new Skript release
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest="$(gh api repos/SkriptLang/Skript/releases/latest --jq .tag_name)"
+          # Stable releases only (x.y or x.y.z): pre-releases are not "latest" on GitHub anyway.
+          if ! printf '%s' "$latest" | grep -Eq '^[0-9]+\.[0-9]+(\.[0-9]+)?$'; then
+            echo "Unexpected latest tag '$latest': nothing done."
+            exit 0
+          fi
+          current="$(jq -r '[.images[].skript] | unique | join(",")' extractor/images.json)"
+          newest="$(printf '%s\n%s\n' "$current" "$latest" | sort -V | tail -n 1)"
+          if [ "$current" = "$latest" ] || [ "$newest" != "$latest" ]; then
+            echo "The images run Skript $current, the latest release is $latest: nothing to do."
+            exit 0
+          fi
+          jar="https://repo.skriptlang.org/releases/com/github/SkriptLang/Skript/$latest/Skript-$latest.jar"
+          if ! curl -fsIL "$jar" > /dev/null; then
+            echo "Skript $latest is released but not on repo.skriptlang.org yet: next run."
+            exit 0
+          fi
+          branch="skript-$latest"
+          if git ls-remote --exit-code --heads origin "$branch" > /dev/null; then
+            echo "The branch $branch exists already (pull request opened before)."
+            exit 0
+          fi
+          echo "Skript $current -> $latest"
+          {
+            echo "version=$latest"
+            echo "current=$current"
+            echo "branch=$branch"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Move images.json to the new version
+        if: steps.check.outputs.version != ''
+        env:
+          VERSION: ${{ steps.check.outputs.version }}
+        run: |
+          sed -i -E 's/("skript": *")[^"]+"/\1'"$VERSION"'"/' extractor/images.json
+          git diff --stat
+
+      - uses: actions/setup-java@v4
+        if: steps.check.outputs.version != ''
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Build and check the images
+        id: build
+        if: steps.check.outputs.version != ''
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          : > checks.md
+          status=0
+          for entry in $(jq -c '.images[]' extractor/images.json); do
+            minecraft="$(jq -r .minecraft <<< "$entry")"
+            java="$(jq -r .java <<< "$entry")"
+            skript="$(jq -r .skript <<< "$entry")"
+            image="skript-docs-extractor:$minecraft-skript$skript"
+            result="ok"
+            if ! docker build -q -t "$image" --build-arg JAVA_VERSION="$java" --build-arg PAPER_VERSION="$minecraft" \
+                --build-arg SKRIPT_VERSION="$skript" -f extractor/image/Dockerfile extractor > build.log 2>&1; then
+              result="the image does not build (exporter or server start): see the workflow's log"
+              tail -60 build.log
+            elif ! extractor/test/run.sh "$image" > test.log 2>&1; then
+              result="the test add-on check fails: see the workflow's log"
+              tail -60 test.log
+            elif ! extractor/test/skript.sh "$image" > skript.log 2>&1; then
+              result="the export of Skript fails: see the workflow's log"
+              tail -60 skript.log
+            else
+              result="ok ($(tail -n 1 skript.log))"
+            fi
+            [ "${result%% *}" = "ok" ] || status=1
+            echo "- Minecraft $minecraft: $result" >> checks.md
+          done
+          cat checks.md
+          exit "$status"
+
+      - name: Open the pull request
+        if: steps.check.outputs.version != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.check.outputs.version }}
+          CURRENT: ${{ steps.check.outputs.current }}
+          BRANCH: ${{ steps.check.outputs.branch }}
+          CHECKS: ${{ steps.build.outcome }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git commit -q -am "Skript $VERSION"
+          git push -q origin "$BRANCH"
+          if [ "$CHECKS" = "success" ]; then verdict="The images build and pass their checks:"; else verdict="**The checks failed**: the exporter may need changes for this version (see the run)."; fi
+          cat > body.md <<EOF
+          Skript [$VERSION](https://github.com/SkriptLang/Skript/releases/tag/$VERSION) is out; the extractor images run Skript $CURRENT.
+
+          $verdict
+
+          $(cat checks.md)
+
+          Merging rebuilds and publishes the images. The next extraction then generates Skript's syntaxes for $VERSION (\`addons/skript\`) and every add-on again on it.
+
+          Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID
+          EOF
+          gh pr create --title "Skript $VERSION" --body-file body.md --head "$BRANCH" --base main

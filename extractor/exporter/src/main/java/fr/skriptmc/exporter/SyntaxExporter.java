@@ -68,6 +68,9 @@ import java.util.logging.Logger;
  * </ol>
  * Elements built on a Skript class shared by every add-on ({@code SimpleEvent} for instance) have
  * no other trace of their add-on: they are kept, and counted in {@code stats.ambiguous}.
+ * <p>
+ * Skript itself is a target too: nothing is subtracted then, and its own elements, hooks included
+ * (the image starts it with {@code skript.forceregisterhooks}), are its syntaxes.
  */
 final class SyntaxExporter {
 
@@ -152,7 +155,8 @@ final class SyntaxExporter {
             throw new ExportException("TARGET_NOT_ENABLED",
                 "The plugin " + target.getName() + " did not enable (missing dependency, incompatible server or Skript version?): see the server log");
 
-        Set<String> baseline = readBaseline(baselinePath);
+        // Skript's own documentation: everything it registers, nothing to subtract.
+        Set<String> baseline = target == skriptPlugin ? Set.of() : readBaseline(baselinePath);
         var registry = Skript.instance().syntaxRegistry();
 
         JsonObject root = new JsonObject();
@@ -454,7 +458,9 @@ final class SyntaxExporter {
                 json.addProperty("documented", info.getDescription() != null);
                 json.add("description", array(info.getDescription()));
                 String[] usage = info.getUsage();
-                json.add("patterns", usage == null || usage.length == 0 ? array(new String[]{info.getCodeName()}) : patterns(Arrays.asList(usage)));
+                // No usage (or a blank one, as Skript 2.17 declares for several types): its code name.
+                boolean noUsage = usage == null || Arrays.stream(usage).allMatch(u -> u == null || u.isBlank());
+                json.add("patterns", noUsage ? array(new String[]{info.getCodeName()}) : patterns(Arrays.asList(usage)));
                 json.add("examples", array(info.getExamples()));
                 json.add("since", array(info.getSince() == null ? null : new String[]{info.getSince()}));
                 json.add("requiredPlugins", array(info.getRequiredPlugins()));

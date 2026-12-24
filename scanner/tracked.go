@@ -41,6 +41,9 @@ func LoadTracked(path string) ([]TrackedAddon, error) {
 		if !slugPattern.MatchString(a.Slug) {
 			problems = append(problems, where+": slug must be lowercase letters, digits and dashes")
 		}
+		if isSkript(a.Slug) {
+			problems = append(problems, where+": \"skript\" is Skript's own generation, made from extractor/images.json")
+		}
 		if seen[a.Slug] {
 			problems = append(problems, where+": slug listed twice")
 		}
