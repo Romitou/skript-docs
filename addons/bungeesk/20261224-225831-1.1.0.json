@@ -1,0 +1,1323 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "BungeeSK",
+    "version": "1.1.0",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "bungee_message_receive",
+      "name": "On bungee message receive",
+      "documented": true,
+      "description": [
+        "When a bungee message is received"
+      ],
+      "patterns": [
+        "bungee [custom] message receive"
+      ],
+      "examples": [
+        "on bungee message receive:\n\tset {_server} to event-bungeeserver\n\tset {_message} to event-string"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "bungee [custom] message receive"
+          }
+        ],
+        "values": [
+          "string",
+          "world",
+          "bungeeserver",
+          "metadataholder"
+        ]
+      }
+    },
+    {
+      "id": "bungee_player_leave",
+      "name": "On bungee player leave",
+      "documented": true,
+      "description": [
+        "When a bungee player leaves the network"
+      ],
+      "patterns": [
+        "bungee [player] (leave|quit)"
+      ],
+      "examples": [
+        "on bungee player leave:\n\tset {_player} to event-bungeeplayer"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "bungee [player] (leave|quit)"
+          }
+        ],
+        "values": [
+          "bungeeplayer",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "client_connect",
+      "name": "On client connect",
+      "documented": true,
+      "description": [
+        "When the client connects to a server"
+      ],
+      "patterns": [
+        "[bungee] client connect"
+      ],
+      "examples": [
+        "on bungee client connect:\n\tbroadcast \"\u0026aClient connected !\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bungee] client connect"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "server_switch",
+      "name": "On server switch",
+      "documented": true,
+      "description": [
+        "When the player switches between 2 servers"
+      ],
+      "patterns": [
+        "[bungee] server switch"
+      ],
+      "examples": [
+        "on server switch:\n\tbroadcast \"\u00266%event-bungeeplayer% \u00267switched from server \u0026c%past-server% \u00267to \u0026a%event-bungeeplayer's server% \u00267!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bungee] server switch"
+          }
+        ],
+        "values": [
+          "bungeeplayer",
+          "bungeeserver"
+        ]
+      }
+    },
+    {
+      "id": "bungee_player_join",
+      "name": "On bungee player join",
+      "documented": true,
+      "description": [
+        "When a bungee player joins the network"
+      ],
+      "patterns": [
+        "bungee [player] join"
+      ],
+      "examples": [
+        "on bungee player join:\n\tset {_player} to event-bungeeplayer"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "bungee [player] join"
+          }
+        ],
+        "values": [
+          "bungeeplayer",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "client_disconnect",
+      "name": "On client disconnect",
+      "documented": true,
+      "description": [
+        "When the client disconnects from the server"
+      ],
+      "patterns": [
+        "[bungee] client disconnect"
+      ],
+      "examples": [
+        "on bungee client disconnect:\n\tbroadcast \"\u0026cClient disconnected !\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bungee] client disconnect"
+          }
+        ],
+        "values": []
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondClientConnected",
+      "name": "Is bungeecord connected",
+      "documented": true,
+      "description": [
+        "Checks if the server and the bungeecord are linked"
+      ],
+      "patterns": [
+        "client is connected",
+        "client is(n't| not) connected"
+      ],
+      "examples": [
+        "command /isconnected:\n\ttrigger:\n\t\tif client is not connected:\n\t\t\tsend \"Not working !\"\n\t\tif client is connected:\n\t\t\tsend \"Working as well !\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "client is connected"
+          },
+          {
+            "pattern": "client is(n't| not) connected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ScopeConnectToServer",
+      "name": "Connect to server",
+      "documented": true,
+      "description": [
+        "This scope allows you to connect to your bungeecord server easily !"
+      ],
+      "patterns": [
+        "(create|init) new bungee connection"
+      ],
+      "examples": [
+        "on load:\n\tcreate new bungee connection:\n\t\tset address of connection to \"127.0.0.1\"\n\t\tset port of connection to 100\n\t\tset password of connection to \"abcd\"\n\tstart new connection with connection"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(create|init) new bungee connection"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondBungeePlayerConnected",
+      "name": "Is bungee player connected",
+      "documented": true,
+      "description": [
+        "Checks if a bungee player is connected"
+      ],
+      "patterns": [
+        "%bungeeplayer% is connected",
+        "%bungeeplayer% is(n't| not) connected"
+      ],
+      "examples": [
+        "broadcast \"Zorg is connected !\" if bungee player named \"Zorg\" is connected"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%bungeeplayer% is connected"
+          },
+          {
+            "pattern": "%bungeeplayer% is(n't| not) connected"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffRetrieveScripts",
+      "name": "Retrieve scripts",
+      "documented": true,
+      "description": [
+        "Retrieve every script from the bungee"
+      ],
+      "patterns": [
+        "retrieve all (scripts|skripts) from bungee"
+      ],
+      "examples": [
+        "retrieve all scripts from bungee"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "retrieve all (scripts|skripts) from bungee"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBroadcastMessageToNetwork",
+      "name": "Broadcast message to the network",
+      "documented": true,
+      "description": [
+        "Broadcast message to the network, like the /alert command does but with more personalization (the messages will not appear in the spigot consoles)"
+      ],
+      "patterns": [
+        "broadcast %text% to [the] network"
+      ],
+      "examples": [
+        "broadcast \"\u00266Hello everyone\" to network"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "broadcast %string% to [the] network"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffStartConnection",
+      "name": "Start new connection",
+      "documented": true,
+      "description": [
+        "Start a new connection to bungeecord"
+      ],
+      "patterns": [
+        "start new connection with %bungeeconn%"
+      ],
+      "examples": [
+        "on load:\n\tcreate new bungee connection:\n\t\tset address of connection to \"127.0.0.1\"\n\t\tset port of connection to 100\n\t\tset password of connection to \"abcd\"\n\tstart new connection with connection"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "start new connection with %bungeeconn%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffMakeBungeePlayerExecuteCommand",
+      "name": "Make BungeePlayer execute command",
+      "documented": true,
+      "description": [
+        "Make a player on the bungeecord execute a specific command"
+      ],
+      "patterns": [
+        "make %bungeeplayer% execute command %text%"
+      ],
+      "examples": [
+        "make bungee player named \"Zorg_btw\" execute command \"say What's up people !\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make %bungeeplayer% execute command %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffKickBungeePlayer",
+      "name": "Kick bungee player",
+      "documented": true,
+      "description": [
+        "Kicks a player on the network from the network"
+      ],
+      "patterns": [
+        "kick %bungeeplayer% from bungeecord [(due to|because of) %text%]"
+      ],
+      "examples": [
+        "kick bungee player named \"Zorg_btw\" from bungeecord due to \"\u00266Spamming in the chat is not good :'(\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "kick %bungeeplayer% from bungeecord [(due to|because of) %-string%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffExecuteCommand",
+      "name": "Execute console command",
+      "documented": true,
+      "description": [
+        "Make bungee or spigot execute command"
+      ],
+      "patterns": [
+        "make bungee[cord] [server] execute console command %text%",
+        "make %bungeeserver% execute console command %text%",
+        "make all servers execute console command %text%"
+      ],
+      "examples": [
+        "make bungee execute console command \"alert This is an alert !\"",
+        "make bungee server named \"hub\" execute console command \"say Hi everyone !\""
+      ],
+      "since": [
+        "1.0.0 - 1.1.0: Usage of BungeeServer type"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make bungee[cord] [server] execute console command %string%"
+          },
+          {
+            "pattern": "make %bungeeserver% execute console command %string%"
+          },
+          {
+            "pattern": "make all servers execute console command %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSendBungeePlayerToServer",
+      "name": "Send bungee player to server",
+      "documented": true,
+      "description": [
+        "Send a player on the network to a specific server"
+      ],
+      "patterns": [
+        "send %bungeeplayer% to %bungeeserver%"
+      ],
+      "examples": [
+        "send bungee player named \"Zorg_btw\" to bungee server named \"lobby2\""
+      ],
+      "since": [
+        "1.0.0 - 1.1.0: Usage of BungeeServer type"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send %bungeeplayer% to %bungeeserver%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSendActionBar",
+      "name": "Send action bar message",
+      "documented": true,
+      "description": [
+        "Send an action bar message to a player on the bungeecord network"
+      ],
+      "patterns": [
+        "send %bungeeplayer% action bar [message] %text%"
+      ],
+      "examples": [
+        "send (bungee player named \"Notch\") action bar \"\u00266Welcome ! :)\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send %bungeeplayer% action bar [message] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSendCustomBungeeMessage",
+      "name": "Send custom bungee message to a server",
+      "documented": true,
+      "description": [
+        "Sends a custom bungee message in string form to one or more servers"
+      ],
+      "patterns": [
+        "send custom message %text% to %bungeeserver%"
+      ],
+      "examples": [
+        "send custom message \"This is an example\" to bungee server named \"lobby2\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send custom message %string% to %bungeeservers%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSendMessage",
+      "name": "Send message to bungee player",
+      "documented": true,
+      "description": [
+        "Send a message to a bungee player on the network"
+      ],
+      "patterns": [
+        "send bungee message %text% to %bungeeplayer%"
+      ],
+      "examples": [
+        "send bungee message \"\u00266Hello !\" to bungee player named \"Zorg_btw\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send bungee message %string% to %bungeeplayer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBroadcastMessageToServer",
+      "name": "Broadcast message to server",
+      "documented": true,
+      "description": [
+        "Broadcasts a message to a server in the network"
+      ],
+      "patterns": [
+        "broadcast %text% to %bungeeserver%"
+      ],
+      "examples": [
+        "broadcast \"\u0026aHello world !\" to bungee server named \"hub\""
+      ],
+      "since": [
+        "1.0.3 - 1.1.0: Usage of BungeeServer type"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "broadcast %string% to %bungeeserver%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSendTitle",
+      "name": "Send Bungeecord title to bungee player",
+      "documented": true,
+      "description": [
+        "Send a Bungeecord title to a player on the network"
+      ],
+      "patterns": [
+        "send bungeecord title %text% [with subtitle %text%] [for %time span%] to %bungeeplayer% [with fade-in %time span%] [(and|with) fade-out %time span%]"
+      ],
+      "examples": [
+        "send bungeecord title \"\u0026cHey you !\" with subtitle \"\u00266How are you ? :)\" for 3 seconds to bungee player named \"Notch\" with fade-in 10 ticks and fade-out 2 seconds"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send bungeecord title %string% [with subtitle %-string%] [for %-timespan%] to %bungeeplayer% [with fade-in %-timespan%] [(and|with) fade-out %timespan%]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllBungeeServers",
+      "name": "All of the bungee servers",
+      "documented": true,
+      "description": [
+        "Returns every server in the bungeecord config"
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] [bungee] servers"
+      ],
+      "examples": [
+        "loop all bungee servers:\n\tsend \"%loop-bungeeserver%\""
+      ],
+      "since": [
+        "1.0.0, 1.1.0: Returns BungeeServer"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all [[of] the]|the)] [bungee] servers",
+            "single": false
+          }
+        ],
+        "returns": "bungeeserver",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAllBungeePlayers",
+      "name": "All of the bungee players",
+      "documented": true,
+      "description": [
+        "Returns every bungee player on the network"
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] bungee players"
+      ],
+      "examples": [
+        "loop all bungee players:\n\tsend \"%loop-value%\" is connected !"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all [[of] the]|the)] bungee players",
+            "single": false
+          }
+        ],
+        "returns": "bungeeplayer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLastConnection",
+      "name": "Last created area",
+      "documented": true,
+      "description": [
+        "Returns the last created connection inside of a scope"
+      ],
+      "patterns": [
+        "[the] [last] [(generated|created)] (connection|server)"
+      ],
+      "examples": [
+        "on load:\n\tcreate new bungee connection:\n\t\tset address of connection to \"127.0.0.1\"\n\t\tset port of connection to 100\n\t\tset password of connection to \"abcd\"\n\tstart new connection with connection"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee connection",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [last] [(generated|created)] (connection|server)",
+            "single": true
+          }
+        ],
+        "returns": "bungeeconn",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPastServer",
+      "name": "Server switch event past server",
+      "documented": true,
+      "description": [
+        "Gets the server where the player was from in a server switch event"
+      ],
+      "patterns": [
+        "past-server"
+      ],
+      "examples": [
+        "on server switch:\n\tbroadcast \"The player was in the %past-server% server !\""
+      ],
+      "since": [
+        "1.0.0 - 1.1.0: Returns bungee server"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "past-server"
+          }
+        ],
+        "returns": "bungeeserver"
+      }
+    },
+    {
+      "id": "ExprGlobalVariables",
+      "name": "Global variables stored on the Bungeecord",
+      "documented": true,
+      "description": [
+        "Set, get and delete a global variable stored on the Bungeecord. The variable can only be a String"
+      ],
+      "patterns": [
+        "global variable [named] %text%"
+      ],
+      "examples": [
+        "set global variable \"rank.%player%\" to \"Admin\"\nset {_rank} to global variable \"rank.%player%\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "global variable [named] %string%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "delete": [
+            "string"
+          ],
+          "set": [
+            "string"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprBungeePlayerFromUuid",
+      "name": "Bungee player from uuid",
+      "documented": true,
+      "description": [
+        "Get bungee player from his uuid"
+      ],
+      "patterns": [
+        "bungee[ ]player with uuid %text%"
+      ],
+      "examples": [
+        "set {_player} to bungee player with uuid \"06c80842-1780-4c51-97bf-d37759bc4ed1\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "bungee[ ]player with uuid %string%",
+            "single": true
+          }
+        ],
+        "returns": "bungeeplayer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAllPlayersOnServer",
+      "name": "All of the bungee players on specific server",
+      "documented": true,
+      "description": [
+        "Returns every bungee player on a specific server"
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] bungee players on %bungeeserver%"
+      ],
+      "examples": [
+        "loop all bungee players on bungee server named \"lobby\":\n\tsend \"%loop-bungeeplayer%\""
+      ],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all [[of] the]|the)] bungee players on %bungeeserver%",
+            "single": false
+          }
+        ],
+        "returns": "bungeeplayer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBungeeServerFromName",
+      "name": "Bungee server from its name",
+      "documented": true,
+      "description": [
+        "Get bungee server from its name"
+      ],
+      "patterns": [
+        "bungee[ ]server (with name|named) %text%"
+      ],
+      "examples": [
+        "set {_player} to bungee server named \"Hub\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "bungee[ ]server (with name|named) %string%",
+            "single": true
+          }
+        ],
+        "returns": "bungeeserver",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBungeePlayerFromName",
+      "name": "Bungee player from name",
+      "documented": true,
+      "description": [
+        "Get bungee player from his name"
+      ],
+      "patterns": [
+        "bungee[ ]player (with name|named) %text%"
+      ],
+      "examples": [
+        "set {_player} to bungee player named \"Zorg\""
+      ],
+      "since": [
+        "1.0.0, 1.1.0: Add of 'named'"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "bungee[ ]player (with name|named) %string%",
+            "single": true
+          }
+        ],
+        "returns": "bungeeplayer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBungeeServerFromAddress",
+      "name": "Get a bungee server from its address and port",
+      "documented": true,
+      "description": [
+        "Get one of the servers precised in the Bungeecord config whose address and port match"
+      ],
+      "patterns": [
+        "bungee[ ]server with address %text% and port %integer%"
+      ],
+      "examples": [
+        "set {_server} to bungee server with address \"127.0.0.1\" and port 25566"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "bungee[ ]server with address %string% and port %integer%",
+            "single": true
+          }
+        ],
+        "returns": "bungeeserver",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBungeePlayerServer",
+      "name": "Server of bungee player",
+      "documented": true,
+      "description": [
+        "Get the server of a player on the network. NOTE: Server can be get only 2 ticks or more after the bungee player join event"
+      ],
+      "patterns": [
+        "[the] server of %bungeeplayer%",
+        "%bungeeplayer%'[s] server"
+      ],
+      "examples": [
+        "set {_server} to event-bungeeplayer's server"
+      ],
+      "since": [
+        "1.0.0, 1.1.0: Returns BungeeServer"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Bungee player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] server of %bungeeplayer%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeplayer%'[s] server",
+            "single": true
+          }
+        ],
+        "returns": "bungeeserver",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBungeePlayerUuid",
+      "name": "UUID of bungee player",
+      "documented": true,
+      "description": [
+        "Get the UUID of a player on the network"
+      ],
+      "patterns": [
+        "[the] uuid of %bungeeplayer%",
+        "%bungeeplayer%'[s] uuid"
+      ],
+      "examples": [
+        "set {_uuid} to event-bungeeplayer's uuid"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] uuid of %bungeeplayer%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeplayer%'[s] uuid",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBungeePlayerIP",
+      "name": "IP address of BungeePlayer",
+      "documented": true,
+      "description": [
+        "Gets the IP address of a BungeePlayer"
+      ],
+      "patterns": [
+        "[the] ip [address] of %bungeeplayer%",
+        "%bungeeplayer%'[s] ip [address]"
+      ],
+      "examples": [
+        "send (bungee player named \"Zorg_btw\")'s ip"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] ip [address] of %bungeeplayer%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeplayer%'[s] ip [address]",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPort",
+      "name": "Port of connection",
+      "documented": true,
+      "description": [
+        "Set the port of a connection"
+      ],
+      "patterns": [
+        "[the] port of %bungeeconn%",
+        "%bungeeconn%'[s] port"
+      ],
+      "examples": [
+        "set port of {_connection} to 100"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] port of %bungeeconn%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeconn%'[s] port",
+            "single": true
+          }
+        ],
+        "returns": "long",
+        "changers": {
+          "add": [],
+          "delete": [],
+          "remove": [],
+          "remove_all": [],
+          "reset": [],
+          "set": [
+            "long"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprAddress",
+      "name": "Address of connection",
+      "documented": true,
+      "description": [
+        "Set the address of a connection"
+      ],
+      "patterns": [
+        "[the] (ip|address) of %bungeeconn%",
+        "%bungeeconn%'[s] (ip|address)"
+      ],
+      "examples": [
+        "set address of {_connection} to \"127.0.0.1\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (ip|address) of %bungeeconn%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeconn%'[s] (ip|address)",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "add": [],
+          "delete": [],
+          "remove": [],
+          "remove_all": [],
+          "reset": [],
+          "set": [
+            "string"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprAddressOfBungeeServer",
+      "name": "Bungee address of bungee server",
+      "documented": true,
+      "description": [
+        "Get the address of a server precised in the Bungeecord config"
+      ],
+      "patterns": [
+        "[the] bungee address of %bungeeserver%",
+        "%bungeeserver%'[s] bungee address"
+      ],
+      "examples": [
+        "broadcast bungee address of bungee server named \"lobby\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] bungee address of %bungeeserver%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeserver%'[s] bungee address",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPortOfBungeeServer",
+      "name": "Bungee port of bungee server",
+      "documented": true,
+      "description": [
+        "Get the port of a server precised in the Bungeecord config"
+      ],
+      "patterns": [
+        "[the] bungee port of %bungeeserver%",
+        "%bungeeserver%'[s] bungee port"
+      ],
+      "examples": [
+        "broadcast bungee port of bungee server named \"lobby\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] bungee port of %bungeeserver%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeserver%'[s] bungee port",
+            "single": true
+          }
+        ],
+        "returns": "long",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprMOTDOfBungeeServer",
+      "name": "Bungee motd of bungee server",
+      "documented": true,
+      "description": [
+        "Get the MOTD of a server precised in the Bungeecord config"
+      ],
+      "patterns": [
+        "[the] bungee motd of %bungeeserver%",
+        "%bungeeserver%'[s] bungee motd"
+      ],
+      "examples": [
+        "broadcast bungee motd of bungee server named \"lobby\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] bungee motd of %bungeeserver%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeserver%'[s] bungee motd",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPassword",
+      "name": "Password of connection",
+      "documented": true,
+      "description": [
+        "Set the password to connect to a bungeecord server."
+      ],
+      "patterns": [
+        "[the] password of %bungeeconn%",
+        "%bungeeconn%'[s] password"
+      ],
+      "examples": [
+        "set password of {_connection} to \"abdc123\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] password of %bungeeconn%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeconn%'[s] password",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "add": [],
+          "delete": [],
+          "remove": [],
+          "remove_all": [],
+          "reset": [],
+          "set": [
+            "string"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprNameOfBungeeServer",
+      "name": "Bungee name of bungee server",
+      "documented": true,
+      "description": [
+        "Get the name of a server precised in the Bungeecord config"
+      ],
+      "patterns": [
+        "[the] bungee name of %bungeeserver%",
+        "%bungeeserver%'[s] bungee name"
+      ],
+      "examples": [
+        "broadcast bungee name of bungee server named \"lobby\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] bungee name of %bungeeserver%",
+            "single": true
+          },
+          {
+            "pattern": "%bungeeserver%'[s] bungee name",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "bungeeconn",
+      "name": "Bungee connection",
+      "documented": true,
+      "description": [
+        "Represents a new bungee connection"
+      ],
+      "patterns": [
+        "bungeeconn"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "bungeeconn",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "bungeeplayer",
+      "name": "Bungee player",
+      "documented": true,
+      "description": [
+        "Represents a player on the network"
+      ],
+      "patterns": [
+        "bungeeplayer"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "bungeeplayer",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "bungeeserver",
+      "name": "Bungee player",
+      "documented": true,
+      "description": [
+        "Represents a player on the network"
+      ],
+      "patterns": [
+        "bungeeserver"
+      ],
+      "examples": [],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "bungeeserver",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 44,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

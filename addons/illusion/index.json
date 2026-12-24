@@ -3,8 +3,59 @@
   "slug": "illusion",
   "name": "illusion",
   "repo": "ff6f8d68/illusion",
-  "latest": "20261222-182142-1.2.1",
+  "latest": "20261224-225831-1.2.1",
   "generations": [
+    {
+      "id": "20261224-225831-1.2.1",
+      "release": {
+        "tag": "1.2.1",
+        "name": "initial release",
+        "url": "https://github.com/ff6f8d68/illusion/releases/tag/1.2.1",
+        "publishedAt": "2026-07-17T13:16:36Z"
+      },
+      "assetId": 480395617,
+      "assetName": "illusion-1.2.1.jar",
+      "jarUrl": "https://github.com/ff6f8d68/illusion/releases/download/1.2.1/illusion-1.2.1.jar",
+      "jarSha256": "2f7dd3c5c77e91ddaf83b9883fae3948de8c45f1d318253450f65323d8ac4444",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261224-225831-1.2.1.json",
+      "changes": "20261224-225831-1.2.1.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-1.2.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 159
+      },
+      "examples": "20261224-225831-1.2.1.examples.json",
+      "exampleSummary": {
+        "accepted": 6,
+        "refused": 3,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 159,
+      "plugin": {
+        "name": "illusion",
+        "version": "1.2.1",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-24T22:58:31Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-1.2.1",
       "release": {

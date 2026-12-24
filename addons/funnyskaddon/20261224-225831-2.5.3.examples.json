@@ -1,0 +1,784 @@
+{
+  "formatVersion": 1,
+  "addon": "funnyskaddon",
+  "generation": "20261224-225831-2.5.3",
+  "skript": "2.17.1",
+  "minecraft": "26.3",
+  "results": [
+    {
+      "category": "condition",
+      "id": "PlayerIsInAnyGuildRegionCondition",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "GuildIsBannedCondition",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'guild \"AC4U\" is banned'"
+    },
+    {
+      "category": "condition",
+      "id": "GuildDoesExistCondition",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'guild \"AC4U\" exists'"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerHasGuildCondition",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'player doesn′t hava guild'"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerIsDeputyCondition",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerIsOwnerCondition",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "GuildCanBeAttackedCondition",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'guild \"AC4U\" can be attacked'"
+    },
+    {
+      "category": "condition",
+      "id": "GuildPvPIsEnabledCondition",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'guild \"AC4U\" pvp is enabled'"
+    },
+    {
+      "category": "condition",
+      "id": "GuildCanBuildCondition",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'guild \"AC4U\" can build'"
+    },
+    {
+      "category": "condition",
+      "id": "GuildIsLocationInRegion",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'location (location at (100, 100, 100) in world \"world\") is in guild \"AC4U\" region'"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerIsInGuildRegionCondition",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "PlayerIsInGuildCondition",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildDeleteEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerAddDeathsEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetTagEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetHomeEffect",
+      "status": "refused",
+      "context": "on load",
+      "error": "home location of guild can't be set to anything"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerRemoveDeathsEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerSetGuildEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerAddPointsEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildAddMemberEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetNameEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildAddToExpirationTimeEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerAddKillsEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetExpirationDateEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildRemoveFromExpirationTimeEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildAddLivesEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildRemoveLivesEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerRemovePointsEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildRemoveMemberEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetOwnerEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetEnlargeEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildSetLivesEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildRemoveDeputyEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerSetPointsEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerSetDeathsEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerSetKillsEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PlayerRemoveKillsEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "GuildAddDeputyEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsForGuildExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "{_items} can only be set to one class java.lang.Object, not more"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsForGuildVipExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "{_items} can only be set to one class java.lang.Object, not more"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigExpForGuildExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsToJoinGuildExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "{_items} can only be set to one class java.lang.Object, not more"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsToExtensionValidityGuildExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'extension validity'"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsToTeleportGuildExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'required items to teleport guild bas'"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigExpForGuildVipExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigItemsToEnlargeGuildExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "{_items} can only be set to one class java.lang.Object, not more"
+    },
+    {
+      "category": "expression",
+      "id": "GuildListExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+    },
+    {
+      "category": "expression",
+      "id": "ConfigMoneyForGuildExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ConfigMoneyForGuildVipExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildValidityDateExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildDeathsExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildKDRExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildPvPExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildTagExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildFromTagExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildDeputiesExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+    },
+    {
+      "category": "expression",
+      "id": "PlayerPointsExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildAtLocationExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildNameExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildEnlargeLevelExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildAlliesExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+    },
+    {
+      "category": "expression",
+      "id": "GuildNameFromTagExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildValidityTimeExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildPointsExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildUpperBoundLocationExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildFromNameExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildHomeLocationExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildLowerBoundLocationExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerDeathsExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildMembersExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+    },
+    {
+      "category": "expression",
+      "id": "GuildBornExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildOnlineDeputiesExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+    },
+    {
+      "category": "expression",
+      "id": "PlayerKDRExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildOwnerExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildLivesExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildAreaExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildKillsExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildPlayersInRegionExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+    },
+    {
+      "category": "expression",
+      "id": "GuildAtPlayerLocationExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerKillsExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerGuildExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildOnlineMembersExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%loop-value%\""
+    },
+    {
+      "category": "expression",
+      "id": "GuildEndercrystalLocationExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GuildPositionExpression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: player's guild top position"
+    },
+    {
+      "category": "expression",
+      "id": "TopGuildExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "TopPlayerExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PlayerPositionExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "guild_extend_validity",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "points_change",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_enlarge",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_base_change",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "kills_change",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_unban",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_member_leader",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_member_deputy",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "deaths_change",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_member_kick",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this structure: on guild kick"
+    },
+    {
+      "category": "event",
+      "id": "guild_region_enter",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this structure: on gild region enter"
+    },
+    {
+      "category": "event",
+      "id": "logouts_change",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_send_ally_invitation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_lives_change",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_ban",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_accept_ally_invitation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_entity_explode",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_move",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_member_invite",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_region_leave",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_member_join",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_tag_change",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_pre_chat_event",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_member_leave",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this structure: on guild member leave"
+    },
+    {
+      "category": "event",
+      "id": "guild_delete",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_rename",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_create",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "deaths_change-2",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_chat_event",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_revoke_ally_invitation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_member_accept_invitation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_break_ally",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    },
+    {
+      "category": "event",
+      "id": "guild_member_revoke_invitation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;send \"%cause%\""
+    }
+  ]
+}

@@ -1,0 +1,3429 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "illusion",
+    "version": "1.2.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "screen_right_click",
+      "name": "On Screen Right Click",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen right click"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen right click"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "screenmonitor",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "screen_left_click",
+      "name": "On Screen Left Click",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen left click"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen left click"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "screenmonitor",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "screen_hover",
+      "name": "On Screen Hover",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen hover"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen hover"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "screenmonitor",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "screen_scroll",
+      "name": "On Screen Scroll",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen scroll"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen scroll"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "screenmonitor",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "screen_mouse",
+      "name": "On Screen Mouse",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen mouse"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen mouse"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "screenmonitor",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "screen_keyboard",
+      "name": "On Screen Keyboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen keyboard"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen keyboard"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "screenmonitor",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "ClearPipelineEffect",
+      "name": "Clear Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "clear pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ClearTessellatorEffect",
+      "name": "Clear Tessellator Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear %tessellator%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "clear %tessellator%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DestroyChairEffect",
+      "name": "Destroy Chair Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "destroy chair %chair%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "destroy chair %chair%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EnableScreenInputEffect",
+      "name": "Enable Screen Input Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "enable screen input [of %screenmonitor%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "enable screen input [of %screenmonitor%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetScreenShapeEffect",
+      "name": "Set Screen Shape Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set screen shape [of %screenmonitor%] to (flat|curved|spherical)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set screen shape [of %screenmonitor%] to (1:flat|2:curved|3:spherical)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ClearScreenPixelsEffect",
+      "name": "Clear Screen Pixels Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear screen pixels [of %screenmonitor%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "clear screen pixels [of %screenmonitor%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MirrorMeshEffect",
+      "name": "Mirror Mesh Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mirror mesh %mesh% on [the] (x|y|z) axis"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mirror mesh %mesh% on [the] (1:x|2:y|3:z) axis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DestroyScreenMonitorEffect",
+      "name": "Destroy Screen Monitor Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "destroy screen monitor %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "destroy screen monitor %screenmonitor%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DestroyTessellatorRenderEffect",
+      "name": "Destroy Tessellator Render Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "destroy tessellator render %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "destroy tessellator render %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RemoveModelEffect",
+      "name": "Remove Model Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove illusion model %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove illusion model %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ReleaseScreenInputEffect",
+      "name": "Release Screen Input Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "release screen input of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "release screen input of %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EjectChairEffect",
+      "name": "Eject Chair Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "eject chair %chair%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "eject chair %chair%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CenterMeshEffect",
+      "name": "Center Mesh Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "center mesh %mesh%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "center mesh %mesh%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DestroyPipelineRenderEffect",
+      "name": "Destroy Pipeline Render Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "destroy pipeline render %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "destroy pipeline render %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterShapeEffect",
+      "name": "Set Particle Emitter Shape Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter shape [of %particleemitter%] to (point|sphere|box|circle|line|ring|cone)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter shape [of %particleemitter%] to (1:point|2:sphere|3:box|4:circle|5:line|6:ring|7:cone)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DestroyParticleEmitterEffect",
+      "name": "Destroy Particle Emitter Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "destroy particle emitter %particleemitter%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "destroy particle emitter %particleemitter%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DisableScreenInputEffect",
+      "name": "Disable Screen Input Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "disable screen input [of %screenmonitor%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "disable screen input [of %screenmonitor%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DestroySceneEffect",
+      "name": "Destroy Scene Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "destroy scene render %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "destroy scene render %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "UpdateSceneEffect",
+      "name": "Update Scene Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "update scene render %text% with %scene%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "update scene render %string% with %scene%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterSizeEffect",
+      "name": "Set Particle Emitter Size Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter size [of %particleemitter%] to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter size [of %particleemitter%] to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ColorMeshEffect",
+      "name": "Color Mesh Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "color mesh %mesh% to %color%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "color mesh %mesh% to %color%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SpawnChairEffect",
+      "name": "Spawn Chair Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn chair %chair% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "spawn chair %chair% at %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetScreenPixelSizeEffect",
+      "name": "Set Screen Pixel Size Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set screen pixel size [of %screenmonitor%] to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set screen pixel size [of %screenmonitor%] to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetPipelineShaderEffect",
+      "name": "Set Pipeline Shader Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set pipeline shader of %renderpipeline% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set pipeline shader of %renderpipeline% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetShaderEffect",
+      "name": "Set Shader Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set illusion model %number% shader to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set illusion model %number% shader to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "UpdatePipelineEffect",
+      "name": "Update Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "update pipeline render %text% with %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "update pipeline render %string% with %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetTessellatorResolutionEffect",
+      "name": "Set Tessellator Resolution Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set tessellator resolution of %tessellator% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set tessellator resolution of %tessellator% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetScreenCurvatureEffect",
+      "name": "Set Screen Curvature Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set screen curvature [of %screenmonitor%] to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set screen curvature [of %screenmonitor%] to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterLifetimeEffect",
+      "name": "Set Particle Emitter Lifetime Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter lifetime [of %particleemitter%] to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter lifetime [of %particleemitter%] to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SpawnParticleEmitterEffect",
+      "name": "Spawn Particle Emitter Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn (point|sphere|box|circle|line|ring|cone) particle emitter %particleemitter% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "spawn (1:point|2:sphere|3:box|4:circle|5:line|6:ring|7:cone) particle emitter %particleemitter% at %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetTessellatorPositionEffect",
+      "name": "Set Tessellator Position Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set tessellator position of %tessellator% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set tessellator position of %tessellator% to %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterEndColorEffect",
+      "name": "Set Particle Emitter End Color Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter end color [of %particleemitter%] to %color%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter end color [of %particleemitter%] to %color%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "BurstParticleEmitterEffect",
+      "name": "Burst Particle Emitter Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "burst %number% particles [from] %particleemitter%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "burst %number% particles [from] %particleemitter%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetChairHeightEffect",
+      "name": "Set Chair Height Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set chair height [of %chair%] to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set chair height [of %chair%] to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetTessellatorScaleEffect",
+      "name": "Set Tessellator Scale Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set tessellator scale of %tessellator% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set tessellator scale of %tessellator% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterSpreadEffect",
+      "name": "Set Particle Emitter Spread Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter spread [of %particleemitter%] to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter spread [of %particleemitter%] to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SitChairEffect",
+      "name": "Sit Chair Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %player% sit on chair %chair%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make %player% sit on chair %chair%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SubmitPipelineEffect",
+      "name": "Submit Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "submit pipeline %renderpipeline% as %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "submit pipeline %renderpipeline% as %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetTessellatorShaderEffect",
+      "name": "Set Tessellator Shader Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set tessellator shader of %tessellator% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set tessellator shader of %tessellator% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "UpdateTessellatorRenderEffect",
+      "name": "Update Tessellator Render Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "update tessellator render %text% with %tessellator%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "update tessellator render %string% with %tessellator%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CaptureScreenInputEffect",
+      "name": "Capture Screen Input Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "capture screen input of %player% on %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "capture screen input of %player% on %screenmonitor%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetSceneScaleEffect",
+      "name": "Set Scene Scale Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set scene scale of %scene% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set scene scale of %scene% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetMeshShaderEffect",
+      "name": "Set Mesh Shader Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set mesh shader of %mesh% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set mesh shader of %mesh% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetSceneShaderEffect",
+      "name": "Set Scene Shader Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set scene shader of %scene% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set scene shader of %scene% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetResolutionEffect",
+      "name": "Set Resolution Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set illusion model %number% resolution to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set illusion model %number% resolution to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterGravityEffect",
+      "name": "Set Particle Emitter Gravity Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter gravity [of %particleemitter%] to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter gravity [of %particleemitter%] to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterColorEffect",
+      "name": "Set Particle Emitter Color Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter color [of %particleemitter%] to %color%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter color [of %particleemitter%] to %color%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetPipelineWorldEffect",
+      "name": "Set Pipeline World Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set pipeline world of %renderpipeline% to %world%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set pipeline world of %renderpipeline% to %world%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetPipelinePositionEffect",
+      "name": "Set Pipeline Position Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set pipeline position of %renderpipeline% to %vector%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set pipeline position of %renderpipeline% to %vector%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetPipelineResolutionEffect",
+      "name": "Set Pipeline Resolution Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set pipeline resolution of %renderpipeline% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set pipeline resolution of %renderpipeline% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterRateEffect",
+      "name": "Set Particle Emitter Rate Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter rate [of %particleemitter%] to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter rate [of %particleemitter%] to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetScreenAllPixelsEffect",
+      "name": "Set Screen All Pixels Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set all screen pixels of %screenmonitor% to %color%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set all screen pixels of %screenmonitor% to %color%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RenderTessellatorEffect",
+      "name": "Render Tessellator Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "render tessellator %tessellator% as %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "render tessellator %tessellator% as %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetSceneResolutionEffect",
+      "name": "Set Scene Resolution Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set scene resolution of %scene% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set scene resolution of %scene% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetScreenResolutionEffect",
+      "name": "Set Screen Resolution Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set screen resolution of %screenmonitor% to %number% by %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set screen resolution of %screenmonitor% to %number% by %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MoveModelEffect",
+      "name": "Move Model Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "move illusion model %number% to %location% [over %number% [ticks]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "move illusion model %number% to %location% [over %number% [ticks]]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ScaleModelEffect",
+      "name": "Scale Model Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "scale illusion model %number% to %number% [over %number% [ticks]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "scale illusion model %number% to %number% [over %number% [ticks]]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RenderSceneEffect",
+      "name": "Render Scene Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "render scene %scene% as %text% [in world %world%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "render scene %scene% as %string% [in world %world%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SpawnModelEffect",
+      "name": "Spawn Model Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn illusion model %text% at %location% [with scale %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "spawn illusion model %string% at %location% [with scale %number%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendScreenKeyboardEffect",
+      "name": "Send Screen Keyboard Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send screen keyboard %player% key %text% [pressed %boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send screen keyboard %player% key %string% [pressed %-boolean%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterShapeSizeEffect",
+      "name": "Set Particle Emitter Shape Size Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter shape size [of %particleemitter%] to %number% [height %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter shape size [of %particleemitter%] to %number% [height %number%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawBoxPipelineEffect",
+      "name": "Draw Box Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw box from %vector% to %vector% [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw box from %vector% to %vector% [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawArrowPipelineEffect",
+      "name": "Draw Arrow Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw arrow from %vector% to %vector% [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw arrow from %vector% to %vector% [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SpawnScreenMonitorEffect",
+      "name": "Spawn Screen Monitor Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn (flat|curved|spherical) screen monitor %screenmonitor% at %location% [with [resolution] %number% by %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "spawn (1:flat|2:curved|3:spherical) screen monitor %screenmonitor% at %location% [with [resolution] %number% by %number%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawBoxWireframePipelineEffect",
+      "name": "Draw Box Wireframe Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw box wireframe from %vector% to %vector% [with thickness %number%] [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw box wireframe from %vector% to %vector% [with thickness %-number%] [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawLinePipelineEffect",
+      "name": "Draw Line Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw line from %vector% to %vector% [with thickness %number%] [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw line from %vector% to %vector% [with thickness %-number%] [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawCirclePipelineEffect",
+      "name": "Draw Circle Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw circle at %vector% [with] radius %number% [with %number% segments] [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw circle at %vector% [with] radius %number% [with %-number% segments] [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawCylinderPipelineEffect",
+      "name": "Draw Cylinder Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw cylinder at %vector% [with] radius %number% [height %number%] [with %number% segments] [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw cylinder at %vector% [with] radius %number% [height %number%] [with %-number% segments] [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawSpherePipelineEffect",
+      "name": "Draw Sphere Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw sphere at %vector% [with] radius %number% [with %number% rings] [and %number% sectors] [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw sphere at %vector% [with] radius %number% [with %-number% rings] [and %-number% sectors] [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawGridPipelineEffect",
+      "name": "Draw Grid Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw grid at %vector% [with] size %number% [by %number%] [with %number% x divisions] [and %number% z divisions] [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw grid at %vector% [with] size %number% [by %-number%] [with %-number% x divisions] [and %-number% z divisions] [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetScreenPixelEffect",
+      "name": "Set Screen Pixel Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set screen pixel %number%, %number% [of %screenmonitor%] to %color%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set screen pixel %number%, %number% [of %screenmonitor%] to %color%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendScreenMouseEffect",
+      "name": "Send Screen Mouse Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send screen mouse %player% button %number% at %number%, %number% [pressed %boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send screen mouse %player% button %number% at %number%, %number% [pressed %-boolean%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RotateMeshVerticesEffect",
+      "name": "Rotate Mesh Vertices Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "rotate mesh %mesh% vertices %number%, %number%, %number% degrees"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "rotate mesh %mesh% vertices %number%, %number%, %number% degrees"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetParticleEmitterPositionEffect",
+      "name": "Set Particle Emitter Position Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set particle emitter position [of %particleemitter%] to %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set particle emitter position [of %particleemitter%] to %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetMeshRotationEffect",
+      "name": "Set Mesh Rotation Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set mesh rotation of %mesh% to %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set mesh rotation of %mesh% to %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetSceneRotationEffect",
+      "name": "Set Scene Rotation Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set scene rotation of %scene% to %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set scene rotation of %scene% to %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetTessellatorRotationEffect",
+      "name": "Set Tessellator Rotation Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set tessellator rotation of %tessellator% to %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set tessellator rotation of %tessellator% to %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetScreenRotationEffect",
+      "name": "Set Screen Rotation Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set screen rotation of %screenmonitor% to %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set screen rotation of %screenmonitor% to %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetChairExitDirectionEffect",
+      "name": "Set Chair Exit Direction Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set chair exit direction [of %chair%] to %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set chair exit direction [of %chair%] to %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetMeshPositionEffect",
+      "name": "Set Mesh Position Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set mesh position of %mesh% to %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set mesh position of %mesh% to %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ScaleMeshVerticesEffect",
+      "name": "Scale Mesh Vertices Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "scale mesh %mesh% vertices by %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "scale mesh %mesh% vertices by %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TranslateMeshEffect",
+      "name": "Translate Mesh Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "translate mesh %mesh% by %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "translate mesh %mesh% by %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetScenePositionEffect",
+      "name": "Set Scene Position Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set scene position of %scene% to %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set scene position of %scene% to %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetScreenPositionEffect",
+      "name": "Set Screen Position Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set screen position of %screenmonitor% to %number%, %number%, %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set screen position of %screenmonitor% to %number%, %number%, %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddTriangleToMeshEffect",
+      "name": "Add Triangle To Mesh Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add triangle at %vector%, %vector%, %vector% [with color %color%] to mesh %mesh%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "add triangle at %vector%, %vector%, %vector% [with color %-color%] to mesh %mesh%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RotateModelEffect",
+      "name": "Rotate Model Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "rotate illusion model %number% to %number%, %number%, %number% [over %number% [ticks]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "rotate illusion model %number% to %number%, %number%, %number% [over %number% [ticks]]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawTrianglePipelineEffect",
+      "name": "Draw Triangle Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw triangle %vector%, %vector%, %vector% [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw triangle %vector%, %vector%, %vector% [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddTriangleEffect",
+      "name": "Add Triangle Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add triangle at %vector%, %vector%, %vector% [with color %color%] to %tessellator%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "add triangle at %vector%, %vector%, %vector% [with color %-color%] to %tessellator%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddQuadToMeshEffect",
+      "name": "Add Quad To Mesh Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add quad at %vector%, %vector%, %vector%, %vector% [with color %color%] to mesh %mesh%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "add quad at %vector%, %vector%, %vector%, %vector% [with color %-color%] to mesh %mesh%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddQuadEffect",
+      "name": "Add Quad Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add quad at %vector%, %vector%, %vector%, %vector% [with color %color%] to %tessellator%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "add quad at %vector%, %vector%, %vector%, %vector% [with color %-color%] to %tessellator%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DrawQuadPipelineEffect",
+      "name": "Draw Quad Pipeline Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw quad %vector%, %vector%, %vector%, %vector% [with color %color%] in pipeline %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw quad %vector%, %vector%, %vector%, %vector% [with color %-color%] in pipeline %renderpipeline%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprNewParticleEmitter",
+      "name": "New Particle Emitter",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] (point|sphere|box|circle|line|ring|cone) particle emitter"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Particle Emitter",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] (1:point|2:sphere|3:box|4:circle|5:line|6:ring|7:cone) particle emitter",
+            "single": true
+          }
+        ],
+        "returns": "particleemitter",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewVertexBuffer",
+      "name": "New Vertex Buffer",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new vertex buffer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Vertex Buffer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] new vertex buffer",
+            "single": true
+          }
+        ],
+        "returns": "vertexbuffer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprModelIds",
+      "name": "Model Ids",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "illusion model ids"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "illusion model ids",
+            "single": false
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewScene",
+      "name": "New Scene",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new scene"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Scene",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] new scene",
+            "single": true
+          }
+        ],
+        "returns": "scene",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewIndexBuffer",
+      "name": "New Index Buffer",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new index buffer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Index Buffer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] new index buffer",
+            "single": true
+          }
+        ],
+        "returns": "indexbuffer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewScreenMonitor",
+      "name": "New Screen Monitor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] (flat|curved|spherical) screen monitor"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Screen Monitor",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] (1:flat|2:curved|3:spherical) screen monitor",
+            "single": true
+          }
+        ],
+        "returns": "screenmonitor",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewTessellator",
+      "name": "New Tessellator",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "new illusion tessellator"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Tessellator",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "new illusion tessellator",
+            "single": true
+          }
+        ],
+        "returns": "tessellator",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAvailableModels",
+      "name": "Available Models",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[available] illusion models"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[available] illusion models",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewChair",
+      "name": "New Chair",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new chair"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Chair",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] new chair",
+            "single": true
+          }
+        ],
+        "returns": "chair",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewRenderPipeline",
+      "name": "New Render Pipeline",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new render pipeline"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Render Pipeline",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] new render pipeline",
+            "single": true
+          }
+        ],
+        "returns": "renderpipeline",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprCubeMesh",
+      "name": "Cube Mesh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] cube mesh [of size %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Mesh",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] cube mesh [of size %-number%]",
+            "single": true
+          }
+        ],
+        "returns": "mesh",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprIcosphereMesh",
+      "name": "Icosphere Mesh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[an] icosphere mesh [of radius %number%] [with %number% subdivisions]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Mesh",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[an] icosphere mesh [of radius %-number%] [with %-number% subdivisions]",
+            "single": true
+          }
+        ],
+        "returns": "mesh",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPyramidMesh",
+      "name": "Pyramid Mesh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] pyramid mesh [of size %number%] [height %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Mesh",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] pyramid mesh [of size %-number%] [height %-number%]",
+            "single": true
+          }
+        ],
+        "returns": "mesh",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPlaneMesh",
+      "name": "Plane Mesh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] plane mesh [of size %number% [by %number%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Mesh",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] plane mesh [of size %-number% [by %-number%]]",
+            "single": true
+          }
+        ],
+        "returns": "mesh",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAddMeshToScene",
+      "name": "Add Mesh To Scene",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "scene %scene% with mesh %mesh%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Scene",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "scene %scene% with mesh %mesh%",
+            "single": true
+          }
+        ],
+        "returns": "scene",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprCylinderMesh",
+      "name": "Cylinder Mesh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] cylinder mesh [of radius %number%] [height %number%] [with %number% segments]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Mesh",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] cylinder mesh [of radius %-number%] [height %-number%] [with %-number% segments]",
+            "single": true
+          }
+        ],
+        "returns": "mesh",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprStarMesh",
+      "name": "Star Mesh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] star mesh [of radius %number%] [inner %number%] [with %number% points]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Mesh",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] star mesh [of radius %-number%] [inner %-number%] [with %-number% points]",
+            "single": true
+          }
+        ],
+        "returns": "mesh",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprConeMesh",
+      "name": "Cone Mesh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] cone mesh [of radius %number%] [height %number%] [with %number% segments]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Mesh",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] cone mesh [of radius %-number%] [height %-number%] [with %-number% segments]",
+            "single": true
+          }
+        ],
+        "returns": "mesh",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSphereMesh",
+      "name": "Sphere Mesh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] sphere mesh [of radius %number%] [with %number% rings] [and %number% sectors]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Mesh",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] sphere mesh [of radius %-number%] [with %-number% rings] [and %-number% sectors]",
+            "single": true
+          }
+        ],
+        "returns": "mesh",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTorusMesh",
+      "name": "Torus Mesh",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] torus mesh [of major radius %number%] [minor %number%] [with %number% major] [and %number% minor segments]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Illusion Mesh",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] torus mesh [of major radius %-number%] [minor %-number%] [with %-number% major] [and %-number% minor segments]",
+            "single": true
+          }
+        ],
+        "returns": "mesh",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprParticleEmitterRate",
+      "name": "Particle Emitter Rate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "particle emitter rate [of] %particleemitter%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "particle emitter rate [of] %particleemitter%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSceneResolution",
+      "name": "Scene Resolution",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "resolution of %scene%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "resolution of %scene%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprScenePosition",
+      "name": "Scene Position",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "position of %scene%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "position of %scene%",
+            "single": true
+          }
+        ],
+        "returns": "vector",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprScreenMonitorPosition",
+      "name": "Screen Monitor Position",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen position of %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen position of %screenmonitor%",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprVertexBufferCount",
+      "name": "Vertex Buffer Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "vertex count of %vertexbuffer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "vertex count of %vertexbuffer%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprParticleEmitterLifetime",
+      "name": "Particle Emitter Lifetime",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "particle emitter lifetime [of] %particleemitter%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "particle emitter lifetime [of] %particleemitter%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTessellatorPosition",
+      "name": "Tessellator Position",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tessellator position of %tessellator%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "tessellator position of %tessellator%",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprModelResolution",
+      "name": "Model Resolution",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "resolution of illusion model %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "resolution of illusion model %number%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprScreenMonitorResolution",
+      "name": "Screen Monitor Resolution",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(width|height) [resolution] of %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(1:width|2:height) [resolution] of %screenmonitor%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprMeshTriangleCount",
+      "name": "Mesh Triangle Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "triangle count of %mesh%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "triangle count of %mesh%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTessellatorResolution",
+      "name": "Tessellator Resolution",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tessellator resolution of %tessellator%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "tessellator resolution of %tessellator%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprMeshPosition",
+      "name": "Mesh Position",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "position of %mesh%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "position of %mesh%",
+            "single": true
+          }
+        ],
+        "returns": "vector",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprModelScale",
+      "name": "Model Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "scale of illusion model %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "scale of illusion model %number%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprScreenMonitorShape",
+      "name": "Screen Monitor Shape",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen shape [of] %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen shape [of] %screenmonitor%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPipelineIndexCount",
+      "name": "Pipeline Index Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "index count of %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "index count of %renderpipeline%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprChairSitter",
+      "name": "Chair Sitter",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chair sitter [of] %chair%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "chair sitter [of] %chair%",
+            "single": true
+          }
+        ],
+        "returns": "player",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprChairIsActive",
+      "name": "Chair Is Active",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chair [is] active [of] %chair%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "chair [is] active [of] %chair%",
+            "single": true
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprChairLocation",
+      "name": "Chair Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chair location [of] %chair%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "chair location [of] %chair%",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprChairHeight",
+      "name": "Chair Height",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "chair height [of] %chair%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "chair height [of] %chair%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprScreenMonitorPixelSize",
+      "name": "Screen Monitor Pixel Size",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen pixel size [of] %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen pixel size [of] %screenmonitor%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprModelLocation",
+      "name": "Model Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "location of illusion model %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "location of illusion model %number%",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprModelName",
+      "name": "Model Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "name of illusion model %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "name of illusion model %number%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPipelineVertexCount",
+      "name": "Pipeline Vertex Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "vertex count of %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "vertex count of %renderpipeline%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSceneScale",
+      "name": "Scene Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "scale of %scene%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "scale of %scene%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprIndexBufferCount",
+      "name": "Index Buffer Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "index count of %indexbuffer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "index count of %indexbuffer%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprParticleEmitterActive",
+      "name": "Particle Emitter Active",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "particle emitter [is] active [of] %particleemitter%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "particle emitter [is] active [of] %particleemitter%",
+            "single": true
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprTessellatorScale",
+      "name": "Tessellator Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "tessellator scale of %tessellator%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "tessellator scale of %tessellator%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSceneNodeCount",
+      "name": "Scene Node Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "node count of %scene%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "node count of %scene%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprScreenMonitorCurvature",
+      "name": "Screen Monitor Curvature",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen curvature [of] %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen curvature [of] %screenmonitor%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprScreenMonitorActive",
+      "name": "Screen Monitor Active",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen [is] active [of] %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen [is] active [of] %screenmonitor%",
+            "single": true
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprPipelineTriangleCount",
+      "name": "Pipeline Triangle Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "triangle count of %renderpipeline%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "triangle count of %renderpipeline%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprScreenMonitorInputEnabled",
+      "name": "Screen Monitor Input Enabled",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen input enabled [of] %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen input enabled [of] %screenmonitor%",
+            "single": true
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprScreenPixel",
+      "name": "Screen Pixel",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "screen pixel %number%, %number% of %screenmonitor%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "screen pixel %number%, %number% of %screenmonitor%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "tessellator",
+      "name": "Illusion Tessellator",
+      "documented": true,
+      "description": [
+        "A tessellator for building custom 3D geometry with TextDisplay entities."
+      ],
+      "patterns": [
+        "illusion tessellator"
+      ],
+      "examples": [
+        "set {_t} to new illusion tessellator"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "tessellator",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "mesh",
+      "name": "Illusion Mesh",
+      "documented": true,
+      "description": [
+        "A mesh for building 3D geometry with per-triangle colors and procedural primitives."
+      ],
+      "patterns": [
+        "illusion mesh"
+      ],
+      "examples": [
+        "set {_m} to a cube mesh"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "mesh",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "scene",
+      "name": "Illusion Scene",
+      "documented": true,
+      "description": [
+        "A scene for composing multiple meshes with hierarchical transforms."
+      ],
+      "patterns": [
+        "illusion scene"
+      ],
+      "examples": [
+        "set {_s} to a new scene"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "scene",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "renderpipeline",
+      "name": "Illusion Render Pipeline",
+      "documented": true,
+      "description": [
+        "A low-level render pipeline with vertex/index buffers and draw calls."
+      ],
+      "patterns": [
+        "illusion render pipeline"
+      ],
+      "examples": [
+        "set {_p} to new render pipeline"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "renderpipeline",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "vertexbuffer",
+      "name": "Illusion Vertex Buffer",
+      "documented": true,
+      "description": [
+        "A vertex buffer for accumulating vertices with position, normal, UV, and color attributes."
+      ],
+      "patterns": [
+        "illusion vertex buffer"
+      ],
+      "examples": [
+        "set {_vb} to new vertex buffer"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "vertexbuffer",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "indexbuffer",
+      "name": "Illusion Index Buffer",
+      "documented": true,
+      "description": [
+        "An index buffer for referencing vertices and building indexed geometry."
+      ],
+      "patterns": [
+        "illusion index buffer"
+      ],
+      "examples": [
+        "set {_ib} to new index buffer"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "indexbuffer",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "screenmonitor",
+      "name": "Illusion Screen Monitor",
+      "documented": true,
+      "description": [
+        "A screen monitor that renders a pixel grid using TextDisplay entities."
+      ],
+      "patterns": [
+        "illusion screen monitor"
+      ],
+      "examples": [
+        "set {_m} to new screen monitor"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "screenmonitor",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "particleemitter",
+      "name": "Illusion Particle Emitter",
+      "documented": true,
+      "description": [
+        "A particle emitter that renders particles using TextDisplay entities."
+      ],
+      "patterns": [
+        "illusion particle emitter"
+      ],
+      "examples": [
+        "set {_e} to new particle emitter"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "particleemitter",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "chair",
+      "name": "Illusion Chair",
+      "documented": true,
+      "description": [
+        "A sittable chair entity."
+      ],
+      "patterns": [
+        "illusion chair"
+      ],
+      "examples": [
+        "set {_c} to new chair at player's location"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "chair",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 159,
+    "ambiguous": 0,
+    "undocumented": 150
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "DirtyLeaderboards",
+    "version": "1.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "leaderboard_rotate",
+      "name": "On Leaderboard Rotate",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[dirty] leaderboard (rotate|rotation|cycle)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[dirty] leaderboard (rotate|rotation|cycle)"
+          }
+        ],
+        "values": []
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondDisplayRunning",
+      "name": "Display Running",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] leaderboard display %text% is running",
+        "[the] leaderboard display %text% is(n't| not) running"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] leaderboard display %string% is running"
+          },
+          {
+            "pattern": "[the] leaderboard display %string% is(n't| not) running"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffClearLeaderboard",
+      "name": "Clear Leaderboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(clear|reset) [the] leaderboard [data] (of|for) leaderboard %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(clear|reset) [the] leaderboard [data] (of|for) leaderboard %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffLeaderboardDisplay",
+      "name": "Leaderboard Display",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "start [the] leaderboard display %text%",
+        "stop [the] leaderboard display %text%",
+        "skip [the] leaderboard display %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "start [the] leaderboard display %string%"
+          },
+          {
+            "pattern": "stop [the] leaderboard display %string%"
+          },
+          {
+            "pattern": "skip [the] leaderboard display %string%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprRotateDetail",
+      "name": "Rotate Detail",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] rotated leaderboard [id]",
+        "[the] rotated display [id]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] rotated leaderboard [id]",
+            "single": true
+          },
+          {
+            "pattern": "[the] rotated display [id]",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {},
+        "onlyIn": [
+          "leaderboard_rotate"
+        ]
+      }
+    },
+    {
+      "id": "ExprCurrentLeaderboard",
+      "name": "Current Leaderboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] current leaderboard (of|for) [display] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] current leaderboard (of|for) [display] %string%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLeaderboardData",
+      "name": "Leaderboard Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] leaderboard (data|score|value) (of|for) %offline players% (in|for) [leaderboard] %text%",
+        "[the] leaderboard (data|score|value) (of|for) [leaderboard] %text% (of|for) %offline players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] leaderboard (data|score|value) (of|for) %offlineplayers% (in|for) [leaderboard] %string%",
+            "single": true
+          },
+          {
+            "pattern": "[the] leaderboard (data|score|value) (of|for) [leaderboard] %string% (of|for) %offlineplayers%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [],
+          "remove": [
+            "number"
+          ],
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 7,
+    "ambiguous": 0,
+    "undocumented": 7
+  }
+}

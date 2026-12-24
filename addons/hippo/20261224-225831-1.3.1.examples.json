@@ -1,0 +1,146 @@
+{
+  "formatVersion": 1,
+  "addon": "hippo",
+  "generation": "20261224-225831-1.3.1",
+  "skript": "2.17.1",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffEnum",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public enum Blob"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnnotations",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Elephant extends Animal"
+    },
+    {
+      "category": "effect",
+      "id": "EffThrow",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Elephant extends Animal"
+    },
+    {
+      "category": "effect",
+      "id": "EffField",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Blob"
+    },
+    {
+      "category": "effect",
+      "id": "EffMethod",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public abstract class Blob"
+    },
+    {
+      "category": "effect",
+      "id": "EffSuperConstructorCall",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Elephant extends Animal"
+    },
+    {
+      "category": "effect",
+      "id": "EffSuperMethodCall",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Elephant extends Animal"
+    },
+    {
+      "category": "expression",
+      "id": "ExprThis",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Blob"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSuperMethodCall",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Elephant extends Animal"
+    },
+    {
+      "category": "section",
+      "id": "SecStatic",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Blob"
+    },
+    {
+      "category": "section",
+      "id": "SecConstructor",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Blob"
+    },
+    {
+      "category": "section",
+      "id": "SecMethod",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Blob"
+    },
+    {
+      "category": "structure",
+      "id": "StructPreImport",
+      "status": "accepted"
+    },
+    {
+      "category": "structure",
+      "id": "StructClassAnnotations",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: @HelloWorld(value = true)"
+    },
+    {
+      "category": "structure",
+      "id": "StructNewClass",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: public class Blob"
+    },
+    {
+      "category": "type",
+      "id": "modifier",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: public, static int hello"
+    },
+    {
+      "category": "type",
+      "id": "annotation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: @Override"
+    },
+    {
+      "category": "type",
+      "id": "parameter",
+      "status": "refused",
+      "context": "on load",
+      "error": "Functions cannot be used here (or there is a problem with your arguments)."
+    },
+    {
+      "category": "type",
+      "id": "preimport",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: public void run() throws PreImportedException"
+    },
+    {
+      "category": "type",
+      "id": "character",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

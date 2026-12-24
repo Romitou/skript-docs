@@ -3,8 +3,52 @@
   "slug": "fslinky",
   "name": "FSlinky",
   "repo": "",
-  "latest": "20261222-182142-1.1",
+  "latest": "20261224-225831-1.1",
   "generations": [
+    {
+      "id": "20261224-225831-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "FSlinky 1.1",
+        "url": "https://modrinth.com/plugin/fslinky/version/6TIAED3m",
+        "publishedAt": "2026-12-12T15:35:59.593519Z"
+      },
+      "assetId": 0,
+      "assetName": "FSlinky-1.1.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/X50yqgGI/versions/6TIAED3m/FSlinky-1.1.jar",
+      "jarSha256": "3fb62f3277aec96921be2017ab621144461de3332c451bbb04f9ced68cbde2e8",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261224-225831-1.1.json",
+      "changes": "20261224-225831-1.1.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-1.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 2
+      },
+      "syntaxCount": 2,
+      "plugin": {
+        "name": "FSlinky",
+        "version": "1.1",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-24T22:58:31Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-1.1",
       "release": {

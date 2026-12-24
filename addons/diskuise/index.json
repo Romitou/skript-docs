@@ -3,8 +3,77 @@
   "slug": "diskuise",
   "name": "Diskuise",
   "repo": "UnderscoreTud/diskuise",
-  "latest": "20261222-182142-v0.3.4",
+  "latest": "20261224-225831-v0.3.4",
   "generations": [
+    {
+      "id": "20261224-225831-v0.3.4",
+      "release": {
+        "tag": "v0.3.4",
+        "name": "Diskuise 0.3.4",
+        "url": "https://github.com/UnderscoreTud/diskuise/releases/tag/v0.3.4",
+        "publishedAt": "2023-01-06T16:07:56Z"
+      },
+      "assetId": 90800095,
+      "assetName": "Diskuise.jar",
+      "jarUrl": "https://github.com/UnderscoreTud/diskuise/releases/download/v0.3.4/Diskuise.jar",
+      "jarSha256": "2bb4b7cb3945e50a84eb79c1b3a57553e08d9d8ca179e7bf08f4468a0c1fd3cb",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261224-225831-v0.3.4.json",
+      "changes": "20261224-225831-v0.3.4.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-v0.3.4",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 119
+      },
+      "syntaxCount": 119,
+      "plugin": {
+        "name": "Diskuise",
+        "version": "0.3.4",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7",
+      "minecraft": "1.20.4",
+      "skript": "2.8.7",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7"
+        }
+      ],
+      "dependencies": [
+        "LibsDisguises",
+        "ProtocolLib",
+        "packetevents"
+      ],
+      "warnings": [
+        "Diskuise did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "Diskuise did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "Diskuise did not work on Minecraft 1.21.11 with Skript 2.14.3 (TARGET_NOT_ENABLED)",
+        "Diskuise did not work on Minecraft 1.21.4 with Skript 2.10.2 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-24T22:58:31Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-v0.3.4",
       "release": {

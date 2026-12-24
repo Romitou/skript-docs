@@ -1,0 +1,250 @@
+{
+  "formatVersion": 1,
+  "addon": "bungeesk",
+  "generation": "20261224-225831-1.1.0",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondClientConnected",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "ScopeConnectToServer",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException"
+    },
+    {
+      "category": "condition",
+      "id": "CondBungeePlayerConnected",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRetrieveScripts",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffBroadcastMessageToNetwork",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartConnection",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeBungeePlayerExecuteCommand",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffKickBungeePlayer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteCommand",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendBungeePlayerToServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendActionBar",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendCustomBungeeMessage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendMessage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffBroadcastMessageToServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllBungeeServers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllBungeePlayers",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: send \"%loop-value%\" is connected !"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastConnection",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPastServer",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlobalVariables",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerFromUuid",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllPlayersOnServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeeServerFromName",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerFromName",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeeServerFromAddress",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerServer",
+      "status": "accepted",
+      "context": "on server switch"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerUuid",
+      "status": "accepted",
+      "context": "on server switch"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBungeePlayerIP",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPort",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAddress",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAddressOfBungeeServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPortOfBungeeServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMOTDOfBungeeServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPassword",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNameOfBungeeServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "bungee_message_receive",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "bungee_player_leave",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "client_connect",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "server_switch",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "event",
+      "id": "bungee_player_join",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "client_disconnect",
+      "status": "accepted"
+    }
+  ]
+}
