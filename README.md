@@ -80,6 +80,7 @@ index.json                                 une ligne par add-on : dernière gén
 addons/<slug>/index.json                   l'historique des générations de l'add-on
 addons/<slug>/<génération>.json            les syntaxes produites par une génération réussie
 addons/<slug>/<génération>.changes.json    ce qui a changé depuis la génération réussie précédente
+addons/<slug>/<génération>.examples.json   ce que l'add-on fait de ses propres exemples
 addons/<slug>/<génération>.log             fin du journal du serveur d'une génération en échec
 addons.json, excluded.json, deps.json      configuration (voir plus haut et plus bas)
 coverage.json                              combien d'add-ons sont documentés, en attente, exclus
@@ -120,7 +121,8 @@ elle a eu lieu), `status` (`succeeded` | `failed`), `errorCode`, `errorMessage`,
 `skript` (l'image retenue), `attempts` (les images essayées, dans l'ordre : `image`, et `errorCode`
 pour celles qui ont échoué), `dependencies` (plugins installés à côté), `warnings`, `generatedAt`, et pour une
 génération réussie `changes` (son changelog) et `changeSummary` (`previous`, `added`, `removed`,
-`changed`, `unchanged`).
+`changed`, `unchanged`), ainsi que `examples` et `exampleSummary` (`accepted`, `refused`,
+`unconfirmed`, `untested`) quand ses exemples ont été contrôlés.
 
 ### `addons/<slug>/<génération>.json`
 
@@ -172,6 +174,35 @@ Une génération refaite sans changement (nouvelles images, dépendance ajoutée
 un consommateur peut l'ignorer. `scanner changes` écrit les changelogs qui manquent aux générations
 publiées avant leur existence.
 
+### `addons/<slug>/<génération>.examples.json`
+
+Les exemples de la documentation, lus par Skript avec le vrai add-on, sur le serveur qui vient de
+l'exporter. Ils sont **analysés, jamais exécutés** : `accepted` veut dire sans erreur, pas que
+l'exemple fait ce qu'il annonce.
+
+```json
+{
+  "formatVersion": 1, "addon": "mongosk", "generation": "20261201-101500-v3.1.0",
+  "skript": "2.17.1", "minecraft": "26.3",
+  "results": [{ "category": "effect", "id": "EffMongoInsert", "status": "accepted", "context": "on load" },
+              { "category": "expression", "id": "ExprMongoKeys", "status": "refused", "context": "on load",
+                "error": "Can't understand this expression: '…'" }]
+}
+```
+
+Une ligne par syntaxe qui a des exemples. `status` :
+
+- `accepted` : aucune erreur ;
+- `refused` : une erreur partout où l'exemple a été essayé (`error` est la première du meilleur essai) ;
+- `unconfirmed` : refusé, mais le temps a manqué pour l'essayer dans tous les événements de l'add-on ;
+- `untested` : le temps a manqué avant la fin des essais courants.
+
+Un extrait (`send …`) est essayé dans les événements courants de Skript, puis dans ceux de l'add-on
+dont le motif s'écrit sans valeur ; `context` est celui retenu, absent pour un script complet. Un
+exemple `refused` n'est donc pas forcément faux : il peut lui manquer une variable, une option ou un
+événement que la documentation décrit autour. Le fichier manque pour les générations d'avant ce
+contrôle, pour les add-ons sans exemple et pour les images de repli (`exporter-legacy` n'en fait pas).
+
 ## Fonctionnement
 
 ```
@@ -206,7 +237,7 @@ GitHub limite une matrice à 256 tâches).
 | Dossier | Rôle |
 |---|---|
 | `scanner/` | Programme Go : `validate`, `plan`, `extract`, `publish`, `changes`, `coverage`. |
-| `extractor/exporter/` | Plugin Bukkit chargé dans le serveur : exporte les syntaxes de l'add-on cible puis arrête le serveur. |
+| `extractor/exporter/` | Plugin Bukkit chargé dans le serveur : exporte les syntaxes de l'add-on cible, contrôle ses exemples, puis arrête le serveur. |
 | `extractor/exporter-legacy/` | Le même pour les versions de Skript antérieures à la 2.14 (Java 8, ancienne API d'enregistrement). |
 | `extractor/image/` | Image Docker : Paper + Skript patchés à la construction, référence de Skript enregistrée, démarrage hors ligne. |
 | `extractor/images.json` | Les images principales (Minecraft, Java, Skript), lues par les workflows et le scanner. |
@@ -398,7 +429,8 @@ SCANNER_IMAGE_REPOSITORY=skript-docs-extractor ./scanner-bin extract --job "$(jq
 `plan` et `validate --check-repos` lisent `GITHUB_TOKEN` s'il est défini (limite de l'API GitHub) ;
 `validate --check-repos` vérifie aussi que les projets Modrinth existent.
 Variables d'`extract` : `SCANNER_IMAGE_REPOSITORY` (images locales), `SCANNER_ALLOWED_HOSTS` (hôtes
-de téléchargement, ceux de GitHub et `cdn.modrinth.com` par défaut), `SCANNER_MAX_JAR_MB` (64), `SCANNER_TIMEOUT` (4m, par image),
+de téléchargement, ceux de GitHub et `cdn.modrinth.com` par défaut), `SCANNER_MAX_JAR_MB` (64), `SCANNER_TIMEOUT` (4m, par image ;
+le contrôle des exemples s'arrête de lui-même après 90 s, et au plus tard 170 s après le démarrage du serveur),
 `SCANNER_TOTAL_TIMEOUT` (10m, toutes les images d'un add-on),
 `SCANNER_MEMORY` (1536m), `SCANNER_CPUS` (2), `SCANNER_DOCKER_RUNTIME` (par exemple `runsc`),
 `SCANNER_MAVEN_IMAGE` (`maven:3.9-eclipse-temurin-21`) et `SCANNER_MAVEN_DOCKER_ARGS` (arguments de

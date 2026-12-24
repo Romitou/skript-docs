@@ -74,12 +74,19 @@ var ErrInvalidExport = errors.New("INVALID_EXPORT")
 // Sanitize parses an export, rejects what is not one, and returns it cleaned and bounded, with the
 // warnings about what was dropped or renamed.
 func Sanitize(raw []byte) (Export, error) {
+	e, _, err := sanitizeExport(raw)
+	return e, err
+}
+
+// sanitizeExport also returns, for each category, the published id of each element of the raw export
+// ("" when it was dropped).
+func sanitizeExport(raw []byte) (Export, map[string][]string, error) {
 	var e Export
 	if err := json.Unmarshal(raw, &e); err != nil {
-		return e, fmt.Errorf("%w: %v", ErrInvalidExport, err)
+		return e, nil, fmt.Errorf("%w: %v", ErrInvalidExport, err)
 	}
 	if e.Format != "skmc-syntax-export" || e.FormatVersion != 1 {
-		return e, fmt.Errorf("%w: unsupported format %q v%d", ErrInvalidExport, e.Format, e.FormatVersion)
+		return e, nil, fmt.Errorf("%w: unsupported format %q v%d", ErrInvalidExport, e.Format, e.FormatVersion)
 	}
 	categories := []struct {
 		name  string
@@ -93,10 +100,10 @@ func Sanitize(raw []byte) (Export, error) {
 		total += len(*c.items)
 	}
 	if total > MaxSyntaxes {
-		return e, fmt.Errorf("%w: %d syntaxes, at most %d", ErrInvalidExport, total, MaxSyntaxes)
+		return e, nil, fmt.Errorf("%w: %d syntaxes, at most %d", ErrInvalidExport, total, MaxSyntaxes)
 	}
 
-	s := sanitizer{seen: map[string]string{}}
+	s := sanitizer{seen: map[string]string{}, ids: map[string][]string{}}
 	for _, c := range categories {
 		*c.items = s.items(*c.items, c.name)
 	}
@@ -112,11 +119,12 @@ func Sanitize(raw []byte) (Export, error) {
 	for _, c := range categories {
 		e.Stats.Total += len(*c.items)
 	}
-	return e, nil
+	return e, s.ids, nil
 }
 
 type sanitizer struct {
-	seen     map[string]string // id → category
+	seen     map[string]string   // id → category
+	ids      map[string][]string // category → the final ids, in the order of the raw export
 	warnings []string
 }
 
@@ -127,6 +135,7 @@ func (s *sanitizer) items(items []Item, category string) []Item {
 		patterns := lines(item.Patterns, maxPatternsPerItem)
 		if id == "" || len(patterns) == 0 {
 			s.warnings = append(s.warnings, fmt.Sprintf("Dropped an element of category %s without id or pattern (%q).", category, clean(item.Name, 100)))
+			s.ids[category] = append(s.ids[category], "")
 			continue
 		}
 		id = fitID(id)
@@ -144,6 +153,7 @@ func (s *sanitizer) items(items []Item, category string) []Item {
 			id = renamed
 		}
 		s.seen[id] = category
+		s.ids[category] = append(s.ids[category], id)
 		name := clean(item.Name, maxNameLength)
 		if name == "" {
 			name = id

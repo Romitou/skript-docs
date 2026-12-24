@@ -39,8 +39,11 @@ docker run --rm --network none --read-only \
     exit 1
   }
 
-python3 - "$WORK/output/export.json" <<'PY'
-import json, sys
+# The legacy exporter does not check the examples.
+checked=1
+[ "${#profile[@]}" -eq 0 ] || checked=0
+python3 - "$WORK/output/export.json" "$WORK/output/examples.json" "$checked" <<'PY'
+import json, os, sys
 
 export = json.load(open(sys.argv[1]))
 assert "error" not in export, export.get("error")
@@ -80,5 +83,17 @@ stats = export["stats"]
 # The event is on SimpleEvent with a Paper event: attributed without other proof, and counted (some
 # Skript versions record the class that registered it, which settles it).
 assert stats["total"] == 5 and stats["undocumented"] == 2 and stats["ambiguous"] in (0, 1), stats
+
+if sys.argv[3] == "1":
+    checks = json.load(open(sys.argv[2]))
+    assert checks["format"] == "skmc-example-check" and checks["formatVersion"] == 1, checks
+    results = {r["category"]: r for r in checks["results"]}
+    assert len(checks["results"]) == 2, checks["results"]
+    right, wrong = results["effects"], results["events"]
+    assert export["effects"][right["index"]]["id"] == "EffTestShout", right
+    assert right["status"] == "accepted" and right["context"] == "on load" and "error" not in right, right
+    assert wrong["status"] == "refused" and wrong["error"], wrong
+else:
+    assert not os.path.exists(sys.argv[2]), "the legacy exporter now checks examples: test it"
 print(f"OK: {stats['total']} elements of {export['source']['plugin']} on Minecraft {export['source']['minecraftVersion']}, Skript {export['source']['skriptVersion']}")
 PY

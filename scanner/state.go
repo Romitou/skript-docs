@@ -70,19 +70,22 @@ type Generation struct {
 	// summed up in ChangeSummary.
 	Changes       string         `json:"changes,omitempty"`
 	ChangeSummary *ChangeSummary `json:"changeSummary,omitempty"`
-	Log           string         `json:"log,omitempty"` // end of the server's log, failures only
-	SyntaxCount   int            `json:"syntaxCount"`
-	Plugin        PluginMeta     `json:"plugin"`
-	Image         string         `json:"image,omitempty"`
-	Minecraft     string         `json:"minecraft,omitempty"`
-	Skript        string         `json:"skript,omitempty"`
-	Attempts      []Attempt      `json:"attempts,omitempty"` // the images tried, in order
-	Dependencies  []string       `json:"dependencies"`
-	Warnings      []string       `json:"warnings"`
-	GeneratedAt   time.Time      `json:"generatedAt"`
-	Toolchain     string         `json:"toolchain"`           // hash of extractor/images.json
-	Fallbacks     string         `json:"fallbacks,omitempty"` // hash of extractor/fallback-images.json
-	DepsHash      string         `json:"depsHash"`            // hash of deps.json
+	// Examples is what the add-on makes of its own examples (successes), summed up in ExampleSummary.
+	Examples       string          `json:"examples,omitempty"`
+	ExampleSummary *ExampleSummary `json:"exampleSummary,omitempty"`
+	Log            string          `json:"log,omitempty"` // end of the server's log, failures only
+	SyntaxCount    int             `json:"syntaxCount"`
+	Plugin         PluginMeta      `json:"plugin"`
+	Image          string          `json:"image,omitempty"`
+	Minecraft      string          `json:"minecraft,omitempty"`
+	Skript         string          `json:"skript,omitempty"`
+	Attempts       []Attempt       `json:"attempts,omitempty"` // the images tried, in order
+	Dependencies   []string        `json:"dependencies"`
+	Warnings       []string        `json:"warnings"`
+	GeneratedAt    time.Time       `json:"generatedAt"`
+	Toolchain      string          `json:"toolchain"`           // hash of extractor/images.json
+	Fallbacks      string          `json:"fallbacks,omitempty"` // hash of extractor/fallback-images.json
+	DepsHash       string          `json:"depsHash"`            // hash of deps.json
 }
 
 // AddonIndex is addons/<slug>/index.json.

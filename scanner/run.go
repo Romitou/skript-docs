@@ -24,7 +24,9 @@ const (
 // RunResult is one container run.
 type RunResult struct {
 	Export json.RawMessage
-	Log    string
+	// Examples is the check of the add-on's examples, nil when the image does not do it.
+	Examples []byte
+	Log      string
 }
 
 // RunContainer runs the extractor image on the jars of inputDir, in a container that has no
@@ -78,6 +80,8 @@ func RunContainer(ctx context.Context, cfg Config, image Image, inputDir, output
 		return result, fail("INVALID_OUTPUT", "export.json has an unknown format %q", probe.Format)
 	}
 	result.Export = raw
+	// Best effort: the export stands without it.
+	result.Examples, _ = readLimited(filepath.Join(outputDir, "examples.json"), maxExamplesBytes)
 	return result, nil
 }
 

@@ -15,8 +15,8 @@ import (
 )
 
 // Result is what `scanner extract` writes in its output directory (result.json), next to the
-// export (export.json) and the end of the server's log (server.log). `scanner publish` treats
-// all three as untrusted: the job that wrote them ran the add-on's code.
+// export (export.json), the check of its examples (examples.json) and the end of the server's log
+// (server.log). `scanner publish` treats all of them as untrusted: the job that wrote them ran the add-on's code.
 type Result struct {
 	Job          Job        `json:"job"`
 	Status       string     `json:"status"` // "succeeded" | "failed"
@@ -46,7 +46,7 @@ func Extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 	}
 	start := time.Now()
 	result := Result{Job: job, Status: "failed", Dependencies: []string{}, Warnings: []string{}}
-	log, export, err := extract(ctx, cfg, images, catalog, job, &result)
+	log, export, examples, err := extract(ctx, cfg, images, catalog, job, &result)
 	result.DurationMs = time.Since(start).Milliseconds()
 	result.ExtractedAt = time.Now().UTC().Truncate(time.Second)
 	if err != nil {
@@ -60,6 +60,11 @@ func Extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 		if err := os.WriteFile(filepath.Join(out, "export.json"), export, 0o644); err != nil {
 			return err
 		}
+		if examples != nil {
+			if err := os.WriteFile(filepath.Join(out, "examples.json"), examples, 0o644); err != nil {
+				return err
+			}
+		}
 	}
 	if log != "" {
 		if err := os.WriteFile(filepath.Join(out, "server.log"), []byte(log), 0o644); err != nil {
@@ -70,45 +75,45 @@ func Extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 	return os.WriteFile(filepath.Join(out, "result.json"), raw, 0o644)
 }
 
-func extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, job Job, result *Result) (string, []byte, error) {
+func extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, job Job, result *Result) (string, []byte, []byte, error) {
 	dir, err := os.MkdirTemp("", "skript-docs-job-")
 	if err != nil {
-		return "", nil, err
+		return "", nil, nil, err
 	}
 	defer os.RemoveAll(dir)
 	inputDir := filepath.Join(dir, "input")
 	depsDir := filepath.Join(dir, "deps")
 	for _, d := range []string{inputDir, depsDir} {
 		if err := os.MkdirAll(d, 0o755); err != nil {
-			return "", nil, err
+			return "", nil, nil, err
 		}
 	}
 	// The container user (uid 1000) reads the input and writes the output.
 	if err := os.Chmod(dir, 0o755); err != nil {
-		return "", nil, err
+		return "", nil, nil, err
 	}
 
 	jarPath := filepath.Join(inputDir, "addon.jar")
 	sum, err := Download(ctx, job.JarURL, jarPath, cfg.AllowedHosts, cfg.MaxJarBytes)
 	if err != nil {
-		return "", nil, err
+		return "", nil, nil, err
 	}
 	result.JarSHA256 = sum
 	if job.JarSHA512 != "" {
 		if got, err := fileSHA512(jarPath); err != nil || got != job.JarSHA512 {
-			return "", nil, fail("JAR_CHECKSUM", "the downloaded jar's sha512 is not the one Modrinth published (%s)", job.JarSHA512)
+			return "", nil, nil, fail("JAR_CHECKSUM", "the downloaded jar's sha512 is not the one Modrinth published (%s)", job.JarSHA512)
 		}
 	}
 	plugin, err := InspectJar(jarPath)
 	if err != nil {
-		return "", nil, err
+		return "", nil, nil, err
 	}
 	result.Plugin = PluginMeta{Name: plugin.Name, Version: plugin.Version, APIVersion: plugin.APIVersion}
 	if strings.EqualFold(plugin.Name, "Skript") {
-		return "", nil, fail("SKRIPT_ITSELF", "this jar is Skript itself, whose documentation comes with each Skript release")
+		return "", nil, nil, fail("SKRIPT_ITSELF", "this jar is Skript itself, whose documentation comes with each Skript release")
 	}
 	if !plugin.DependsOnSkript() {
-		return "", nil, fail("NOT_A_SKRIPT_ADDON", "%s does not depend on Skript (plugin.yml depend/softdepend)", plugin.Name)
+		return "", nil, nil, fail("NOT_A_SKRIPT_ADDON", "%s does not depend on Skript (plugin.yml depend/softdepend)", plugin.Name)
 	}
 
 	plugin.Depend = append(plugin.Depend, job.Requires...)
@@ -117,21 +122,23 @@ func extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 	// even load on a Java 21 server).
 	candidates := Candidates(images, plugin.APIVersion)
 	if len(candidates) == 0 {
-		return "", nil, fail("NO_COMPATIBLE_IMAGE", "%s needs Minecraft %s or newer, no extractor image is that recent", plugin.Name, plugin.APIVersion)
+		return "", nil, nil, fail("NO_COMPATIBLE_IMAGE", "%s needs Minecraft %s or newer, no extractor image is that recent", plugin.Name, plugin.APIVersion)
 	}
 	classVersion, _ := ClassVersion(jarPath)
 	if candidates = ForClassVersion(candidates, classVersion); len(candidates) == 0 {
-		return "", nil, fail("NO_COMPATIBLE_IMAGE", "%s needs Java %d, newer than every extractor image", plugin.Name, classVersion-44)
+		return "", nil, nil, fail("NO_COMPATIBLE_IMAGE", "%s needs Java %d, newer than every extractor image", plugin.Name, classVersion-44)
 	}
 	setups, err := resolveSetups(candidates, plugin.Name, func(image Image) (Resolution, error) {
 		return catalog.Resolve(ctx, plugin, image, depsDir, FetchEntry(cfg.MaxJarBytes))
 	})
 	if err != nil {
-		return "", nil, err
+		return "", nil, nil, err
 	}
 
 	start := time.Now()
-	return tryImages(setups, plugin.Name, result, func() bool { return time.Since(start) < cfg.TotalTimeout },
+	// The last run is the one kept, when one is.
+	var last RunResult
+	log, export, err := tryImages(setups, plugin.Name, result, func() bool { return time.Since(start) < cfg.TotalTimeout },
 		func(i int, setup Setup) (RunResult, error) {
 			runInput := filepath.Join(dir, fmt.Sprintf("input-%d", i))
 			outputDir := filepath.Join(dir, fmt.Sprintf("output-%d", i))
@@ -163,8 +170,10 @@ func extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 					result.Warnings = append(result.Warnings, fmt.Sprintf("Downloaded beforehand: %s from plugin.yml (%s).", describeLibraries(libraries), strings.Join(libraries, ", ")))
 				}
 			}
-			return RunContainer(ctx, cfg, setup.Image, runInput, outputDir, plugin.Name)
+			last, err = RunContainer(ctx, cfg, setup.Image, runInput, outputDir, plugin.Name)
+			return last, err
 		})
+	return log, export, last.Examples, err
 }
 
 // Setup is an image to try, with the dependencies that run on it.

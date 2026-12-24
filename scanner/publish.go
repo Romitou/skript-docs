@@ -120,10 +120,11 @@ func publishOne(data string, plan Plan, planned map[string]Job, done map[string]
 	folder := addonDir(data, job.AddonSlug)
 
 	var export Export
+	var ids map[string][]string
 	if result.Status == "succeeded" {
 		rawExport, err := readLimited(filepath.Join(dir, "export.json"), 32<<20)
 		if err == nil {
-			export, err = Sanitize(rawExport)
+			export, ids, err = sanitizeExport(rawExport)
 		}
 		switch {
 		case err != nil:
@@ -162,6 +163,9 @@ func publishOne(data string, plan Plan, planned map[string]Job, done map[string]
 			// The generation stands without its changelog: consumers then import it in full.
 			gen.Changes, gen.ChangeSummary = "", nil
 			gen.Warnings = append(gen.Warnings, "No changelog: "+truncate(err.Error(), 500))
+		}
+		if err := writeExamples(folder, dir, job.AddonSlug, &gen, export, ids); err != nil {
+			gen.Warnings = append(gen.Warnings, "No example check: "+truncate(err.Error(), 500))
 		}
 	} else if log, err := readLimited(filepath.Join(dir, "server.log"), 1<<20); err == nil && len(log) > 0 {
 		gen.Log = gen.ID + ".log"

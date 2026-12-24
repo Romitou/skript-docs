@@ -34,6 +34,7 @@ public final class TestAddon extends JavaPlugin {
         Skript.registerExpression(ExprTestAnswer.class, Long.class, ExpressionType.SIMPLE, "[the] skmc test answer");
         Skript.registerEvent("Skmc test jump", SimpleEvent.class, PlayerJumpEvent.class, "skmc test jump")
             .description("When a player jumps (test add-on).")
+            .examples("on skmc test jump:", "\tskmc test shout 5") // wrong on purpose: 5 is no text
             .since("1.1");
         Skript.registerEffect(generatedEffect(), "skmc test generated");
     }

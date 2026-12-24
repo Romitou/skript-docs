@@ -1,7 +1,8 @@
 #!/bin/sh
 # Entrypoint of the extractor image: starts a fresh server in /work (a tmpfs, the image itself
 # being read-only) with the jars of /input (the add-on, and the plugins it depends on), lets the
-# exporter write /output/export.json, and stops. SKMC_EXPORT_TARGET names the add-on's plugin.
+# exporter write /output/export.json, then what the add-on makes of its own examples
+# (/output/examples.json), and stops. SKMC_EXPORT_TARGET names the add-on's plugin.
 set -eu
 
 if [ -z "${SKMC_EXPORT_TARGET:-}" ]; then
