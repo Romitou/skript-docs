@@ -64,16 +64,16 @@
       "repo": "novystar/ClassySK",
       "tracked": true,
       "latest": {
-        "generation": "20261217-000201-1.4.2",
-        "release": "1.4.2",
-        "file": "addons/classysk/20261217-000201-1.4.2.json",
+        "generation": "20261224-134744-1.4.3",
+        "release": "1.4.3",
+        "file": "addons/classysk/20261224-134744-1.4.3.json",
         "syntaxCount": 12,
-        "jarSha256": "fbef9d9c54510d3feec480fb6a658861eb4c5c919297ba0f409955acccdc7142",
-        "generatedAt": "2026-12-17T00:02:01Z"
+        "jarSha256": "f9f1cb6c4739773f48aa8a81aef0ed6447196d4fdc18c9be54188df8dcf083aa",
+        "generatedAt": "2026-12-24T13:47:44Z"
       },
       "last": {
-        "generation": "20261217-000201-1.4.2",
-        "release": "1.4.2",
+        "generation": "20261224-134744-1.4.3",
+        "release": "1.4.3",
         "status": "succeeded"
       }
     },
@@ -2676,6 +2676,25 @@
       "last": {
         "generation": "20261130-081437-v1.7.2",
         "release": "v1.7.2",
+        "status": "succeeded"
+      }
+    },
+    {
+      "slug": "skript",
+      "name": "Skript",
+      "repo": "SkriptLang/Skript",
+      "tracked": true,
+      "latest": {
+        "generation": "20261224-145258-2.17.1",
+        "release": "2.17.1",
+        "file": "addons/skript/20261224-145258-2.17.1.json",
+        "syntaxCount": 1210,
+        "jarSha256": "",
+        "generatedAt": "2026-12-24T14:52:58Z"
+      },
+      "last": {
+        "generation": "20261224-145258-2.17.1",
+        "release": "2.17.1",
         "status": "succeeded"
       }
     },

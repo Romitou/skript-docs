@@ -79,15 +79,23 @@ type Item struct {
 var ErrInvalidExport = errors.New("INVALID_EXPORT")
 
 // Sanitize parses an export, rejects what is not one, and returns it cleaned and bounded, with the
-// warnings about what was dropped or renamed.
+// warnings about what was dropped or renamed. An add-on's ids are made unique across categories
+// (a type and an expression may share one: the second gets "_<category>"), as published since the
+// beginning; Skript's own stay as its documentation has them, unique per category (SanitizeSkript).
 func Sanitize(raw []byte) (Export, error) {
-	e, _, err := sanitizeExport(raw)
+	e, _, err := sanitizeExport(raw, false)
+	return e, err
+}
+
+// SanitizeSkript is Sanitize for Skript's own export: ids only made unique per category.
+func SanitizeSkript(raw []byte) (Export, error) {
+	e, _, err := sanitizeExport(raw, true)
 	return e, err
 }
 
 // sanitizeExport also returns, for each category, the published id of each element of the raw export
 // ("" when it was dropped).
-func sanitizeExport(raw []byte) (Export, map[string][]string, error) {
+func sanitizeExport(raw []byte, perCategory bool) (Export, map[string][]string, error) {
 	var e Export
 	if err := json.Unmarshal(raw, &e); err != nil {
 		return e, nil, fmt.Errorf("%w: %v", ErrInvalidExport, err)
@@ -111,7 +119,7 @@ func sanitizeExport(raw []byte) (Export, map[string][]string, error) {
 	}
 
 	eventRefs := map[string]string{} // "#3", as the exporter names the add-on's events → the published id
-	s := sanitizer{seen: map[string]string{}, ids: map[string][]string{}}
+	s := sanitizer{seen: map[string]string{}, ids: map[string][]string{}, perCategory: perCategory}
 	for _, c := range categories {
 		*c.items = s.items(*c.items, c.name)
 		if c.name == "event" {
@@ -141,9 +149,11 @@ func sanitizeExport(raw []byte) (Export, map[string][]string, error) {
 }
 
 type sanitizer struct {
-	seen     map[string]string   // id → category
-	ids      map[string][]string // category → the final ids, in the order of the raw export
-	warnings []string
+	seen map[string]string // id (per category: category + id) → category
+	// perCategory: ids need only be unique within their category.
+	perCategory bool
+	ids         map[string][]string // category → the final ids, in the order of the raw export
+	warnings    []string
 }
 
 // untranslatedType is how Skript calls a type to which its add-on gave no name: the key of the missing
@@ -174,10 +184,16 @@ func (s *sanitizer) items(items []Item, category string) []Item {
 			continue
 		}
 		id = fitID(id)
-		// Skript only keeps ids unique per category; an importer matches them per add-on.
-		if other, taken := s.seen[id]; taken {
+		key := func(id string) string {
+			if s.perCategory {
+				return category + "\x00" + id
+			}
+			return id
+		}
+		// Skript only keeps ids unique per category.
+		if other, taken := s.seen[key(id)]; taken {
 			renamed := fitID(id + "_" + category)
-			for n := 2; s.seen[renamed] != ""; n++ {
+			for n := 2; s.seen[key(renamed)] != ""; n++ {
 				renamed = fitID(fmt.Sprintf("%s_%s_%d", id, category, n))
 			}
 			if other == category {
@@ -187,7 +203,7 @@ func (s *sanitizer) items(items []Item, category string) []Item {
 			}
 			id = renamed
 		}
-		s.seen[id] = category
+		s.seen[key(id)] = category
 		s.ids[category] = append(s.ids[category], id)
 		name := clean(item.Name, maxNameLength)
 		if name == "" {

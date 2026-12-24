@@ -14,7 +14,7 @@ const checkedExport = `{"format":"skmc-syntax-export","formatVersion":1,
 	"expressions":[{"id":"Same","name":"C","patterns":["c"],"examples":["c"]},{"id":"Other","name":"D","patterns":["d"],"examples":["d"]}]}`
 
 func TestSanitizeExamples(t *testing.T) {
-	export, ids, err := sanitizeExport([]byte(checkedExport))
+	export, ids, err := sanitizeExport([]byte(checkedExport), false)
 	if err != nil {
 		t.Fatal(err)
 	}

@@ -1,8 +1,8 @@
 # skript-docs
 
-Syntaxes des add-ons [Skript](https://github.com/SkriptLang/Skript), **générées automatiquement à
-partir de leurs releases GitHub ou de leurs versions Modrinth** et publiées ici en JSON, avec
-l'historique de chaque génération.
+Syntaxes de [Skript](https://github.com/SkriptLang/Skript) et de ses add-ons, **générées
+automatiquement à partir de leurs releases GitHub ou de leurs versions Modrinth** et publiées ici en
+JSON, avec l'historique de chaque génération (Skript : voir [Skript](#skript)).
 
 Les syntaxes ne sont pas lues dans le code source mais **sur un vrai serveur** : le jar de la
 dernière release d'un add-on est lancé dans un serveur Paper + Skript jetable, sans réseau, avec un
@@ -13,7 +13,7 @@ l'exécution (helpers, constantes, fichiers de langue, enregistrement conditionn
 
 <!-- coverage:start (écrit par `scanner coverage`, ne pas modifier à la main) -->
 
-Au 2026-12-23 :
+Au 2026-12-24 :
 
 | | |
 |---|---|
@@ -240,6 +240,7 @@ toutes les 6 h ─► plan : pour chaque add-on d'addons.json, la dernière rele
                          (hors brouillons, hors pré-versions sauf demande) ou la dernière version
                          Modrinth si elle est plus récente, et son jar ;
                          une génération si quelque chose a changé depuis la précédente
+                         (et Skript lui-même, pour la version des images)
                ─► extract (une tâche par add-on, aucune permission d'écriture, aucun secret) :
                          télécharge le jar, lit plugin.yml, installe les dépendances de deps.json,
                          lance le conteneur d'extraction → résultat en artefact
@@ -292,6 +293,18 @@ tout, Skript compris). L'exporter :
 
 Seul cas sans preuve : un élément bâti sur une classe générique de Skript (`SimpleEvent` avec un
 événement Bukkit/Paper). Il est gardé et compté dans `stats.ambiguous`.
+
+### Skript
+
+Les syntaxes de **Skript lui-même** sont une génération comme une autre, sous `addons/skript` (slug
+réservé : `addons.json` ne peut pas le lister). Elles sont produites pour la version de Skript des
+images principales (`extractor/images.json`), sur la plus récente, avec `SKMC_EXPORT_TARGET=Skript` :
+rien n'est alors soustrait, et Skript enregistre les syntaxes de **tous ses hooks** (Vault, régions
+WorldGuard, GriefPrevention, Residence, PreciousStones) sans leurs plugins, avec
+`skript.forceregisterhooks`, comme pour sa documentation officielle. Les `id` sont ceux du
+`JSONGenerator` de Skript (`DocumentationIdProvider`). Une génération a lieu quand la version de Skript
+des images change, quand les images changent, ou à la demande (`skript` comme slug du workflow
+*Extract syntaxes*). `extractor/test/skript.sh` vérifie cet export sur chaque image principale.
 
 ### Choix de l'image
 
@@ -429,7 +442,15 @@ leurs propres exemples ; le mode d'emploi est en tête du script. Derniers résu
 
 ### Nouvelle version de Skript ou de Minecraft
 
-Modifier `extractor/images.json`. Le workflow d'images reconstruit, recalcule la référence de
+Pour Skript, le workflow *Skript update* regarde chaque jour la dernière release stable de
+SkriptLang/Skript. Quand elle est plus récente que celle des images et que son jar est sur
+`repo.skriptlang.org`, il construit et vérifie les images principales avec elle (add-on de test,
+export de Skript), puis ouvre une pull request qui modifie `extractor/images.json`, avec le résultat
+des vérifications : une pull request ouverte par le jeton du workflow ne lance pas les autres
+workflows. Il faut l'autoriser dans *Settings* → *Actions* → *General* (« Allow GitHub Actions to
+create and approve pull requests »). La fusionner suffit : la suite est automatique.
+
+Sinon, modifier `extractor/images.json`. Le workflow d'images reconstruit, recalcule la référence de
 Skript, teste et publie ; les passages suivants produisent une nouvelle génération de chaque add-on
 avec les nouvelles images (20 par passage). Quand la nouvelle version de Skript retire une API encore
 utilisée, garder l'ancienne dans `extractor/fallback-images.json` (`exporter` à partir de Skript 2.14,

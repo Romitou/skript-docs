@@ -76,6 +76,10 @@ func Extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, j
 }
 
 func extract(ctx context.Context, cfg Config, images []Image, catalog Catalog, job Job, result *Result) (string, []byte, []byte, error) {
+	if isSkript(job.AddonSlug) {
+		plugin, export, err := extractSkript(ctx, cfg, images, job, result)
+		return plugin, export, nil, err
+	}
 	dir, err := os.MkdirTemp("", "skript-docs-job-")
 	if err != nil {
 		return "", nil, nil, err

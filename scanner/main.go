@@ -162,10 +162,11 @@ func runPlan(ctx context.Context, args []string) error {
 	if err != nil {
 		return err
 	}
-	if _, err := LoadAllImages(p.images, p.fallbackImages(), ""); err != nil {
+	images, err := LoadAllImages(p.images, p.fallbackImages(), "")
+	if err != nil {
 		return err
 	}
-	plan, err := MakePlan(ctx, NewGitHub(), NewModrinth(), tracked, PlanOptions{
+	plan, err := MakePlan(ctx, NewGitHub(), NewModrinth(), tracked, PlanOptions{Images: images,
 		Data: p.data, Toolchain: fileHash(p.images), Fallbacks: fileHash(p.fallbackImages()), DepsHash: fileHash(p.deps),
 		Only: strings.TrimSpace(*only), Force: *force, Max: *max, Catalog: catalog,
 	})

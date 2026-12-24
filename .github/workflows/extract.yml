@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       addon:
-        description: "Only this add-on (slug of addons.json). Empty: all."
+        description: "Only this add-on (slug of addons.json, or skript for Skript itself). Empty: all."
         required: false
         default: ""
       force:

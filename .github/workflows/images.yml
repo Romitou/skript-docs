@@ -73,6 +73,11 @@ jobs:
       - name: Check it on the test add-on
         run: extractor/test/run.sh "$IMAGE"
 
+      # Skript's own syntaxes are generated on the main images (scanner/skript.go).
+      - name: Check its export of Skript
+        if: ${{ !matrix.image.exporter }}
+        run: extractor/test/skript.sh "$IMAGE"
+
       - name: Publish
         if: github.event_name != 'pull_request'
         env:

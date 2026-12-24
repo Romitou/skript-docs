@@ -20,6 +20,7 @@ type PlanOptions struct {
 	Force     bool   // generate again even when nothing changed
 	Max       int    // jobs per run; the rest waits for the next run
 	Catalog   Catalog
+	Images    []Image // the extractor images: Skript's generation runs on the newest main one
 }
 
 // Decide tells whether the latest release needs a new generation, given the add-on's newest one:
@@ -79,6 +80,15 @@ func MakePlan(ctx context.Context, github *GitHub, modrinth *Modrinth, tracked [
 	plan := Plan{Toolchain: opts.Toolchain, Fallbacks: opts.Fallbacks, DepsHash: opts.DepsHash, Jobs: []Job{}}
 	sorted := append([]TrackedAddon(nil), tracked...)
 	sort.Slice(sorted, func(i, j int) bool { return sorted[i].Slug < sorted[j].Slug })
+	// Skript's own syntaxes first: every add-on is documented against them.
+	if opts.Only == "" || isSkript(opts.Only) {
+		if err := planSkript(ctx, github, &plan, opts.Images, opts); err != nil {
+			fmt.Fprintln(os.Stderr, err)
+		}
+		if isSkript(opts.Only) {
+			return plan, nil
+		}
+	}
 	if opts.Only != "" {
 		found := false
 		for _, a := range sorted {
