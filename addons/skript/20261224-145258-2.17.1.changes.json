@@ -1,0 +1,6060 @@
+{
+  "formatVersion": 1,
+  "addon": "skript",
+  "generation": "20261224-145258-2.17.1",
+  "added": [
+    {
+      "category": "event",
+      "id": "loot_generate",
+      "name": "On Loot Generate"
+    },
+    {
+      "category": "event",
+      "id": "pathfind",
+      "name": "On Pathfind"
+    },
+    {
+      "category": "event",
+      "id": "world_border_bounds_change",
+      "name": "On World Border Bounds Change"
+    },
+    {
+      "category": "event",
+      "id": "unknown_command_execution",
+      "name": "On Unknown Command Execution"
+    },
+    {
+      "category": "event",
+      "id": "fishing",
+      "name": "On Fishing"
+    },
+    {
+      "category": "event",
+      "id": "chat",
+      "name": "On Chat"
+    },
+    {
+      "category": "event",
+      "id": "world_border_center_change",
+      "name": "On World Border Center Change"
+    },
+    {
+      "category": "event",
+      "id": "brewing_start",
+      "name": "On Brewing Start"
+    },
+    {
+      "category": "event",
+      "id": "love_mode_enter",
+      "name": "On Love Mode Enter"
+    },
+    {
+      "category": "event",
+      "id": "sign_change",
+      "name": "On Sign Change"
+    },
+    {
+      "category": "event",
+      "id": "world_border_bounds_finish_change",
+      "name": "On World Border Bounds Finish Change"
+    },
+    {
+      "category": "event",
+      "id": "explode",
+      "name": "On Explode"
+    },
+    {
+      "category": "event",
+      "id": "inventory_open",
+      "name": "On Inventory Open"
+    },
+    {
+      "category": "event",
+      "id": "send_command_list",
+      "name": "On Send Command List"
+    },
+    {
+      "category": "event",
+      "id": "inventory_slot_change",
+      "name": "On Inventory Slot Change"
+    },
+    {
+      "category": "event",
+      "id": "player_deep_sleep",
+      "name": "On Player Deep Sleep"
+    },
+    {
+      "category": "event",
+      "id": "entity_jump",
+      "name": "On Entity Jump"
+    },
+    {
+      "category": "event",
+      "id": "hand_item_swap",
+      "name": "On Hand Item Swap"
+    },
+    {
+      "category": "event",
+      "id": "vehicle_damage",
+      "name": "On Vehicle Damage"
+    },
+    {
+      "category": "event",
+      "id": "book_edit",
+      "name": "On Book Edit"
+    },
+    {
+      "category": "event",
+      "id": "lightning_strike",
+      "name": "On Lightning Strike"
+    },
+    {
+      "category": "event",
+      "id": "player_trade",
+      "name": "On Player Trade"
+    },
+    {
+      "category": "event",
+      "id": "kick",
+      "name": "On Kick"
+    },
+    {
+      "category": "event",
+      "id": "jump",
+      "name": "On Jump"
+    },
+    {
+      "category": "event",
+      "id": "bell_resonate",
+      "name": "On Bell Resonate"
+    },
+    {
+      "category": "event",
+      "id": "beacon_change_effect",
+      "name": "On Beacon Change Effect"
+    },
+    {
+      "category": "event",
+      "id": "portal_enter",
+      "name": "On Portal Enter"
+    },
+    {
+      "category": "event",
+      "id": "vehicle_move",
+      "name": "On Vehicle Move"
+    },
+    {
+      "category": "event",
+      "id": "server_startstop",
+      "name": "On Server Start/Stop"
+    },
+    {
+      "category": "event",
+      "id": "flow",
+      "name": "On Flow"
+    },
+    {
+      "category": "event",
+      "id": "inventory_close",
+      "name": "On Inventory Close"
+    },
+    {
+      "category": "event",
+      "id": "book_sign",
+      "name": "On Book Sign"
+    },
+    {
+      "category": "event",
+      "id": "chunk_unload",
+      "name": "On Chunk Unload"
+    },
+    {
+      "category": "event",
+      "id": "explosion_prime",
+      "name": "On Explosion Prime"
+    },
+    {
+      "category": "event",
+      "id": "quit",
+      "name": "On Quit"
+    },
+    {
+      "category": "event",
+      "id": "gliding_state_change",
+      "name": "On Gliding State Change"
+    },
+    {
+      "category": "event",
+      "id": "item_damage",
+      "name": "On Item Damage"
+    },
+    {
+      "category": "event",
+      "id": "piston_retract",
+      "name": "On Piston Retract"
+    },
+    {
+      "category": "event",
+      "id": "flight_toggle",
+      "name": "On Flight Toggle"
+    },
+    {
+      "category": "event",
+      "id": "server_list_ping",
+      "name": "On Server List Ping"
+    },
+    {
+      "category": "event",
+      "id": "spawn_change",
+      "name": "On Spawn Change"
+    },
+    {
+      "category": "event",
+      "id": "zombie_break_door",
+      "name": "On Zombie Break Door"
+    },
+    {
+      "category": "event",
+      "id": "enderman_enrage",
+      "name": "On Enderman Enrage"
+    },
+    {
+      "category": "event",
+      "id": "swim_toggle",
+      "name": "On Swim Toggle"
+    },
+    {
+      "category": "event",
+      "id": "horse_jump",
+      "name": "On Horse Jump"
+    },
+    {
+      "category": "event",
+      "id": "ignition",
+      "name": "On Ignition"
+    },
+    {
+      "category": "event",
+      "id": "connect",
+      "name": "On Connect"
+    },
+    {
+      "category": "event",
+      "id": "elytra_boost",
+      "name": "On Elytra Boost"
+    },
+    {
+      "category": "event",
+      "id": "bucket_empty",
+      "name": "On Bucket Empty"
+    },
+    {
+      "category": "event",
+      "id": "piston_extend",
+      "name": "On Piston Extend"
+    },
+    {
+      "category": "event",
+      "id": "experience_change",
+      "name": "On Experience Change"
+    },
+    {
+      "category": "event",
+      "id": "vehicle_exit",
+      "name": "On Vehicle Exit"
+    },
+    {
+      "category": "event",
+      "id": "villager_career_change",
+      "name": "On Villager Career Change"
+    },
+    {
+      "category": "event",
+      "id": "combust",
+      "name": "On Combust"
+    },
+    {
+      "category": "event",
+      "id": "inventory_drag",
+      "name": "On Inventory Drag"
+    },
+    {
+      "category": "event",
+      "id": "creeper_power",
+      "name": "On Creeper Power"
+    },
+    {
+      "category": "event",
+      "id": "bucket_fill",
+      "name": "On Bucket fill"
+    },
+    {
+      "category": "event",
+      "id": "tool_change",
+      "name": "On Tool Change"
+    },
+    {
+      "category": "event",
+      "id": "bed_leave",
+      "name": "On Bed Leave"
+    },
+    {
+      "category": "event",
+      "id": "resurrect_attempt",
+      "name": "On Resurrect Attempt"
+    },
+    {
+      "category": "event",
+      "id": "chunk_generate",
+      "name": "On Chunk Generate"
+    },
+    {
+      "category": "event",
+      "id": "anvil_damage",
+      "name": "On Anvil Damage"
+    },
+    {
+      "category": "event",
+      "id": "vault_display_item",
+      "name": "On Vault Display Item"
+    },
+    {
+      "category": "event",
+      "id": "script_loadunload",
+      "name": "On Script Load/Unload"
+    },
+    {
+      "category": "event",
+      "id": "can_build_check",
+      "name": "On Can Build Check"
+    },
+    {
+      "category": "event",
+      "id": "leaves_decay",
+      "name": "On Leaves Decay"
+    },
+    {
+      "category": "event",
+      "id": "entity_dismount",
+      "name": "On Entity Dismount"
+    },
+    {
+      "category": "event",
+      "id": "block_fertilize",
+      "name": "On Block Fertilize"
+    },
+    {
+      "category": "event",
+      "id": "respawn",
+      "name": "On Respawn"
+    },
+    {
+      "category": "event",
+      "id": "sponge_absorb",
+      "name": "On Sponge Absorb"
+    },
+    {
+      "category": "event",
+      "id": "sprint_toggle",
+      "name": "On Sprint Toggle"
+    },
+    {
+      "category": "event",
+      "id": "tame",
+      "name": "On Tame"
+    },
+    {
+      "category": "event",
+      "id": "sheep_regrow_wool",
+      "name": "On Sheep Regrow Wool"
+    },
+    {
+      "category": "event",
+      "id": "player_world_change",
+      "name": "On Player World Change"
+    },
+    {
+      "category": "event",
+      "id": "redstone",
+      "name": "On Redstone"
+    },
+    {
+      "category": "event",
+      "id": "slime_split",
+      "name": "On Slime Split"
+    },
+    {
+      "category": "event",
+      "id": "hunger_meter_change",
+      "name": "On Hunger Meter Change"
+    },
+    {
+      "category": "event",
+      "id": "enchant",
+      "name": "On Enchant"
+    },
+    {
+      "category": "event",
+      "id": "first_join",
+      "name": "On First Join"
+    },
+    {
+      "category": "event",
+      "id": "anvil_prepare",
+      "name": "On Anvil Prepare"
+    },
+    {
+      "category": "event",
+      "id": "physics",
+      "name": "On Physics"
+    },
+    {
+      "category": "event",
+      "id": "entity_mount",
+      "name": "On Entity Mount"
+    },
+    {
+      "category": "event",
+      "id": "projectile_hit",
+      "name": "On Projectile Hit"
+    },
+    {
+      "category": "event",
+      "id": "shoot",
+      "name": "On Shoot"
+    },
+    {
+      "category": "event",
+      "id": "player_chunk_enter",
+      "name": "On Player Chunk Enter"
+    },
+    {
+      "category": "event",
+      "id": "level_change",
+      "name": "On Level Change"
+    },
+    {
+      "category": "event",
+      "id": "vehicle_enter",
+      "name": "On Vehicle Enter"
+    },
+    {
+      "category": "event",
+      "id": "chunk_load",
+      "name": "On Chunk Load"
+    },
+    {
+      "category": "event",
+      "id": "vehicle_create",
+      "name": "On Vehicle Create"
+    },
+    {
+      "category": "event",
+      "id": "bell_ring",
+      "name": "On Bell Ring"
+    },
+    {
+      "category": "event",
+      "id": "sneak_toggle",
+      "name": "On Sneak Toggle"
+    },
+    {
+      "category": "event",
+      "id": "target",
+      "name": "On Target"
+    },
+    {
+      "category": "event",
+      "id": "item_mend",
+      "name": "On Item Mend"
+    },
+    {
+      "category": "event",
+      "id": "vehicle_destroy",
+      "name": "On Vehicle Destroy"
+    },
+    {
+      "category": "event",
+      "id": "stop_using_item",
+      "name": "On Stop Using Item"
+    },
+    {
+      "category": "event",
+      "id": "egg_throw",
+      "name": "On Egg Throw"
+    },
+    {
+      "category": "event",
+      "id": "piglin_barter",
+      "name": "On Piglin Barter"
+    },
+    {
+      "category": "event",
+      "id": "arm_swing",
+      "name": "On Arm Swing"
+    },
+    {
+      "category": "event",
+      "id": "pressure_plate_trip",
+      "name": "On Pressure Plate / Trip"
+    },
+    {
+      "category": "event",
+      "id": "ready_arrow",
+      "name": "On Ready Arrow"
+    },
+    {
+      "category": "event",
+      "id": "projectile_collide",
+      "name": "On Projectile Collide"
+    },
+    {
+      "category": "event",
+      "id": "language_change",
+      "name": "On Language Change"
+    },
+    {
+      "category": "event",
+      "id": "inventory_item_move",
+      "name": "On Inventory Item Move"
+    },
+    {
+      "category": "event",
+      "id": "portal",
+      "name": "On Portal"
+    },
+    {
+      "category": "event",
+      "id": "player_pickup_arrow",
+      "name": "On Player Pickup Arrow"
+    },
+    {
+      "category": "event",
+      "id": "portal_create",
+      "name": "On Portal Create"
+    },
+    {
+      "category": "event",
+      "id": "bat_toggle_sleep",
+      "name": "On Bat Toggle Sleep"
+    },
+    {
+      "category": "event",
+      "id": "experience_cooldown_change",
+      "name": "On Experience Cooldown Change"
+    },
+    {
+      "category": "event",
+      "id": "join",
+      "name": "On Join"
+    },
+    {
+      "category": "event",
+      "id": "broadcast",
+      "name": "On Broadcast"
+    },
+    {
+      "category": "event",
+      "id": "pig_zap",
+      "name": "On Pig Zap"
+    },
+    {
+      "category": "event",
+      "id": "aoe_cloud_effect",
+      "name": "On AoE Cloud Effect"
+    },
+    {
+      "category": "event",
+      "id": "bed_enter",
+      "name": "On Bed Enter"
+    },
+    {
+      "category": "event",
+      "id": "item_break",
+      "name": "On Item Break"
+    },
+    {
+      "category": "event",
+      "id": "experience_spawn",
+      "name": "On Experience Spawn"
+    },
+    {
+      "category": "event",
+      "id": "inventory_pickup",
+      "name": "On Inventory Pickup"
+    },
+    {
+      "category": "event",
+      "id": "enchant_prepare",
+      "name": "On Enchant Prepare"
+    },
+    {
+      "category": "event",
+      "id": "riptide",
+      "name": "On Riptide"
+    },
+    {
+      "category": "event",
+      "id": "spread",
+      "name": "On Spread"
+    },
+    {
+      "category": "event",
+      "id": "beacon_toggle",
+      "name": "On Beacon Toggle"
+    },
+    {
+      "category": "event",
+      "id": "block_damage",
+      "name": "On Block Damage"
+    },
+    {
+      "category": "event",
+      "id": "bucket_catch_entity",
+      "name": "On Bucket Catch Entity"
+    },
+    {
+      "category": "event",
+      "id": "command",
+      "name": "On Command"
+    },
+    {
+      "category": "event",
+      "id": "start_smelt",
+      "name": "On Start Smelt"
+    },
+    {
+      "category": "event",
+      "id": "brewing_complete",
+      "name": "On Brewing Complete"
+    },
+    {
+      "category": "event",
+      "id": "player_gamemode_change",
+      "name": "On Player GameMode Change"
+    },
+    {
+      "category": "event",
+      "id": "brewing_fuel",
+      "name": "On Brewing Fuel"
+    },
+    {
+      "category": "event",
+      "id": "player_input",
+      "name": "On Player Input"
+    },
+    {
+      "category": "event",
+      "id": "entity_breed",
+      "name": "On Entity Breed"
+    },
+    {
+      "category": "event",
+      "id": "fuel_burn",
+      "name": "On Fuel Burn"
+    },
+    {
+      "category": "event",
+      "id": "move_rotate",
+      "name": "On Move / Rotate"
+    },
+    {
+      "category": "event",
+      "id": "craft",
+      "name": "On Craft"
+    },
+    {
+      "category": "event",
+      "id": "drop",
+      "name": "On Drop"
+    },
+    {
+      "category": "event",
+      "id": "item_despawn",
+      "name": "On Item Despawn"
+    },
+    {
+      "category": "event",
+      "id": "harvest_block",
+      "name": "On Harvest Block"
+    },
+    {
+      "category": "event",
+      "id": "death",
+      "name": "On Death"
+    },
+    {
+      "category": "event",
+      "id": "place",
+      "name": "On Place"
+    },
+    {
+      "category": "event",
+      "id": "attempt_attack",
+      "name": "On Attempt Attack"
+    },
+    {
+      "category": "event",
+      "id": "player_pick_item",
+      "name": "On Player Pick Item"
+    },
+    {
+      "category": "event",
+      "id": "system_time",
+      "name": "On System Time"
+    },
+    {
+      "category": "event",
+      "id": "inventory_click",
+      "name": "On Inventory Click"
+    },
+    {
+      "category": "event",
+      "id": "armor_change",
+      "name": "On Armor Change"
+    },
+    {
+      "category": "event",
+      "id": "region_enterleave",
+      "name": "On Region Enter/Leave"
+    },
+    {
+      "category": "event",
+      "id": "dispense",
+      "name": "On Dispense"
+    },
+    {
+      "category": "event",
+      "id": "endermansheepsilverfishfalling_block",
+      "name": "On Enderman/Sheep/Silverfish/Falling Block"
+    },
+    {
+      "category": "event",
+      "id": "stonecutter_recipe_select",
+      "name": "On Stonecutter Recipe Select"
+    },
+    {
+      "category": "event",
+      "id": "world_load",
+      "name": "On World Load"
+    },
+    {
+      "category": "event",
+      "id": "form",
+      "name": "On Form"
+    },
+    {
+      "category": "event",
+      "id": "weather_change",
+      "name": "On Weather Change"
+    },
+    {
+      "category": "event",
+      "id": "leash_unleash",
+      "name": "On Leash / Unleash"
+    },
+    {
+      "category": "event",
+      "id": "pick_up",
+      "name": "On Pick Up"
+    },
+    {
+      "category": "event",
+      "id": "move_on",
+      "name": "On Move On"
+    },
+    {
+      "category": "event",
+      "id": "periodical",
+      "name": "Periodical"
+    },
+    {
+      "category": "event",
+      "id": "consume",
+      "name": "On Consume"
+    },
+    {
+      "category": "event",
+      "id": "world_save",
+      "name": "On World Save"
+    },
+    {
+      "category": "event",
+      "id": "break_mine",
+      "name": "On Break / Mine"
+    },
+    {
+      "category": "event",
+      "id": "block_drop",
+      "name": "On Block Drop"
+    },
+    {
+      "category": "event",
+      "id": "teleport",
+      "name": "On Teleport"
+    },
+    {
+      "category": "event",
+      "id": "vehicle_collision",
+      "name": "On Vehicle Collision"
+    },
+    {
+      "category": "event",
+      "id": "entity_shoot_bow",
+      "name": "On Entity Shoot Bow"
+    },
+    {
+      "category": "event",
+      "id": "burn",
+      "name": "On Burn"
+    },
+    {
+      "category": "event",
+      "id": "item_spawn",
+      "name": "On Item Spawn"
+    },
+    {
+      "category": "event",
+      "id": "furnace_item_extract",
+      "name": "On Furnace Item Extract"
+    },
+    {
+      "category": "event",
+      "id": "world_unload",
+      "name": "On World Unload"
+    },
+    {
+      "category": "event",
+      "id": "item_merge",
+      "name": "On Item Merge"
+    },
+    {
+      "category": "event",
+      "id": "fade",
+      "name": "On Fade"
+    },
+    {
+      "category": "event",
+      "id": "smelt",
+      "name": "On Smelt"
+    },
+    {
+      "category": "event",
+      "id": "prepare_craft",
+      "name": "On Prepare Craft"
+    },
+    {
+      "category": "event",
+      "id": "block_growth",
+      "name": "On Block Growth"
+    },
+    {
+      "category": "event",
+      "id": "spawn",
+      "name": "On Spawn"
+    },
+    {
+      "category": "event",
+      "id": "world_init",
+      "name": "On World Init"
+    },
+    {
+      "category": "event",
+      "id": "firework_explode",
+      "name": "On Firework Explode"
+    },
+    {
+      "category": "event",
+      "id": "spectate",
+      "name": "On Spectate"
+    },
+    {
+      "category": "event",
+      "id": "resource_pack_request_response",
+      "name": "On Resource Pack Request Response"
+    },
+    {
+      "category": "event",
+      "id": "beacon_effect",
+      "name": "On Beacon Effect"
+    },
+    {
+      "category": "event",
+      "id": "damage",
+      "name": "On Damage"
+    },
+    {
+      "category": "event",
+      "id": "entity_transform",
+      "name": "On Entity Transform"
+    },
+    {
+      "category": "event",
+      "id": "heal",
+      "name": "On Heal"
+    },
+    {
+      "category": "event",
+      "id": "click",
+      "name": "On Click"
+    },
+    {
+      "category": "event",
+      "id": "eventperiodical",
+      "name": "Periodical"
+    },
+    {
+      "category": "event",
+      "id": "at_time",
+      "name": "At Time"
+    },
+    {
+      "category": "event",
+      "id": "entity_potion_effect",
+      "name": "On Entity Potion Effect"
+    },
+    {
+      "category": "event",
+      "id": "grow",
+      "name": "On Grow"
+    },
+    {
+      "category": "condition",
+      "id": "CondChangedSide",
+      "name": "Changed Sign Side"
+    },
+    {
+      "category": "condition",
+      "id": "CondBrewingConsume",
+      "name": "Brewing Will Consume Fuel"
+    },
+    {
+      "category": "condition",
+      "id": "CondFishingLure",
+      "name": "Fishing Lure Applied"
+    },
+    {
+      "category": "condition",
+      "id": "CondWillHatch",
+      "name": "Egg Will Hatch"
+    },
+    {
+      "category": "condition",
+      "id": "CondElytraBoostConsume",
+      "name": "Will Consume Boosting Firework"
+    },
+    {
+      "category": "condition",
+      "id": "CondRespawnLocation",
+      "name": "Is Bed/Anchor Spawn"
+    },
+    {
+      "category": "condition",
+      "id": "CondLeashWillDrop",
+      "name": "Leash Will Drop"
+    },
+    {
+      "category": "condition",
+      "id": "CondCancelled",
+      "name": "Event Cancelled"
+    },
+    {
+      "category": "condition",
+      "id": "CondIgnitionProcess",
+      "name": "Ignition Process"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBlockRedstonePowered",
+      "name": "Is Block Redstone Powered"
+    },
+    {
+      "category": "condition",
+      "id": "CondChatVisibility",
+      "name": "Can See Messages"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsHandRaised",
+      "name": "Is Hand Raised"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasBossBarFlag",
+      "name": "Has Boss Bar Flag"
+    },
+    {
+      "category": "condition",
+      "id": "CondScriptLoaded",
+      "name": "Is Script Loaded"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBanned",
+      "name": "Is Banned"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPluginEnabled",
+      "name": "Is Plugin Enabled"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayedBefore",
+      "name": "Has Played Before"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsWhitelisted",
+      "name": "Is Whitelisted"
+    },
+    {
+      "category": "condition",
+      "id": "CondMinecraftVersion",
+      "name": "Running Minecraft"
+    },
+    {
+      "category": "condition",
+      "id": "CondScalesWithDifficulty",
+      "name": "Damage Source - Does Scale With Difficulty"
+    },
+    {
+      "category": "condition",
+      "id": "CondFromMobSpawner",
+      "name": "Is From A Mob Spawner"
+    },
+    {
+      "category": "condition",
+      "id": "CondResourcePack",
+      "name": "Resource Pack"
+    },
+    {
+      "category": "condition",
+      "id": "CondGlowingText",
+      "name": "Has Glowing Text"
+    },
+    {
+      "category": "condition",
+      "id": "CondPastFuture",
+      "name": "In The Past/Future"
+    },
+    {
+      "category": "condition",
+      "id": "CondAlphanumeric",
+      "name": "Alphanumeric"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSet",
+      "name": "Exists/Is Set"
+    },
+    {
+      "category": "condition",
+      "id": "CondIncendiary",
+      "name": "Is Incendiary"
+    },
+    {
+      "category": "condition",
+      "id": "CondPvP",
+      "name": "PvP"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCustomNameVisible",
+      "name": "Is Custom Name Visible"
+    },
+    {
+      "category": "condition",
+      "id": "CondEquipCompDamage",
+      "name": "Equippable Component - Will Lose Durability"
+    },
+    {
+      "category": "condition",
+      "id": "CondAnchorWorks",
+      "name": "Do Respawn Anchors Work"
+    },
+    {
+      "category": "condition",
+      "id": "CondTooltip",
+      "name": "Has Item Tooltips"
+    },
+    {
+      "category": "condition",
+      "id": "CondWasIndirect",
+      "name": "Damage Source - Was Indirectly Caused"
+    },
+    {
+      "category": "condition",
+      "id": "CondDamageCause",
+      "name": "Damage Cause"
+    },
+    {
+      "category": "condition",
+      "id": "CondChance",
+      "name": "Chance"
+    },
+    {
+      "category": "condition",
+      "id": "CondMatches",
+      "name": "Matches"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPreferredTool",
+      "name": "Is Preferred Tool"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPressingKey",
+      "name": "Is Pressing Key"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsUsingFeature",
+      "name": "Is Using Experimental Feature"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSpawnable",
+      "name": "Is Spawnable"
+    },
+    {
+      "category": "condition",
+      "id": "CondPermission",
+      "name": "Has Permission"
+    },
+    {
+      "category": "condition",
+      "id": "PropCondContains",
+      "name": "Contains (Property)"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanSee",
+      "name": "Can See"
+    },
+    {
+      "category": "condition",
+      "id": "CondStartsEndsWith",
+      "name": "Starts/Ends With"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsMember",
+      "name": "Is Member/Owner of Region"
+    },
+    {
+      "category": "condition",
+      "id": "CondDate",
+      "name": "Time"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasLineOfSight",
+      "name": "Has Line of Sight"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasItemCooldown",
+      "name": "Has Item Cooldown"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanHold",
+      "name": "Can Hold"
+    },
+    {
+      "category": "condition",
+      "id": "CondItemInHand",
+      "name": "Is Holding"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasMetadata",
+      "name": "Has Metadata"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsWithin",
+      "name": "Is Within"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsDivisibleBy",
+      "name": "Is Evenly Divisible By"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsLoaded",
+      "name": "Is Loaded"
+    },
+    {
+      "category": "condition",
+      "id": "CondRegionContains",
+      "name": "Region Contains"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanBuild",
+      "name": "Can Build"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSilent",
+      "name": "Is Silent"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityUnload",
+      "name": "Can Despawn"
+    },
+    {
+      "category": "condition",
+      "id": "CondLeashed",
+      "name": "Is Leashed"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPotionAmbient",
+      "name": "Potion Effect - Is Ambient"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsStackable",
+      "name": "Is Stackable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsResponsive",
+      "name": "Is Responsive"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsOnGround",
+      "name": "Is on Ground"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanAge",
+      "name": "Can Age"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInLove",
+      "name": "Is In Love"
+    },
+    {
+      "category": "condition",
+      "id": "CondPandaIsRolling",
+      "name": "Panda Is Rolling"
+    },
+    {
+      "category": "condition",
+      "id": "CondAI",
+      "name": "Has AI"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSlimeChunk",
+      "name": "Is Slime Chunk"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInteractable",
+      "name": "Is Interactable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsLeftHanded",
+      "name": "Left Handed"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsValid",
+      "name": "Is Valid"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasCustomModelData",
+      "name": "Has Custom Model Data"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSolid",
+      "name": "Is Solid"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBlock",
+      "name": "Is Block"
+    },
+    {
+      "category": "condition",
+      "id": "PropCondIsEmpty",
+      "name": "Is Empty"
+    },
+    {
+      "category": "condition",
+      "id": "CondAllayCanDuplicate",
+      "name": "Allay Can Duplicate"
+    },
+    {
+      "category": "condition",
+      "id": "CondItemDespawn",
+      "name": "Will Despawn"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSedated",
+      "name": "Beehive Is Sedated"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsGliding",
+      "name": "Is Gliding"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsEating",
+      "name": "Is Eating"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInfinite",
+      "name": "Is Infinite"
+    },
+    {
+      "category": "condition",
+      "id": "CondStriderIsShivering",
+      "name": "Strider Is Shivering"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRinging",
+      "name": "Bell Is Ringing"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPoisoned",
+      "name": "Is Poisoned"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsOccluding",
+      "name": "Is Occluding"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPotionInstant",
+      "name": "Potion Effect Type - Is Instant"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsFrozen",
+      "name": "Is Frozen"
+    },
+    {
+      "category": "condition",
+      "id": "CondPandaIsSneezing",
+      "name": "Panda Is Sneezing"
+    },
+    {
+      "category": "condition",
+      "id": "CondGoatHasHorns",
+      "name": "Goat Has Horns"
+    },
+    {
+      "category": "condition",
+      "id": "CondItemEnchantmentGlint",
+      "name": "Item Has Enchantment Glint Override"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsFuel",
+      "name": "Is Fuel"
+    },
+    {
+      "category": "condition",
+      "id": "CondChatColors",
+      "name": "Can See Chat Colors"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasClientWeather",
+      "name": "Has Client Weather"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsTicking",
+      "name": "Is Ticking"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsScriptCommand",
+      "name": "Is a Script Command"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSneaking",
+      "name": "Is Sneaking"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPersistent",
+      "name": "Is Persistent"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanFly",
+      "name": "Can Fly"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSaddled",
+      "name": "Is Saddled"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityStorageIsFull",
+      "name": "Entity Storage Is Full"
+    },
+    {
+      "category": "condition",
+      "id": "CondEquipCompDispensable",
+      "name": "Equippable Component - Can Be Dispensed"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsLootable",
+      "name": "Is Lootable"
+    },
+    {
+      "category": "condition",
+      "id": "CondLidState",
+      "name": "Lid Is Open/Closed"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInvulnerable",
+      "name": "Is Invulnerable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsEdible",
+      "name": "Is Edible"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsFireResistant",
+      "name": "Is Fire Resistant"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsWet",
+      "name": "Entity is Wet"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsTameable",
+      "name": "Is Tameable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPlayingDead",
+      "name": "Is Playing Dead"
+    },
+    {
+      "category": "condition",
+      "id": "CondEquipCompInteract",
+      "name": "Equippable Component - Can Equip On Entities"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanPickUpItems",
+      "name": "Can Pick Up Items"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsOp",
+      "name": "Is Operator"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsJumping",
+      "name": "Is Jumping"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSwimming",
+      "name": "Is Swimming"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsFlammable",
+      "name": "Is Flammable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsTamed",
+      "name": "Is Tamed"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsScreaming",
+      "name": "Is Screaming"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRiptiding",
+      "name": "Is Riptiding"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSheared",
+      "name": "Entity Is Sheared"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsOnline",
+      "name": "Is Online"
+    },
+    {
+      "category": "condition",
+      "id": "CondPotionHasParticles",
+      "name": "Potion Effect - Has Particles"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSleeping",
+      "name": "Is Sleeping"
+    },
+    {
+      "category": "condition",
+      "id": "CondEquipCompSwapEquipment",
+      "name": "Equippable Component - Can Swap Equipment"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasLootTable",
+      "name": "Has Loot Table"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInvisible",
+      "name": "Is Invisible"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsDashing",
+      "name": "Camel Is Dashing"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasResourcePack",
+      "name": "Has Resource Pack"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsUnbreakable",
+      "name": "Is Unbreakable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsResonating",
+      "name": "Bell Is Resonating"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBaby",
+      "name": "Is Baby"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInOpenWater",
+      "name": "Is Fish Hook in Open Water"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCharged",
+      "name": "Is Charged"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsChargingFireball",
+      "name": "Is Charging Fireball"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsVectorNormalized",
+      "name": "Is Normalized"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCommandBlockConditional",
+      "name": "Is Conditional"
+    },
+    {
+      "category": "condition",
+      "id": "CondPandaIsScared",
+      "name": "Panda Is Scared"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAdult",
+      "name": "Is Adult"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsTransparent",
+      "name": "Is Transparent"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPassable",
+      "name": "Is Passable"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsClimbing",
+      "name": "Is Climbing"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAlive",
+      "name": "Is Alive"
+    },
+    {
+      "category": "condition",
+      "id": "CondEndermanStaredAt",
+      "name": "Enderman Has Been Stared At"
+    },
+    {
+      "category": "condition",
+      "id": "CondPotionHasIcon",
+      "name": "Potion Effect - Has Icon"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBurning",
+      "name": "Is Burning"
+    },
+    {
+      "category": "condition",
+      "id": "CondTextDisplayHasDropShadow",
+      "name": "Text Display Has Drop Shadow"
+    },
+    {
+      "category": "condition",
+      "id": "CondEquipCompShearable",
+      "name": "Equippable Component - Can Be Sheared Off"
+    },
+    {
+      "category": "condition",
+      "id": "CondItemDespawn-2",
+      "name": "Will Despawn"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsBlocking",
+      "name": "Is Blocking"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSprinting",
+      "name": "Is Sprinting"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsInLiquid",
+      "name": "Entity is in Liquid"
+    },
+    {
+      "category": "condition",
+      "id": "CondTextDisplaySeeThroughBlocks",
+      "name": "Text Display Visible Through Blocks"
+    },
+    {
+      "category": "condition",
+      "id": "CondPandaIsOnBack",
+      "name": "Panda Is On Its Back"
+    },
+    {
+      "category": "condition",
+      "id": "CondChatFiltering",
+      "name": "Has Chat Filtering"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanBreed",
+      "name": "Can Breed"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsDancing",
+      "name": "Is Dancing"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsFlying",
+      "name": "Is Flying"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasScoreboardTag",
+      "name": "Has Scoreboard Tag"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRiding",
+      "name": "Is Riding"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsOfType",
+      "name": "Is of Type"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsWearing",
+      "name": "Is Wearing"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasPersistentDataTag",
+      "name": "Has Persistent Data Tag"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsEnchanted",
+      "name": "Is Enchanted"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsPathfinding",
+      "name": "Is Pathfinding"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsTagged",
+      "name": "Is Tagged"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasPotion",
+      "name": "Has Potion Effect"
+    },
+    {
+      "category": "condition",
+      "id": "CondWithinRadius",
+      "name": "Is Within Radius"
+    },
+    {
+      "category": "condition",
+      "id": "CondCompare",
+      "name": "Comparison"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelDrops",
+      "name": "Cancel Drops"
+    },
+    {
+      "category": "effect",
+      "id": "EffFishingLure",
+      "name": "Apply Fishing Lure"
+    },
+    {
+      "category": "effect",
+      "id": "EffKeepInventory",
+      "name": "Keep Inventory / Experience"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerInfoVisibility",
+      "name": "Player Info Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeEggHatch",
+      "name": "Make Egg Hatch"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopServer",
+      "name": "Stop Server"
+    },
+    {
+      "category": "effect",
+      "id": "EffFishingLure-2",
+      "name": "Apply Fishing Lure"
+    },
+    {
+      "category": "effect",
+      "id": "EffElytraBoostConsume",
+      "name": "Consume Boosting Firework"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelEvent",
+      "name": "Cancel Event"
+    },
+    {
+      "category": "effect",
+      "id": "EffBrewingConsume",
+      "name": "Consume Brewing Fuel"
+    },
+    {
+      "category": "effect",
+      "id": "EffDropLeash",
+      "name": "Allow / Prevent Leash Drop"
+    },
+    {
+      "category": "effect",
+      "id": "EffEnforceWhitelist",
+      "name": "Enforce Whitelist"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelCooldown",
+      "name": "Cancel Command Cooldown"
+    },
+    {
+      "category": "effect",
+      "id": "EffForceEnchantmentGlint",
+      "name": "Force Enchantment Glint"
+    },
+    {
+      "category": "effect",
+      "id": "EffWorldSave",
+      "name": "Save World"
+    },
+    {
+      "category": "effect",
+      "id": "EffClearEntityStorage",
+      "name": "Clear Entity Storage"
+    },
+    {
+      "category": "effect",
+      "id": "EffPandaRolling",
+      "name": "Make Panda Roll"
+    },
+    {
+      "category": "effect",
+      "id": "EffStriderShivering",
+      "name": "Strider Shivering"
+    },
+    {
+      "category": "effect",
+      "id": "EffPandaSneezing",
+      "name": "Make Panda Sneeze"
+    },
+    {
+      "category": "effect",
+      "id": "EffEquipCompDamageable",
+      "name": "Equippable Component - Lose Durability"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelItemUse",
+      "name": "Cancel Active Item"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntityUnload",
+      "name": "Entity Despawn"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetTitle",
+      "name": "Title - Clear/Reset"
+    },
+    {
+      "category": "effect",
+      "id": "EffAllayCanDuplicate",
+      "name": "Allay Duplicate"
+    },
+    {
+      "category": "effect",
+      "id": "EffItemDespawn",
+      "name": "Item Despawn"
+    },
+    {
+      "category": "effect",
+      "id": "EffSilence",
+      "name": "Silence Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffPotionParticles",
+      "name": "Potion Effect - Particles"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadServerIcon",
+      "name": "Load Server Icon"
+    },
+    {
+      "category": "effect",
+      "id": "EffCustomName",
+      "name": "Toggle Custom Name Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffToggle",
+      "name": "Toggle"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeFly",
+      "name": "Make Fly"
+    },
+    {
+      "category": "effect",
+      "id": "EffScreaming",
+      "name": "Make Entity Scream"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayingDead",
+      "name": "Play Dead"
+    },
+    {
+      "category": "effect",
+      "id": "EffEquipCompInteract",
+      "name": "Equippable Component - Equip On Entities"
+    },
+    {
+      "category": "effect",
+      "id": "EffInvulnerability",
+      "name": "Make Invulnerable"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeResponsive",
+      "name": "Make Interaction Responsive"
+    },
+    {
+      "category": "effect",
+      "id": "EffCommandBlockConditional",
+      "name": "Conditional / Unconditional"
+    },
+    {
+      "category": "effect",
+      "id": "EffCharge",
+      "name": "Charge Entity"
+    },
+    {
+      "category": "effect",
+      "id": "EffTextDisplayDropShadow",
+      "name": "Text Display Drop Shadow"
+    },
+    {
+      "category": "effect",
+      "id": "EffShear",
+      "name": "Shear"
+    },
+    {
+      "category": "effect",
+      "id": "EffEquipCompDispensable",
+      "name": "Equippable Component - Dispense"
+    },
+    {
+      "category": "effect",
+      "id": "EffSwingHand",
+      "name": "Swing Hand"
+    },
+    {
+      "category": "effect",
+      "id": "EffInvisible",
+      "name": "Make Invisible"
+    },
+    {
+      "category": "effect",
+      "id": "EffPotionInfinite",
+      "name": "Potion Effect - Infinite"
+    },
+    {
+      "category": "effect",
+      "id": "EffPotionIcon",
+      "name": "Potion Effect - Icon"
+    },
+    {
+      "category": "effect",
+      "id": "EffTextDisplaySeeThroughBlocks",
+      "name": "Text Display See Through Blocks"
+    },
+    {
+      "category": "effect",
+      "id": "EffOp",
+      "name": "op/deop"
+    },
+    {
+      "category": "effect",
+      "id": "EffToggleFlight",
+      "name": "Toggle Flight"
+    },
+    {
+      "category": "effect",
+      "id": "EffAllayDuplicate",
+      "name": "Make Allay Duplicate"
+    },
+    {
+      "category": "effect",
+      "id": "EffPandaOnBack",
+      "name": "Force Panda On Back"
+    },
+    {
+      "category": "effect",
+      "id": "EffPotionAmbient",
+      "name": "Potion Effect - Ambient"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeAdultOrBaby",
+      "name": "Make Adult/Baby"
+    },
+    {
+      "category": "effect",
+      "id": "EffGlowingText",
+      "name": "Make Sign Glow"
+    },
+    {
+      "category": "effect",
+      "id": "EffHidePlayerFromServerList",
+      "name": "Hide Player from Server List"
+    },
+    {
+      "category": "effect",
+      "id": "EffHandedness",
+      "name": "Handedness"
+    },
+    {
+      "category": "effect",
+      "id": "EffTooltip",
+      "name": "Item Tooltips"
+    },
+    {
+      "category": "effect",
+      "id": "EffAllowAging",
+      "name": "Allow Aging"
+    },
+    {
+      "category": "effect",
+      "id": "EffPvP",
+      "name": "PvP"
+    },
+    {
+      "category": "effect",
+      "id": "EffGoatHorns",
+      "name": "Goat Horns"
+    },
+    {
+      "category": "effect",
+      "id": "EffIncendiary",
+      "name": "Make Incendiary"
+    },
+    {
+      "category": "effect",
+      "id": "EffFailExecution",
+      "name": "Fail Command Execution"
+    },
+    {
+      "category": "effect",
+      "id": "EffEquipCompSwapEquipment",
+      "name": "Equippable Component - Swap Equipment"
+    },
+    {
+      "category": "effect",
+      "id": "EffTame",
+      "name": "Tame / Untame"
+    },
+    {
+      "category": "effect",
+      "id": "EffFireResistant",
+      "name": "Make Fire Resistant"
+    },
+    {
+      "category": "effect",
+      "id": "EffExplodeCreeper",
+      "name": "Explode Creeper"
+    },
+    {
+      "category": "effect",
+      "id": "EffEating",
+      "name": "Force Eating"
+    },
+    {
+      "category": "effect",
+      "id": "EffReturn",
+      "name": "Return"
+    },
+    {
+      "category": "effect",
+      "id": "EffLidState",
+      "name": "Open/Close Lid"
+    },
+    {
+      "category": "effect",
+      "id": "EffEquipCompShearable",
+      "name": "Equippable Component - Shear Off"
+    },
+    {
+      "category": "effect",
+      "id": "EffToggleCanPickUpItems",
+      "name": "Toggle Picking Up Items"
+    },
+    {
+      "category": "effect",
+      "id": "EffSprinting",
+      "name": "Sprinting"
+    },
+    {
+      "category": "effect",
+      "id": "EffDetonate",
+      "name": "Detonate Entities"
+    },
+    {
+      "category": "effect",
+      "id": "EffPersistent",
+      "name": "Persistent"
+    },
+    {
+      "category": "effect",
+      "id": "EffScriptFile",
+      "name": "Enable/Disable/Unload/Reload Script"
+    },
+    {
+      "category": "effect",
+      "id": "EffBossBarFlags",
+      "name": "Boss Bar Flags"
+    },
+    {
+      "category": "effect",
+      "id": "EffKill",
+      "name": "Kill"
+    },
+    {
+      "category": "effect",
+      "id": "EffBreedable",
+      "name": "Make Breedable"
+    },
+    {
+      "category": "effect",
+      "id": "EffSuggestionFilteringMode",
+      "name": "Script Command Suggestion Filtering Mode"
+    },
+    {
+      "category": "effect",
+      "id": "EffRespawn",
+      "name": "Force Respawn"
+    },
+    {
+      "category": "effect",
+      "id": "EffPoison",
+      "name": "Poison/Cure"
+    },
+    {
+      "category": "effect",
+      "id": "EffCommand",
+      "name": "Command"
+    },
+    {
+      "category": "effect",
+      "id": "EffLeash",
+      "name": "Leash entities"
+    },
+    {
+      "category": "effect",
+      "id": "EffRun",
+      "name": "Run"
+    },
+    {
+      "category": "effect",
+      "id": "EffIgnite",
+      "name": "Ignite/Extinguish"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeSay",
+      "name": "Make Say"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterTag",
+      "name": "Register Tag"
+    },
+    {
+      "category": "effect",
+      "id": "EffKick",
+      "name": "Kick"
+    },
+    {
+      "category": "effect",
+      "id": "EffFeed",
+      "name": "Feed"
+    },
+    {
+      "category": "effect",
+      "id": "EffBlockUpdate",
+      "name": "Update Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffBroadcast",
+      "name": "Broadcast"
+    },
+    {
+      "category": "effect",
+      "id": "EffOpenBook",
+      "name": "Open Book"
+    },
+    {
+      "category": "effect",
+      "id": "EffReleaseEntityStorage",
+      "name": "Release From Entity Storage"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyBoneMeal",
+      "name": "Apply Bone Meal"
+    },
+    {
+      "category": "effect",
+      "id": "EffBreakNaturally",
+      "name": "Break Block"
+    },
+    {
+      "category": "effect",
+      "id": "EffLog",
+      "name": "Log"
+    },
+    {
+      "category": "effect",
+      "id": "EffOpenInventory",
+      "name": "Open/Close Inventory"
+    },
+    {
+      "category": "effect",
+      "id": "EffGoatRam",
+      "name": "Make Goat Ram"
+    },
+    {
+      "category": "effect",
+      "id": "EffEquip",
+      "name": "Equip"
+    },
+    {
+      "category": "effect",
+      "id": "EffInsertEntityStorage",
+      "name": "Insert Entity Storage"
+    },
+    {
+      "category": "effect",
+      "id": "EffCopy",
+      "name": "Copy Into Variable"
+    },
+    {
+      "category": "effect",
+      "id": "EffVehicle",
+      "name": "Vehicle"
+    },
+    {
+      "category": "effect",
+      "id": "EffMessage",
+      "name": "Message"
+    },
+    {
+      "category": "effect",
+      "id": "EffEnchant",
+      "name": "Enchant/Disenchant"
+    },
+    {
+      "category": "effect",
+      "id": "EffEndermanTeleport",
+      "name": "Enderman Teleport"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntityVisibility",
+      "name": "Entity Visibility"
+    },
+    {
+      "category": "effect",
+      "id": "EffZombify",
+      "name": "Zombify Villager"
+    },
+    {
+      "category": "effect",
+      "id": "EffWorldLoad",
+      "name": "Load World"
+    },
+    {
+      "category": "effect",
+      "id": "EffActionBar",
+      "name": "Action Bar"
+    },
+    {
+      "category": "effect",
+      "id": "EffPathfind",
+      "name": "Pathfind"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyPotionEffect",
+      "name": "Apply Potion Effect"
+    },
+    {
+      "category": "effect",
+      "id": "EffHealth",
+      "name": "Damage/Heal/Repair"
+    },
+    {
+      "category": "effect",
+      "id": "EffBan",
+      "name": "Ban"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendBlockChange",
+      "name": "Send Block Change"
+    },
+    {
+      "category": "effect",
+      "id": "EffPush",
+      "name": "Push"
+    },
+    {
+      "category": "effect",
+      "id": "EffForceAttack",
+      "name": "Force Attack"
+    },
+    {
+      "category": "effect",
+      "id": "EffConnect",
+      "name": "Connect"
+    },
+    {
+      "category": "effect",
+      "id": "EffRing",
+      "name": "Ring Bell"
+    },
+    {
+      "category": "effect",
+      "id": "EffWorldBorderExpand",
+      "name": "Expand/Shrink World Border"
+    },
+    {
+      "category": "effect",
+      "id": "EffGenerateLoot",
+      "name": "Generate Loot"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopSound",
+      "name": "Stop Sound"
+    },
+    {
+      "category": "effect",
+      "id": "EffFireworkLaunch",
+      "name": "Launch firework"
+    },
+    {
+      "category": "effect",
+      "id": "EffReplace",
+      "name": "Replace"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendResourcePack",
+      "name": "Send Resource Pack"
+    },
+    {
+      "category": "effect",
+      "id": "EffRotate",
+      "name": "Rotate"
+    },
+    {
+      "category": "effect",
+      "id": "EffLook",
+      "name": "Look At"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendTitle",
+      "name": "Title - Send"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaySound",
+      "name": "Play Sound"
+    },
+    {
+      "category": "effect",
+      "id": "EffDoIf",
+      "name": "Do If"
+    },
+    {
+      "category": "effect",
+      "id": "EffContinue",
+      "name": "Continue"
+    },
+    {
+      "category": "effect",
+      "id": "EffExit",
+      "name": "Exit"
+    },
+    {
+      "category": "effect",
+      "id": "EffSort",
+      "name": "Sort"
+    },
+    {
+      "category": "effect",
+      "id": "EffTransform",
+      "name": "Transform List"
+    },
+    {
+      "category": "effect",
+      "id": "EffLightning",
+      "name": "Lightning"
+    },
+    {
+      "category": "effect",
+      "id": "EffChange",
+      "name": "Change: Set/Add/Remove/Remove All/Delete/Reset"
+    },
+    {
+      "category": "effect",
+      "id": "EffWardenDisturbance",
+      "name": "Make Disturbance"
+    },
+    {
+      "category": "effect",
+      "id": "EffKnockback",
+      "name": "Knockback"
+    },
+    {
+      "category": "effect",
+      "id": "EffWakeupSleep",
+      "name": "Wake And Sleep"
+    },
+    {
+      "category": "effect",
+      "id": "EffDancing",
+      "name": "Dance"
+    },
+    {
+      "category": "effect",
+      "id": "EffTeleport",
+      "name": "Teleport"
+    },
+    {
+      "category": "effect",
+      "id": "EffDrop",
+      "name": "Drop"
+    },
+    {
+      "category": "effect",
+      "id": "EffTree",
+      "name": "Tree"
+    },
+    {
+      "category": "effect",
+      "id": "EffExplosion",
+      "name": "Explosion"
+    },
+    {
+      "category": "effect",
+      "id": "EffColorItems",
+      "name": "Color Items"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayEffect",
+      "name": "Play or Draw an Effect"
+    },
+    {
+      "category": "expression",
+      "id": "LitPi",
+      "name": "Pi"
+    },
+    {
+      "category": "expression",
+      "id": "ExprConfig",
+      "name": "Config"
+    },
+    {
+      "category": "expression",
+      "id": "LitDoubleMinValue",
+      "name": "Minimum Double Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVersionString",
+      "name": "Version String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReducedValue",
+      "name": "Reduced Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchantmentBonus",
+      "name": "Enchantment Bonus"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVersion",
+      "name": "Version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKickMessage",
+      "name": "Kick Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllCommands",
+      "name": "All Commands"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHatchingType",
+      "name": "Hatching Entity Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchantingExpCost",
+      "name": "Enchanting Experience Cost"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBarterInput",
+      "name": "Barter Input"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecCreateWorldBorder",
+      "name": "Create WorldBorder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAppliedEffect",
+      "name": "Applied Beacon Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReadiedArrow",
+      "name": "Readied Arrow/Bow"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScriptsOld",
+      "name": "All Scripts"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchantItem",
+      "name": "Enchant Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBroadcastMessage",
+      "name": "Broadcast Message"
+    },
+    {
+      "category": "expression",
+      "id": "LitIntMaxValue",
+      "name": "Maximum Integer Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttacker",
+      "name": "Attacker"
+    },
+    {
+      "category": "expression",
+      "id": "LitFloatMinValue",
+      "name": "Minimum Float Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorRandom",
+      "name": "Vectors - Random Vector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChatRecipients",
+      "name": "Chat Recipients"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttacked",
+      "name": "Attacked"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChatMessage",
+      "name": "Chat Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllBannedEntries",
+      "name": "All Banned Players/IPs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExplosionYield",
+      "name": "Explosion Yield"
+    },
+    {
+      "category": "expression",
+      "id": "LitDoubleMaxValue",
+      "name": "Maximum Double Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoopValue",
+      "name": "Loop value"
+    },
+    {
+      "category": "expression",
+      "id": "LitEternity",
+      "name": "An Eternity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEvtInitiator",
+      "name": "Initiator Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExperience",
+      "name": "Experience"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandExecutor",
+      "name": "Command Executor"
+    },
+    {
+      "category": "expression",
+      "id": "LitNewLine",
+      "name": "New Line"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnleashReason",
+      "name": "Unleash Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHoverList",
+      "name": "Hover List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventoryCloseReason",
+      "name": "Inventory Close Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSentCommands",
+      "name": "Sent Command List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMendingRepairAmount",
+      "name": "Mending Repair Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllGroups",
+      "name": "All Groups"
+    },
+    {
+      "category": "expression",
+      "id": "ExprConsumedItem",
+      "name": "Consumed Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoot",
+      "name": "Loot"
+    },
+    {
+      "category": "expression",
+      "id": "LitConsole",
+      "name": "Console"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingResults",
+      "name": "Brewing Results"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOnScreenKickMessage",
+      "name": "On-Screen Kick Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWhitelist",
+      "name": "Whitelist"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChatFormat",
+      "name": "Chat Format"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFertilizedBlocks",
+      "name": "Fertilized Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "LitLongMaxValue",
+      "name": "Maximum Long Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlugins",
+      "name": "Loaded Plugins"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDamage",
+      "name": "Damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPathfindingTarget",
+      "name": "Pathfinding Target Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorlds",
+      "name": "Worlds"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPortal",
+      "name": "Portal"
+    },
+    {
+      "category": "expression",
+      "id": "LitNaN",
+      "name": "NaN"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRespawnLocation",
+      "name": "Respawn Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHotbarButton",
+      "name": "Hotbar Button"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJoinMessage",
+      "name": "Join Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastLoadedServerIcon",
+      "name": "Last Loaded Server Icon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAppliedEnchantments",
+      "name": "Applied Enchantments"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCmdCooldownInfo",
+      "name": "Script Command Cooldown Information"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMe",
+      "name": "Me"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOps",
+      "name": "All Operators"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPushedBlocks",
+      "name": "Moved blocks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHostname",
+      "name": "Hostname"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFinalDamage",
+      "name": "Final Damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecBlankEquipComp",
+      "name": "Blank Equippable Component"
+    },
+    {
+      "category": "expression",
+      "id": "LitInfinity",
+      "name": "Infinity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDrops",
+      "name": "Drops"
+    },
+    {
+      "category": "expression",
+      "id": "LitLongMinValue",
+      "name": "Minimum Long Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBreedingFamily",
+      "name": "Breeding Family"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPathfindingLocation",
+      "name": "Pathfinding Target Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocation",
+      "name": "Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTagsOfType",
+      "name": "All Tags of a Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProtocolVersion",
+      "name": "Protocol Version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPickedItem",
+      "name": "Picked Item/Block/Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAffectedEntities",
+      "name": "Affected Entities"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDeathMessage",
+      "name": "Death Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlock",
+      "name": "Block"
+    },
+    {
+      "category": "expression",
+      "id": "LitFloatMaxValue",
+      "name": "Maximum Float Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchantmentHint",
+      "name": "Enchantment Hint"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScripts",
+      "name": "All Scripts"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommand",
+      "name": "Command"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAbsorbedBlocks",
+      "name": "Absorbed blocks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTransformReason",
+      "name": "Transform Reason"
+    },
+    {
+      "category": "expression",
+      "id": "LitNegativeInfinity",
+      "name": "Negative Infinity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTamer",
+      "name": "Tamer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandInput",
+      "name": "Script Command Suggestion Input"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProjectileForce",
+      "name": "Projectile Force"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnknownCommandMessage",
+      "name": "Unknown Command Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprQuitMessage",
+      "name": "Quit Message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHealAmount",
+      "name": "Heal Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHatchingNumber",
+      "name": "Hatching Number"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMOTD",
+      "name": "Message of the Day"
+    },
+    {
+      "category": "expression",
+      "id": "LitIntMinValue",
+      "name": "Minimum Integer Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBarterDrops",
+      "name": "Barter Drops"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMemory",
+      "name": "Free / Max / Total Memory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOfflinePlayers",
+      "name": "Offline players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTPS",
+      "name": "TPS (ticks per second)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParseError",
+      "name": "Parse Error"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSourceBlock",
+      "name": "Source Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHanging",
+      "name": "Hanging Entity/Remover"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCaughtErrors",
+      "name": "Last Caught Errors"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNow",
+      "name": "Now"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRandomUUID",
+      "name": "Random UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAngle",
+      "name": "Angle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastSpawnedEntity",
+      "name": "Last Spawned Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNumberOfCharacters",
+      "name": "Number of Characters"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShooter",
+      "name": "Shooter"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScript",
+      "name": "Script"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoopIteration",
+      "name": "Loop Iteration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldFromName",
+      "name": "World from Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRawName",
+      "name": "Raw Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimes",
+      "name": "X Times"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClicked",
+      "name": "Clicked Block/Entity/Inventory/Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchantmentOffer",
+      "name": "Enchantment Offer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStringCase",
+      "name": "Case Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorCylindrical",
+      "name": "Vectors - Cylindrical Shape"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorSpherical",
+      "name": "Vectors - Spherical Shape"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExperienceCooldownChangeReason",
+      "name": "Experience Cooldown Change Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorChangeItem",
+      "name": "Armor Change Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandSender",
+      "name": "Command Sender"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingHookEntity",
+      "name": "Fishing Hooked Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTeleportCause",
+      "name": "Teleport Cause"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDamageCause",
+      "name": "Damage Cause"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnReason",
+      "name": "Spawn Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLootContext",
+      "name": "Loot Context"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkriptPotionEffect",
+      "name": "Created Potion Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEgg",
+      "name": "The Egg"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingApproachAngle",
+      "name": "Fishing Approach Angle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprQuitReason",
+      "name": "Quit Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingWaitTime",
+      "name": "Fishing Wait Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventoryAction",
+      "name": "Inventory Action"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingBiteTime",
+      "name": "Fishing Bite Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingHook",
+      "name": "Fishing Hook"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRespawnReason",
+      "name": "Respawn Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCreatedDamageSource",
+      "name": "Created Damage Source"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItem",
+      "name": "Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegion",
+      "name": "Region"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHealReason",
+      "name": "Heal Reason"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExplodedBlocks",
+      "name": "Exploded Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTag",
+      "name": "Tag"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInput",
+      "name": "Input"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarFromKey",
+      "name": "Boss Bar From Key"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItems",
+      "name": "Items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRawString",
+      "name": "Raw String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGameEffectWithData",
+      "name": "Game Effects with Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastInteractionPlayer",
+      "name": "Last Interaction Player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIndices",
+      "name": "Indices of List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingSlot",
+      "name": "Brewing Stand Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlocksInRegion",
+      "name": "Blocks in Region"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShuffledList",
+      "name": "Shuffled List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDequeuedQueue",
+      "name": "De-queue Queue (Experimental)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBannerItem",
+      "name": "Banner Pattern Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLootTableFromString",
+      "name": "Loot Table from Key"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTagsOf",
+      "name": "Tags of X"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHash",
+      "name": "Hash"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReversedList",
+      "name": "Reversed List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemCompCopy",
+      "name": "Item Component - Copy"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKeyed",
+      "name": "Keyed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTargetedBlock",
+      "name": "Targeted Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandSuggestions",
+      "name": "Script Command Suggestions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecDamageSource",
+      "name": "Damage Source"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorNormalize",
+      "name": "Vectors - Normalized"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastInteractionDate",
+      "name": "Last Interaction Date"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandInfo",
+      "name": "Command Info"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAlphabetList",
+      "name": "Alphabetical Sort"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFilter",
+      "name": "Filter"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInverse",
+      "name": "Inverse Boolean"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlain",
+      "name": "Plain Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecursive",
+      "name": "Recursive"
+    },
+    {
+      "category": "expression",
+      "id": "ExprQueue",
+      "name": "Queue (Experimental)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBreakSpeed",
+      "name": "Block Break Speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResult",
+      "name": "Result"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorDotProduct",
+      "name": "Vectors - Dot Product"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorBetweenLocations",
+      "name": "Vectors - Vector Between Locations"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemCooldown",
+      "name": "Item Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNumbers",
+      "name": "Numbers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLootItems",
+      "name": "Loot of Loot Table"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDamagedItem",
+      "name": "Damaged Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGameRule",
+      "name": "Gamerule Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExcept",
+      "name": "Except"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNearestEntity",
+      "name": "Nearest Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTernary",
+      "name": "Ternary"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockSphere",
+      "name": "Block Sphere"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJoinSplit",
+      "name": "Join \u0026 Split"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultValue",
+      "name": "Default Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIndicesOfValue",
+      "name": "Indices of Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleWithSpeed",
+      "name": "Particle with Speed/Extra Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDirection",
+      "name": "Direction"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewBannerPattern",
+      "name": "Banner Pattern"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemWithModel",
+      "name": "Item With Model"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDateAgoLater",
+      "name": "Date Ago/Later"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDifference",
+      "name": "Difference"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySound",
+      "name": "Entity Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFunction",
+      "name": "Function"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorAngleBetween",
+      "name": "Vectors - Angle Between"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChestInventory",
+      "name": "Custom Chest Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWithItemFlags",
+      "name": "Item with Item Flags"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorProjection",
+      "name": "Vectors - Vector Projection"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorCrossProduct",
+      "name": "Vectors - Cross Product"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRepeat",
+      "name": "Repeat String"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMidpoint",
+      "name": "Midpoint"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventorySlot",
+      "name": "Inventory Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWardenEntityAnger",
+      "name": "Warden Anger Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityAttribute",
+      "name": "Entity Attribute"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorFromYawAndPitch",
+      "name": "Vectors - Vector from Yaw and Pitch"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRandom",
+      "name": "Random"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCharacters",
+      "name": "Characters Between"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDistance",
+      "name": "Distance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResolvedComponent",
+      "name": "Resolve Text Component"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleWithOffset",
+      "name": "Particle with Offset/Distribution/Velocity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRandomNumber",
+      "name": "Random Numbers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecCreateBossBar",
+      "name": "Create Boss Bar"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRandomCharacter",
+      "name": "Random Character"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorFromXYZ",
+      "name": "Vectors - Create from XYZ"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDropsOfBlock",
+      "name": "Drops Of Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWithYawPitch",
+      "name": "Location with Yaw/Pitch"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReplace",
+      "name": "Text Replacement"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFireworkEffect",
+      "name": "Firework Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecPotionEffect",
+      "name": "New Potion Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSubstring",
+      "name": "Substring"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocationAt",
+      "name": "Location At"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleWithData",
+      "name": "Particles with Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChunk",
+      "name": "Chunk"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlocks",
+      "name": "Blocks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlock-2",
+      "name": "Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocationFromVector",
+      "name": "Vectors - Create Location from Vector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocation-2",
+      "name": "Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRotate",
+      "name": "Rotated Quaternion/Vector"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPercent",
+      "name": "Percent of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExplosionBlockYield",
+      "name": "Explosion Block Yield"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFurnaceEventItems",
+      "name": "Furnace Event Items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxPlayers",
+      "name": "Max Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOnlinePlayersCount",
+      "name": "Online Player Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerIcon",
+      "name": "Server Icon"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroup",
+      "name": "Group"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemThrower",
+      "name": "Dropped Item Thrower"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomModelData",
+      "name": "Custom Model Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWardenAngryAt",
+      "name": "Warden Most Angered At"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLootContextLuck",
+      "name": "Luck of Loot Context"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayGlowOverride",
+      "name": "Display Glow Color Override"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHiddenPlayers",
+      "name": "Hidden Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayHeightWidth",
+      "name": "Display Height/Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorLength",
+      "name": "Vectors - Length"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWithFireResistance",
+      "name": "With Fire Resistance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMoonPhase",
+      "name": "Moon Phase"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMembersOfRegion",
+      "name": "Region Members \u0026 Owners"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeaconEffects",
+      "name": "Beacon Effects"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDurability",
+      "name": "Damage Value/Durability"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAge",
+      "name": "Age of Block/Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayInterpolation",
+      "name": "Display Interpolation Delay/Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprResonatingTime",
+      "name": "Resonating Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderSize",
+      "name": "Size of World Border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnixDate",
+      "name": "Unix Date"
+    },
+    {
+      "category": "expression",
+      "id": "ExprColorFromHexCode",
+      "name": "Color from Hex Code"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCodepoint",
+      "name": "Character Codepoint"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkullOwner",
+      "name": "Skull Owner"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGravity",
+      "name": "Gravity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprARGB",
+      "name": "Alpha/Red/Green/Blue Color Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTablistedPlayers",
+      "name": "Tablisted Players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVillagerType",
+      "name": "Villager Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastResourcePackResponse",
+      "name": "Last Resource Pack Response"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFirstEmptySlot",
+      "name": "First Empty Slot in Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprScale",
+      "name": "Scale"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVehicle",
+      "name": "Vehicle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawn",
+      "name": "Spawn"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLootContextLooter",
+      "name": "Looter of Loot Context"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemDisplayTransform",
+      "name": "Item Display Transform"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderWarningDistance",
+      "name": "Warning Distance of World Border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorder",
+      "name": "World Border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLowestHighestSolidBlock",
+      "name": "Lowest/Highest Solid Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLeashHolder",
+      "name": "Leash Holder"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveItem",
+      "name": "Active Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLevel",
+      "name": "Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemWithTooltip",
+      "name": "Item with Tooltip"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFreezeTicks",
+      "name": "Freeze Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSeaPickles",
+      "name": "Sea Pickles"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderDamageAmount",
+      "name": "Damage Amount of World Border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprYawPitch",
+      "name": "Yaw / Pitch"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFurnaceTime",
+      "name": "Furnace Times"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSimulationDistance",
+      "name": "Simulation Distance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleDistribution",
+      "name": "Particle Distribution"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUUID",
+      "name": "UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPotionAmplifier",
+      "name": "Potion Effect - Amplifier"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCharacterFromCodepoint",
+      "name": "Character from Codepoint"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFromUUID",
+      "name": "Entity/Player/World from UUID"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCharges",
+      "name": "Respawn Anchor Charges"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerProtocolVersion",
+      "name": "Player Protocol Version"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprWXYZ",
+      "name": "WXYZ Component/Coordinate"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNoDamageTime",
+      "name": "No Damage Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDomestication",
+      "name": "Horse Domestication"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDebugInfo",
+      "name": "Debug Info"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerType",
+      "name": "Spawner Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayViewRange",
+      "name": "Display View Range"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprSize",
+      "name": "Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSourceLocation",
+      "name": "Damage Source - Source Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderWarningTime",
+      "name": "Warning Time of World Border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlowing",
+      "name": "Glowing"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityStorageEntityCount",
+      "name": "Entity Storage Entity Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastDamage",
+      "name": "Last Damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPotionDuration",
+      "name": "Potion Effect - Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFurnaceSlot",
+      "name": "Furnace Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBookAuthor",
+      "name": "Book Author"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockHardness",
+      "name": "Block Hardness"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayTransformationRotation",
+      "name": "Display Transformation Rotation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllPersistentDataKeys",
+      "name": "All Persistent Data Keys"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClientViewDistance",
+      "name": "View Distance of Client"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpectatorTarget",
+      "name": "Spectator Target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorld",
+      "name": "World"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingTime",
+      "name": "Brewing Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTypeOf",
+      "name": "Type of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExactItem",
+      "name": "Exact Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttackCooldown",
+      "name": "Attack Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeaconRange",
+      "name": "Beacon Range"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRemainingAir",
+      "name": "Remaining Air"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprProgress",
+      "name": "Progress"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBossBarFromEntity",
+      "name": "Boss Bar From Boss"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnbreakable",
+      "name": "Unbreakable Items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilRepairCost",
+      "name": "Anvil Repair Cost"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinMaxEnchantmentLevel",
+      "name": "Minimum/Maximum Enchantment Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHotbarSlot",
+      "name": "Hotbar Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTotalExperience",
+      "name": "Total Experience"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastAttacker",
+      "name": "Last Attacker"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExperienceCooldown",
+      "name": "Experience Pickup Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnixTicks",
+      "name": "Unix Timestamp"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxStack",
+      "name": "Maximum Stack Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayTeleportDuration",
+      "name": "Display Teleport Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreboardTags",
+      "name": "Scoreboard Tags"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFlags",
+      "name": "Item Flags"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLevelProgress",
+      "name": "Level Progress"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorOfLocation",
+      "name": "Vectors - Vector from Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEquipCompSlot",
+      "name": "Equippable Component - Equipment Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLootTableSeed",
+      "name": "Seed of Loot Table"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSaturation",
+      "name": "Saturation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRecursiveSize",
+      "name": "Recursive Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMiddleOfLocation",
+      "name": "Middle of Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBookTitle",
+      "name": "Book Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocationOf",
+      "name": "Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimeState",
+      "name": "Former/Future State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPrefixSuffix",
+      "name": "Prefix/Suffix"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOpenedInventory",
+      "name": "Opened Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderCenter",
+      "name": "Center of World Border"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTemperature",
+      "name": "Temperature"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRound",
+      "name": "Rounding"
+    },
+    {
+      "category": "expression",
+      "id": "ExprViewDistance",
+      "name": "View Distance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecartDerailedFlyingVelocity",
+      "name": "Minecart Derailed / Flying Velocity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerListPriority",
+      "name": "Player List Priority"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHealth",
+      "name": "Health"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockSound",
+      "name": "Block Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDirectEntity",
+      "name": "Damage Source - Direct Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityOwner",
+      "name": "Entity Owner"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprCustomName",
+      "name": "Display Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextDisplayOpacity",
+      "name": "Text Display Opacity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSeaLevel",
+      "name": "Sea Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDifficulty",
+      "name": "Difficulty"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPandaGene",
+      "name": "Panda Gene"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSlotIndex",
+      "name": "Slot Index"
+    },
+    {
+      "category": "expression",
+      "id": "ExprQuaternionAxisAngle",
+      "name": "Rotation Axis/Angle"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprStyle",
+      "name": "Style"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCursorSlot",
+      "name": "Cursor Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLootTable",
+      "name": "Loot Table"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventoryInfo",
+      "name": "Inventory Holder/Viewers/Rows/Slots"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemOwner",
+      "name": "Dropped Item Owner"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAI",
+      "name": "Entity AI"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorFromDirection",
+      "name": "Vectors - Create from Direction"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprNumber",
+      "name": "Number Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxMinecartSpeed",
+      "name": "Max Minecart Speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimeSince",
+      "name": "Time Since/Until"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTime",
+      "name": "Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEquipCompEquipSound",
+      "name": "Equippable Component - Equip Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIP",
+      "name": "IP"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrushableItem",
+      "name": "Buried Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTagKey",
+      "name": "Tag Namespaced Key"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFacing",
+      "name": "Facing"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFireTicks",
+      "name": "Entity Fire Burn Duration"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleCount",
+      "name": "Particle Count"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeaconTier",
+      "name": "Beacon Tier"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRingingTime",
+      "name": "Ringing Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxItemUseTime",
+      "name": "Max Item Use Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExhaustion",
+      "name": "Exhaustion"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxHealth",
+      "name": "Max Health"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInteractionDimensions",
+      "name": "Interaction Height/Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDamageType",
+      "name": "Damage Source - Damage Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPickupDelay",
+      "name": "Pickup Delay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchantments",
+      "name": "Item Enchantments"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastLoginTime",
+      "name": "Last/First Login Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPermissions",
+      "name": "All Permissions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTagContents",
+      "name": "Tags Contents"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemWithEnchantmentGlint",
+      "name": "Item with Enchantment Glint"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockData",
+      "name": "Block Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandBlockCommand",
+      "name": "Command Block Command"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayBillboard",
+      "name": "Display Billboard"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStringColor",
+      "name": "String Colors"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemRarity",
+      "name": "Item Rarity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextDisplayAlignment",
+      "name": "Text Display Alignment"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllayJukebox",
+      "name": "Allay Target Jukebox"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchantmentOfferCost",
+      "name": "Enchantment Offer Cost"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFlightMode",
+      "name": "Flight Mode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoodLevel",
+      "name": "Food Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCurrentInputKeys",
+      "name": "Player Input Keys"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPotionEffects",
+      "name": "Potion Effects of Entity/Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBalance",
+      "name": "Money"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEquipCompModel",
+      "name": "Equippable Component - Model"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastDeathLocation",
+      "name": "Last Death Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGameMode",
+      "name": "Game Mode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPortalCooldown",
+      "name": "Portal Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSeed",
+      "name": "World Seed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimeLived",
+      "name": "Time Lived of Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFallDistance",
+      "name": "Fall Distance"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLength",
+      "name": "Length"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEquipCompShearSound",
+      "name": "Equippable Component - Shear Sound"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimePlayed",
+      "name": "Time Played"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBed",
+      "name": "Bed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlidingState",
+      "name": "Gliding State"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprTitle",
+      "name": "Title"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCompassTarget",
+      "name": "Compass Target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPing",
+      "name": "Ping"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerListName",
+      "name": "Player List Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEquipCompCameraOverlay",
+      "name": "Equippable Component - Camera Overlay"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProjectileCriticalState",
+      "name": "Projectile Critical State"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemModel",
+      "name": "Item Model"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprViewers",
+      "name": "Viewers"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttachedBlock",
+      "name": "Arrow Attached Block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayBrightness",
+      "name": "Display Brightness"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkullTexture",
+      "name": "Skull Texture"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHumidity",
+      "name": "Humidity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextOf",
+      "name": "Text Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoodExhaustion",
+      "name": "Damage Source - Food Exhaustion"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprAmount",
+      "name": "Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTimespanDetails",
+      "name": "Timespan Details"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleOffset",
+      "name": "Particle Offset"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayTransformationScaleTranslation",
+      "name": "Display Transformation Scale/Translation"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDuplicateCooldown",
+      "name": "Allay Duplication Cooldown"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventory",
+      "name": "Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxDurability",
+      "name": "Max Durability"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVillagerLevel",
+      "name": "Villager Level/Experience"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityItemUseTime",
+      "name": "Active Item Use Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEyeLocation",
+      "name": "Head location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySnapshot",
+      "name": "Entity Snapshot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEquipCompEntities",
+      "name": "Equippable Component - Allowed Entities"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExplosiveYield",
+      "name": "Explosive Yield"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAltitude",
+      "name": "Altitude"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDamageLocation",
+      "name": "Damage Source - Damage Location"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSortedList",
+      "name": "Sorted List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldEnvironment",
+      "name": "World Environment"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextDisplayLineWidth",
+      "name": "Text Display Line Width"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingFuelLevel",
+      "name": "Brewing Stand Fuel Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStoredEnchantments",
+      "name": "Stored Enchantments"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVelocity",
+      "name": "Velocity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLanguage",
+      "name": "Language"
+    },
+    {
+      "category": "expression",
+      "id": "ExprQueueStartEnd",
+      "name": "Queue Start/End (Experimental)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCarryingBlockData",
+      "name": "Enderman Carrying BlockData"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLootContextEntity",
+      "name": "Looted Entity of Loot Context"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTool",
+      "name": "Tool"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPassenger",
+      "name": "Passenger"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLootContextLocation",
+      "name": "Loot Location of Loot Context"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemAmount",
+      "name": "Item Amount"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoveTime",
+      "name": "Love Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrowsStuck",
+      "name": "Arrows Stuck"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVillagerProfession",
+      "name": "Villager Profession"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDustedStage",
+      "name": "Brushing Stage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkull",
+      "name": "Player Skull"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayShadow",
+      "name": "Display Shadow Radius/Strength"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxFreezeTicks",
+      "name": "Maximum Freeze Time"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeehiveHoneyLevel",
+      "name": "Beehive Honey Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEquippableComponent",
+      "name": "Equippable Component"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnEggEntity",
+      "name": "Spawn Egg Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderChest",
+      "name": "Ender Chest"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerListHeaderFooter",
+      "name": "Player List Header and Footer"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWeather",
+      "name": "Weather"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCausingEntity",
+      "name": "Damage Source - Causing Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleSpeed",
+      "name": "Particle Speed/Extra Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKeyOfBossBar",
+      "name": "Key Of Boss Bar"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySize",
+      "name": "Entity Size"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBeehiveFlower",
+      "name": "Beehive Target Flower"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNoDamageTicks",
+      "name": "No Damage Ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilText",
+      "name": "Anvil Text Input"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRedstoneBlockPower",
+      "name": "Redstone Block Power"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrowKnockbackStrength",
+      "name": "Arrow Knockback Strength"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHexCode",
+      "name": "Hex Code"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastDamageCause",
+      "name": "Last Damage Cause"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVectorSquaredLength",
+      "name": "Vectors - Squared Length"
+    },
+    {
+      "category": "expression",
+      "id": "ExprColored",
+      "name": "Colored/Formatted/Uncolored"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderDamageBuffer",
+      "name": "Damage Buffer of World Border"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprName",
+      "name": "Name"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerChatCompletions",
+      "name": "Player Chat Completions"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemOfEntity",
+      "name": "Item of an Entity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpeed",
+      "name": "Speed"
+    },
+    {
+      "category": "expression",
+      "id": "ExprColorOf",
+      "name": "Color of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPotionEffectTypeCategory",
+      "name": "Potion Effect Type Category"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLocationVectorOffset",
+      "name": "Vectors - Location Vector Offset"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprValueOf",
+      "name": "Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchantmentLevel",
+      "name": "Enchantment Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemWithLore",
+      "name": "Item with Lore"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorSlot",
+      "name": "Armor Slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprValueWithin",
+      "name": "Value Within"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemsIn",
+      "name": "Items In"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFormatDate",
+      "name": "Formatted Date"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPotionEffect",
+      "name": "Potion Effect of Entity/Item"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNamed",
+      "name": "Named Item/Inventory"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemWithCustomModelData",
+      "name": "Item with Custom Model Data"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAmountOfItems",
+      "name": "Amount of Items"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBookPages",
+      "name": "Book Pages"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMetadata",
+      "name": "Metadata"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLore",
+      "name": "Lore"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBannerPatterns",
+      "name": "Banner Patterns"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNode",
+      "name": "Node"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSignText",
+      "name": "Sign Text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSubnodeValue",
+      "name": "Value of Subnode"
+    },
+    {
+      "category": "expression",
+      "id": "ExprElement",
+      "name": "Elements"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTarget",
+      "name": "Target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPersistentData",
+      "name": "Persistent Data Value"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLightLevel",
+      "name": "Light Level"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBiome",
+      "name": "Biome"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionsAt",
+      "name": "Regions At"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChoiceArgument",
+      "name": "Choice Argument"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWhether",
+      "name": "Whether"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntity",
+      "name": "Creature/Entity/Player/Projectile/Villager/Powered Creeper/etc."
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnyOf",
+      "name": "Any Of"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecPotionEffect-2",
+      "name": "New Potion Effect"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReduce",
+      "name": "Reduce"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTransform",
+      "name": "Transformed List"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArgument",
+      "name": "Argument"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSets",
+      "name": "Sets"
+    },
+    {
+      "category": "expression",
+      "id": "ExprXOf",
+      "name": "X of Item/Entity Type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArithmetic",
+      "name": "Arithmetic"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParse",
+      "name": "Parse"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntities",
+      "name": "Entities"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecCreateLootContext",
+      "name": "Create Loot Context"
+    },
+    {
+      "category": "section",
+      "id": "EffSecSuppressWarnings",
+      "name": "Locally Suppress Warning"
+    },
+    {
+      "category": "section",
+      "id": "SecCatchErrors",
+      "name": "Catch Runtime Errors"
+    },
+    {
+      "category": "section",
+      "id": "EffSecSuppressTypeHints",
+      "name": "Suppress Type Hints (Experimental)"
+    },
+    {
+      "category": "section",
+      "id": "Delay",
+      "name": "Delay"
+    },
+    {
+      "category": "section",
+      "id": "SecLoop",
+      "name": "Loop"
+    },
+    {
+      "category": "section",
+      "id": "SecFilter",
+      "name": "Filter"
+    },
+    {
+      "category": "section",
+      "id": "SecFor",
+      "name": "For Each Loop"
+    },
+    {
+      "category": "section",
+      "id": "EffSecShoot",
+      "name": "Shoot"
+    },
+    {
+      "category": "section",
+      "id": "SecConditional",
+      "name": "Conditionals"
+    },
+    {
+      "category": "section",
+      "id": "SecWhile",
+      "name": "While Loop"
+    },
+    {
+      "category": "section",
+      "id": "EffSecSpawn",
+      "name": "Spawn"
+    },
+    {
+      "category": "structure",
+      "id": "StructAliases",
+      "name": "Aliases"
+    },
+    {
+      "category": "structure",
+      "id": "StructOptions",
+      "name": "Options"
+    },
+    {
+      "category": "structure",
+      "id": "StructAutoReload",
+      "name": "Auto Reload"
+    },
+    {
+      "category": "structure",
+      "id": "StructVariables",
+      "name": "Variables"
+    },
+    {
+      "category": "structure",
+      "id": "StructFunction",
+      "name": "Function"
+    },
+    {
+      "category": "structure",
+      "id": "StructEvent",
+      "name": "Event"
+    },
+    {
+      "category": "structure",
+      "id": "StructCommand",
+      "name": "Command"
+    },
+    {
+      "category": "structure",
+      "id": "StructUsing",
+      "name": "Using Experimental Feature"
+    },
+    {
+      "category": "type",
+      "id": "boolean",
+      "name": "Boolean"
+    },
+    {
+      "category": "type",
+      "id": "string",
+      "name": "Text"
+    },
+    {
+      "category": "type",
+      "id": "uuid",
+      "name": "UUID"
+    },
+    {
+      "category": "type",
+      "id": "weathertype",
+      "name": "Weather Type"
+    },
+    {
+      "category": "type",
+      "id": "time",
+      "name": "Time"
+    },
+    {
+      "category": "type",
+      "id": "timeperiod",
+      "name": "Timeperiod"
+    },
+    {
+      "category": "type",
+      "id": "date",
+      "name": "Date"
+    },
+    {
+      "category": "type",
+      "id": "direction",
+      "name": "Direction"
+    },
+    {
+      "category": "type",
+      "id": "color",
+      "name": "Color"
+    },
+    {
+      "category": "type",
+      "id": "treetype",
+      "name": "Tree Type"
+    },
+    {
+      "category": "type",
+      "id": "experience",
+      "name": "Experience"
+    },
+    {
+      "category": "type",
+      "id": "gamerulevalue",
+      "name": "Gamerule Value"
+    },
+    {
+      "category": "type",
+      "id": "config",
+      "name": "Config"
+    },
+    {
+      "category": "type",
+      "id": "node",
+      "name": "Node"
+    },
+    {
+      "category": "type",
+      "id": "function",
+      "name": "Function"
+    },
+    {
+      "category": "type",
+      "id": "valued",
+      "name": "Any Valued Thing"
+    },
+    {
+      "category": "type",
+      "id": "containing",
+      "name": "Anything with Contents"
+    },
+    {
+      "category": "type",
+      "id": "projectile",
+      "name": "Projectile"
+    },
+    {
+      "category": "type",
+      "id": "world",
+      "name": "World"
+    },
+    {
+      "category": "type",
+      "id": "inventoryaction",
+      "name": "Inventory Action"
+    },
+    {
+      "category": "type",
+      "id": "clicktype",
+      "name": "Click Type"
+    },
+    {
+      "category": "type",
+      "id": "inventorytype",
+      "name": "Inventory Type"
+    },
+    {
+      "category": "type",
+      "id": "gamemode",
+      "name": "Game Mode"
+    },
+    {
+      "category": "type",
+      "id": "teleportcause",
+      "name": "Teleport Cause"
+    },
+    {
+      "category": "type",
+      "id": "spawnreason",
+      "name": "Spawn Reason"
+    },
+    {
+      "category": "type",
+      "id": "respawnreason",
+      "name": "Respawn Reason"
+    },
+    {
+      "category": "type",
+      "id": "cachedservericon",
+      "name": "Server Icon"
+    },
+    {
+      "category": "type",
+      "id": "FireworkType",
+      "name": "Firework Type"
+    },
+    {
+      "category": "type",
+      "id": "fireworkeffect",
+      "name": "Firework Effect"
+    },
+    {
+      "category": "type",
+      "id": "difficulty",
+      "name": "Difficulty"
+    },
+    {
+      "category": "type",
+      "id": "resourcepackstate",
+      "name": "Resource Pack State"
+    },
+    {
+      "category": "type",
+      "id": "soundcategory",
+      "name": "Sound Category"
+    },
+    {
+      "category": "type",
+      "id": "healreason",
+      "name": "Heal Reason"
+    },
+    {
+      "category": "type",
+      "id": "gamerule",
+      "name": "Gamerule"
+    },
+    {
+      "category": "type",
+      "id": "attributetype",
+      "name": "Attribute Type"
+    },
+    {
+      "category": "type",
+      "id": "environment",
+      "name": "World Environment"
+    },
+    {
+      "category": "type",
+      "id": "moonphase",
+      "name": "Moon Phase"
+    },
+    {
+      "category": "type",
+      "id": "quitreason",
+      "name": "Quit Reason"
+    },
+    {
+      "category": "type",
+      "id": "inventoryclosereason",
+      "name": "Inventory Close Reasons"
+    },
+    {
+      "category": "type",
+      "id": "transformreason",
+      "name": "Transform Reason"
+    },
+    {
+      "category": "type",
+      "id": "unleashreason",
+      "name": "Unleash Reason"
+    },
+    {
+      "category": "type",
+      "id": "itemflag",
+      "name": "Item Flag"
+    },
+    {
+      "category": "type",
+      "id": "experiencecooldownchangereason",
+      "name": "Experience Cooldown Change Reason"
+    },
+    {
+      "category": "type",
+      "id": "villagerprofession",
+      "name": "Villager Profession"
+    },
+    {
+      "category": "type",
+      "id": "entitysnapshot",
+      "name": "Entity Snapshot"
+    },
+    {
+      "category": "type",
+      "id": "bannerpatterntype",
+      "name": "Banner Pattern Type"
+    },
+    {
+      "category": "type",
+      "id": "vehicle",
+      "name": "Vehicle"
+    },
+    {
+      "category": "type",
+      "id": "equipmentslot",
+      "name": "Equipment Slot"
+    },
+    {
+      "category": "type",
+      "id": "villagercareerchangereason",
+      "name": "Villager Career Change Reason"
+    },
+    {
+      "category": "type",
+      "id": "script",
+      "name": "Script"
+    },
+    {
+      "category": "type",
+      "id": "quaternion",
+      "name": "Quaternion"
+    },
+    {
+      "category": "type",
+      "id": "queue",
+      "name": "Queue"
+    },
+    {
+      "category": "type",
+      "id": "block",
+      "name": "Block"
+    },
+    {
+      "category": "type",
+      "id": "chunk",
+      "name": "Chunk"
+    },
+    {
+      "category": "type",
+      "id": "inventory",
+      "name": "Inventory"
+    },
+    {
+      "category": "type",
+      "id": "location",
+      "name": "Location"
+    },
+    {
+      "category": "type",
+      "id": "player",
+      "name": "Player"
+    },
+    {
+      "category": "type",
+      "id": "slot",
+      "name": "Slot"
+    },
+    {
+      "category": "type",
+      "id": "vector",
+      "name": "Vector"
+    },
+    {
+      "category": "type",
+      "id": "bossbarstyle",
+      "name": "Boss Bar Style"
+    },
+    {
+      "category": "type",
+      "id": "damagesource",
+      "name": "Damage Source"
+    },
+    {
+      "category": "type",
+      "id": "damagetype",
+      "name": "Damage Type"
+    },
+    {
+      "category": "type",
+      "id": "enchantment",
+      "name": "Enchantment"
+    },
+    {
+      "category": "type",
+      "id": "enchantmenttype",
+      "name": "Enchantment Type"
+    },
+    {
+      "category": "type",
+      "id": "enchantmentoffer",
+      "name": "Enchantment Offer"
+    },
+    {
+      "category": "type",
+      "id": "teleportflag",
+      "name": "Teleport Flag"
+    },
+    {
+      "category": "type",
+      "id": "display",
+      "name": "Display Entity"
+    },
+    {
+      "category": "type",
+      "id": "billboard",
+      "name": "Display Billboard"
+    },
+    {
+      "category": "type",
+      "id": "textalignment",
+      "name": "Display Text Alignment"
+    },
+    {
+      "category": "type",
+      "id": "itemdisplaytransform",
+      "name": "Item Display Transforms"
+    },
+    {
+      "category": "type",
+      "id": "fishingstate",
+      "name": "Fishing State"
+    },
+    {
+      "category": "type",
+      "id": "inputkey",
+      "name": "Input Key"
+    },
+    {
+      "category": "type",
+      "id": "itemrarity",
+      "name": "Item Rarity"
+    },
+    {
+      "category": "type",
+      "id": "loottable",
+      "name": "Loot Table"
+    },
+    {
+      "category": "type",
+      "id": "lootcontext",
+      "name": "Loot Context"
+    },
+    {
+      "category": "type",
+      "id": "gameeffect",
+      "name": "Game Effect"
+    },
+    {
+      "category": "type",
+      "id": "entityeffect",
+      "name": "Entity Effect"
+    },
+    {
+      "category": "type",
+      "id": "convergingparticle",
+      "name": "Converging Particle Effect"
+    },
+    {
+      "category": "type",
+      "id": "directionalparticle",
+      "name": "Directional Particle Effect"
+    },
+    {
+      "category": "type",
+      "id": "scalableparticle",
+      "name": "Scalable Particle Effect"
+    },
+    {
+      "category": "type",
+      "id": "potioneffect",
+      "name": "Potion Effect"
+    },
+    {
+      "category": "type",
+      "id": "potioneffecttype",
+      "name": "Potion Effect Type"
+    },
+    {
+      "category": "type",
+      "id": "potioncause",
+      "name": "Potion Effect Event Cause"
+    },
+    {
+      "category": "type",
+      "id": "potionaction",
+      "name": "Potion Effect Event Action"
+    },
+    {
+      "category": "type",
+      "id": "potioneffecttypecategory",
+      "name": "Potion Effect Type Category"
+    },
+    {
+      "category": "type",
+      "id": "minecrafttag",
+      "name": "Minecraft Tag"
+    },
+    {
+      "category": "type",
+      "id": "textcomponent",
+      "name": "Text Component"
+    },
+    {
+      "category": "type",
+      "id": "worldborder",
+      "name": "World Border"
+    },
+    {
+      "category": "type",
+      "id": "CatType",
+      "name": "Cat Type"
+    },
+    {
+      "category": "type",
+      "id": "ChickenVariant",
+      "name": "Chicken Variant"
+    },
+    {
+      "category": "type",
+      "id": "CowVariant",
+      "name": "Cow Variant"
+    },
+    {
+      "category": "type",
+      "id": "FrogVariant",
+      "name": "Frog Variant"
+    },
+    {
+      "category": "type",
+      "id": "gene",
+      "name": "Gene"
+    },
+    {
+      "category": "type",
+      "id": "PigVariant",
+      "name": "Pig Variant"
+    },
+    {
+      "category": "type",
+      "id": "WolfVariant",
+      "name": "Wolf Variant"
+    },
+    {
+      "category": "type",
+      "id": "ZombieNautilusVariant",
+      "name": "Zombie Nautilus Variant"
+    },
+    {
+      "category": "type",
+      "id": "money",
+      "name": "Money"
+    },
+    {
+      "category": "type",
+      "id": "timespan",
+      "name": "Timespan"
+    },
+    {
+      "category": "type",
+      "id": "executable",
+      "name": "Executable"
+    },
+    {
+      "category": "type",
+      "id": "livingentity",
+      "name": "Living Entity"
+    },
+    {
+      "category": "type",
+      "id": "entity",
+      "name": "Entity"
+    },
+    {
+      "category": "type",
+      "id": "offlineplayer",
+      "name": "Offline Player"
+    },
+    {
+      "category": "type",
+      "id": "bossbar",
+      "name": "BossBar"
+    },
+    {
+      "category": "type",
+      "id": "particle",
+      "name": "Particle"
+    },
+    {
+      "category": "type",
+      "id": "region",
+      "name": "Region"
+    },
+    {
+      "category": "type",
+      "id": "number",
+      "name": "Number"
+    },
+    {
+      "category": "type",
+      "id": "commandsender",
+      "name": "Command Sender"
+    },
+    {
+      "category": "type",
+      "id": "itemtype",
+      "name": "Item Type"
+    },
+    {
+      "category": "type",
+      "id": "nameable",
+      "name": "Nameable"
+    },
+    {
+      "category": "type",
+      "id": "audience",
+      "name": "Audience"
+    },
+    {
+      "category": "type",
+      "id": "entitydata",
+      "name": "Entity Type"
+    },
+    {
+      "category": "type",
+      "id": "entitytype",
+      "name": "Entity Type with Amount"
+    },
+    {
+      "category": "type",
+      "id": "classinfo",
+      "name": "Type"
+    },
+    {
+      "category": "type",
+      "id": "named",
+      "name": "Any Named Thing"
+    },
+    {
+      "category": "type",
+      "id": "numbered",
+      "name": "Any Numbered/Sized Thing"
+    },
+    {
+      "category": "type",
+      "id": "blockdata",
+      "name": "Block Data"
+    },
+    {
+      "category": "type",
+      "id": "itemstack",
+      "name": "Item"
+    },
+    {
+      "category": "type",
+      "id": "equippablecomponent",
+      "name": "Equippable Components"
+    },
+    {
+      "category": "type",
+      "id": "damagecause",
+      "name": "Damage Cause"
+    },
+    {
+      "category": "type",
+      "id": "itemcomponent",
+      "name": "Item Component"
+    },
+    {
+      "category": "type",
+      "id": "biome",
+      "name": "Biome"
+    },
+    {
+      "category": "type",
+      "id": "villagertype",
+      "name": "Villager Type"
+    },
+    {
+      "category": "function",
+      "id": "floor",
+      "name": "floor"
+    },
+    {
+      "category": "function",
+      "id": "uuid",
+      "name": "uuid"
+    },
+    {
+      "category": "function",
+      "id": "factorial",
+      "name": "factorial"
+    },
+    {
+      "category": "function",
+      "id": "concat",
+      "name": "concat"
+    },
+    {
+      "category": "function",
+      "id": "asin",
+      "name": "asin"
+    },
+    {
+      "category": "function",
+      "id": "tan",
+      "name": "tan"
+    },
+    {
+      "category": "function",
+      "id": "isNaN",
+      "name": "isNaN"
+    },
+    {
+      "category": "function",
+      "id": "world",
+      "name": "world"
+    },
+    {
+      "category": "function",
+      "id": "permutations",
+      "name": "permutations"
+    },
+    {
+      "category": "function",
+      "id": "mod",
+      "name": "mod"
+    },
+    {
+      "category": "function",
+      "id": "log",
+      "name": "log"
+    },
+    {
+      "category": "function",
+      "id": "location",
+      "name": "location"
+    },
+    {
+      "category": "function",
+      "id": "combinations",
+      "name": "combinations"
+    },
+    {
+      "category": "function",
+      "id": "axisAngle",
+      "name": "axisAngle"
+    },
+    {
+      "category": "function",
+      "id": "toBase",
+      "name": "toBase"
+    },
+    {
+      "category": "function",
+      "id": "ceiling",
+      "name": "ceiling"
+    },
+    {
+      "category": "function",
+      "id": "product",
+      "name": "product"
+    },
+    {
+      "category": "function",
+      "id": "sin",
+      "name": "sin"
+    },
+    {
+      "category": "function",
+      "id": "min",
+      "name": "min"
+    },
+    {
+      "category": "function",
+      "id": "abs",
+      "name": "abs"
+    },
+    {
+      "category": "function",
+      "id": "sum",
+      "name": "sum"
+    },
+    {
+      "category": "function",
+      "id": "entity",
+      "name": "entity"
+    },
+    {
+      "category": "function",
+      "id": "root",
+      "name": "root"
+    },
+    {
+      "category": "function",
+      "id": "median",
+      "name": "median"
+    },
+    {
+      "category": "function",
+      "id": "rgb",
+      "name": "rgb"
+    },
+    {
+      "category": "function",
+      "id": "offlineplayer",
+      "name": "offlineplayer"
+    },
+    {
+      "category": "function",
+      "id": "round",
+      "name": "round"
+    },
+    {
+      "category": "function",
+      "id": "sqrt",
+      "name": "sqrt"
+    },
+    {
+      "category": "function",
+      "id": "formatNumber",
+      "name": "formatNumber"
+    },
+    {
+      "category": "function",
+      "id": "clamp",
+      "name": "clamp"
+    },
+    {
+      "category": "function",
+      "id": "calcExperience",
+      "name": "calcExperience"
+    },
+    {
+      "category": "function",
+      "id": "fromBase",
+      "name": "fromBase"
+    },
+    {
+      "category": "function",
+      "id": "player",
+      "name": "player"
+    },
+    {
+      "category": "function",
+      "id": "exp",
+      "name": "exp"
+    },
+    {
+      "category": "function",
+      "id": "atan",
+      "name": "atan"
+    },
+    {
+      "category": "function",
+      "id": "max",
+      "name": "max"
+    },
+    {
+      "category": "function",
+      "id": "mean",
+      "name": "mean"
+    },
+    {
+      "category": "function",
+      "id": "quaternion",
+      "name": "quaternion"
+    },
+    {
+      "category": "function",
+      "id": "cos",
+      "name": "cos"
+    },
+    {
+      "category": "function",
+      "id": "atan2",
+      "name": "atan2"
+    },
+    {
+      "category": "function",
+      "id": "ceil",
+      "name": "ceil"
+    },
+    {
+      "category": "function",
+      "id": "date",
+      "name": "date"
+    },
+    {
+      "category": "function",
+      "id": "ln",
+      "name": "ln"
+    },
+    {
+      "category": "function",
+      "id": "acos",
+      "name": "acos"
+    },
+    {
+      "category": "function",
+      "id": "vector",
+      "name": "vector"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 0
+}

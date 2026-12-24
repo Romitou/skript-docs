@@ -2680,6 +2680,25 @@
       }
     },
     {
+      "slug": "skript",
+      "name": "Skript",
+      "repo": "SkriptLang/Skript",
+      "tracked": true,
+      "latest": {
+        "generation": "20261224-145258-2.17.1",
+        "release": "2.17.1",
+        "file": "addons/skript/20261224-145258-2.17.1.json",
+        "syntaxCount": 1210,
+        "jarSha256": "",
+        "generatedAt": "2026-12-24T14:52:58Z"
+      },
+      "last": {
+        "generation": "20261224-145258-2.17.1",
+        "release": "2.17.1",
+        "status": "succeeded"
+      }
+    },
+    {
       "slug": "skriptdisplays",
       "name": "SkriptDisplays",
       "repo": "DjDisaster/SkriptDisplays",

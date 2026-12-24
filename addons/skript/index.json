@@ -1,0 +1,46 @@
+{
+  "formatVersion": 1,
+  "slug": "skript",
+  "name": "Skript",
+  "repo": "SkriptLang/Skript",
+  "latest": "20261224-145258-2.17.1",
+  "generations": [
+    {
+      "id": "20261224-145258-2.17.1",
+      "release": {
+        "tag": "2.17.1",
+        "name": "Emergency Patch Release 2.17.1",
+        "url": "https://github.com/SkriptLang/Skript/releases/tag/2.17.1",
+        "publishedAt": "2026-10-21T21:57:36Z"
+      },
+      "assetId": 0,
+      "assetName": "Skript-2.17.1.jar",
+      "jarUrl": "https://repo.skriptlang.org/releases/com/github/SkriptLang/Skript/2.17.1/Skript-2.17.1.jar",
+      "reason": "first generation",
+      "status": "succeeded",
+      "file": "20261224-145258-2.17.1.json",
+      "changes": "20261224-145258-2.17.1.changes.json",
+      "changeSummary": {
+        "added": 1210,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 0
+      },
+      "syntaxCount": 1210,
+      "plugin": {
+        "name": "Skript",
+        "version": "2.17.1",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+      "minecraft": "26.3",
+      "skript": "2.17.1",
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-24T14:52:58Z",
+      "toolchain": "c72422bbecacb6c0",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    }
+  ]
+}
