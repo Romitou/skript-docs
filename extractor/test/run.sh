@@ -92,7 +92,7 @@ if sys.argv[3] == "1":
     assert parsing["patterns"] == [{"pattern": "[the] skmc test answer", "single": True}], parsing
     assert parsing["returns"] == "long" and parsing["changers"] == {}, parsing
     values = event["parsing"]["values"]
-    assert "player" in values and "location" in values and "inventoryaction" not in values, values
+    assert "player" in values and "world" in values and "inventoryaction" not in values, values
     assert kind["codeName"] == "skmctestthing" and "string" not in kind["parsing"]["from"], kind
     checks = json.load(open(sys.argv[2]))
     assert checks["format"] == "skmc-example-check" and checks["formatVersion"] == 1, checks
