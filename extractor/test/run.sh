@@ -85,6 +85,15 @@ stats = export["stats"]
 assert stats["total"] == 5 and stats["undocumented"] == 2 and stats["ambiguous"] in (0, 1), stats
 
 if sys.argv[3] == "1":
+    # What the exporter found out by parsing lines with the add-on.
+    assert effect["parsing"]["patterns"] == [{"pattern": "skmc test shout %string%"}], effect["parsing"]
+    assert "onlyIn" not in effect["parsing"], effect["parsing"]
+    parsing = expression["parsing"]
+    assert parsing["patterns"] == [{"pattern": "[the] skmc test answer", "single": True}], parsing
+    assert parsing["returns"] == "long" and parsing["changers"] == {}, parsing
+    values = event["parsing"]["values"]
+    assert "player" in values and "location" in values and "inventoryaction" not in values, values
+    assert kind["codeName"] == "skmctestthing" and "string" not in kind["parsing"]["from"], kind
     checks = json.load(open(sys.argv[2]))
     assert checks["format"] == "skmc-example-check" and checks["formatVersion"] == 1, checks
     results = {r["category"]: r for r in checks["results"]}
@@ -94,6 +103,7 @@ if sys.argv[3] == "1":
     assert right["status"] == "accepted" and right["context"] == "on load" and "error" not in right, right
     assert wrong["status"] == "refused" and wrong["error"], wrong
 else:
+    assert "parsing" not in effect, "the legacy exporter now fills parsing: test it"
     assert not os.path.exists(sys.argv[2]), "the legacy exporter now checks examples: test it"
 print(f"OK: {stats['total']} elements of {export['source']['plugin']} on Minecraft {export['source']['minecraftVersion']}, Skript {export['source']['skriptVersion']}")
 PY

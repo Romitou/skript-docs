@@ -6,6 +6,7 @@ const (
 	maxEventValues = 1000
 	maxOnlyIn      = 1000
 	maxChangeTypes = 50
+	maxHiddenTypes = 1000
 )
 
 // Parsing is what a parser needs to know of a syntax without having the add-on (SyntaxProbe.java). Types are
@@ -27,9 +28,29 @@ type Parsing struct {
 	Values []string `json:"values,omitzero"`
 	// For a type: whether a value of it can be written as such in a script, the types that can be given instead
 	// of it, and those it can be given instead of.
-	Literals *bool    `json:"literals,omitempty"`
-	From     []string `json:"from,omitzero"`
-	To       []string `json:"to,omitzero"`
+	Literals *bool `json:"literals,omitempty"`
+	// Constants are all the values of a type that has a fixed list of them, as written in a script.
+	Constants []string `json:"constants,omitempty"`
+	// Events are those of Skript in which "event-x" exists for a type x, as in OnlyIn.
+	Events []string `json:"events,omitzero"`
+	From   []string `json:"from,omitzero"`
+	To     []string `json:"to,omitzero"`
+}
+
+// HiddenType is a type that has no documentation.
+type HiddenType struct {
+	CodeName string   `json:"codeName"`
+	Parsing  *Parsing `json:"parsing,omitempty"`
+}
+
+func sanitizedHiddenTypes(types []HiddenType) []HiddenType {
+	var out []HiddenType
+	for _, t := range types {
+		if name := clean(t.CodeName, 128); name != "" && len(out) < maxHiddenTypes {
+			out = append(out, HiddenType{CodeName: name, Parsing: t.Parsing.sanitized(nil)})
+		}
+	}
+	return out
 }
 
 type ParsingPattern struct {
@@ -69,6 +90,10 @@ func (p *Parsing) sanitized(eventRefs map[string]string) *Parsing {
 	}
 	if p.To != nil {
 		out.To = lines(p.To, maxEventValues)
+	}
+	out.Constants = lines(p.Constants, maxEventValues)
+	if p.Events != nil {
+		out.Events = lines(p.Events, maxOnlyIn)
 	}
 	for _, id := range p.OnlyIn {
 		if len(out.OnlyIn) == maxOnlyIn {

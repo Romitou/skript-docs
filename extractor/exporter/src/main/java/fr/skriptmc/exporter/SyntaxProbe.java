@@ -2,6 +2,7 @@ package fr.skriptmc.exporter;
 
 import ch.njol.skript.classes.Changer.ChangeMode;
 import ch.njol.skript.classes.ClassInfo;
+import ch.njol.skript.classes.Parser;
 import ch.njol.skript.command.ScriptCommandEvent;
 import ch.njol.skript.config.Config;
 import ch.njol.skript.doc.DocumentationIdProvider;
@@ -63,6 +64,7 @@ final class SyntaxProbe implements Work {
     private static final int SAMPLES = 6;
     /** For the search of the events a syntax works in, where each one is parsed hundreds of times. */
     private static final int MAX_SEARCH_LINES = 4;
+    private static final int MAX_CONSTANTS = 500;
     private static final String LOAD = "script_loadunload";
 
     private final Queue<BooleanSupplier> steps = new ArrayDeque<>();
@@ -77,7 +79,7 @@ final class SyntaxProbe implements Work {
     private int parses, restricted, unknown;
 
     @SuppressWarnings("unchecked")
-    SyntaxProbe(List<Subject> subjects, Collection<BukkitSyntaxInfos.Event<?>> skriptEvents) {
+    SyntaxProbe(List<Subject> subjects, Map<ClassInfo<?>, JsonObject> types, Collection<BukkitSyntaxInfos.Event<?>> skriptEvents) {
         Map<Set<Class<?>>, Place> byEvents = new LinkedHashMap<>();
         addPlace(byEvents, "skript:#command", "command", List.of(ScriptCommandEvent.class));
         addPlace(byEvents, "skript:#function", "function", List.of(FunctionEvent.class));
@@ -109,6 +111,7 @@ final class SyntaxProbe implements Work {
             if (subject.info() instanceof BukkitSyntaxInfos.Event<?> info)
                 steps.add(once(() -> values(subject.json(), info)));
         }
+        types.forEach((type, json) -> steps.add(once(() -> events(json, type))));
         for (Subject subject : subjects) {
             SyntaxInfo<?> info = subject.info();
             if (load != null && !(info instanceof SyntaxInfo.Structure<?>) && !(info instanceof BukkitSyntaxInfos.Event<?>)
@@ -204,9 +207,42 @@ final class SyntaxProbe implements Work {
             if (special || other.getC().isAssignableFrom(type.getC()) || Converters.converterExists(type.getC(), other.getC()))
                 to.add(other.getCodeName());
         }
+        JsonArray constants = constants(type);
+        if (!constants.isEmpty())
+            parsing.add("constants", constants);
         parsing.add("from", from);
         parsing.add("to", to);
         return parsing;
+    }
+
+    /** How the values of a type that has a fixed list of them are written, when it says so. */
+    @SuppressWarnings("unchecked")
+    private static JsonArray constants(ClassInfo<?> info) {
+        ClassInfo<Object> type = (ClassInfo<Object>) info;
+        JsonArray constants = new JsonArray();
+        Parser<?> parser = type.getParser();
+        if (parser == null || !parser.canParse(ParseContext.DEFAULT))
+            return constants;
+        Set<String> names = new TreeSet<>();
+        try (RetainingLogHandler ignored = SkriptLogger.startRetainingLog()) {
+            Iterator<?> values = type.getC().isEnum() ? List.of(type.getC().getEnumConstants()).iterator()
+                : type.getSupplier() != null ? type.getSupplier().get() : List.of().iterator();
+            for (int i = 0; i < MAX_CONSTANTS && values.hasNext(); i++) {
+                Object value = values.next();
+                Set<String> candidates = new TreeSet<>();
+                candidates.add(((Parser<Object>) parser).toString(value, 0));
+                if (value instanceof Enum<?> constant)
+                    candidates.addAll(List.of(constant.name(), constant.name().toLowerCase(Locale.ENGLISH).replace('_', ' ')));
+                for (String name : candidates) {
+                    if (parser.parse(name, ParseContext.DEFAULT) != null)
+                        names.add(name.toLowerCase(Locale.ENGLISH));
+                }
+            }
+        } catch (RuntimeException | LinkageError e) {
+            // what was found is still right
+        }
+        names.forEach(constants::add);
+        return constants;
     }
 
     private static String codeName(Class<?> type) {
@@ -230,6 +266,17 @@ final class SyntaxProbe implements Work {
 
     // ---------------------------------------------------------------------------------------------
     // What only their code tells
+
+    /** The events of Skript in which "event-x" is a value, for a type x of the add-on. */
+    private void events(JsonObject json, ClassInfo<?> type) {
+        JsonArray events = new JsonArray();
+        for (Place place : places) {
+            if (!Boolean.TRUE.equals(in(place, () -> new EventValueExpression<>(type.getC()).init())))
+                continue;
+            place.ids().stream().filter(id -> id.startsWith("skript:")).forEach(events::add);
+        }
+        json.getAsJsonObject("parsing").add("events", events);
+    }
 
     private void probe(Subject subject) {
         List<String> patterns = List.copyOf(subject.info().patterns());

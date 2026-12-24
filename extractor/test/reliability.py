@@ -14,7 +14,7 @@ arguments = argparse.ArgumentParser(description=__doc__, formatter_class=argpars
 arguments.add_argument("--results", required=True, type=pathlib.Path)
 arguments.add_argument("--engine", required=True)
 arguments.add_argument("--markdown", type=pathlib.Path)
-arguments.add_argument("--errors", help="list the differences of this add-on")
+arguments.add_argument("--errors", help="list the differences of this add-on, or of all")
 arguments.add_argument("--only", help="only this add-on")
 arguments.add_argument("--refused", type=int, default=300, help="most refused scripts to compare for each add-on")
 options = arguments.parse_args()
@@ -66,9 +66,9 @@ for folder in sorted(options.results.iterdir()):
     counts, differences = compare(folder.name, sample(tries))
     everything += counts
     rows.append((folder.name, counts))
-    if options.errors == folder.name:
+    if options.errors in (folder.name, "all"):
         for script, accepted, errors in differences:
-            print("MISSED ERROR" if accepted else "WRONG ERROR", errors[:1], "\n" + script + "\n")
+            print(folder.name, "MISSED ERROR" if accepted else "WRONG ERROR", errors[:1], "\n" + script + "\n")
 
 
 def line(name, counts):

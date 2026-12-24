@@ -150,6 +150,36 @@ Les `id` sont ceux de la documentation de Skript (`DocumentationIdProvider` : no
 « Mongo Keys »). `stats.ambiguous` compte les éléments attribués sans autre preuve (voir
 [Attribution](#attribution-des-syntaxes)).
 
+#### `parsing`
+
+Pour un programme qui lit des scripts sans avoir l'add-on (l'éditeur de skript-mc.fr), chaque élément
+sauf les fonctions a un champ `parsing`. L'exporteur le remplit en faisant lire à Skript des lignes
+fabriquées d'après les motifs, avec le vrai add-on (`SyntaxProbe.java`) : rien n'est exécuté.
+
+```json
+{ "id": "ExprLastMongoError", "parsing": {
+    "patterns": [{ "pattern": "[the] last mongo[(sk|db)] error", "single": true }],
+    "returns": "string", "changers": { "set": ["string"], "reset": [] }, "onlyIn": ["mongo_command_failed", "skript:join"] } }
+```
+
+- `patterns` : les motifs tels que l'add-on les enregistre, avec les noms de code des types
+  (`offlineplayer`, `offlineplayers` au pluriel) ; `single` : l'expression donne une seule valeur quand
+  on lui en donne de seules ;
+- `body` : `required` pour une section, `optional` si elle s'emploie aussi sans rien dessous ;
+- `returns`, `changers` : le type rendu, et les types acceptés par chaque modification possible ;
+- `onlyIn` : les seuls événements où la syntaxe marche. Un `id` d'événement de cet add-on, ou
+  `skript:` et celui d'un événement de Skript, `skript:#command`, `skript:#function`, `skript:#section`
+  (seulement sous une section de l'add-on) ;
+- `values` (événements) : les types `x` pour lesquels `event-x` existe ;
+- `codeName` (à côté de `parsing`), `literals`, `constants`, `from`, `to`, `events` (types) : le nom de
+  code, si une valeur s'écrit telle quelle dans un script, la liste des valeurs quand elle est fixe, les
+  types acceptés à la place de celui-ci et ceux qu'il remplace, les événements de Skript où
+  `event-<type>` existe. `hiddenTypes`, à la racine, dit la même chose des types sans documentation, qui
+  ne comptent pas dans les statistiques.
+
+Un champ absent veut dire « on ne sait pas », jamais « non ». Tout `parsing` manque pour les générations
+d'avant et pour les images de repli de Skript < 2.14. Il n'entre pas dans les changelogs.
+
 ### `addons/<slug>/<génération>.changes.json`
 
 Le changelog d'une génération réussie, par rapport à la génération réussie précédente de l'add-on
@@ -386,6 +416,17 @@ bibliothèques au plus, sans intervalle de versions ; un échec donne `LIBRARY_D
 3. Un dépôt public sans activité pendant 60 jours voit ses workflows planifiés désactivés par
    GitHub : `status.json`, réécrit chaque mois, produit au moins un commit par mois.
 
+### Nouvelle information dans les exports
+
+Quand l'exporteur en dit plus, augmenter `revision` dans `extractor/images.json` : les tags des images ne
+changent pas, mais tous les add-ons sont extraits de nouveau (20 par passage). Attendre que le workflow
+d'images ait fini avant le passage suivant, qui prendrait sinon les anciennes.
+
+### Fiabilité par add-on
+
+`extractor/test/reliability.py` compare un moteur qui ne connaît que les exports aux vrais add-ons, sur
+leurs propres exemples ; le mode d'emploi est en tête du script. Derniers résultats : [RELIABILITY.md](RELIABILITY.md).
+
 ### Nouvelle version de Skript ou de Minecraft
 
 Modifier `extractor/images.json`. Le workflow d'images reconstruit, recalcule la référence de
@@ -430,7 +471,7 @@ SCANNER_IMAGE_REPOSITORY=skript-docs-extractor ./scanner-bin extract --job "$(jq
 `validate --check-repos` vérifie aussi que les projets Modrinth existent.
 Variables d'`extract` : `SCANNER_IMAGE_REPOSITORY` (images locales), `SCANNER_ALLOWED_HOSTS` (hôtes
 de téléchargement, ceux de GitHub et `cdn.modrinth.com` par défaut), `SCANNER_MAX_JAR_MB` (64), `SCANNER_TIMEOUT` (4m, par image ;
-le contrôle des exemples s'arrête de lui-même après 90 s, et au plus tard 170 s après le démarrage du serveur),
+l'étude des syntaxes s'arrête d'elle-même après 45 s, le contrôle des exemples après 90 s, et au plus tard 170 s après le démarrage du serveur),
 `SCANNER_TOTAL_TIMEOUT` (10m, toutes les images d'un add-on),
 `SCANNER_MEMORY` (1536m), `SCANNER_CPUS` (2), `SCANNER_DOCKER_RUNTIME` (par exemple `runsc`),
 `SCANNER_MAVEN_IMAGE` (`maven:3.9-eclipse-temurin-21`) et `SCANNER_MAVEN_DOCKER_ARGS` (arguments de

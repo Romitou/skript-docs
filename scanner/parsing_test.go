@@ -12,7 +12,7 @@ func TestParsingIsSanitized(t *testing.T) {
 	}
 	raw := `{"patterns": [{"pattern": "wake\u0007 %robots%", "single": false, "extra": 1}, {"pattern": ""}],
 		"body": "none", "returns": "robot", "changers": {"set": ["strings"], "reset": [], "explode": ["x"]},
-		"onlyIn": ["#1", "#9", "skript:join", "elsewhere"], "values": [], "literals": false, "from": ["string"], "to": []}`
+		"onlyIn": ["#1", "#9", "skript:join", "elsewhere"], "values": [], "literals": false, "from": ["string"], "to": [], "constants": ["a\u0007"], "events": []}`
 	if err := json.Unmarshal([]byte(raw), &parsing); err != nil {
 		t.Fatal(err)
 	}
@@ -21,7 +21,7 @@ func TestParsingIsSanitized(t *testing.T) {
 		t.Fatal(err)
 	}
 	want := `{"patterns":[{"pattern":"wake %robots%","single":false}],"returns":"robot","changers":{"reset":[],"set":["strings"]},` +
-		`"onlyIn":["robot-boot","skript:join"],"values":[],"literals":false,"from":["string"],"to":[]}`
+		`"onlyIn":["robot-boot","skript:join"],"values":[],"literals":false,"constants":["a"],"events":[],"from":["string"],"to":[]}`
 	if string(got) != want {
 		t.Errorf("got  %s\nwant %s", got, want)
 	}

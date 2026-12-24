@@ -46,8 +46,10 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
 import java.util.TreeSet;
@@ -170,6 +172,7 @@ final class SyntaxExporter {
         root.add("structures", elements(registry.syntaxes(SyntaxRegistry.STRUCTURE), SyntaxRegistry.STRUCTURE.name(), baseline));
         root.add("events", events(registry.syntaxes(BukkitSyntaxInfos.Event.KEY), baseline));
         root.add("types", types(baseline));
+        root.add("hiddenTypes", hiddenTypes);
         root.add("functions", functions(baseline));
 
         int total = 0;
@@ -200,7 +203,7 @@ final class SyntaxExporter {
             .<BukkitSyntaxInfos.Event<?>>map(info -> info)
             .filter(info -> providedBy(info.type()) == skriptPlugin && subjects.stream().noneMatch(subject -> subject.info() == info))
             .toList();
-        return new SyntaxProbe(subjects, skriptEvents);
+        return new SyntaxProbe(subjects, exportedTypes, skriptEvents);
     }
 
     private static Plugin findPlugin(String name) {
@@ -448,6 +451,10 @@ final class SyntaxExporter {
         return array;
     }
 
+    /** The types without documentation: only for who reads the patterns that use them. */
+    private final JsonArray hiddenTypes = new JsonArray();
+    private final Map<ClassInfo<?>, JsonObject> exportedTypes = new LinkedHashMap<>();
+
     private JsonArray types(Set<String> baseline) {
         JsonArray array = new JsonArray();
         for (ClassInfo<?> info : Classes.getClassInfos()) {
@@ -465,8 +472,14 @@ final class SyntaxExporter {
                         skippedOther++;
                     return;
                 }
-                if (!info.hasDocs())
+                if (!info.hasDocs()) {
+                    JsonObject hidden = new JsonObject();
+                    hidden.addProperty("codeName", info.getCodeName());
+                    hidden.add("parsing", SyntaxProbe.describe(info));
+                    hiddenTypes.add(hidden);
+                    exportedTypes.put(info, hidden);
                     return;
+                }
                 JsonObject json = new JsonObject();
                 json.addProperty("id", safeId(() -> DocumentationIdProvider.getId(info), info.getCodeName()));
                 json.addProperty("name", Objects.requireNonNullElse(info.getDocName(), info.getCodeName()));
@@ -479,6 +492,7 @@ final class SyntaxExporter {
                 json.add("requiredPlugins", array(info.getRequiredPlugins()));
                 json.addProperty("codeName", info.getCodeName());
                 json.add("parsing", SyntaxProbe.describe(info));
+                exportedTypes.put(info, json);
                 array.add(json);
             });
         }

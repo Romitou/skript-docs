@@ -37,8 +37,10 @@ type Export struct {
 	Structures    []Item       `json:"structures"`
 	Types         []Item       `json:"types"`
 	Functions     []Item       `json:"functions"`
-	Warnings      []string     `json:"warnings"`
-	Stats         ExportStats  `json:"stats"`
+	// HiddenTypes are those the add-on does not document: only of use with Parsing, and not counted.
+	HiddenTypes []HiddenType `json:"hiddenTypes,omitempty"`
+	Warnings    []string     `json:"warnings"`
+	Stats       ExportStats  `json:"stats"`
 }
 
 type ExportSource struct {
@@ -121,6 +123,7 @@ func sanitizeExport(raw []byte) (Export, map[string][]string, error) {
 			item.Parsing = item.Parsing.sanitized(eventRefs)
 		}
 	}
+	e.HiddenTypes = sanitizedHiddenTypes(e.HiddenTypes)
 	e.Language = "en"
 	e.Source = ExportSource{
 		Plugin:           clean(e.Source.Plugin, 128),
