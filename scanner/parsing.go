@@ -1,0 +1,75 @@
+package main
+
+import "strings"
+
+const (
+	maxEventValues = 1000
+	maxOnlyIn      = 1000
+	maxChangeTypes = 50
+)
+
+// Parsing is what a parser needs to know of a syntax without having the add-on (SyntaxProbe.java). Types are
+// code names here ("offlineplayer", "offlineplayers" for several values). A missing field means unknown.
+type Parsing struct {
+	// Patterns are those the add-on registered: with code names, optional types ("-") and parse marks.
+	Patterns []ParsingPattern `json:"patterns,omitempty"`
+	// Body is "required" for a section, "optional" for one that also works without anything under it.
+	Body string `json:"body,omitempty"`
+	// Returns is the type of an expression.
+	Returns string `json:"returns,omitempty"`
+	// Changers are the ways an expression can be changed (set, add, remove, reset...), with the types each one takes.
+	Changers map[string][]string `json:"changers,omitzero"`
+	// OnlyIn lists the events a syntax works in, when it does not work everywhere: ids of this add-on's events,
+	// "skript:<id>" for Skript's, "skript:#command" and "skript:#function".
+	OnlyIn []string `json:"onlyIn,omitempty"`
+	// Values are the types x for which "event-x" exists in an event.
+	Values []string `json:"values,omitzero"`
+}
+
+type ParsingPattern struct {
+	Pattern string `json:"pattern"`
+	// Single is whether the expression gives a single value, when it is given single ones.
+	Single *bool `json:"single,omitempty"`
+}
+
+var changeModes = map[string]bool{"set": true, "add": true, "remove": true, "remove_all": true, "delete": true, "reset": true}
+
+func (p *Parsing) sanitized(eventRefs map[string]string) *Parsing {
+	if p == nil {
+		return nil
+	}
+	out := &Parsing{Returns: clean(p.Returns, 128)}
+	for _, pattern := range p.Patterns {
+		if text := clean(pattern.Pattern, maxLineLength); text != "" && len(out.Patterns) < maxPatternsPerItem {
+			out.Patterns = append(out.Patterns, ParsingPattern{Pattern: text, Single: pattern.Single})
+		}
+	}
+	if p.Body == "required" || p.Body == "optional" {
+		out.Body = p.Body
+	}
+	if p.Changers != nil {
+		out.Changers = map[string][]string{}
+		for mode, types := range p.Changers {
+			if changeModes[mode] {
+				out.Changers[mode] = lines(types, maxChangeTypes)
+			}
+		}
+	}
+	if p.Values != nil {
+		out.Values = lines(p.Values, maxEventValues)
+	}
+	for _, id := range p.OnlyIn {
+		if len(out.OnlyIn) == maxOnlyIn {
+			break
+		}
+		if strings.HasPrefix(id, "#") {
+			id = eventRefs[id]
+		} else if !strings.HasPrefix(id, "skript:") {
+			continue
+		}
+		if id = clean(id, 128); id != "" {
+			out.OnlyIn = append(out.OnlyIn, id)
+		}
+	}
+	return out
+}

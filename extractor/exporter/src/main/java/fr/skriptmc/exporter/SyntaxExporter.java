@@ -88,6 +88,8 @@ final class SyntaxExporter {
     private final Plugin skriptPlugin = Bukkit.getPluginManager().getPlugin("Skript");
     private final List<String> warnings = new ArrayList<>();
     private Plugin target;
+    /** The exported elements that {@link SyntaxProbe} completes. */
+    private final List<SyntaxProbe.Subject> subjects = new ArrayList<>();
     private int ambiguous;
     private int skippedOther;
     private int undocumented;
@@ -190,6 +192,15 @@ final class SyntaxExporter {
         root.add("warnings", warningArray);
         logger.info("Exported " + total + " elements of " + target.getName());
         return root;
+    }
+
+    /** What is left to find out about the elements of the last export. */
+    SyntaxProbe probe() {
+        List<BukkitSyntaxInfos.Event<?>> skriptEvents = Skript.instance().syntaxRegistry().syntaxes(BukkitSyntaxInfos.Event.KEY).stream()
+            .<BukkitSyntaxInfos.Event<?>>map(info -> info)
+            .filter(info -> providedBy(info.type()) == skriptPlugin && subjects.stream().noneMatch(subject -> subject.info() == info))
+            .toList();
+        return new SyntaxProbe(subjects, skriptEvents);
     }
 
     private static Plugin findPlugin(String name) {
@@ -317,8 +328,10 @@ final class SyntaxExporter {
                 continue;
             try {
                 JsonObject element = annotatedElement(info);
-                if (element != null)
-                    array.add(element);
+                if (element == null)
+                    continue;
+                array.add(element);
+                subjects.add(new SyntaxProbe.Subject(element, info));
             } catch (RuntimeException | LinkageError e) {
                 warnings.add("Skipped " + info.type().getName() + ", its documentation could not be read: " + e);
             }
@@ -429,6 +442,7 @@ final class SyntaxExporter {
                         cancellable = true;
                 json.addProperty("cancellable", cancellable);
                 array.add(json);
+                subjects.add(new SyntaxProbe.Subject(json, info));
             });
         }
         return array;

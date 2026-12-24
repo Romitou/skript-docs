@@ -98,7 +98,8 @@ func Diff(previous *Export, current Export) Changes {
 	return changes
 }
 
-// changedFields names the fields of a syntax that differ between two exports.
+// changedFields names the fields of a syntax that differ between two exports. Parsing is not one of them: it
+// follows from the patterns and from what the exporter can find out, and is no news for a reader.
 func changedFields(a, b Item) []string {
 	var fields []string
 	add := func(name string, differs bool) {

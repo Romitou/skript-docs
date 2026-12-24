@@ -20,6 +20,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.IdentityHashMap;
+import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
@@ -34,7 +35,7 @@ import java.util.regex.Pattern;
  * An example is accepted when Skript finds no error in it. Most are extracts ("send ..."): those are tried in
  * several events, first Skript's most common ones, then the add-on's own as long as there is time.
  */
-final class ExampleChecker {
+final class ExampleChecker implements Work {
 
     static final int FORMAT_VERSION = 1;
 
@@ -43,6 +44,8 @@ final class ExampleChecker {
     private static final int MAX_OWN_EVENTS = 60;
     private static final int MAX_ERROR = 500;
 
+    /** Every script that was read, and whether it had no error. */
+    private static final Map<String, Boolean> tries = new LinkedHashMap<>();
     private static int parses;
     private static long parseNanos;
 
@@ -80,6 +83,7 @@ final class ExampleChecker {
             List<String> found = parse(script);
             parseNanos += System.nanoTime() - start;
             parses++;
+            tries.putIfAbsent(script, found.isEmpty());
             if (errors == null || found.size() < errors.size() || context == null && found.size() == errors.size()) {
                 errors = found;
                 context = wanted;
@@ -192,7 +196,8 @@ final class ExampleChecker {
     }
 
     /** Checks examples for about {@code millis}, in every event before the next. Returns whether some are left. */
-    boolean work(long millis) {
+    @Override
+    public boolean work(long millis) {
         long end = System.currentTimeMillis() + millis;
         while (context < contexts.size() && !tasks.isEmpty()) {
             currentSince = System.currentTimeMillis();
@@ -211,9 +216,22 @@ final class ExampleChecker {
     }
 
     /** How long the example being read has taken so far, in milliseconds. */
-    long stuckFor() {
+    @Override
+    public long stuckFor() {
         long since = currentSince;
         return since == 0 ? 0 : System.currentTimeMillis() - since;
+    }
+
+    /** The scripts that were read and what the add-on makes of each, to compare another parser with it. */
+    static JsonArray tries() {
+        JsonArray array = new JsonArray();
+        tries.forEach((script, accepted) -> {
+            JsonObject json = new JsonObject();
+            json.addProperty("script", script);
+            json.addProperty("accepted", accepted);
+            array.add(json);
+        });
+        return array;
     }
 
     private boolean triedIn(int task, int context) {
@@ -221,8 +239,9 @@ final class ExampleChecker {
     }
 
     /** How far it went, for the log. */
-    String progress() {
-        return tasks.size() + " examples, " + parses + " scripts read in " + parseNanos / 1_000_000 + " ms, "
+    @Override
+    public String progress() {
+        return "Checked " + tasks.size() + " examples, " + parses + " scripts read in " + parseNanos / 1_000_000 + " ms, "
             + Math.min(context, contexts.size()) + " of " + contexts.size() + " contexts";
     }
 

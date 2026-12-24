@@ -26,6 +26,9 @@ func (i Image) MaxClassVersion() int {
 // ImagesFile is extractor/images.json, also read by the images workflow, which builds and
 // publishes one image per entry.
 type ImagesFile struct {
+	// Revision only makes the file, hence the toolchain, different: raised when the exporter finds out more, so
+	// that every add-on is extracted again.
+	Revision   int    `json:"revision,omitempty"`
 	Repository string `json:"repository"`
 	Images     []struct {
 		Minecraft string `json:"minecraft"`

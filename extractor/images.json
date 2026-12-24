@@ -1,4 +1,5 @@
 {
+  "revision": 2,
   "repository": "ghcr.io/romitou/skript-docs-extractor",
   "images": [
     { "minecraft": "26.3", "java": "25", "skript": "2.17.1" },

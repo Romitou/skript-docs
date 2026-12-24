@@ -67,6 +67,10 @@ type Item struct {
 	Deprecated      bool     `json:"deprecated,omitempty"`
 	ReturnType      string   `json:"returnType,omitempty"`
 	Cancellable     bool     `json:"cancellable,omitempty"`
+	// CodeName is the name of a type in the patterns of Parsing.
+	CodeName string `json:"codeName,omitempty"`
+	// Parsing is for programs that read scripts. Absent from the images of exporter-legacy.
+	Parsing *Parsing `json:"parsing,omitempty"`
 }
 
 var ErrInvalidExport = errors.New("INVALID_EXPORT")
@@ -103,9 +107,19 @@ func sanitizeExport(raw []byte) (Export, map[string][]string, error) {
 		return e, nil, fmt.Errorf("%w: %d syntaxes, at most %d", ErrInvalidExport, total, MaxSyntaxes)
 	}
 
+	eventRefs := map[string]string{} // "#3", as the exporter names the add-on's events → the published id
 	s := sanitizer{seen: map[string]string{}, ids: map[string][]string{}}
 	for _, c := range categories {
 		*c.items = s.items(*c.items, c.name)
+		if c.name == "event" {
+			for i, id := range s.ids["event"] {
+				eventRefs[fmt.Sprintf("#%d", i)] = id
+			}
+		}
+		for i := range *c.items {
+			item := &(*c.items)[i]
+			item.Parsing = item.Parsing.sanitized(eventRefs)
+		}
 	}
 	e.Language = "en"
 	e.Source = ExportSource{
@@ -171,6 +185,8 @@ func (s *sanitizer) items(items []Item, category string) []Item {
 			Deprecated:      item.Deprecated,
 			ReturnType:      clean(item.ReturnType, 128),
 			Cancellable:     item.Cancellable,
+			CodeName:        clean(item.CodeName, 128),
+			Parsing:         item.Parsing,
 		})
 	}
 	return out
