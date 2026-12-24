@@ -478,6 +478,7 @@ final class SyntaxExporter {
                 json.add("since", array(info.getSince() == null ? null : new String[]{info.getSince()}));
                 json.add("requiredPlugins", array(info.getRequiredPlugins()));
                 json.addProperty("codeName", info.getCodeName());
+                json.add("parsing", SyntaxProbe.describe(info));
                 array.add(json);
             });
         }

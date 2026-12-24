@@ -44,7 +44,9 @@ final class ExampleChecker implements Work {
     private static final int MAX_OWN_EVENTS = 60;
     private static final int MAX_ERROR = 500;
 
-    /** Every script that was read, and whether it had no error. */
+    private static final String CRASH = "Skript or the add-on failed on it: ";
+    private static final Pattern COMMAND = Pattern.compile("(?m)^(command\\s+/?[^\\s:]+)");
+    /** Every script that was read, and whether it had no error. Without those that made something fail. */
     private static final Map<String, Boolean> tries = new LinkedHashMap<>();
     private static int parses;
     private static long parseNanos;
@@ -83,7 +85,8 @@ final class ExampleChecker implements Work {
             List<String> found = parse(script);
             parseNanos += System.nanoTime() - start;
             parses++;
-            tries.putIfAbsent(script, found.isEmpty());
+            if (found.stream().noneMatch(error -> error.startsWith(CRASH)))
+                tries.putIfAbsent(script, found.isEmpty());
             if (errors == null || found.size() < errors.size() || context == null && found.size() == errors.size()) {
                 errors = found;
                 context = wanted;
@@ -262,6 +265,12 @@ final class ExampleChecker implements Work {
 
     /** The errors of a script, found as when Skript loads one, up to the moment it would register it. */
     private static List<String> parse(String code) {
+        // Many examples define the same command, which Skript may still know from the previous one.
+        String suffix = "skmc" + parses;
+        return check(COMMAND.matcher(code).replaceAll("$1" + suffix)).stream().map(error -> error.replace(suffix, "")).toList();
+    }
+
+    private static List<String> check(String code) {
         ParserInstance parser = ParserInstance.get();
         List<Structure> structures = new ArrayList<>();
         List<Structure> loaded = new ArrayList<>();
@@ -299,7 +308,7 @@ final class ExampleChecker implements Work {
                 if (structures.isEmpty())
                     errors.add("Nothing in it is a structure (event, command...).");
             } catch (IOException | RuntimeException | LinkageError | StackOverflowError e) {
-                errors.add("Skript or the add-on failed on it: " + e);
+                errors.add(CRASH + e);
             } finally {
                 for (Structure structure : loaded) {
                     try {

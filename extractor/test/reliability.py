@@ -16,6 +16,7 @@ arguments.add_argument("--engine", required=True)
 arguments.add_argument("--markdown", type=pathlib.Path)
 arguments.add_argument("--errors", help="list the differences of this add-on")
 arguments.add_argument("--only", help="only this add-on")
+arguments.add_argument("--refused", type=int, default=300, help="most refused scripts to compare for each add-on")
 options = arguments.parse_args()
 
 opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
@@ -43,6 +44,13 @@ def compare(slug, tries):
     return counts, differences
 
 
+def sample(tries):
+    """All the accepted scripts, and refused ones taken evenly: an example is refused in most of the events."""
+    accepted, refused = [t for t in tries if t["accepted"]], [t for t in tries if not t["accepted"]]
+    step = max(1, len(refused) / options.refused)
+    return accepted + [refused[int(i * step)] for i in range(min(len(refused), options.refused))]
+
+
 def percent(part, total):
     return f"{100 * part / total:.0f} %" if total else "–"
 
@@ -55,7 +63,7 @@ for folder in sorted(options.results.iterdir()):
     tries = json.loads(path.read_text())
     if not tries:
         continue
-    counts, differences = compare(folder.name, tries)
+    counts, differences = compare(folder.name, sample(tries))
     everything += counts
     rows.append((folder.name, counts))
     if options.errors == folder.name:
@@ -65,14 +73,14 @@ for folder in sorted(options.results.iterdir()):
 
 def line(name, counts):
     right, wrong = counts[True, True] + counts[True, False], counts[False, True] + counts[False, False]
-    agreed = counts[True, True] + counts[False, False]
-    return (f"| {name} | {right + wrong} | {percent(agreed, right + wrong)} | {percent(counts[True, True], right)} ({counts[True, False]}) "
+    return (f"| {name} | {right + wrong} | {percent(counts[True, True], right)} ({counts[True, False]}) "
             f"| {percent(counts[False, False], wrong)} ({counts[False, True]}) |")
 
 
 rows.sort(key=lambda row: (-sum(row[1].values()), row[0]))
-table = ["| Add-on | Scripts | Même verdict | Scripts justes acceptés (erreurs à tort) | Scripts faux refusés (erreurs manquées) |",
-         "|---|---|---|---|---|", line("**Total**", everything)] + [line(*row) for row in rows]
+table = ["| Add-on | Scripts | Scripts justes acceptés (erreurs à tort) | Scripts faux refusés (erreurs manquées) |",
+         "|---|---|---|---|", line("**Total**", everything)] + [line(*row) for row in rows]
 if options.markdown:
     options.markdown.write_text("\n".join(table) + "\n")
-print("\n".join(table))
+if not options.errors:
+    print("\n".join(table))

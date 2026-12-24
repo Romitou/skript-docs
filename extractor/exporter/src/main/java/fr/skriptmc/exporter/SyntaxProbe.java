@@ -10,9 +10,11 @@ import ch.njol.skript.lang.Expression;
 import ch.njol.skript.expressions.base.EventValueExpression;
 import ch.njol.skript.expressions.base.SectionExpression;
 import ch.njol.skript.lang.Section;
+import ch.njol.skript.lang.ParseContext;
 import ch.njol.skript.lang.SkriptParser;
 import ch.njol.skript.lang.SyntaxElement;
 import ch.njol.skript.lang.function.FunctionEvent;
+import ch.njol.skript.lang.TriggerSection;
 import ch.njol.skript.lang.parser.ParserInstance;
 import ch.njol.skript.log.RetainingLogHandler;
 import ch.njol.skript.log.SkriptLogger;
@@ -23,6 +25,7 @@ import com.google.gson.JsonObject;
 import org.bukkit.event.Event;
 import org.skriptlang.skript.bukkit.registration.BukkitSyntaxInfos;
 import org.skriptlang.skript.lang.script.Script;
+import org.skriptlang.skript.lang.converter.Converters;
 import org.skriptlang.skript.registration.SyntaxInfo;
 
 import java.util.ArrayDeque;
@@ -66,6 +69,9 @@ final class SyntaxProbe implements Work {
     private final Script script = new Script(new Config("probe.sk", null), List.of());
     private final List<Place> places = new ArrayList<>();
     private Place load;
+    /** Those of the add-on: never parsed, they only stand for themselves. */
+    private final List<TriggerSection> sections = new ArrayList<>();
+    private List<TriggerSection> currentSections = List.of();
     private volatile long currentSince;
     private final Map<String, Integer> failures = new TreeMap<>();
     private int parses, restricted, unknown;
@@ -95,6 +101,10 @@ final class SyntaxProbe implements Work {
 
         for (Subject subject : subjects)
             steps.add(once(() -> describe(subject)));
+        for (Subject subject : subjects) {
+            if (Section.class.isAssignableFrom(subject.info().type()))
+                steps.add(once(() -> sections.add((TriggerSection) subject.info().instance())));
+        }
         for (Subject subject : subjects) {
             if (subject.info() instanceof BukkitSyntaxInfos.Event<?> info)
                 steps.add(once(() -> values(subject.json(), info)));
@@ -178,6 +188,27 @@ final class SyntaxProbe implements Work {
             parsing.addProperty("returns", codeName(expression.returnType()));
     }
 
+    /** What the values of a type can be made from, and used as. */
+    static JsonObject describe(ClassInfo<?> type) {
+        JsonObject parsing = new JsonObject();
+        parsing.addProperty("literals", type.getParser() != null && type.getParser().canParse(ParseContext.DEFAULT));
+        JsonArray from = new JsonArray();
+        JsonArray to = new JsonArray();
+        for (ClassInfo<?> other : Classes.getClassInfos()) {
+            if (other == type || other.getC() == Object.class)
+                continue;
+            boolean special = type.getC().isAssignableFrom(other.getC());
+            if (special || Converters.converterExists(other.getC(), type.getC()))
+                from.add(other.getCodeName());
+            // a value of a type may be one of a more special type
+            if (special || other.getC().isAssignableFrom(type.getC()) || Converters.converterExists(type.getC(), other.getC()))
+                to.add(other.getCodeName());
+        }
+        parsing.add("from", from);
+        parsing.add("to", to);
+        return parsing;
+    }
+
     private static String codeName(Class<?> type) {
         String name = Classes.getSuperClassInfo(type.isArray() ? type.getComponentType() : type).getCodeName();
         return type.isArray() ? Utils.toEnglishPlural(name) : name;
@@ -231,17 +262,37 @@ final class SyntaxProbe implements Work {
             }
             if (++next[0] < places.size())
                 return false;
+            JsonArray ids = new JsonArray();
             if (works.isEmpty()) {
-                unknown++; // it needs something else than an event
+                if (search.stream().noneMatch(line -> worksInSection(subject.info(), line))) {
+                    unknown++; // it needs something else
+                    return true;
+                }
+                restricted++;
+                ids.add("skript:#section");
+                subject.json().getAsJsonObject("parsing").add("onlyIn", ids);
                 return true;
             }
             restricted++;
-            JsonArray ids = new JsonArray();
             works.forEach(found -> found.ids().forEach(ids::add));
             subject.json().getAsJsonObject("parsing").add("onlyIn", ids);
             learn(subject, lines, works.getFirst());
             return true;
         });
+    }
+
+    /** Whether it can be used under a section of the add-on, while it cannot in any event. */
+    private boolean worksInSection(SyntaxInfo<?> info, String line) {
+        for (TriggerSection section : sections) {
+            currentSections = List.of(section);
+            try {
+                if (parse(info, line, load) != null)
+                    return true;
+            } finally {
+                currentSections = List.of();
+            }
+        }
+        return false;
     }
 
     /** Parses lines in a place, and records what the parsed expressions say of themselves. */
@@ -308,6 +359,8 @@ final class SyntaxProbe implements Work {
             parser.setActive(script);
             try {
                 parser.setCurrentEvent(place.name(), place.events());
+                if (!currentSections.isEmpty())
+                    parser.setCurrentSections(new ArrayList<>(currentSections));
                 return action.get();
             } catch (RuntimeException | LinkageError | StackOverflowError | AssertionError e) {
                 return null;
