@@ -6,6 +6,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"regexp"
 	"strings"
 	"unicode/utf8"
 )
@@ -145,11 +146,28 @@ type sanitizer struct {
 	warnings []string
 }
 
+// untranslatedType is how Skript calls a type to which its add-on gave no name: the key of the missing
+// translation, "types.bungeeplayer".
+var untranslatedType = regexp.MustCompile(`(^|[^\w.])types\.([a-zA-Z])`)
+
+// readableType only leaves the code name of such types: "%types.bungeeplayer%" becomes "%bungeeplayer%".
+func readableType(text string) string {
+	return untranslatedType.ReplaceAllString(text, "$1$2")
+}
+
+func readableTypes(patterns []string) []string {
+	out := make([]string, len(patterns))
+	for i, pattern := range patterns {
+		out[i] = readableType(pattern)
+	}
+	return out
+}
+
 func (s *sanitizer) items(items []Item, category string) []Item {
 	out := []Item{}
 	for _, item := range items {
 		id := clean(item.ID, 1000)
-		patterns := lines(item.Patterns, maxPatternsPerItem)
+		patterns := readableTypes(lines(item.Patterns, maxPatternsPerItem))
 		if id == "" || len(patterns) == 0 {
 			s.warnings = append(s.warnings, fmt.Sprintf("Dropped an element of category %s without id or pattern (%q).", category, clean(item.Name, 100)))
 			s.ids[category] = append(s.ids[category], "")
@@ -186,7 +204,7 @@ func (s *sanitizer) items(items []Item, category string) []Item {
 			RequiredPlugins: lines(item.RequiredPlugins, 20),
 			Keywords:        lines(item.Keywords, 50),
 			Deprecated:      item.Deprecated,
-			ReturnType:      clean(item.ReturnType, 128),
+			ReturnType:      readableType(clean(item.ReturnType, 128)),
 			Cancellable:     item.Cancellable,
 			CodeName:        clean(item.CodeName, 128),
 			Parsing:         item.Parsing,

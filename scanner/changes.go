@@ -99,7 +99,8 @@ func Diff(previous *Export, current Export) Changes {
 }
 
 // changedFields names the fields of a syntax that differ between two exports. Parsing is not one of them: it
-// follows from the patterns and from what the exporter can find out, and is no news for a reader.
+// follows from the patterns and from what the exporter can find out, and is no news for a reader. Nor are the
+// names of untranslated types, which old exports did not clean.
 func changedFields(a, b Item) []string {
 	var fields []string
 	add := func(name string, differs bool) {
@@ -110,13 +111,13 @@ func changedFields(a, b Item) []string {
 	add("name", a.Name != b.Name)
 	add("documented", a.Documented != b.Documented)
 	add("description", !slices.Equal(a.Description, b.Description))
-	add("patterns", !slices.Equal(a.Patterns, b.Patterns))
+	add("patterns", !slices.Equal(readableTypes(a.Patterns), readableTypes(b.Patterns)))
 	add("examples", !slices.Equal(a.Examples, b.Examples))
 	add("since", !slices.Equal(a.Since, b.Since))
 	add("requiredPlugins", !slices.Equal(a.RequiredPlugins, b.RequiredPlugins))
 	add("keywords", !slices.Equal(a.Keywords, b.Keywords))
 	add("deprecated", a.Deprecated != b.Deprecated)
-	add("returnType", a.ReturnType != b.ReturnType)
+	add("returnType", readableType(a.ReturnType) != readableType(b.ReturnType))
 	add("cancellable", a.Cancellable != b.Cancellable)
 	return fields
 }
