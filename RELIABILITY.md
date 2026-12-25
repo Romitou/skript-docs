@@ -1,9 +1,9 @@
 # Fiabilité du moteur par add-on
 
 Le moteur du site (SkriptStandalone) ne contient pas les add-ons : il ne connaît que les exports de ce
-dépôt. Ce tableau compare ses réponses à celles des vrais add-ons, le 24 décembre 2026.
+dépôt. Ce tableau compare ses réponses à celles des vrais add-ons, le 25 décembre 2026.
 
-**Sur 5216 scripts et 61 add-ons : 98 % des scripts justes sont acceptés, 97 % des scripts faux sont refusés.**
+**Sur 5216 scripts et 61 add-ons : 99 % des scripts justes sont acceptés, 97 % des scripts faux sont refusés.**
 
 ## Lire le tableau
 
@@ -16,15 +16,15 @@ add-on, installé sur un serveur Paper, a dit s'il l'accepte ; le moteur répond
 
 | Add-on | Scripts | Justes acceptés (erreurs à tort) | Faux refusés (erreurs manquées) |
 |---|---:|---:|---:|
-| **Total** | 5216 | 98 % (24) | 97 % (101) |
-| lusk | 470 | 99 % (3) | 92 % (16) |
+| **Total** | 5216 | 99 % (23) | 97 % (101) |
+| lusk | 470 | 99 % (2) | 92 % (16) |
 | displayentityutils | 320 | 100 % (0) | 100 % (0) |
 | skonic | 274 | 99 % (1) | 100 % (0) |
 | funnyskaddon | 271 | 87 % (9) | 100 % (0) |
 | skcrew | 271 | 100 % (0) | 91 % (18) |
-| disky | 243 | 98 % (1) | 94 % (12) |
+| disky | 243 | 95 % (2) | 94 % (12) |
 | skdragonrecode | 232 | 100 % (0) | 96 % (7) |
-| skript-particle | 213 | 98 % (1) | 100 % (0) |
+| skript-particle | 213 | 100 % (0) | 100 % (0) |
 | skript-advancements | 211 | 100 % (0) | 96 % (8) |
 | skdialogs | 208 | 100 % (0) | 97 % (6) |
 | mongosk | 175 | 100 % (0) | 100 % (0) |
@@ -91,7 +91,7 @@ add-on, installé sur un serveur Paper, a dit s'il l'accepte ; le moteur répond
   plusieurs fois.
 - 18 add-ons ont moins de 20 scripts : leur pourcentage ne dit presque rien. Au plus 200 scripts refusés sont comparés
   par add-on.
-- Le moteur est en Skript 2.15.0, les serveurs des add-ons en 2.17.1 : une partie des écarts peut
+- Le moteur est en Skript 2.17.2, les serveurs des add-ons en 2.17.1 : une partie des écarts peut
   venir de là.
 - Les exports mesurés sont ceux de cette extraction, au nouveau format (`parsing`). Tant qu'un add-on n'a pas été
   extrait de nouveau, le moteur fait moins bien avec l'ancien.
