@@ -1,0 +1,209 @@
+{
+  "formatVersion": 1,
+  "addon": "repack",
+  "generation": "20261225-134720-1.1.0",
+  "skript": "2.17.1",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondPlayerEffects",
+      "status": "refused",
+      "context": "on load",
+      "error": "'victim' can only be used in the on vehicle damage event, the on vehicle destroy event, the on projectile hit event, the on death event, the on attempt attack event or the on damage event"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCustomBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveCustomBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterCustomBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSkybox",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffGui",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffBlockAnimation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEditCustomBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaceCustomBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEditCustomItem",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnRipple",
+      "status": "accepted",
+      "context": "on damage"
+    },
+    {
+      "category": "effect",
+      "id": "EffImpactScene",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffShake",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffImpact",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffTextRule",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRipples",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRepackJoinReason",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomBlockIds",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGuiIds",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGuiEvent",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextRuleMarker",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomBlockId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGui",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRepackIds",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGuiLayout",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomBlockItem",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecGuiRun",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecMakeSlot",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateGui",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "repack_join",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "custom_block_interact",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "custom_gui_action",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "custom_block_action",
+      "status": "accepted"
+    },
+    {
+      "category": "type",
+      "id": "customgui",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

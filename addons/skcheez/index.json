@@ -3,8 +3,60 @@
   "slug": "skcheez",
   "name": "SkCheez",
   "repo": "cheeezburga/SkCheez",
-  "latest": "20261130-181713-0.1.0-beta",
+  "latest": "20261225-134720-0.1.0-beta",
   "generations": [
+    {
+      "id": "20261225-134720-0.1.0-beta",
+      "release": {
+        "tag": "0.1.0-beta",
+        "name": "0.1.0-beta",
+        "url": "https://github.com/cheeezburga/SkCheez/releases/tag/0.1.0-beta",
+        "prerelease": true,
+        "publishedAt": "2024-03-13T14:11:48Z"
+      },
+      "assetId": 156480013,
+      "assetName": "SkCheez-0.1.0-beta.jar",
+      "jarUrl": "https://github.com/cheeezburga/SkCheez/releases/download/0.1.0-beta/SkCheez-0.1.0-beta.jar",
+      "jarSha256": "79c5245bb4f9d8f268b80acd7788dd5122c9e806d211ad0011fe8251843d8314",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-134720-0.1.0-beta.json",
+      "changes": "20261225-134720-0.1.0-beta.changes.json",
+      "changeSummary": {
+        "previous": "20261130-181713-0.1.0-beta",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 10
+      },
+      "examples": "20261225-134720-0.1.0-beta.examples.json",
+      "exampleSummary": {
+        "accepted": 1,
+        "refused": 2,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 10,
+      "plugin": {
+        "name": "SkCheez",
+        "version": "0.1.0-beta",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-25T13:47:20Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-181713-0.1.0-beta",
       "release": {

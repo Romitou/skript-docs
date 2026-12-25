@@ -1,0 +1,65 @@
+{
+  "formatVersion": 1,
+  "addon": "skanimation",
+  "generation": "20261225-134720-v1.0.2",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffApplyAnimation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnimateEntity",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: animate left arm pose of clicked entity using rotation(-120, -45, 0) with duration 0.5 from zero"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllAnimations",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnimation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandRotation",
+      "status": "accepted",
+      "context": "on click"
+    },
+    {
+      "category": "structure",
+      "id": "StructAnimation",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 1 tab, but found 2 tabs"
+    },
+    {
+      "category": "type",
+      "id": "animation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "rotation",
+      "status": "accepted",
+      "context": "on click"
+    },
+    {
+      "category": "function",
+      "id": "rotation_function",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

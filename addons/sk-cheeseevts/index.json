@@ -3,8 +3,52 @@
   "slug": "sk-cheeseevts",
   "name": "SK-CheeseEvts",
   "repo": "squareq/SK-CheeseEvts",
-  "latest": "20261129-191440-1.2.1-PROD",
+  "latest": "20261225-134720-1.2.1-PROD",
   "generations": [
+    {
+      "id": "20261225-134720-1.2.1-PROD",
+      "release": {
+        "tag": "1.2.1-PROD",
+        "name": "1.2.1-PROD",
+        "url": "https://github.com/squareq/SK-CheeseEvts/releases/tag/1.2.1-PROD",
+        "publishedAt": "2026-05-03T20:32:48Z"
+      },
+      "assetId": 411318957,
+      "assetName": "SK-CheeseEvts-1.2.1-PROD.jar",
+      "jarUrl": "https://github.com/squareq/SK-CheeseEvts/releases/download/1.2.1-PROD/SK-CheeseEvts-1.2.1-PROD.jar",
+      "jarSha256": "84a365eeab356d4e920231a640a46b6dec93c337974ed734a3d9ac27605e742b",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-134720-1.2.1-PROD.json",
+      "changes": "20261225-134720-1.2.1-PROD.changes.json",
+      "changeSummary": {
+        "previous": "20261129-191440-1.2.1-PROD",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 5
+      },
+      "syntaxCount": 5,
+      "plugin": {
+        "name": "SK-CheeseEvts",
+        "version": "1.2.1-PROD",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-25T13:47:20Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-191440-1.2.1-PROD",
       "release": {

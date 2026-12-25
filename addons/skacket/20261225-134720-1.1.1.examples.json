@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "addon": "skacket",
+  "generation": "20261225-134720-1.1.1",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "event",
+      "id": "server_sign_change",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "steer_vehicle",
+      "status": "accepted"
+    }
+  ]
+}

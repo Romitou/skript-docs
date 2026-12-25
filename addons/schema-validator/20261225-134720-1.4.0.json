@@ -1,0 +1,73 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Schema-Validator",
+    "version": "1.4.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffValidateData",
+      "name": "Validate Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "validate yaml %text% using schema %text%",
+        "validate json %text% using schema %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "validate yaml %string% using schema %string%"
+          },
+          {
+            "pattern": "validate json %string% using schema %string%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastValidationErrors",
+      "name": "Last Validation Errors",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "last schema validation errors"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "last schema validation errors",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 2,
+    "ambiguous": 0,
+    "undocumented": 2
+  }
+}

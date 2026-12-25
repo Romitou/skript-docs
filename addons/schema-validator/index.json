@@ -3,8 +3,56 @@
   "slug": "schema-validator",
   "name": "Schema-Validator",
   "repo": "MaiconJh/Schema-Validator",
-  "latest": "20261222-182142-1.4.0",
+  "latest": "20261225-134720-1.4.0",
   "generations": [
+    {
+      "id": "20261225-134720-1.4.0",
+      "release": {
+        "tag": "1.4.0",
+        "name": "1.4.0 - Auto-validation of Data Files",
+        "url": "https://github.com/MaiconJh/Schema-Validator/releases/tag/1.4.0",
+        "publishedAt": "2026-04-10T02:46:26Z"
+      },
+      "assetId": 392914582,
+      "assetName": "Schema-Validator-1.4.0.jar",
+      "jarUrl": "https://github.com/MaiconJh/Schema-Validator/releases/download/1.4.0/Schema-Validator-1.4.0.jar",
+      "jarSha256": "f6b8c22d89aa5ff53466906ce58c4e6ab3c7d667c96dc7828bef2bedb4cd1122",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-134720-1.4.0.json",
+      "changes": "20261225-134720-1.4.0.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-1.4.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 2
+      },
+      "syntaxCount": 2,
+      "plugin": {
+        "name": "Schema-Validator",
+        "version": "1.4.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "SkBee"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 3 libraries from plugin.yml (com.fasterxml.jackson.core:jackson-databind:2.17.2, com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.17.2, org.yaml:snakeyaml:2.2)."
+      ],
+      "generatedAt": "2026-12-25T13:47:20Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-1.4.0",
       "release": {

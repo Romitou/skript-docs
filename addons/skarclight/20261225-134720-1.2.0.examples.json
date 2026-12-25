@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "addon": "skarclight",
+  "generation": "20261225-134720-1.2.0",
+  "skript": "2.17.1",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffModSpawnEntity",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: mod spawn tfc:turkey at player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprModEntityType",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't compare a types.modentitytype with 'tfc:turkey'"
+    }
+  ]
+}

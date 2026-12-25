@@ -3,8 +3,52 @@
   "slug": "settickrateaddon",
   "name": "SetTickRateAddon",
   "repo": "GodModed/SetTickRateAddon",
-  "latest": "20261129-191440-v2",
+  "latest": "20261225-134720-v2",
   "generations": [
+    {
+      "id": "20261225-134720-v2",
+      "release": {
+        "tag": "v2",
+        "name": "second release",
+        "url": "https://github.com/GodModed/SetTickRateAddon/releases/tag/v2",
+        "publishedAt": "2025-01-04T17:23:36Z"
+      },
+      "assetId": 217930661,
+      "assetName": "SkriptClientTickRate-1.0-SNAPSHOT.jar",
+      "jarUrl": "https://github.com/GodModed/SetTickRateAddon/releases/download/v2/SkriptClientTickRate-1.0-SNAPSHOT.jar",
+      "jarSha256": "8512cf0cb823406adc46eb4196c5dbd376764f884ac50a398c7a2b0f04839634",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-134720-v2.json",
+      "changes": "20261225-134720-v2.changes.json",
+      "changeSummary": {
+        "previous": "20261129-191440-v2",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 1
+      },
+      "syntaxCount": 1,
+      "plugin": {
+        "name": "SetTickRateAddon",
+        "version": "1",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-25T13:47:20Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-191440-v2",
       "release": {

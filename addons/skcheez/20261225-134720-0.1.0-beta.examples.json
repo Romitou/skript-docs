@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "addon": "skcheez",
+  "generation": "20261225-134720-0.1.0-beta",
+  "skript": "2.17.1",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "expression",
+      "id": "ExprAttrModifierProperties",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttrModifiersItem",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'attribute modifiers on player's tool'"
+    },
+    {
+      "category": "type",
+      "id": "attributemodifier",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'attribute modifier named \"example\" with amount 4 with operation add number'"
+    }
+  ]
+}

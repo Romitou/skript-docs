@@ -3,8 +3,71 @@
   "slug": "skanimation",
   "name": "SkAnimation",
   "repo": "Fusezion/SkAnimation",
-  "latest": "20261222-182142-v1.0.2",
+  "latest": "20261225-134720-v1.0.2",
   "generations": [
+    {
+      "id": "20261225-134720-v1.0.2",
+      "release": {
+        "tag": "v1.0.2",
+        "name": "bStats Support",
+        "url": "https://github.com/Fusezion/SkAnimation/releases/tag/v1.0.2",
+        "publishedAt": "2024-06-22T20:05:33Z"
+      },
+      "assetId": 175344157,
+      "assetName": "SkAnimation-1.0.2.jar",
+      "jarUrl": "https://github.com/Fusezion/SkAnimation/releases/download/v1.0.2/SkAnimation-1.0.2.jar",
+      "jarSha256": "da899c853c7db13adce2c5f72e347987f52d8fa493aaab341ada62d39868b1e4",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-134720-v1.0.2.json",
+      "changes": "20261225-134720-v1.0.2.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-v1.0.2",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 10
+      },
+      "examples": "20261225-134720-v1.0.2.examples.json",
+      "exampleSummary": {
+        "accepted": 7,
+        "refused": 2,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 10,
+      "plugin": {
+        "name": "SkAnimation",
+        "version": "1.0.1",
+        "apiVersion": "1.20"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+      "minecraft": "1.21.11",
+      "skript": "2.14.3",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [
+        "SkAnimation did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "SkAnimation did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "The id \"rotation\" is used in categories type and function: the function one is renamed \"rotation_function\"."
+      ],
+      "generatedAt": "2026-12-25T13:47:20Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-v1.0.2",
       "release": {

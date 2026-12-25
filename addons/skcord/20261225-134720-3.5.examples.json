@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "addon": "skcord",
+  "generation": "20261225-134720-3.5",
+  "skript": "2.17.1",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffDeleteWebhookMessage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEditWebhookMessage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendWebhook",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedFooter",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedField",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedAuthor",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecEditWebhookMessage",
+      "status": "accepted"
+    },
+    {
+      "category": "section",
+      "id": "SecSendWebhook",
+      "status": "accepted"
+    },
+    {
+      "category": "section",
+      "id": "SecEmbedBuilder",
+      "status": "accepted"
+    }
+  ]
+}

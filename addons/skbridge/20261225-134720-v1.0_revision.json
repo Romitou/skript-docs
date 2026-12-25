@@ -1,0 +1,236 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkBridge",
+    "version": "1.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "vote",
+      "name": "On Vote",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "vote"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "vote"
+          }
+        ],
+        "values": [
+          "string",
+          "world",
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "textcomponent",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "luckperms_group_update",
+      "name": "On LuckPerms Group Update",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms group update"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "luckperms group update"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata",
+          "object"
+        ]
+      }
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffSetNameTag",
+      "name": "Set Name Tag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set name tag of %player% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set name tag of %player% to %string%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLpWeight",
+      "name": "Lp Weight",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms weight of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "luckperms weight of %player%",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLpSuffix",
+      "name": "Lp Suffix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms suffix of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "luckperms suffix of %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLpGroupDisplayName",
+      "name": "Lp Group Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms display name of group of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "luckperms display name of group of %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLpGroup",
+      "name": "Lp Group",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms group of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "luckperms group of %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLpPrefix",
+      "name": "Lp Prefix",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "luckperms prefix of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "luckperms prefix of %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 8,
+    "ambiguous": 0,
+    "undocumented": 8
+  }
+}

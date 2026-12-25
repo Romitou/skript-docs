@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "addon": "pxmusic",
+  "generation": "20261225-134720-1.4.1",
+  "skript": "2.17.1",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "type",
+      "id": "note",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: new pxmusic song from import \"first_defence.json\""
+    },
+    {
+      "category": "type",
+      "id": "playingsong",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "song",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: new pxmusic song from import \"first_defence.json\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "addon": "pxmusic",
+  "generation": "20261225-134720-1.4.1",
+  "previous": "20261222-182142-1.4.1",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "category": "expression",
+      "id": "ExprDefaultSlownessOfSong",
+      "name": "Default Slowness Of Song",
+      "fields": [
+        "patterns"
+      ]
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultSlownessOfSong-2",
+      "name": "Default Slowness Of Song",
+      "fields": [
+        "patterns"
+      ]
+    }
+  ],
+  "unchanged": 30
+}

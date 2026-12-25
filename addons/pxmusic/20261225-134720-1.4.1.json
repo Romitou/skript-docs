@@ -1,0 +1,975 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "PxMusic",
+    "version": "1.4.1",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "playing_song_finish",
+      "name": "On Playing Song Finish",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[playing] [pxmusic] song (finish[ed]|complete[d])"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[playing] [pxmusic] song (finish[ed]|complete[d])"
+          }
+        ],
+        "values": [
+          "playingsong",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "playing_song_looped",
+      "name": "On Playing Song Looped",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[playing] [pxmusic] song loop[ed]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[playing] [pxmusic] song loop[ed]"
+          }
+        ],
+        "values": [
+          "playingsong",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "playing_song_note",
+      "name": "On Playing Song Note",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[playing] [pxmusic] song note [play[ed]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[playing] [pxmusic] song note [play[ed]]"
+          }
+        ],
+        "values": [
+          "note",
+          "playingsong",
+          "object"
+        ]
+      }
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffStopPlayingSong",
+      "name": "Stop Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "stop [pxmusic] [playing] song[s] %playingsong%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stop [pxmusic] [playing] song[s] %playingsong%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffUnloopPlayingSong",
+      "name": "Unloop Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %playingsong% unloop"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make %playingsong% unloop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffLoopPlayingSong",
+      "name": "Loop Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make %playingsong% loop"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make %playingsong% loop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlayAndForgetSong",
+      "name": "Play And Forget Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play and forget [[the] song] %song% with listeners %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "play and forget [[the] song] %song% with listeners %player%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllPlayingSongs",
+      "name": "All Playing Songs",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all [pxmusic] [playing[ ]]songs"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Playing Song",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all [pxmusic] [playing[ ]]songs",
+            "single": false
+          }
+        ],
+        "returns": "playingsong",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSongRegistry",
+      "name": "Song Registry",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "song registry"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "song registry",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSongFromNamespace",
+      "name": "Song From Namespace",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "song from namespace %text%",
+        "song from id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Song",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "song from namespace %string%",
+            "single": true
+          },
+          {
+            "pattern": "song from id %string%",
+            "single": true
+          }
+        ],
+        "returns": "song",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSongFromImport",
+      "name": "Song From Import",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[pxmusic] song from [the] [file] import %text%",
+        "imported [pxmusic] song %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Song",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[pxmusic] song from [the] [file] import %string%",
+            "single": true
+          },
+          {
+            "pattern": "imported [pxmusic] song %string%",
+            "single": true
+          }
+        ],
+        "returns": "song",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPlaySong",
+      "name": "Play Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play[ing] [the] [pxmusic] song %song%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Playing Song",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "play[ing] [the] [pxmusic] song %song%",
+            "single": true
+          }
+        ],
+        "returns": "playingsong",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNotesOfSong",
+      "name": "Notes Of Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[pxmusic] note[s] [at] [pos[ition]] %number% of [pxmusic] song %song%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Note",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[pxmusic] note[s] [at] [pos[ition]] %number% of [pxmusic] song %song%",
+            "single": false
+          }
+        ],
+        "returns": "note",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprDefaultPitchOfSong",
+      "name": "Default Pitch Of Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] default pitch [modifier] of %song%",
+        "%song%'[s] default pitch [modifier]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] default pitch [modifier] of %song%",
+            "single": true
+          },
+          {
+            "pattern": "%song%'[s] default pitch [modifier]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [],
+          "remove": [
+            "number"
+          ],
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprVolumeOfNote",
+      "name": "Volume Of Note",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] volume of %note%",
+        "%note%'[s] volume"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] volume of %note%",
+            "single": true
+          },
+          {
+            "pattern": "%note%'[s] volume",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprDefaultSlownessOfSong",
+      "name": "Default Slowness Of Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] default slowness [modifier] of %song%",
+        "%song%'[s] default slowness [modifier]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] default slowness [modifier] of %song%",
+            "single": true
+          },
+          {
+            "pattern": "%song%'[s] default slowness [modifier]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [],
+          "remove": [
+            "number"
+          ],
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprSoundOfNote",
+      "name": "Sound Of Note",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] sound of %note%",
+        "%note%'[s] sound"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] sound of %note%",
+            "single": true
+          },
+          {
+            "pattern": "%note%'[s] sound",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLocationOfPlayingSong",
+      "name": "Location Of Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [pxmusic] loc[ation] of %playingsong%",
+        "%playingsong%'[s] [pxmusic] loc[ation]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [pxmusic] loc[ation] of %playingsong%",
+            "single": true
+          },
+          {
+            "pattern": "%playingsong%'[s] [pxmusic] loc[ation]",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {
+          "delete": [
+            "locations"
+          ],
+          "set": [
+            "locations"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprStartOffsetOfPlayingSong",
+      "name": "Start Offset Of Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [pxmusic] [start] offset of %playingsong%",
+        "%playingsong%'[s] [pxmusic] [start] offset"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [pxmusic] [start] offset of %playingsong%",
+            "single": true
+          },
+          {
+            "pattern": "%playingsong%'[s] [pxmusic] [start] offset",
+            "single": true
+          }
+        ],
+        "returns": "timespan",
+        "changers": {
+          "add": [
+            "timespan"
+          ],
+          "remove": [
+            "timespan"
+          ],
+          "reset": [
+            "timespan"
+          ],
+          "set": [
+            "timespan"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprPitchOfNote",
+      "name": "Pitch Of Note",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] pitch of %note%",
+        "%note%'[s] pitch"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] pitch of %note%",
+            "single": true
+          },
+          {
+            "pattern": "%note%'[s] pitch",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSongOfPlayingSong",
+      "name": "Song Of Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [pxmusic] song of %song%",
+        "%song%'[s] [pxmusic] song"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Song",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [pxmusic] song of %song%",
+            "single": true
+          },
+          {
+            "pattern": "%song%'[s] [pxmusic] song",
+            "single": true
+          }
+        ],
+        "returns": "song",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprCutoffOfPlayingSong",
+      "name": "Cutoff Of Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [pxmusic] cutoff of %playingsong%",
+        "%playingsong%'[s] [pxmusic] cutoff"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [pxmusic] cutoff of %playingsong%",
+            "single": true
+          },
+          {
+            "pattern": "%playingsong%'[s] [pxmusic] cutoff",
+            "single": true
+          }
+        ],
+        "returns": "timespan",
+        "changers": {
+          "add": [
+            "timespan"
+          ],
+          "remove": [
+            "timespan"
+          ],
+          "reset": [
+            "timespan"
+          ],
+          "set": [
+            "timespan"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprVolumeOfPlayingSong",
+      "name": "Volume Of Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [pxmusic] volume [modifier] of %playingsong%",
+        "%playingsong%'[s] [pxmusic] volume [modifier]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [pxmusic] volume [modifier] of %playingsong%",
+            "single": true
+          },
+          {
+            "pattern": "%playingsong%'[s] [pxmusic] volume [modifier]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [],
+          "remove": [
+            "number"
+          ],
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprSlownessOfPlayingSong",
+      "name": "Slowness Of Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [pxmusic] slowness [modifier] of %playingsong%",
+        "%playingsong%'[s] [pxmusic] slowness [modifier]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [pxmusic] slowness [modifier] of %playingsong%",
+            "single": true
+          },
+          {
+            "pattern": "%playingsong%'[s] [pxmusic] slowness [modifier]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [],
+          "remove": [
+            "number"
+          ],
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprPitchOfPlayingSong",
+      "name": "Pitch Of Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [pxmusic] pitch [modifier] of %playingsong%",
+        "%playingsong%'[s] [pxmusic] pitch [modifier]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [pxmusic] pitch [modifier] of %playingsong%",
+            "single": true
+          },
+          {
+            "pattern": "%playingsong%'[s] [pxmusic] pitch [modifier]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [],
+          "remove": [
+            "number"
+          ],
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprDefaultSlownessOfSong-2",
+      "name": "Default Slowness Of Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [pxmusic] length of %song%",
+        "%song%'[s] [pxmusic] length"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [pxmusic] length of %song%",
+            "single": true
+          },
+          {
+            "pattern": "%song%'[s] [pxmusic] length",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [],
+          "remove": [
+            "number"
+          ],
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprListenersOfPlayingSong",
+      "name": "Listeners Of Playing Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [pxmusic] listener[s] of %playingsong%",
+        "%playingsong%'[s] [pxmusic] listener[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [pxmusic] listener[s] of %playingsong%",
+            "single": false
+          },
+          {
+            "pattern": "%playingsong%'[s] [pxmusic] listener[s]",
+            "single": false
+          }
+        ],
+        "returns": "player",
+        "changers": {
+          "add": [
+            "player"
+          ],
+          "remove": [
+            "player"
+          ],
+          "remove_all": [
+            "player"
+          ],
+          "reset": [
+            "player"
+          ],
+          "set": [
+            "player"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprDefaultVolumeOfSong",
+      "name": "Default Volume Of Song",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] default volume [modifier] of %song%",
+        "%song%'[s] default volume [modifier]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] default volume [modifier] of %song%",
+            "single": true
+          },
+          {
+            "pattern": "%song%'[s] default volume [modifier]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [],
+          "remove": [
+            "number"
+          ],
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "note",
+      "name": "Note",
+      "documented": true,
+      "description": [
+        "Represents a note in a song"
+      ],
+      "patterns": [
+        "note"
+      ],
+      "examples": [
+        "new pxmusic song from import \"first_defence.json\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "codeName": "note",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "endtype",
+      "name": "End Type",
+      "documented": true,
+      "description": [
+        "Represents the way a song has ended."
+      ],
+      "patterns": [
+        "error endtypes, finished endtypes, looped endtypes"
+      ],
+      "examples": [],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "codeName": "endtype",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "playingsong",
+      "name": "Playing Song",
+      "documented": true,
+      "description": [
+        "Represents song that is playing"
+      ],
+      "patterns": [
+        "playingsong"
+      ],
+      "examples": [
+        "set slowness modifier of {_song} to 1.25"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "codeName": "playingsong",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "song",
+      "name": "Song",
+      "documented": true,
+      "description": [
+        "Represents song information"
+      ],
+      "patterns": [
+        "song"
+      ],
+      "examples": [
+        "new pxmusic song from import \"first_defence.json\""
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "codeName": "song",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 32,
+    "ambiguous": 0,
+    "undocumented": 28
+  }
+}

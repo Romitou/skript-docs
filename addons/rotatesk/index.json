@@ -3,8 +3,61 @@
   "slug": "rotatesk",
   "name": "RotateSk",
   "repo": "nlaocs/RotateSk",
-  "latest": "20261130-151617-1.0.0",
+  "latest": "20261225-134720-1.0.0",
   "generations": [
+    {
+      "id": "20261225-134720-1.0.0",
+      "release": {
+        "tag": "1.0.0",
+        "name": "RotateSk 1.0.0",
+        "url": "https://modrinth.com/plugin/rotatesk/version/ueyPSdTg",
+        "publishedAt": "2025-10-11T03:19:13.665422Z"
+      },
+      "assetId": 0,
+      "assetName": "RotateSk-1.0.0.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/gKW3GWG9/versions/ueyPSdTg/RotateSk-1.0.0.jar",
+      "jarSha256": "079faa13684d536af08d3868dcc82fd606010c5455aa8cd20b2e8ff3ffcb6c53",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-134720-1.0.0.json",
+      "changes": "20261225-134720-1.0.0.changes.json",
+      "changeSummary": {
+        "previous": "20261130-151617-1.0.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 1
+      },
+      "examples": "20261225-134720-1.0.0.examples.json",
+      "exampleSummary": {
+        "accepted": 1,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 1,
+      "plugin": {
+        "name": "RotateSk",
+        "version": "1.0.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-25T13:47:20Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-151617-1.0.0",
       "release": {

@@ -3,8 +3,59 @@
   "slug": "skarclight",
   "name": "SkArclight",
   "repo": "ShaneBeee/SkArclight",
-  "latest": "20261129-203342-1.2.0",
+  "latest": "20261225-134720-1.2.0",
   "generations": [
+    {
+      "id": "20261225-134720-1.2.0",
+      "release": {
+        "tag": "1.2.0",
+        "name": "Small Update [1.2.0]",
+        "url": "https://github.com/ShaneBeee/SkArclight/releases/tag/1.2.0",
+        "publishedAt": "2025-01-20T04:52:47Z"
+      },
+      "assetId": 221746944,
+      "assetName": "SkArclight-1.2.0.jar",
+      "jarUrl": "https://github.com/ShaneBeee/SkArclight/releases/download/1.2.0/SkArclight-1.2.0.jar",
+      "jarSha256": "44d8aa9363b55187317a35a6355f5efdb1eebbc1379cf4bc285ef646658f43b2",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-134720-1.2.0.json",
+      "changes": "20261225-134720-1.2.0.changes.json",
+      "changeSummary": {
+        "previous": "20261129-203342-1.2.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 3
+      },
+      "examples": "20261225-134720-1.2.0.examples.json",
+      "exampleSummary": {
+        "accepted": 0,
+        "refused": 2,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 3,
+      "plugin": {
+        "name": "SkArclight",
+        "version": "1.2.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-25T13:47:20Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-203342-1.2.0",
       "release": {

@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "addon": "skcoapi",
+  "generation": "20261225-134720-v0.3.0",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffLogContainerTransaction",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPreLogUserName",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprQueueLookup",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionLookup",
+      "status": "accepted",
+      "context": "command /example \u003ctext\u003e"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockLookup",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "EffSecLookup",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "logging_action",
+      "status": "accepted"
+    },
+    {
+      "category": "type",
+      "id": "coreprotectlog",
+      "status": "accepted"
+    }
+  ]
+}

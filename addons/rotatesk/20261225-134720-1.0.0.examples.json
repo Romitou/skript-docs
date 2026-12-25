@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "addon": "rotatesk",
+  "generation": "20261225-134720-1.0.0",
+  "skript": "2.17.1",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "expression",
+      "id": "ExprPacketYawPitch",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

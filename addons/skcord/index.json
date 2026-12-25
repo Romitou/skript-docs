@@ -3,8 +3,61 @@
   "slug": "skcord",
   "name": "SkCord",
   "repo": "feeeedox/skCord-v3",
-  "latest": "20261129-191440-3.5",
+  "latest": "20261225-134720-3.5",
   "generations": [
+    {
+      "id": "20261225-134720-3.5",
+      "release": {
+        "tag": "3.5",
+        "name": "3.5",
+        "url": "https://github.com/feeeedox/skCord-v3/releases/tag/3.5",
+        "publishedAt": "2026-01-26T10:58:47Z"
+      },
+      "assetId": 346036936,
+      "assetName": "skCord-v3-3.5-SNAPSHOT-all.jar",
+      "jarUrl": "https://github.com/feeeedox/skCord-v3/releases/download/3.5/skCord-v3-3.5-SNAPSHOT-all.jar",
+      "jarSha256": "83d916594b409131a03d47c54f486a4878dcc3c9ff459fe34540f6535845ac30",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-134720-3.5.json",
+      "changes": "20261225-134720-3.5.changes.json",
+      "changeSummary": {
+        "previous": "20261129-191440-3.5",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 9
+      },
+      "examples": "20261225-134720-3.5.examples.json",
+      "exampleSummary": {
+        "accepted": 9,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 9,
+      "plugin": {
+        "name": "SkCord",
+        "version": "3.5-RELEASE",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [
+        "Downloaded beforehand: 2 libraries from plugin.yml (com.fasterxml.jackson.core:jackson-databind:2.15.2, org.jetbrains:annotations:24.0.0)."
+      ],
+      "generatedAt": "2026-12-25T13:47:20Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-191440-3.5",
       "release": {

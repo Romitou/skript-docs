@@ -813,15 +813,15 @@
       "repo": "Pryzmm/PriSKm",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-1.2.0",
+        "generation": "20261225-134720-1.2.0",
         "release": "1.2.0",
-        "file": "addons/priskm/20261222-182142-1.2.0.json",
+        "file": "addons/priskm/20261225-134720-1.2.0.json",
         "syntaxCount": 21,
         "jarSha256": "f281075a2f44f4704e8ce64bf34f157de561984cb3bac1f3c6ec17ee5608c9b8",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182142-1.2.0",
+        "generation": "20261225-134720-1.2.0",
         "release": "1.2.0",
         "status": "succeeded"
       }
@@ -832,15 +832,15 @@
       "repo": "",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-1.4.1",
+        "generation": "20261225-134720-1.4.1",
         "release": "1.4.1",
-        "file": "addons/pxmusic/20261222-182142-1.4.1.json",
+        "file": "addons/pxmusic/20261225-134720-1.4.1.json",
         "syntaxCount": 32,
         "jarSha256": "af48eefb956729ab18136cf76a9d2077df8c860bd3c02640973497c401fe3340",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182142-1.4.1",
+        "generation": "20261225-134720-1.4.1",
         "release": "1.4.1",
         "status": "succeeded"
       }
@@ -851,15 +851,15 @@
       "repo": "lRENyaaa/quickshop-skript",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-dev",
+        "generation": "20261225-134720-dev",
         "release": "dev",
-        "file": "addons/quickshop-skript/20261222-182142-dev.json",
+        "file": "addons/quickshop-skript/20261225-134720-dev.json",
         "syntaxCount": 14,
         "jarSha256": "4c17cb6a49c2aaf8cce20ecc653c2c471f5d05c94119e003b15603b24e19676d",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182142-dev",
+        "generation": "20261225-134720-dev",
         "release": "dev",
         "status": "succeeded"
       }
@@ -870,15 +870,15 @@
       "repo": "",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-1.1.0",
+        "generation": "20261225-134720-1.1.0",
         "release": "1.1.0",
-        "file": "addons/repack/20261222-182142-1.1.0.json",
+        "file": "addons/repack/20261225-134720-1.1.0.json",
         "syntaxCount": 34,
         "jarSha256": "d38f5000fcdd61b8b3295cb14371ff902c235d4452341be271871c629b538d1f",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182142-1.1.0",
+        "generation": "20261225-134720-1.1.0",
         "release": "1.1.0",
         "status": "succeeded"
       }
@@ -889,15 +889,15 @@
       "repo": "btk5h/reqn",
       "tracked": true,
       "latest": {
-        "generation": "20261129-191440-v1.2.3",
+        "generation": "20261225-134720-v1.2.3",
         "release": "v1.2.3",
-        "file": "addons/reqn/20261129-191440-v1.2.3.json",
+        "file": "addons/reqn/20261225-134720-v1.2.3.json",
         "syntaxCount": 12,
         "jarSha256": "17031d2d35950424574f4ba4f2c00763a0492432a2234192be5ba0818a462cc8",
-        "generatedAt": "2026-11-29T19:14:40Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261129-191440-v1.2.3",
+        "generation": "20261225-134720-v1.2.3",
         "release": "v1.2.3",
         "status": "succeeded"
       }
@@ -908,15 +908,15 @@
       "repo": "nlaocs/RotateSk",
       "tracked": true,
       "latest": {
-        "generation": "20261130-151617-1.0.0",
+        "generation": "20261225-134720-1.0.0",
         "release": "1.0.0",
-        "file": "addons/rotatesk/20261130-151617-1.0.0.json",
+        "file": "addons/rotatesk/20261225-134720-1.0.0.json",
         "syntaxCount": 1,
         "jarSha256": "079faa13684d536af08d3868dcc82fd606010c5455aa8cd20b2e8ff3ffcb6c53",
-        "generatedAt": "2026-11-30T15:16:17Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261130-151617-1.0.0",
+        "generation": "20261225-134720-1.0.0",
         "release": "1.0.0",
         "status": "succeeded"
       }
@@ -927,15 +927,15 @@
       "repo": "MaiconJh/Schema-Validator",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-1.4.0",
+        "generation": "20261225-134720-1.4.0",
         "release": "1.4.0",
-        "file": "addons/schema-validator/20261222-182142-1.4.0.json",
+        "file": "addons/schema-validator/20261225-134720-1.4.0.json",
         "syntaxCount": 2,
         "jarSha256": "f6b8c22d89aa5ff53466906ce58c4e6ab3c7d667c96dc7828bef2bedb4cd1122",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182142-1.4.0",
+        "generation": "20261225-134720-1.4.0",
         "release": "1.4.0",
         "status": "succeeded"
       }
@@ -946,15 +946,15 @@
       "repo": "GodModed/SetTickRateAddon",
       "tracked": true,
       "latest": {
-        "generation": "20261129-191440-v2",
+        "generation": "20261225-134720-v2",
         "release": "v2",
-        "file": "addons/settickrateaddon/20261129-191440-v2.json",
+        "file": "addons/settickrateaddon/20261225-134720-v2.json",
         "syntaxCount": 1,
         "jarSha256": "8512cf0cb823406adc46eb4196c5dbd376764f884ac50a398c7a2b0f04839634",
-        "generatedAt": "2026-11-29T19:14:40Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261129-191440-v2",
+        "generation": "20261225-134720-v2",
         "release": "v2",
         "status": "succeeded"
       }
@@ -965,15 +965,15 @@
       "repo": "squareq/SK-CheeseEvts",
       "tracked": true,
       "latest": {
-        "generation": "20261129-191440-1.2.1-PROD",
+        "generation": "20261225-134720-1.2.1-PROD",
         "release": "1.2.1-PROD",
-        "file": "addons/sk-cheeseevts/20261129-191440-1.2.1-PROD.json",
+        "file": "addons/sk-cheeseevts/20261225-134720-1.2.1-PROD.json",
         "syntaxCount": 5,
         "jarSha256": "84a365eeab356d4e920231a640a46b6dec93c337974ed734a3d9ac27605e742b",
-        "generatedAt": "2026-11-29T19:14:40Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261129-191440-1.2.1-PROD",
+        "generation": "20261225-134720-1.2.1-PROD",
         "release": "1.2.1-PROD",
         "status": "succeeded"
       }
@@ -984,15 +984,15 @@
       "repo": "TheLimeGlass/Skacket",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-1.1.1",
+        "generation": "20261225-134720-1.1.1",
         "release": "1.1.1",
-        "file": "addons/skacket/20261222-182142-1.1.1.json",
+        "file": "addons/skacket/20261225-134720-1.1.1.json",
         "syntaxCount": 37,
         "jarSha256": "841eca333477f597933735ce87efc49e31a0cc8e81ed0a2cb6a6fa57a78c135a",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182142-1.1.1",
+        "generation": "20261225-134720-1.1.1",
         "release": "1.1.1",
         "status": "succeeded"
       }
@@ -1016,15 +1016,15 @@
       "repo": "Fusezion/SkAnimation",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-v1.0.2",
+        "generation": "20261225-134720-v1.0.2",
         "release": "v1.0.2",
-        "file": "addons/skanimation/20261222-182142-v1.0.2.json",
+        "file": "addons/skanimation/20261225-134720-v1.0.2.json",
         "syntaxCount": 10,
         "jarSha256": "da899c853c7db13adce2c5f72e347987f52d8fa493aaab341ada62d39868b1e4",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182142-v1.0.2",
+        "generation": "20261225-134720-v1.0.2",
         "release": "v1.0.2",
         "status": "succeeded"
       }
@@ -1035,15 +1035,15 @@
       "repo": "ShaneBeee/SkArclight",
       "tracked": true,
       "latest": {
-        "generation": "20261129-203342-1.2.0",
+        "generation": "20261225-134720-1.2.0",
         "release": "1.2.0",
-        "file": "addons/skarclight/20261129-203342-1.2.0.json",
+        "file": "addons/skarclight/20261225-134720-1.2.0.json",
         "syntaxCount": 3,
         "jarSha256": "44d8aa9363b55187317a35a6355f5efdb1eebbc1379cf4bc285ef646658f43b2",
-        "generatedAt": "2026-11-29T20:33:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261129-203342-1.2.0",
+        "generation": "20261225-134720-1.2.0",
         "release": "1.2.0",
         "status": "succeeded"
       }
@@ -1054,15 +1054,15 @@
       "repo": "ShaneBeee/SkBee",
       "tracked": true,
       "latest": {
-        "generation": "20261130-151617-3.26.0",
+        "generation": "20261225-134720-3.26.0",
         "release": "3.26.0",
-        "file": "addons/skbee/20261130-151617-3.26.0.json",
+        "file": "addons/skbee/20261225-134720-3.26.0.json",
         "syntaxCount": 508,
         "jarSha256": "68c0bc5a98478ffe16ad08e179bdf3825bbb4efcc4c68bfe81345e28b79ed4a2",
-        "generatedAt": "2026-11-30T15:16:17Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261130-151617-3.26.0",
+        "generation": "20261225-134720-3.26.0",
         "release": "3.26.0",
         "status": "succeeded"
       }
@@ -1073,15 +1073,15 @@
       "repo": "Adawasda/skBetterModel",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-1.1.0",
+        "generation": "20261225-134720-1.1.0",
         "release": "1.1.0",
-        "file": "addons/skbettermodel/20261222-182142-1.1.0.json",
+        "file": "addons/skbettermodel/20261225-134720-1.1.0.json",
         "syntaxCount": 42,
         "jarSha256": "9a1fc7ee5e39e901869d40e861c39e9c2a329f1af837442e82beff3fb348b8e7",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182142-1.1.0",
+        "generation": "20261225-134720-1.1.0",
         "release": "1.1.0",
         "status": "succeeded"
       }
@@ -1092,15 +1092,15 @@
       "repo": "gh-hamza/SkBridge",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182542-v1.0_revision",
+        "generation": "20261225-134720-v1.0_revision",
         "release": "v1.0_revision",
-        "file": "addons/skbridge/20261222-182542-v1.0_revision.json",
+        "file": "addons/skbridge/20261225-134720-v1.0_revision.json",
         "syntaxCount": 8,
         "jarSha256": "e2d5ddecd97a8d3b61b374891f68e32ca9d89c1674d097e5a07a55da99298cdd",
-        "generatedAt": "2026-12-22T18:25:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182542-v1.0_revision",
+        "generation": "20261225-134720-v1.0_revision",
         "release": "v1.0_revision",
         "status": "succeeded"
       }
@@ -1111,15 +1111,15 @@
       "repo": "ShaneBeee/SkBriggy",
       "tracked": true,
       "latest": {
-        "generation": "20261205-202608-1.8.1",
+        "generation": "20261225-134720-1.8.1",
         "release": "1.8.1",
-        "file": "addons/skbriggy/20261205-202608-1.8.1.json",
+        "file": "addons/skbriggy/20261225-134720-1.8.1.json",
         "syntaxCount": 17,
         "jarSha256": "25761b30ec37ba3f66c4d5b4269d9ee1affce2a2df4d02222844eba332aa951b",
-        "generatedAt": "2026-12-05T20:26:08Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261205-202608-1.8.1",
+        "generation": "20261225-134720-1.8.1",
         "release": "1.8.1",
         "status": "succeeded"
       }
@@ -1130,15 +1130,15 @@
       "repo": "erenkarakal/SkCheese",
       "tracked": true,
       "latest": {
-        "generation": "20261129-191440-1.8",
+        "generation": "20261225-134720-1.8",
         "release": "1.8",
-        "file": "addons/skcheese/20261129-191440-1.8.json",
+        "file": "addons/skcheese/20261225-134720-1.8.json",
         "syntaxCount": 32,
         "jarSha256": "0e8ff4048c43c5a3f3921cfe32d772c31aa58ba4742b3ad50e53f659f0a52926",
-        "generatedAt": "2026-11-29T19:14:40Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261129-191440-1.8",
+        "generation": "20261225-134720-1.8",
         "release": "1.8",
         "status": "succeeded"
       }
@@ -1149,15 +1149,15 @@
       "repo": "cheeezburga/SkCheez",
       "tracked": true,
       "latest": {
-        "generation": "20261130-181713-0.1.0-beta",
+        "generation": "20261225-134720-0.1.0-beta",
         "release": "0.1.0-beta",
-        "file": "addons/skcheez/20261130-181713-0.1.0-beta.json",
+        "file": "addons/skcheez/20261225-134720-0.1.0-beta.json",
         "syntaxCount": 10,
         "jarSha256": "79c5245bb4f9d8f268b80acd7788dd5122c9e806d211ad0011fe8251843d8314",
-        "generatedAt": "2026-11-30T18:17:13Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261130-181713-0.1.0-beta",
+        "generation": "20261225-134720-0.1.0-beta",
         "release": "0.1.0-beta",
         "status": "succeeded"
       }
@@ -1181,15 +1181,15 @@
       "repo": "takejohn/SkCoAPI",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-v0.3.0",
+        "generation": "20261225-134720-v0.3.0",
         "release": "v0.3.0",
-        "file": "addons/skcoapi/20261222-182142-v0.3.0.json",
+        "file": "addons/skcoapi/20261225-134720-v0.3.0.json",
         "syntaxCount": 32,
         "jarSha256": "db81c216f94e3fbf097fb19de9604473ea86577fdb04b2fba22614495d13f303",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261222-182142-v0.3.0",
+        "generation": "20261225-134720-v0.3.0",
         "release": "v0.3.0",
         "status": "succeeded"
       }
@@ -1200,15 +1200,15 @@
       "repo": "feeeedox/skCord-v3",
       "tracked": true,
       "latest": {
-        "generation": "20261129-191440-3.5",
+        "generation": "20261225-134720-3.5",
         "release": "3.5",
-        "file": "addons/skcord/20261129-191440-3.5.json",
+        "file": "addons/skcord/20261225-134720-3.5.json",
         "syntaxCount": 9,
         "jarSha256": "83d916594b409131a03d47c54f486a4878dcc3c9ff459fe34540f6535845ac30",
-        "generatedAt": "2026-11-29T19:14:40Z"
+        "generatedAt": "2026-12-25T13:47:20Z"
       },
       "last": {
-        "generation": "20261129-191440-3.5",
+        "generation": "20261225-134720-3.5",
         "release": "3.5",
         "status": "succeeded"
       }

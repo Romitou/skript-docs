@@ -1,0 +1,160 @@
+{
+  "formatVersion": 1,
+  "addon": "skcheese",
+  "generation": "20261225-134720-1.8",
+  "skript": "2.17.1",
+  "minecraft": "26.3",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondAllTrue",
+      "status": "refused",
+      "context": "on load",
+      "error": "Invalid use of quotes (\"). If you want to use quotes in \"quoted text\", double them: \"\"."
+    },
+    {
+      "category": "condition",
+      "id": "CondIfNot",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffGoto",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffRuntimeError",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnwrapWrappedList",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCompleteFuture",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffWaitForFuture",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEval",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffLabel",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssert",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastString",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewFuture",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPairValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWrappedList",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "InvertedBoolean",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTree",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShift",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBit",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParsedAs",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'class info of {variable}'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBitwise",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNumber",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecFunction",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecSwitch",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecNewString",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecRunFunction",
+      "status": "refused",
+      "context": "on load",
+      "error": "Invalid argument 1 set to 5"
+    }
+  ]
+}

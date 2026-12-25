@@ -1,0 +1,1126 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skBetterModel",
+    "version": "1.0.1",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "bettermodel_dummy_tracker_create",
+      "name": "On bettermodel dummy tracker create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[bm|bettermodel] dummy [tracker] (create|spawn)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bm|bettermodel] dummy [tracker] (create|spawn)"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "bettermodel_reload_start_event",
+      "name": "On bettermodel reload start event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(bm|bettermodel) reload start[ing]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(bm|bettermodel) reload start[ing]"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "bettermodel_model_despawn_at_player_event",
+      "name": "On bettermodel model despawn at player event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[bm|bettermodel] model despawn[ing] [at player]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bm|bettermodel] model despawn[ing] [at player]"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "bettermodel_entity_tracker_create",
+      "name": "On bettermodel entity tracker create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[bm|bettermodel] [entity] tracker (create|spawn)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bm|bettermodel] [entity] tracker (create|spawn)"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "bettermodel_entity_tracker_show_event",
+      "name": "On bettermodel entity tracker show event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[bm|bettermodel] [entity] tracker show [for player]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bm|bettermodel] [entity] tracker show [for player]"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "bettermodel_entity_tracker_hide_event",
+      "name": "On bettermodel entity tracker hide event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[bm|bettermodel] [entity] tracker hide [for player]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bm|bettermodel] [entity] tracker hide [for player]"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "bettermodel_reload_end_event",
+      "name": "On bettermodel reload end event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(bm|bettermodel) reload end[ing]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(bm|bettermodel) reload end[ing]"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "bettermodel_model_spawn_at_player_event",
+      "name": "On bettermodel model spawn at player event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[bm|bettermodel] model spawn[ing] [at player]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bm|bettermodel] model spawn[ing] [at player]"
+          }
+        ],
+        "values": []
+      }
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffDespawnTracker",
+      "name": "Despawn Tracker",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "despawn [the] [bm|bettermodel] tracker (of|from) %object%",
+        "close [the] [bm|bettermodel] tracker (of|from) %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "despawn [the] [bm|bettermodel] tracker (of|from) %object%"
+          },
+          {
+            "pattern": "close [the] [bm|bettermodel] tracker (of|from) %object%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffStopAnimation",
+      "name": "Stop Animation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "stop [the] [bm|bettermodel] animation %text% (of|for|from) %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stop [the] [bm|bettermodel] animation %string% (of|for|from) %object%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDisguise",
+      "name": "Disguise",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "disguise %player% as [bm|bettermodel] %entitytracker%",
+        "undisguise %player% from [bm|bettermodel] %entitytracker%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "disguise %player% as [bm|bettermodel] %entitytracker%"
+          },
+          {
+            "pattern": "undisguise %player% from [bm|bettermodel] %entitytracker%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllEntityTrackers",
+      "name": "All Entity Trackers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all [bm|bettermodel] entity trackers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity Tracker",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all [bm|bettermodel] entity trackers",
+            "single": false
+          }
+        ],
+        "returns": "entitytracker",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAffectedBones",
+      "name": "Affected Bones",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[bm|bettermodel] affected bones"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Rendered Bone",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bm|bettermodel] affected bones"
+          }
+        ],
+        "returns": "renderedbone"
+      }
+    },
+    {
+      "id": "ExprPlayerLimb",
+      "name": "Player Limb",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "head",
+        "left arm",
+        "right arm",
+        "left forearm",
+        "right forearm",
+        "hip",
+        "waist",
+        "chest",
+        "left leg",
+        "right leg",
+        "left foreleg",
+        "right foreleg"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "head",
+            "single": true
+          },
+          {
+            "pattern": "left arm",
+            "single": true
+          },
+          {
+            "pattern": "right arm",
+            "single": true
+          },
+          {
+            "pattern": "left forearm",
+            "single": true
+          },
+          {
+            "pattern": "right forearm",
+            "single": true
+          },
+          {
+            "pattern": "hip",
+            "single": true
+          },
+          {
+            "pattern": "waist",
+            "single": true
+          },
+          {
+            "pattern": "chest",
+            "single": true
+          },
+          {
+            "pattern": "left leg",
+            "single": true
+          },
+          {
+            "pattern": "right leg",
+            "single": true
+          },
+          {
+            "pattern": "left foreleg",
+            "single": true
+          },
+          {
+            "pattern": "right foreleg",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLastEntityTracker",
+      "name": "Last Entity Tracker",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "last created [bm|bettermodel] entity tracker"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity Tracker",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "last created [bm|bettermodel] entity tracker",
+            "single": true
+          }
+        ],
+        "returns": "entitytracker",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAllModelRenderers",
+      "name": "All Model Renderers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all [bm|bettermodel] [renderer] models"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Model Renderer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all [bm|bettermodel] [renderer] models",
+            "single": false
+          }
+        ],
+        "returns": "modelrenderer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActiveAnimation",
+      "name": "Active Animation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[active|running] animation of %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Running Animation",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[active|running] animation of %object%",
+            "single": true
+          }
+        ],
+        "returns": "runninganimation",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprModelAnimations",
+      "name": "Model Animations",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] animations of %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Blueprint Animation",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] animations of %object%",
+            "single": false
+          }
+        ],
+        "returns": "animation",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTrackerBones",
+      "name": "Tracker Bones",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] bones of %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Rendered Bone",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] bones of %object%",
+            "single": false
+          }
+        ],
+        "returns": "renderedbone",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEntityTrackerOf",
+      "name": "Entity Tracker Of",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[bm|bettermodel] entity tracker of %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity Tracker",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bm|bettermodel] entity tracker of %entity%",
+            "single": true
+          }
+        ],
+        "returns": "entitytracker",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBoneByName",
+      "name": "Bone By Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[bm|bettermodel] bone %text% of %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Rendered Bone",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[bm|bettermodel] bone %string% of %object%",
+            "single": true
+          }
+        ],
+        "returns": "renderedbone",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprModifierEnd",
+      "name": "Modifier End",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] end of %modifier%",
+        "%modifier%'[s] end"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] end of %modifier%",
+            "single": true
+          },
+          {
+            "pattern": "%modifier%'[s] end",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "delete": [
+            "number"
+          ],
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprAnimationLength",
+      "name": "Animation Length",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] animation length of %animation%",
+        "%animation%'[s] animation length"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] animation length of %animation%",
+            "single": true
+          },
+          {
+            "pattern": "%animation%'[s] animation length",
+            "single": true
+          }
+        ],
+        "returns": "float",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBoneEnchanted",
+      "name": "Bone Enchanted",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] bone enchant[ed] of %renderedbone%",
+        "%renderedbone%'[s] bone enchant[ed]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] bone enchant[ed] of %renderedbone%",
+            "single": true
+          },
+          {
+            "pattern": "%renderedbone%'[s] bone enchant[ed]",
+            "single": true
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "reset": [
+            "boolean"
+          ],
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprAnimationName",
+      "name": "Animation Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] animation name of %runninganimation%",
+        "%runninganimation%'[s] animation name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] animation name of %runninganimation%",
+            "single": true
+          },
+          {
+            "pattern": "%runninganimation%'[s] animation name",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBoneName",
+      "name": "Bone Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] bone name of %renderedbone%",
+        "%renderedbone%'[s] bone name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] bone name of %renderedbone%",
+            "single": true
+          },
+          {
+            "pattern": "%renderedbone%'[s] bone name",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprModifierStart",
+      "name": "Modifier Start",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] start of %modifier%",
+        "%modifier%'[s] start"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] start of %modifier%",
+            "single": true
+          },
+          {
+            "pattern": "%modifier%'[s] start",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "delete": [
+            "number"
+          ],
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprTrackerGlow",
+      "name": "Tracker Glow",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [bm] glow[ing] of %entitytracker%",
+        "%entitytracker%'[s] [bm] glow[ing]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [bm] glow[ing] of %entitytracker%",
+            "single": true
+          },
+          {
+            "pattern": "%entitytracker%'[s] [bm] glow[ing]",
+            "single": true
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "reset": [
+            "boolean"
+          ],
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprBoneScale",
+      "name": "Bone Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] bone scale of %renderedbone%",
+        "%renderedbone%'[s] bone scale"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] bone scale of %renderedbone%",
+            "single": true
+          },
+          {
+            "pattern": "%renderedbone%'[s] bone scale",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprTrackerScale",
+      "name": "Tracker Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [bm] scale of %entitytracker%",
+        "%entitytracker%'[s] [bm] scale"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [bm] scale of %entitytracker%",
+            "single": true
+          },
+          {
+            "pattern": "%entitytracker%'[s] [bm] scale",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprTrackerViewRange",
+      "name": "Tracker View Range",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [bm] view range of %entitytracker%",
+        "%entitytracker%'[s] [bm] view range"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [bm] view range of %entitytracker%",
+            "single": true
+          },
+          {
+            "pattern": "%entitytracker%'[s] [bm] view range",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprModifierSpeed",
+      "name": "Modifier Speed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] speed of %modifier%",
+        "%modifier%'[s] speed"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] speed of %modifier%",
+            "single": true
+          },
+          {
+            "pattern": "%modifier%'[s] speed",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "delete": [
+            "number"
+          ],
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecCreateEntityTracker",
+      "name": "Create Entity Tracker",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [bm|bettermodel] entity tracker with model %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create [bm|bettermodel] entity tracker with model %string%"
+          }
+        ],
+        "body": "required"
+      }
+    },
+    {
+      "id": "EffSecCreateTracker",
+      "name": "Sec Create Tracker",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [bm|bettermodel] entity tracker with model %text% (for|on) %entity%",
+        "create [bm|bettermodel] dummy tracker with model %text% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create [bm|bettermodel] entity tracker with model %string% (for|on) %entity%"
+          },
+          {
+            "pattern": "create [bm|bettermodel] dummy tracker with model %string% at %location%"
+          }
+        ],
+        "body": "optional"
+      }
+    },
+    {
+      "id": "EffSecPlayAnimation",
+      "name": "Sec Play Animation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play [the] [bm|bettermodel] animation %text% (for|to) %object% [with force %boolean (yes/no)%]",
+        "play [the] [bm|bettermodel] animation %text% (for|to) %object% with play once [with force %boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "play [the] [bm|bettermodel] animation %string% (for|to) %object% [with force %-boolean%]"
+          },
+          {
+            "pattern": "play [the] [bm|bettermodel] animation %string% (for|to) %object% with play once [with force %-boolean%]"
+          }
+        ],
+        "body": "optional"
+      }
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "animationmodifier",
+      "name": "Animation Modifier",
+      "documented": true,
+      "description": [
+        "Represents a built animation modifier with playback settings."
+      ],
+      "patterns": [
+        "animationmodifier"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "animationmodifier",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "modifier",
+      "name": "Animation Modifier Builder",
+      "documented": true,
+      "description": [
+        "Represents a mutable animation modifier builder for configuring playback."
+      ],
+      "patterns": [
+        "modifier"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "modifier",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "entitytracker",
+      "name": "Entity Tracker",
+      "documented": true,
+      "description": [
+        "Represents a BetterModel entity tracker bound to an entity."
+      ],
+      "patterns": [
+        "entitytracker"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "entitytracker",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "modelrenderer",
+      "name": "Model Renderer",
+      "documented": true,
+      "description": [
+        "Represents a BetterModel model renderer blueprint."
+      ],
+      "patterns": [
+        "modelrenderer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "modelrenderer",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "animation",
+      "name": "Blueprint Animation",
+      "documented": true,
+      "description": [
+        "Represents a blueprint animation definition."
+      ],
+      "patterns": [
+        "animation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "animation",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "renderedbone",
+      "name": "Rendered Bone",
+      "documented": true,
+      "description": [
+        "Represents a rendered bone within a model tracker."
+      ],
+      "patterns": [
+        "renderedbone"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "renderedbone",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "runninganimation",
+      "name": "Running Animation",
+      "documented": true,
+      "description": [
+        "Represents a currently playing animation on a model."
+      ],
+      "patterns": [
+        "runninganimation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "runninganimation",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 42,
+    "ambiguous": 0,
+    "undocumented": 35
+  }
+}

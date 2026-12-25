@@ -1,0 +1,221 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "QuickShop-Skript",
+    "version": "1.7",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [
+    {
+      "id": "animation_event",
+      "name": "On animation event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "animation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "IsBuyShop",
+      "name": "Is Buy Shop",
+      "documented": true,
+      "description": [
+        "Condition to check if Quickshop is buying"
+      ],
+      "patterns": [
+        "shop %block% (is|is(n't| not)) buying"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "IsQuickShop",
+      "name": "Is Quickshop",
+      "documented": true,
+      "description": [
+        "Condition to check if a block is Quickshop"
+      ],
+      "patterns": [
+        "%block% (is|is(n't| not)) quickshop"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "IsSellShop",
+      "name": "Is Sell Shop",
+      "documented": true,
+      "description": [
+        "Condition to check if Quickshop is selling"
+      ],
+      "patterns": [
+        "shop %block% (is|is(n't| not)) selling"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "IsShopEmpty",
+      "name": "Is Shop Empty",
+      "documented": true,
+      "description": [
+        "Condition to check if Quickshop is Empty"
+      ],
+      "patterns": [
+        "shop %block% (is|is(n't| not)) empty"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "IsShopUnlimited",
+      "name": "Is Shop Unlimited",
+      "documented": true,
+      "description": [
+        "Condition to check if Quickshop is unlimited"
+      ],
+      "patterns": [
+        "shop %block% (is|is(n't| not)) unlimited"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "BuyShopSet",
+      "name": "Buy Shop Set",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set shop %block% [to] buying"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "PreviewShopItem",
+      "name": "Preview Shop Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open [the] shop %block% preview to [the] %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "QuickShopPriceSet",
+      "name": "Set QuickShop price",
+      "documented": true,
+      "description": [
+        "Set QuickShop price from block"
+      ],
+      "patterns": [
+        "shop %block%['s] price set to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "RemoveQuickShop",
+      "name": "Remove QuickShop",
+      "documented": true,
+      "description": [
+        "Remove QuickShop from block"
+      ],
+      "patterns": [
+        "remove [this] shop %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SellShopSet",
+      "name": "Sell Shop Set",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set shop %block% [to] selling"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "QuickShopGet",
+      "name": "get QuickShop",
+      "documented": true,
+      "description": [
+        "Returns the shop of the block"
+      ],
+      "patterns": [
+        "[the] (shop) of [the] %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "QuickShopOwnerGet",
+      "name": "get QuickShop owner",
+      "documented": true,
+      "description": [
+        "Returns the owner of the shop block"
+      ],
+      "patterns": [
+        "[the] owner of [the] shop %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    },
+    {
+      "id": "QuickShopPriceGet",
+      "name": "get QuickShop location",
+      "documented": true,
+      "description": [
+        "Returns the price of the shop block"
+      ],
+      "patterns": [
+        "[the] (price) of [the] (shop) %block%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 14,
+    "ambiguous": 1,
+    "undocumented": 4
+  }
+}
