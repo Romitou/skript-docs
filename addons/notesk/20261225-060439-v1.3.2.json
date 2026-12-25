@@ -1,0 +1,447 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "NoteSK",
+    "version": "1.3.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondNoteblockAPISongExists",
+      "name": "song exists",
+      "documented": true,
+      "description": [
+        "Checks if a song exists in the plugin folder."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] (song|music) %text% exists"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] (song|music) %string% exists"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffStopNbsBroadcast",
+      "name": "stop broadcast song",
+      "documented": true,
+      "description": [
+        "Stop all songs from being broadcasting to all players on the server."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] stop broadcast[ing] (song|music)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] stop broadcast[ing] (song|music)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPauseNbs",
+      "name": "pause song",
+      "documented": true,
+      "description": [
+        "Pause the currently playing note block song for a player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] pause (song|music) of %player%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] pause (song|music) of %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffResumeNbs",
+      "name": "resume song",
+      "documented": true,
+      "description": [
+        "Resume the currently paused note block song for a player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] resume (song|music) of %player%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] resume (song|music) of %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffStopNbs",
+      "name": "stop song",
+      "documented": true,
+      "description": [
+        "Stop the currently playing note block song from playing to a specific player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] stop play[ing] (song|music) to %player%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] stop play[ing] (song|music) to %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetFadeDuration",
+      "name": "set fade duration",
+      "documented": true,
+      "description": [
+        "Set the fade duration of any note block songs for a player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] set fade duration of [player] %player% to %integer%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] set fade duration of [player] %player% to %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetVolume",
+      "name": "set volume",
+      "documented": true,
+      "description": [
+        "Set the volume for any note block songs for a player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] set volume of [player] %player% to %integer%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] set volume of [player] %player% to %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBroadcastNbs",
+      "name": "broadcast song",
+      "documented": true,
+      "description": [
+        "Broadcast a note block song to all players on the server."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] broadcast (song|music) %text% [at tick %number%] [in directory %text%]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] broadcast (song|music) %string% [at tick %number%] [in directory %-string%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlayNbs",
+      "name": "play song",
+      "documented": true,
+      "description": [
+        "Play a note block song to a specific player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] play (song|music) %text% to %player% [at tick %number%] [in directory %text%]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] play (song|music) %string% to %player% [at tick %number%] [in directory %-string%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlayNbsInRadius",
+      "name": "play song in radius",
+      "documented": true,
+      "description": [
+        "Play a note block song to all players in a specific radius around a location."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] play (song|music) %text% to [all] players in radius %integer% around [location] %location% [at tick %number%] [in directory %text%]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] play (song|music) %string% to [all] players in radius %integer% around [location] %location% [at tick %number%] [in directory %-string%]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprGetFadeDuration",
+      "name": "get fade duration",
+      "documented": true,
+      "description": [
+        "Get the fade duration of any note block songs for a player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] fade duration of [player] %player%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] fade duration of [player] %player%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGetSongAuthor",
+      "name": "get song author",
+      "documented": true,
+      "description": [
+        "Get the author of any note block songs for a player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] %player%['s] (song|music) author"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] %player%['s] (song|music) author",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGetVolume",
+      "name": "get volume",
+      "documented": true,
+      "description": [
+        "Get players note block songs volume."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] %player%['s] (song|music) volume"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] %player%['s] (song|music) volume",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGetSongAuthorOfSongOfPlayer",
+      "name": "get song author",
+      "documented": true,
+      "description": [
+        "Get the author of any note block songs for a player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] %player%['s] (song|music) author"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] %player%['s] (song|music) author",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGetSongSpeed",
+      "name": "get song speed",
+      "documented": true,
+      "description": [
+        "Get the current song speed of a player"
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] %player%['s] (song|music) speed"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] %player%['s] (song|music) speed",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGetSongLengthOfSongOfPlayer",
+      "name": "get song length",
+      "documented": true,
+      "description": [
+        "Get the current song lenght of a player"
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] %player%['s] (song|music) (length|duration)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] %player%['s] (song|music) (length|duration)",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGetSongTitleOfSongOfPlayer",
+      "name": "get song title",
+      "documented": true,
+      "description": [
+        "Get the title of any note block songs for a player."
+      ],
+      "patterns": [
+        "[(skmusic|nbs|notesk)] %player%['s] (song|music) title"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(skmusic|nbs|notesk)] %player%['s] (song|music) title",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 17,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "LibImporter",
+    "version": "1.0.0",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffectDebugClass",
+      "name": "Debug Class",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "debug class %text%",
+        "list constructors of class %text%",
+        "list methods of class %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "debug class %string%"
+          },
+          {
+            "pattern": "list constructors of class %string%"
+          },
+          {
+            "pattern": "list methods of class %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffectListMethods",
+      "name": "List Methods",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "list methods of class %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "list methods of class %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffectLoadNativeLib",
+      "name": "Load Native Lib",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "load native library from %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "load native library from %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffectLoadJavaLibs",
+      "name": "Load Java Libs",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "load java libraries from %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "load java libraries from %strings%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffectDynamicCall",
+      "name": "Dynamic Call",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "invoke method %text% of instance %text%",
+        "invoke method %text% of instance %text% with %objects%",
+        "invoke static method %text% of class %text%",
+        "invoke static method %text% of class %text% with %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "invoke method %string% of instance %string%"
+          },
+          {
+            "pattern": "invoke method %string% of instance %string% with %objects%"
+          },
+          {
+            "pattern": "invoke static method %string% of class %string%"
+          },
+          {
+            "pattern": "invoke static method %string% of class %string% with %objects%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffectCreateInstance",
+      "name": "Create Instance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create instance of [class] %text% as %text%",
+        "create instance of [class] %text% with %objects% as %text%",
+        "new %text% as %text%",
+        "new %text%\\(%objects%\\) as %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create instance of [class] %string% as %string%"
+          },
+          {
+            "pattern": "create instance of [class] %string% with %objects% as %string%"
+          },
+          {
+            "pattern": "new %string% as %string%"
+          },
+          {
+            "pattern": "new %string%\\(%objects%\\) as %string%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExpressionGetInstance",
+      "name": "Get Instance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "instance %text%",
+        "get instance %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "instance %string%",
+            "single": true
+          },
+          {
+            "pattern": "get instance %string%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExpressionDynamicCall",
+      "name": "Dynamic Call",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%text%\\.%text%\\(\\)",
+        "%text%\\.%text%\\(%objects%\\)",
+        "call method %text% of instance %text%",
+        "call method %text% of instance %text% with %objects%",
+        "call static method %text% of class %text%",
+        "call static method %text% of class %text% with %objects%",
+        "%text%::%text%\\(\\)",
+        "%text%::%text%\\(%objects%\\)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%string%\\.%string%\\(\\)",
+            "single": true
+          },
+          {
+            "pattern": "%string%\\.%string%\\(%objects%\\)",
+            "single": true
+          },
+          {
+            "pattern": "call method %string% of instance %string%",
+            "single": true
+          },
+          {
+            "pattern": "call method %string% of instance %string% with %objects%",
+            "single": true
+          },
+          {
+            "pattern": "call static method %string% of class %string%",
+            "single": true
+          },
+          {
+            "pattern": "call static method %string% of class %string% with %objects%",
+            "single": true
+          },
+          {
+            "pattern": "%string%::%string%\\(\\)",
+            "single": true
+          },
+          {
+            "pattern": "%string%::%string%\\(%objects%\\)",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 8,
+    "ambiguous": 0,
+    "undocumented": 8
+  }
+}

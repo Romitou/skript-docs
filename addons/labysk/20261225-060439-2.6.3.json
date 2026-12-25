@@ -1,0 +1,818 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "LabySK",
+    "version": "2.6.3",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "labymod_join_event",
+      "name": "On Labymod Join Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "join with labymod"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "join with labymod"
+          }
+        ],
+        "values": [
+          "block",
+          "location",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata",
+          "object"
+        ]
+      }
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "ResetRPCEff",
+      "name": "Reset RPC Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reset Discord RPC for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "reset Discord RPC for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "OpenVCEff",
+      "name": "Open VC Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open laby voicechat channels for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "open laby voicechat channels for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "UnmutePlayerEff",
+      "name": "Unmute Player Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unmute %player% from voice chat"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "unmute %player% from voice chat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PermissionEff",
+      "name": "Permission Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "((allow)|(deny)) laby autotext for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(1:(allow)|2:(deny)) laby autotext for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetBadgeEff",
+      "name": "Set Badge Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "((enable)|(disable)) badges for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(1:(enable)|2:(disable)) badges for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DisableAddonEff",
+      "name": "Disable Addon Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "disable added addons for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "disable added addons for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendActionEff",
+      "name": "Send Action Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send added actions to %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send added actions to %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CameraStateEff",
+      "name": "Camera State Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "((allow)|(deny)) betterperspective camera for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(1:(allow)|2:(deny)) betterperspective camera for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "BlockAddonListEff",
+      "name": "Block Addon List Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add addon with id %text% to blocked list"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "add addon with id %string% to blocked list"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CountryTabEff",
+      "name": "Country Tab Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send country flag from %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send country flag from %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RemoveSubtitleEff",
+      "name": "Remove Subtitle of player",
+      "documented": true,
+      "description": [
+        "Removes the subtitle of the player"
+      ],
+      "patterns": [
+        "remove subtitle of %player% for %player%"
+      ],
+      "examples": [
+        "remove subtitle of player for player"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove subtitle of %player% for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddTimerRPCEff",
+      "name": "Add Timer RPC Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create Discord RPC named %text% with timer for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create Discord RPC named %string% with timer for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PlayingGamemodeEff",
+      "name": "Show playing gamemode",
+      "documented": true,
+      "description": [
+        "Shows the playing gamemode to all labymod friends in the top right corner if activated in profile settings"
+      ],
+      "patterns": [
+        "make %player% send playing gamemode with name %text%"
+      ],
+      "examples": [
+        "make player send playing gamemode with name \"Bedwars\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make %player% send playing gamemode with name %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ServerBannerEff",
+      "name": "Set server banner (Link to image)",
+      "documented": true,
+      "description": [
+        "Sets the Server Banner which is displayed over the tablist"
+      ],
+      "patterns": [
+        "send server banner %text% to %player%"
+      ],
+      "examples": [
+        "send server banner \"link\" to player"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send server banner %string% to %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendMarkerEff",
+      "name": "Send Marker Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set marker send type of %player% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set marker send type of %player% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendBadgeEff",
+      "name": "Send Badge Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send server badge with id %integer% to %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send server badge with id %integer% to %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NPCRandomEmoteEff",
+      "name": "NPC Random Emote Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play random laby emote for npc with id %integer% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "play random laby emote for npc with id %integer% for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "OpenInputEff",
+      "name": "Open Input Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open inputprompt with id %text% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "open inputprompt with id %string% for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddDefaultRPCEff",
+      "name": "Add Default RPC Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create Discord RPC named %text% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create Discord RPC named %string% for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RecommendAddonEff",
+      "name": "Addon request",
+      "documented": true,
+      "description": [
+        "Sends a request for player which shows which addons are optional or required to play\nAll addon uuids can be found here : https://dl.labymod.net/addons.json"
+      ],
+      "patterns": [
+        "send addon with id %text% to be %text% to %player%"
+      ],
+      "examples": [
+        "send addon with id \"2cc09032-995f-4b57-a2a1-f1399addbb21\" to be (\"required\"|\"optional\") to player"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send addon with id %string% to be %string% to %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MutePlayerEff",
+      "name": "Mute Player Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mute %player% from voice chat due to %text% for %integer% minutes"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mute %player% from voice chat due to %string% for %integer% minutes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendToServerEff",
+      "name": "Send player to server",
+      "documented": true,
+      "description": [
+        "Sends the player to any other minecraft server"
+      ],
+      "patterns": [
+        "send %player% to server %text% titled %text%"
+      ],
+      "examples": [
+        "send player to server \"hypixel.net\" titled \"Example\" (\"with\"|\"without\") preview"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send %player% to server %string% titled %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EconomyEff",
+      "name": "Set Economy Display",
+      "documented": true,
+      "description": [
+        "Sets the Cash and Bank Display in the top right corner of the screen with a smooth transition."
+      ],
+      "patterns": [
+        "set cash display to %integer% and bank display to %integer% for %player%"
+      ],
+      "examples": [
+        "set cash display to 20 and bank display to 100 for player"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set cash display to %integer% and bank display to %integer% for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CreateBadgeEff",
+      "name": "Create Badge Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create badge with id %integer% color %text% and image %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create badge with id %integer% color %string% and image %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NPCEmoteEff",
+      "name": "NPC Emote Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "play laby emote %integer% for npc with id %integer% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "play laby emote %integer% for npc with id %integer% for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddEndTimeRPCEff",
+      "name": "Add End Time RPC Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create Discord RPC named %text% with end time of %integer% minutes for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create Discord RPC named %string% with end time of %integer% minutes for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NPCEff",
+      "name": "NPC Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create npc with name %text% with skin of %text% with id %integer% at %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create npc with name %string% with skin of %string% with id %integer% at %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetSubtitleEff",
+      "name": "Set the Subtitle of player",
+      "documented": true,
+      "description": [
+        "Sets the subtitle to the given text. Accepted sizes: 0.8-1.6"
+      ],
+      "patterns": [
+        "set the subtitle of %player% to %text% with size %double% for %player%"
+      ],
+      "examples": [
+        "set the subtitle of player to \"Hello\" with size 0.8"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set the subtitle of %player% to %string% with size %double% for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ActionMenuEff",
+      "name": "Action Menu Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "((add)|(remove)) action with name %text% and value %text% as type %text% for %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(1:(add)|2:(remove)) action with name %string% and value %string% as type %string% for %player%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CreateInputEff",
+      "name": "Create Input Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create new input prompt with id %text% named %text% with colorname %text%, decoration  %text% and placeholder %text% with default value %text% and maximum length %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create new input prompt with id %string% named %string% with colorname %string%, decoration  %string% and placeholder %string% with default value %string% and maximum length %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendMarkerLocationEff",
+      "name": "Send Marker Location Eff",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send marker to %player% at location %integer%, %integer%, %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send marker to %player% at location %integer%, %integer%, %integer%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "GetBlockedAddonsExpression",
+      "name": "Get Blocked Addons Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "list of blocked addons"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": " list of blocked addons",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetLabymodVersionExpression",
+      "name": "Get Labymod Version Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "labymod version of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "labymod version of %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetInstalledAddonsExpression",
+      "name": "Get Installed Addons Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "labymod addons of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "labymod addons of %player%",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMuteReasonExpression",
+      "name": "Get Mute Reason Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reason of voicechat mute of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": " reason of voicechat mute of %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetPlayerInputExpression",
+      "name": "Get Player Input Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "input of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "input of %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMuteTimeExpression",
+      "name": "Get Mute Time Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remaining voicechat mute time of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": " remaining voicechat mute time of %player%",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 38,
+    "ambiguous": 0,
+    "undocumented": 31
+  }
+}

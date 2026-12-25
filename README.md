@@ -13,14 +13,14 @@ l'exécution (helpers, constantes, fichiers de langue, enregistrement conditionn
 
 <!-- coverage:start (écrit par `scanner coverage`, ne pas modifier à la main) -->
 
-Au 2026-12-24 :
+Au 2026-12-25 :
 
 | | |
 |---|---|
 | Add-ons suivis (`addons.json`) | 150 |
 | Documentés | 150 |
 | En attente ou en échec | 0 |
-| Syntaxes publiées | 6551 |
+| Syntaxes publiées | 6552 |
 | Exclus (`excluded.json`) | 93 |
 | — aucun jar publié (`no-public-jar`) | 70 |
 | — dépend d'un plugin payant ou introuvable (`unavailable-dependency`) | 8 |

@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "tracked": 150,
   "documented": 150,
-  "syntaxes": 6551,
+  "syntaxes": 6552,
   "pending": [],
   "excluded": 93,
   "excludedByReason": {

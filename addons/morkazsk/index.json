@@ -3,8 +3,75 @@
   "slug": "morkazsk",
   "name": "MorkazSk",
   "repo": "MorkaZ/MorkazSk",
-  "latest": "20261222-182142-1.4",
+  "latest": "20261225-060439-1.4",
   "generations": [
+    {
+      "id": "20261225-060439-1.4",
+      "release": {
+        "tag": "1.4",
+        "name": "First stable release of 1.4",
+        "url": "https://github.com/MorkaZ/MorkazSk/releases/tag/1.4",
+        "publishedAt": "2024-01-12T08:14:01Z"
+      },
+      "assetId": 145204225,
+      "assetName": "MorkazSk.jar",
+      "jarUrl": "https://github.com/MorkaZ/MorkazSk/releases/download/1.4/MorkazSk.jar",
+      "jarSha256": "40f7a2afa1b52dab05749a38595d4dd6ae541f61e41ff2249face7ab19d4c576",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-060439-1.4.json",
+      "changes": "20261225-060439-1.4.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-1.4",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 62
+      },
+      "examples": "20261225-060439-1.4.examples.json",
+      "exampleSummary": {
+        "accepted": 22,
+        "refused": 34,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 62,
+      "plugin": {
+        "name": "MorkazSk",
+        "version": "1.4",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+      "minecraft": "1.21.11",
+      "skript": "2.14.3",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3"
+        }
+      ],
+      "dependencies": [
+        "LibsDisguises",
+        "ProtocolLib",
+        "packetevents"
+      ],
+      "warnings": [
+        "MorkazSk did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "MorkazSk did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "Optional dependencies absent from deps.json: GlowAPI, MoxCore, MoxPerms, MoxPremiumShop, MoxTokensDatabase, SQLibrary. The syntaxes MorkazSk only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-12-25T06:04:39Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-1.4",
       "release": {

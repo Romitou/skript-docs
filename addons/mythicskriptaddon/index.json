@@ -3,8 +3,69 @@
   "slug": "mythicskriptaddon",
   "name": "MythicSkriptAddon",
   "repo": "BerndiVader/MythicSkriptAddon",
-  "latest": "20261222-182142-0.99.7",
+  "latest": "20261225-060439-0.99.7",
   "generations": [
+    {
+      "id": "20261225-060439-0.99.7",
+      "release": {
+        "tag": "0.99.7",
+        "name": "MythicSkript 0.99.7",
+        "url": "https://github.com/BerndiVader/MythicSkriptAddon/releases/tag/0.99.7",
+        "publishedAt": "2024-04-12T19:59:57Z"
+      },
+      "assetId": 161806323,
+      "assetName": "MythicSkriptAddon-0.99.7.jar",
+      "jarUrl": "https://github.com/BerndiVader/MythicSkriptAddon/releases/download/0.99.7/MythicSkriptAddon-0.99.7.jar",
+      "jarSha256": "1d4aee45b5da1e4b6895ec8eb626506e574b2e89d67a66bf67b36f5f2b263067",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-060439-0.99.7.json",
+      "changes": "20261225-060439-0.99.7.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-0.99.7",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 138
+      },
+      "syntaxCount": 138,
+      "plugin": {
+        "name": "MythicSkriptAddon",
+        "version": "0.99.7",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+      "minecraft": "1.21.11",
+      "skript": "2.14.3",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.1",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3"
+        }
+      ],
+      "dependencies": [
+        "MythicMobs"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 4 libraries from plugin.yml (net.kyori:adventure-api:4.16.0, net.kyori:adventure-platform-bukkit:4.3.2, net.kyori:adventure-text-minimessage:4.16.0, net.kyori:adventure-text-serializer-gson:4.16.0).",
+        "MythicSkriptAddon did not work on Minecraft 1.21.11 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "MythicSkriptAddon did not work on Minecraft 26.3 with Skript 2.17.1 (TARGET_NOT_ENABLED)",
+        "The id \"GetCause\" is used by several elements of category expression: this one is renamed \"GetCause_expression\".",
+        "The id \"GetTrigger\" is used by several elements of category expression: this one is renamed \"GetTrigger_expression\".",
+        "The id \"GetCaster\" is used by several elements of category expression: this one is renamed \"GetCaster_expression\"."
+      ],
+      "generatedAt": "2026-12-25T06:04:39Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-0.99.7",
       "release": {

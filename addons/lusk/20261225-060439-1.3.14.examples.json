@@ -1,0 +1,1930 @@
+{
+  "formatVersion": 1,
+  "addon": "lusk",
+  "generation": "20261225-060439-1.3.14",
+  "skript": "2.17.1",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondWhitelistEnabled",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityShootConsumeItem",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlacingFlower",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "condition",
+      "id": "CondServerAllows",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondWhitelistEnforced",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondSlotDropInfo",
+      "status": "accepted",
+      "context": "on player slot drop"
+    },
+    {
+      "category": "condition",
+      "id": "CondRiseComposterLevel",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondConsumeBrewingFuel",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: cancel brewing fuel consume"
+    },
+    {
+      "category": "condition",
+      "id": "CondTriggerAdvancements",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInstantWorldBorderChange",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondItemFrameFixed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxDefending",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondAnvilGuiCanBeClosed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxLeaping",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondEnderSignalItemDrop",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondIronGolemCreatedByPlayer",
+      "status": "refused",
+      "context": "on load",
+      "error": "{_golem} does not have a past state"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxCrouching",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondGoatHasHorns",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxFaceplanted",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondItemFrameVisible",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondAllayCanBeDuplicated",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "11181",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondBoundingBoxOverlaps",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanBeEnchanted",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondAnvilGuiViewing",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondBoundingBoxWithin",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondFoxTrusts",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondEquipmentSlotDisabledArmorStand",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondVindicatorJohnny",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondHorseEating",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondBellRinging",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockStateIsPlaced",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondCatIsLyingDown",
+      "status": "refused",
+      "error": "Can't compare an entity with 'laying down'"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerCrawling",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondBucketableIsFromBucket",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityAngry",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "9026",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "11180",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerCanCriticalDamage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondCharged",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockIsFull",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockCanBeWaterLogged",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondChickenJockey",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityStanding",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondDolphinBeenFedFish",
+      "status": "refused",
+      "error": "Can't understand this condition: 'victim has a fish'"
+    },
+    {
+      "category": "condition",
+      "id": "CondCatIsLookingUp",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondOcelotTrusting",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "9021",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntitySleeping",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "9124",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "11174",
+      "status": "refused",
+      "error": "An on bell - on resonate event cannot be cancelled"
+    },
+    {
+      "category": "condition",
+      "id": "CondTridentCollided",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsScreaming",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "9040",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondHorseEatingGrass",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondArmorIsDyed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondVersionValid",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "11183",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "9024",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondSignIsWaxed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "9113",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasStoredEnchantments",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondProjectileHasLeftShooter",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityHasFixedPose",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondTridentLoyal",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondLlamaHasCaravanTail",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondLlamaInCaravan",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondWardenAgitated",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasChargedProjectiles",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerSlim",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "8789",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsRoaring",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondTridentEnchanted",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondHorseRearing",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "11184",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondEndCrystalShowingBottom",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondSkeletonHorseTrapped",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "9121",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockFaceCartesian",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: if {_blockface} is cartesian"
+    },
+    {
+      "category": "condition",
+      "id": "CondWardenCalm",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsAggressive",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerSeenCredits",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'target has seen the credits'"
+    },
+    {
+      "category": "condition",
+      "id": "CondNPC",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "9039",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondBlockIsWaterLogged",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "8796",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondSuspiciousStewHasCustomEffects",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffToggleWhitelist",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPass",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEnforceWhitelist",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelComposterRising",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnvilGuiPreventClosing",
+      "status": "accepted",
+      "context": "on anvil click"
+    },
+    {
+      "category": "effect",
+      "id": "9132",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "9044",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnvilGuiClose",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: close anvil gui the anvil gui"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntityBurnInDay",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAllayDuplicate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffBlockWaterLog",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerShowCredits",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEndCrystalBottom",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: show {_crystal}'s bottom plate"
+    },
+    {
+      "category": "effect",
+      "id": "EffArmadilloRoll",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffLlamaLeaveCaravan",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAllayDance",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "9131",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffWardenDisturbance",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffLlamaJoinCaravan",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnvilGuiOpen",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: open a new anvil gui to the player"
+    },
+    {
+      "category": "effect",
+      "id": "EffEndermanTeleportTowards",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerSleep",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffItemFrameSetItemSilently",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffGoatRam",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEnderSignalTargetLocation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRingBell",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "9046",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerRiptide",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffItemFrameRotate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntitySnapshotSpawn",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkriptVersion",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOpenAnvilGuis",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast open all anvil guis"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerVersion",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityShootItem",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityShootForce",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClickedItem",
+      "status": "accepted",
+      "context": "on click"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkriptEffectCommand",
+      "status": "accepted",
+      "context": "on effect command"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoomPatternType",
+      "status": "refused",
+      "error": "the selected loom banner pattern type can't be set to the creeper because the latter is not a banner pattern type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTameableDeathMessage",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderDragonPhase",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCauldronChangeReason",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHopperSearchedBlock",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "expression",
+      "id": "ExprFluidLevelChangeNewBlockData",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set new fluid level to water[level=3]"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingFuelPower",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPusher",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGui",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set anvil title of anvil gui to \"hello\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprUsedTool",
+      "status": "refused",
+      "context": "on load",
+      "error": "There's no used tool in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndermanEscapeReason",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewVelocity",
+      "status": "refused",
+      "context": "on load",
+      "error": "This expression can only be used in the Player Velocity Change Event!"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDyeColor",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCases",
+      "status": "accepted",
+      "context": "on chat"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVersion",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't compare 'if player's version' with a version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnenchanted",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewAnvilGui",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxBlocks",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast blocks within box {_box} in {_world}"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewBoundingBox",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBannerPattern",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: banner pattern skull pattern type with color blue"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockFaceBetween",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxEntities",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast entities within box {_box} in {_world}"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderSignalItem",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderSignalItemDrop",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "9143",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "9059",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySnapshotFromString",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityCustomNameVisibility",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxEnchantLevel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast max level of sharpness"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingFuelLevel",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "9054",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityIsScreaming",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast screaming state of target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySnapshot",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorColor",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxLocations",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBellResonatingTime",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSuspiciousStewCustomPotionEffects",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set suspicious stew potion effects to strength potion effect of strength of tier 1 for 15 seconds"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRarity",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOcelotTrustingState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxOf",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiInteractableSlots",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkeletonHorseTrapTime",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySpawnCategory",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockFaceOpposite",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameItem",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityWidth",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityHeight",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxTrustedPlayers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBucketableIsFromBucket",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameIsVisible",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndCrystalBeamTarget",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set end crystal beam target to {_location}"
+    },
+    {
+      "category": "expression",
+      "id": "9166",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySnapshotAsString",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVoxelShapeOf",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerVersion",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't test a version for being 'smaller than' a version"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWardenPrey",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBucketableBaseBucketItem",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxVolume",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameRotation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandDisabledSlots",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProjectileHasLeftShooter",
+      "status": "refused",
+      "context": "on load",
+      "error": "whether {_projectile} is left the shooter can't be set to anything"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkeletonHorseTrappedState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerTabListOrder",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnerEntityType",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiSlots",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiOfPlayer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRarityColor",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "9076",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiInventory",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinEnchantLevel",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnvilGuiTexts",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySmallFallDamageSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndermanHeldBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityPose",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingFuel",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "11901",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockFaceModXYZ",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBestEquipmentSlot",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast best equipment slot for x"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllayJukebox",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxCrouching",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingIngredient",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandHasBasePlate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseEatingGrassState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVindicatorJohnny",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxMeasurements",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityLoveDuration",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this structure: on love"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityIsAggressive",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast is aggressive state of target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityBigFallDamageSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBucketablePickupSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFuseTicks",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmadilloState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxVariant",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBrewingTime",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "9082",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndCrystalShowingBottom",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCoordinates",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandCanTick",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityVariant",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandCanMove",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set can mov state of target to false"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaCaravanTail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameIsFixed",
+      "status": "refused",
+      "context": "on load",
+      "error": "whether item frame {_itemFrame} is fixed can't be set to anything"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityOrigin",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaCaravanHead",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySnapshotType",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "9162",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxDefending",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemFrameDropChance",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChickenEggLayTime",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWardenAnger",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDolphinMoisture",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast moisture of target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockBlastResistance",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDolphinHasFishState",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast has fish state of target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySpawnReason",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCommandBlockCommand",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrowPierceAmount",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxFaceplanted",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFoxLeaping",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFireballItem",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast fireball item of target"
+    },
+    {
+      "category": "expression",
+      "id": "11897",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderSignalDespawnTime",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockFaceVector",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "8823",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseRearingState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseJumpStrength",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast jumping strength of target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLlamaStrength",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast strength of target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseEatingState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSignIsWaxed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockLiquidLevel",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDolphinTreasure",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnderSignalTargetLocation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySwimSplashSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityHighSpeedSwimSplashSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxCoordinates",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStoredEnchantments",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandHasArms",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundingBoxesOfVoxelShape",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityDamageSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIronGolemCreatedByPlayerState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "9056",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "9057",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast sitting state of target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrowDamage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGoatHornsState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityNBTString",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityIsTamed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityCollidableExemptions",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandIsInvisible",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTridentLoyalty",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllayDuplicationCooldown",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityDeathSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHorseDomesticationLevel",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChargedProjectiles",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandIsMarker",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySwimSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "9070",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast is angry state of target"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockIsWaterLogged",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndermanBeenStaredAt",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSupportedEnchantments",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChickenJockey",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set the is a chicken jockey property of {_chicken} to true"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBellShakingTime",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NullPointerException: Cannot invoke \"ch.njol.skript.lang.Expression.simplify()\" because \"this.expr\" is null"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityEquipmentSlot",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast equipment slot chest slot"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArmorStandRotations",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast rotation of target"
+    },
+    {
+      "category": "section",
+      "id": "SecSilent",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtClick",
+      "status": "accepted"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtDeath",
+      "status": "refused",
+      "context": "on load",
+      "error": "Use 'attacker' and/or 'victim' in damage/death events"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtHeal",
+      "status": "accepted"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtDamage",
+      "status": "accepted"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtResurrect",
+      "status": "accepted"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtJump",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: on jump of entity"
+    },
+    {
+      "category": "section",
+      "id": "SecEvtAnvilGui",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "skript_-_on_effect_command",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "anvil_gui_-_on_anvil_gui_click",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "block_-_on_damage_update",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_velocity_change",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "anvil_gui_-_on_anvil_gui_open",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_push_by_entity_attack",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "block_-_on_fluid_level_change",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "furnace_-_on_start_smelting",
+      "status": "refused",
+      "error": "An on furnace - on start smelting event cannot be cancelled"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_knockback",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "smithing_table_-_on_item_smith",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "anvil_gui_-_on_anvil_gui_close",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_knockback_by_entity",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "whitelist_-_on_toggle",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "lectern_-_on_page_flip",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "bat_-_on_sleepwake_up",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "player_-_on_interact",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "allay_-_on_duplicate",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "worldborder_-_on_changecenter_change",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "creeper_-_on_igniteextinguish",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "hopper_-_on_inventory_search",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "warden_-_on_sniff_toggle",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "item_frame_-_on_change",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_sitstand_up",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "loom_-_on_pattern_select",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: set pattern to creeper"
+    },
+    {
+      "category": "event",
+      "id": "flower_pot_-_on_manipulate",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "event",
+      "id": "block_-_on_ignite_[lusk_extension]",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NullPointerException: Cannot invoke \"ch.njol.skript.lang.Literal.getArray()\" because \"this.igniteCauseLiterals\" is null"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_rename",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "entity_-_on_dye",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: broadcast the dye color"
+    },
+    {
+      "category": "event",
+      "id": "armor_stand_-_on_manipulate",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "type",
+      "id": "11206",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: south face"
+    },
+    {
+      "category": "type",
+      "id": "blockaction",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: physical"
+    }
+  ]
+}

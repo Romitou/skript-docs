@@ -1,0 +1,1085 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "PacketEventsSK",
+    "version": "1.1.3",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "general_-_on_packet",
+      "name": "On General - On Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "([any] packet|%*-packettype%) [((sync|async|netty)) processed] [with packet[events] priority ((lowest|low|normal|high|highest|monitor))]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "([any] packet|%*-packettype%) [(:(sync|async|netty)) processed] [with packet[events] priority (:(lowest|low|normal|high|highest|monitor))]"
+          }
+        ],
+        "values": [
+          "block",
+          "location",
+          "player",
+          "display",
+          "merchantinventory",
+          "packet",
+          "packettype",
+          "livingentity",
+          "entity",
+          "inventory",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondPacketTypeIsBound",
+      "name": "Packet Type Is Bound",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%packettypes% (is|are) ((client|server))[ ]bound",
+        "%packettypes% (isn't|is not|aren't|are not) ((client|server))[ ]bound"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%packettypes% (is|are) (:(client|server))[ ]bound"
+          },
+          {
+            "pattern": "%packettypes% (isn't|is not|aren't|are not) (:(client|server))[ ]bound"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCancelPacket",
+      "name": "Cancel Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "cancel [the] packet"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "cancel [the] packet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffKillFakeEntity",
+      "name": "Kill Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "kill fake [entit(y|ies)] %fakeentities%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "kill fake [entit(y|ies)] %fakeentities%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffFetchSkin",
+      "name": "Fetch Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fetch skin (from|of) player (named|with name) %text% and store (it|the result) in %~objects%",
+        "set %~objects% to [fetch] skin (from|of) player (named|with name) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "fetch skin (from|of) player (named|with name) %string% and store (it|the result) in %-~objects%"
+          },
+          {
+            "pattern": "set %-~objects% to [fetch] skin (from|of) player (named|with name) %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSpawnFakeEntity",
+      "name": "Spawn Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn fake [entit(y|ies)] %fakeentities% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "spawn fake [entit(y|ies)] %fakeentities% at %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSendOrReceivePacket",
+      "name": "Send Or Receive Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[((silently|default))] ((send|receive)) packet %packets% (to|from) %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(:(silently|default))] (:(send|receive)) packet %packets% (to|from) %players%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffTeleportFakeEntity",
+      "name": "Teleport Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "teleport fake [entit(y|ies)] %fakeentities% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "teleport fake [entit(y|ies)] %fakeentities% to %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRideFakeEntity",
+      "name": "Ride Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(make|let|force) fake [entit(y|ies)] %fakeentities% [to] (ride|mount) %fakeentity/living entity%",
+        "(make|let|force) fake [entit(y|ies)] %fakeentities% [to] (dismount|(dismount|leave) as passenger[s]) (from|of) %fakeentity/living entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(make|let|force) fake [entit(y|ies)] %fakeentities% [to] (ride|mount) %fakeentity/livingentity%"
+          },
+          {
+            "pattern": "(make|let|force) fake [entit(y|ies)] %fakeentities% [to] (dismount|(dismount|leave) as passenger[s]) (from|of) %fakeentity/livingentity%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffGlow",
+      "name": "Glow",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set glow[ing] [state] of %entities% [to] %boolean (yes/no)% [for %players%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set glow[ing] [state] of %entities% [to] %boolean% [for %-players%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDisplayedSkin",
+      "name": "Displayed Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set displayed skin of %players% to %skin% [for %players%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set displayed skin of %players% to %skin% [for %-players%]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprFakeEntitiesAll",
+      "name": "Fake Entities All",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] fake[ ]entities"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] fake[ ]entities",
+            "single": false
+          }
+        ],
+        "returns": "fakeentity",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPacketPacketType",
+      "name": "Packet Packet Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] packet[ ]type of %packet%",
+        "%packet%'[s] packet[ ]type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet type",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] packet[ ]type of %packet%",
+            "single": true
+          },
+          {
+            "pattern": "%packet%'[s] packet[ ]type",
+            "single": true
+          }
+        ],
+        "returns": "packettype",
+        "changers": {}
+      }
+    },
+    {
+      "id": "SecExprNewMeta",
+      "name": "Expr New Meta",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] [fake] %*entity type% [entity] meta [data]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "entity meta",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] [new] [fake] %*entitydata% [entity] meta [data]"
+          }
+        ],
+        "body": "optional",
+        "returns": "entitymeta"
+      }
+    },
+    {
+      "id": "ExprFakeEntityFromId",
+      "name": "Fake Entity From Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fake[ ]entity (from|with) id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "fake[ ]entity (from|with) id %integer%",
+            "single": true
+          }
+        ],
+        "returns": "fakeentity",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprVisibleFakeEntities",
+      "name": "Visible Fake Entities",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [visible] fake[ ]entities of %player%",
+        "%player%'[s] [visible] fake[ ]entities"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [visible] fake[ ]entities of %player%",
+            "single": false
+          },
+          {
+            "pattern": "%player%'[s] [visible] fake[ ]entities",
+            "single": false
+          }
+        ],
+        "returns": "fakeentity",
+        "changers": {}
+      }
+    },
+    {
+      "id": "SecExprNewPacket",
+      "name": "Expr New Packet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] %*packettype%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "packet",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] [new] %*packettype%"
+          }
+        ],
+        "body": "optional",
+        "returns": "packet"
+      }
+    },
+    {
+      "id": "ExprEntityId",
+      "name": "Entity Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (protocol|packet) [entity][ ]id of %entity%",
+        "%entity%'[s] (protocol|packet) [entity][ ]id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (protocol|packet) [entity][ ]id of %entity%",
+            "single": true
+          },
+          {
+            "pattern": "%entity%'[s] (protocol|packet) [entity][ ]id",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "SecExprNewFakeEntity",
+      "name": "Expr New Fake Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] fake %*entity type% entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] [new] fake %*entitydata% entity"
+          }
+        ],
+        "body": "optional",
+        "returns": "fakeentity"
+      }
+    },
+    {
+      "id": "ExprFakeEntityFromUuid",
+      "name": "Fake Entity From Uuid",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fake[ ]entity (from|with) uuid %uuid%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "fake entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "fake[ ]entity (from|with) uuid %uuid%",
+            "single": true
+          }
+        ],
+        "returns": "fakeentity",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGlowReceivers",
+      "name": "Glow Receivers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] glow[ing] [entity][ ]viewers of %entities%",
+        "%entities%'[s] glow[ing] [entity][ ]viewers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] glow[ing] [entity][ ]viewers of %entities%",
+            "single": true
+          },
+          {
+            "pattern": "%entities%'[s] glow[ing] [entity][ ]viewers",
+            "single": true
+          }
+        ],
+        "returns": "player",
+        "changers": {
+          "add": [
+            "players"
+          ],
+          "remove": [
+            "players"
+          ],
+          "remove_all": [
+            "players"
+          ],
+          "reset": [
+            "players"
+          ],
+          "set": [
+            "players"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprFakeLivingEntityAttribute",
+      "name": "Fake Living Entity Attribute",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fake] fake entity [field] %attribute type% attribute [value] of %fakeentity%",
+        "%fakeentity%'[s] [fake] fake entity [field] %attribute type% attribute [value]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [fake] fake entity [field] %attributetype% attribute [value] of %fakeentity%",
+            "single": true
+          },
+          {
+            "pattern": "%fakeentity%'[s] [fake] fake entity [field] %attributetype% attribute [value]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "remove": [
+            "number"
+          ],
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprSkinFromValue",
+      "name": "Skin From Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[new] [player] skin from [value] %text% [(with|and) signature %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "skin",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[new] [player] skin from [value] %string% [(with|and) signature %-string%]",
+            "single": true
+          }
+        ],
+        "returns": "skin",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPacketField",
+      "name": "Packet Field",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fake] packet [field] \u003c[a-zA-Z0-9_ ]+\u003e of %packet%",
+        "%packet%'[s] [fake] packet [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [fake] packet [field] \u003c[a-zA-Z0-9_ ]+\u003e of %packet%"
+          },
+          {
+            "pattern": "%packet%'[s] [fake] packet [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprMetaField",
+      "name": "Meta Field",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fake] [entity] meta [field] \u003c[a-zA-Z0-9_ ]+\u003e of %entitymeta%",
+        "%entitymeta%'[s] [fake] [entity] meta [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [fake] [entity] meta [field] \u003c[a-zA-Z0-9_ ]+\u003e of %entitymeta%"
+          },
+          {
+            "pattern": "%entitymeta%'[s] [fake] [entity] meta [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprFakeEntityField",
+      "name": "Fake Entity Field",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [fake] fake entity [field] \u003c[a-zA-Z0-9_ ]+\u003e of %fakeentity%",
+        "%fakeentity%'[s] [fake] fake entity [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [fake] fake entity [field] \u003c[a-zA-Z0-9_ ]+\u003e of %fakeentity%"
+          },
+          {
+            "pattern": "%fakeentity%'[s] [fake] fake entity [field] \u003c[a-zA-Z0-9_ ]+\u003e"
+          }
+        ],
+        "returns": "object"
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "hiddenTypes": [
+    {
+      "codeName": "packet",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "packettype"
+        ]
+      }
+    },
+    {
+      "codeName": "packettype",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "clientbound acknowledge block changes",
+          "clientbound acknowledge player digging",
+          "clientbound action bar",
+          "clientbound add transient block",
+          "clientbound attach entity",
+          "clientbound block action",
+          "clientbound block break animation",
+          "clientbound block change",
+          "clientbound block entity data",
+          "clientbound boss bar",
+          "clientbound bundle",
+          "clientbound camera",
+          "clientbound change game state",
+          "clientbound chat message",
+          "clientbound chunk batch begin",
+          "clientbound chunk batch end",
+          "clientbound chunk biomes",
+          "clientbound chunk data",
+          "clientbound clear dialog",
+          "clientbound clear titles",
+          "clientbound close window",
+          "clientbound code of conduct",
+          "clientbound collect item",
+          "clientbound combat event",
+          "clientbound configuration end",
+          "clientbound configuration start",
+          "clientbound cookie request",
+          "clientbound craft recipe response",
+          "clientbound custom chat completions",
+          "clientbound custom report details",
+          "clientbound damage event",
+          "clientbound death combat event",
+          "clientbound debug block value",
+          "clientbound debug chunk value",
+          "clientbound debug entity value",
+          "clientbound debug event",
+          "clientbound debug pong",
+          "clientbound debug sample",
+          "clientbound declare commands",
+          "clientbound declare recipes",
+          "clientbound delete chat",
+          "clientbound destroy entities",
+          "clientbound disconnect",
+          "clientbound disguised chat",
+          "clientbound display chat preview",
+          "clientbound display scoreboard",
+          "clientbound effect",
+          "clientbound encryption request",
+          "clientbound end combat event",
+          "clientbound enter combat event",
+          "clientbound entity animation",
+          "clientbound entity effect",
+          "clientbound entity equipment",
+          "clientbound entity head look",
+          "clientbound entity metadata",
+          "clientbound entity movement",
+          "clientbound entity position sync",
+          "clientbound entity relative move",
+          "clientbound entity relative move and rotation",
+          "clientbound entity rotation",
+          "clientbound entity sound effect",
+          "clientbound entity status",
+          "clientbound entity teleport",
+          "clientbound entity velocity",
+          "clientbound explosion",
+          "clientbound face player",
+          "clientbound game rule values",
+          "clientbound game test highlight pos",
+          "clientbound held item change",
+          "clientbound hurt animation",
+          "clientbound initialize world border",
+          "clientbound join game",
+          "clientbound keep alive",
+          "clientbound legacy server list response",
+          "clientbound login plugin request",
+          "clientbound login success",
+          "clientbound low disk space warning",
+          "clientbound map chunk bulk",
+          "clientbound map data",
+          "clientbound merchant offers",
+          "clientbound move minecart",
+          "clientbound multi block change",
+          "clientbound named sound effect",
+          "clientbound nbt query response",
+          "clientbound open book",
+          "clientbound open horse window",
+          "clientbound open sign editor",
+          "clientbound open window",
+          "clientbound particle",
+          "clientbound ping",
+          "clientbound player abilities",
+          "clientbound player chat header",
+          "clientbound player info",
+          "clientbound player info remove",
+          "clientbound player info update",
+          "clientbound player list header and footer",
+          "clientbound player position and look",
+          "clientbound player rotation",
+          "clientbound plugin message",
+          "clientbound pong",
+          "clientbound post effects",
+          "clientbound projectile power",
+          "clientbound recipe book add",
+          "clientbound recipe book remove",
+          "clientbound recipe book settings",
+          "clientbound registry data",
+          "clientbound remove entity effect",
+          "clientbound reset chat",
+          "clientbound reset score",
+          "clientbound resource pack remove",
+          "clientbound resource pack send",
+          "clientbound respawn",
+          "clientbound response",
+          "clientbound scoreboard objective",
+          "clientbound sculk vibration signal",
+          "clientbound select advancements tab",
+          "clientbound select known packs",
+          "clientbound server data",
+          "clientbound server difficulty",
+          "clientbound server links",
+          "clientbound set compression",
+          "clientbound set cooldown",
+          "clientbound set cursor item",
+          "clientbound set experience",
+          "clientbound set passengers",
+          "clientbound set player inventory",
+          "clientbound set slot",
+          "clientbound set title subtitle",
+          "clientbound set title text",
+          "clientbound set title times",
+          "clientbound show dialog",
+          "clientbound sound effect",
+          "clientbound spawn entity",
+          "clientbound spawn experience orb",
+          "clientbound spawn living entity",
+          "clientbound spawn painting",
+          "clientbound spawn player",
+          "clientbound spawn position",
+          "clientbound spawn weather entity",
+          "clientbound statistics",
+          "clientbound stop sound",
+          "clientbound store cookie",
+          "clientbound swing animation",
+          "clientbound system chat message",
+          "clientbound tab complete",
+          "clientbound tags",
+          "clientbound teams",
+          "clientbound test instance block status",
+          "clientbound ticking state",
+          "clientbound ticking step",
+          "clientbound time update",
+          "clientbound title",
+          "clientbound transfer",
+          "clientbound unload chunk",
+          "clientbound unlock recipes",
+          "clientbound update advancements",
+          "clientbound update attributes",
+          "clientbound update enabled features",
+          "clientbound update entity nbt",
+          "clientbound update health",
+          "clientbound update light",
+          "clientbound update score",
+          "clientbound update sign",
+          "clientbound update simulation distance",
+          "clientbound update tags",
+          "clientbound update view distance",
+          "clientbound update view position",
+          "clientbound use bed",
+          "clientbound vehicle move",
+          "clientbound waypoint",
+          "clientbound window confirmation",
+          "clientbound window items",
+          "clientbound window property",
+          "clientbound world border",
+          "clientbound world border center",
+          "clientbound world border lerp size",
+          "clientbound world border size",
+          "clientbound world border warning delay",
+          "clientbound world border warning reach",
+          "serverbound accept code of conduct",
+          "serverbound advancement tab",
+          "serverbound animation",
+          "serverbound attack",
+          "serverbound change game mode",
+          "serverbound chat ack",
+          "serverbound chat command",
+          "serverbound chat command unsigned",
+          "serverbound chat message",
+          "serverbound chat preview",
+          "serverbound chat session update",
+          "serverbound chunk batch ack",
+          "serverbound click window",
+          "serverbound click window button",
+          "serverbound client settings",
+          "serverbound client status",
+          "serverbound client tick end",
+          "serverbound close window",
+          "serverbound configuration ack",
+          "serverbound configuration end ack",
+          "serverbound cookie response",
+          "serverbound craft recipe request",
+          "serverbound creative inventory action",
+          "serverbound custom click action",
+          "serverbound debug ping",
+          "serverbound debug sample subscription",
+          "serverbound debug subscription request",
+          "serverbound edit book",
+          "serverbound encryption response",
+          "serverbound entity action",
+          "serverbound generate structure",
+          "serverbound handshake",
+          "serverbound held item change",
+          "serverbound interact entity",
+          "serverbound keep alive",
+          "serverbound legacy server list ping",
+          "serverbound lock difficulty",
+          "serverbound login plugin response",
+          "serverbound login start",
+          "serverbound login success ack",
+          "serverbound name item",
+          "serverbound pick item",
+          "serverbound pick item from block",
+          "serverbound pick item from entity",
+          "serverbound ping",
+          "serverbound player abilities",
+          "serverbound player block placement",
+          "serverbound player digging",
+          "serverbound player flying",
+          "serverbound player input",
+          "serverbound player loaded",
+          "serverbound player position",
+          "serverbound player position and rotation",
+          "serverbound player rotation",
+          "serverbound plugin message",
+          "serverbound pong",
+          "serverbound punch",
+          "serverbound query block nbt",
+          "serverbound query entity nbt",
+          "serverbound recipe book data",
+          "serverbound request",
+          "serverbound resource pack status",
+          "serverbound select bundle item",
+          "serverbound select known packs",
+          "serverbound select trade",
+          "serverbound set beacon effect",
+          "serverbound set difficulty",
+          "serverbound set displayed recipe",
+          "serverbound set game rule",
+          "serverbound set recipe book state",
+          "serverbound set test block",
+          "serverbound slot state change",
+          "serverbound spectate",
+          "serverbound spectate entity",
+          "serverbound steer boat",
+          "serverbound steer vehicle",
+          "serverbound tab complete",
+          "serverbound teleport confirm",
+          "serverbound test instance block action",
+          "serverbound update command block",
+          "serverbound update command block minecart",
+          "serverbound update jigsaw block",
+          "serverbound update sign",
+          "serverbound update structure block",
+          "serverbound use item",
+          "serverbound vehicle move",
+          "serverbound window confirmation"
+        ],
+        "events": [],
+        "from": [
+          "packet"
+        ],
+        "to": []
+      }
+    },
+    {
+      "codeName": "blockentitytype",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "banner block entity type",
+          "barrel block entity type",
+          "beacon block entity type",
+          "bed block entity type",
+          "beehive block entity type",
+          "bell block entity type",
+          "blast furnace block entity type",
+          "brewing stand block entity type",
+          "brushable block block entity type",
+          "calibrated sculk sensor block entity type",
+          "campfire block entity type",
+          "chest block entity type",
+          "chiseled bookshelf block entity type",
+          "command block block entity type",
+          "comparator block entity type",
+          "conduit block entity type",
+          "copper golem statue block entity type",
+          "crafter block entity type",
+          "creaking heart block entity type",
+          "daylight detector block entity type",
+          "decorated pot block entity type",
+          "dispenser block entity type",
+          "dropper block entity type",
+          "enchanting table block entity type",
+          "end gateway block entity type",
+          "end portal block entity type",
+          "ender chest block entity type",
+          "furnace block entity type",
+          "hanging sign block entity type",
+          "hopper block entity type",
+          "jigsaw block entity type",
+          "jukebox block entity type",
+          "lectern block entity type",
+          "mob spawner block entity type",
+          "piston block entity type",
+          "potent sulfur block entity type",
+          "sculk catalyst block entity type",
+          "sculk sensor block entity type",
+          "sculk shrieker block entity type",
+          "shelf block entity type",
+          "shulker box block entity type",
+          "sign block entity type",
+          "skull block entity type",
+          "smoker block entity type",
+          "structure block block entity type",
+          "suspicious sand block entity type",
+          "test block block entity type",
+          "test instance block block entity type",
+          "trapped chest block entity type",
+          "trial spawner block entity type",
+          "vault block entity type"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "signside",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "back",
+          "front"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "interactionhand",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "main hand",
+          "main_hand",
+          "off hand",
+          "off_hand"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "skin",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "fakeentity",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "entitymeta"
+        ]
+      }
+    },
+    {
+      "codeName": "entitymeta",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [
+          "fakeentity"
+        ],
+        "to": []
+      }
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 26,
+    "ambiguous": 0,
+    "undocumented": 26
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "addon": "jobssk",
+  "generation": "20261225-060439-1.0.2",
+  "skript": "2.17.1",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "expression",
+      "id": "ExprJob",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: job named \"miner\""
+    },
+    {
+      "category": "type",
+      "id": "job",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    }
+  ]
+}

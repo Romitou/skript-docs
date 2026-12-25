@@ -1,0 +1,365 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "jobssk",
+    "version": "1.0.2",
+    "skriptVersion": "2.17.1",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "player_join_job",
+      "name": "On Player join job",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player join [(a|the)] job [[(with name|named) ]%text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "player join [(a|the)] job [[(with name|named) ]%-string%]"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "job",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "player_leave_job",
+      "name": "On Player leave job",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "player leave [(a|the)] job [[(with name|named) ]%text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "player leave [(a|the)] job [[(with name|named) ]%-string%]"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "job",
+          "livingentity",
+          "entity",
+          "offlineplayer",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "entitydata"
+        ]
+      }
+    }
+  ],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprJob",
+      "name": "Job from ID/Name",
+      "documented": true,
+      "description": [
+        "Returns the Job from its ID or Name."
+      ],
+      "patterns": [
+        "[the] job [(named|with name)] %text%"
+      ],
+      "examples": [
+        "job named \"miner\"",
+        "the job \"farmer\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Job",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] job [(named|with name)] %string%",
+            "single": true
+          }
+        ],
+        "returns": "job",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprJobId",
+      "name": "Job Id",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] id of %job%",
+        "%job%'[s] id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] id of %job%",
+            "single": true
+          },
+          {
+            "pattern": "%job%'[s] id",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprJobDisplayname",
+      "name": "Job Displayname",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] display[name] of %job%",
+        "%job%'[s] display[name]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] display[name] of %job%",
+            "single": true
+          },
+          {
+            "pattern": "%job%'[s] display[name]",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprJobName",
+      "name": "Job Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] jobname of %job%",
+        "%job%'[s] jobname"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] jobname of %job%",
+            "single": true
+          },
+          {
+            "pattern": "%job%'[s] jobname",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprJobsOfPlayer",
+      "name": "Jobs Of Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] job[s] (of|from) %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Job",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] job[s] (of|from) %player%",
+            "single": false
+          }
+        ],
+        "returns": "job",
+        "changers": {
+          "add": [
+            "job"
+          ],
+          "delete": [
+            "job"
+          ],
+          "remove": [
+            "job"
+          ],
+          "reset": [
+            "job"
+          ],
+          "set": [
+            "job"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprLevelsOfPlayer",
+      "name": "Levels Of Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(level[s]|lvl) (of|from) %job% of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(level[s]|lvl) (of|from) %-job% of %-player%",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {
+          "add": [
+            "integer"
+          ],
+          "delete": [
+            "integer"
+          ],
+          "remove": [
+            "integer"
+          ],
+          "reset": [
+            "integer"
+          ],
+          "set": [
+            "integer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprXpOfPlayer",
+      "name": "Xp Of Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "([e]xp) (of|from) %job% of %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "([e]xp) (of|from) %job% of %player%",
+            "single": true
+          }
+        ],
+        "returns": "double",
+        "changers": {
+          "add": [
+            "double"
+          ],
+          "delete": [
+            "double"
+          ],
+          "remove": [
+            "double"
+          ],
+          "reset": [
+            "double"
+          ],
+          "set": [
+            "double"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "job",
+      "name": "Job",
+      "documented": true,
+      "description": [
+        "Represents Jobs from Jobs Reborn."
+      ],
+      "patterns": [
+        "job"
+      ],
+      "examples": [
+        "on player job join:",
+        "\tbroadcast \"%player% joined the %name of job-event% !\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "job",
+      "parsing": {
+        "literals": true,
+        "events": [
+          "skript:prepare_craft",
+          "skript:inventory_click",
+          "skript:craft"
+        ],
+        "from": [
+          "string",
+          "uuid",
+          "textcomponent"
+        ],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 10,
+    "ambiguous": 0,
+    "undocumented": 8
+  }
+}

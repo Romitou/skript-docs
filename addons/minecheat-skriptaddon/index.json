@@ -3,8 +3,54 @@
   "slug": "minecheat-skriptaddon",
   "name": "MineCheat-SkriptAddon",
   "repo": "MineCheat/MineCheat-SkriptAddon",
-  "latest": "20261222-182142-1.0.1",
+  "latest": "20261225-060439-1.0.1",
   "generations": [
+    {
+      "id": "20261225-060439-1.0.1",
+      "release": {
+        "tag": "1.0.1",
+        "name": "MineCheat 연동 스크립트 애드온 1.0.1",
+        "url": "https://github.com/MineCheat/MineCheat-SkriptAddon/releases/tag/1.0.1",
+        "publishedAt": "2020-06-15T17:07:30Z"
+      },
+      "assetId": 21766904,
+      "assetName": "MineCheat-SkriptAddon.jar",
+      "jarUrl": "https://github.com/MineCheat/MineCheat-SkriptAddon/releases/download/1.0.1/MineCheat-SkriptAddon.jar",
+      "jarSha256": "05ccf9356c5c65d055725bf47ed89e44f126535f04f4a1e97c962258b801f203",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-060439-1.0.1.json",
+      "changes": "20261225-060439-1.0.1.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-1.0.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 35
+      },
+      "syntaxCount": 35,
+      "plugin": {
+        "name": "MineCheat-SkriptAddon",
+        "version": "1.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1",
+      "minecraft": "1.21.11",
+      "skript": "2.17.1",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.1"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [
+        "The id \"ExprAccessToken\" is used by several elements of category expression: this one is renamed \"ExprAccessToken_expression\"."
+      ],
+      "generatedAt": "2026-12-25T06:04:39Z",
+      "toolchain": "32192c0d7cccc1ff",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-1.0.1",
       "release": {
