@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "addon": "fawesk",
+  "generation": "20261225-225927-2.5",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffPasteSchematic",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSaveSchematic",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlocks",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: parallel set fawe blocks from {test1} to {test2} where [block input is not air] to air"
+    }
+  ]
+}

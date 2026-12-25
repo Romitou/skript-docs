@@ -1,0 +1,76 @@
+{
+  "formatVersion": 1,
+  "addon": "skript",
+  "generation": "20261225-225927-2.17.2",
+  "previous": "20261224-225831-2.17.1",
+  "added": [
+    {
+      "category": "expression",
+      "id": "ExprMinecartFlyingVelocity",
+      "name": "Minecart Flying Velocity"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecartDerailedVelocity",
+      "name": "Minecart Derailed Velocity"
+    }
+  ],
+  "removed": [
+    {
+      "category": "expression",
+      "id": "ExprMinecartDerailedFlyingVelocity",
+      "name": "Minecart Derailed / Flying Velocity"
+    }
+  ],
+  "changed": [
+    {
+      "category": "condition",
+      "id": "CondItemDespawn",
+      "name": "Will Despawn",
+      "fields": [
+        "patterns"
+      ]
+    },
+    {
+      "category": "condition",
+      "id": "CondItemDespawn-2",
+      "name": "Will Despawn",
+      "fields": [
+        "patterns"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffFishingLure",
+      "name": "Apply Fishing Lure",
+      "fields": [
+        "patterns"
+      ]
+    },
+    {
+      "category": "effect",
+      "id": "EffFishingLure-2",
+      "name": "Apply Fishing Lure",
+      "fields": [
+        "patterns"
+      ]
+    },
+    {
+      "category": "expression",
+      "id": "ExprDamagedItem",
+      "name": "Damaged Item",
+      "fields": [
+        "description"
+      ]
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySize",
+      "name": "Entity Size",
+      "fields": [
+        "deprecated"
+      ]
+    }
+  ],
+  "unchanged": 1203
+}

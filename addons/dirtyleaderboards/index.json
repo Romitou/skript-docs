@@ -3,8 +3,54 @@
   "slug": "dirtyleaderboards",
   "name": "DirtyLeaderboards",
   "repo": "romix42/DirtyLeaderboards",
-  "latest": "20261224-225831-1.3",
+  "latest": "20261225-225927-1.3",
   "generations": [
+    {
+      "id": "20261225-225927-1.3",
+      "release": {
+        "tag": "1.3",
+        "name": "Dirty Leaderboards v1.3",
+        "url": "https://github.com/romix42/DirtyLeaderboards/releases/tag/1.3",
+        "publishedAt": "2026-08-10T11:02:30Z"
+      },
+      "assetId": 508650297,
+      "assetName": "DirtyLeaderboards-1.3.jar",
+      "jarUrl": "https://github.com/romix42/DirtyLeaderboards/releases/download/1.3/DirtyLeaderboards-1.3.jar",
+      "jarSha256": "f7118cfe8faf7db4b9dea2c27f76916373f6a3a129633f3983249a6e2046302e",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-225927-1.3.json",
+      "changes": "20261225-225927-1.3.changes.json",
+      "changeSummary": {
+        "previous": "20261224-225831-1.3",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 7
+      },
+      "syntaxCount": 7,
+      "plugin": {
+        "name": "DirtyLeaderboards",
+        "version": "1.3",
+        "apiVersion": "1.21.9"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "PlaceholderAPI"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-25T22:59:27Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261224-225831-1.3",
       "release": {

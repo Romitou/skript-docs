@@ -3,8 +3,55 @@
   "slug": "fancysk",
   "name": "FancySK",
   "repo": "lostsucks/FancySK",
-  "latest": "20261224-225831-1.1",
+  "latest": "20261225-225927-1.1",
   "generations": [
+    {
+      "id": "20261225-225927-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "FancySK v1.1",
+        "url": "https://github.com/lostsucks/FancySK/releases/tag/1.1",
+        "publishedAt": "2025-04-04T00:17:04Z"
+      },
+      "assetId": 243374196,
+      "assetName": "FancySK-1.1.jar",
+      "jarUrl": "https://github.com/lostsucks/FancySK/releases/download/1.1/FancySK-1.1.jar",
+      "jarSha256": "557899caa77360c6fcff75b78547554b670d167be023a3816ef386c968bb77bc",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-225927-1.1.json",
+      "changes": "20261225-225927-1.1.changes.json",
+      "changeSummary": {
+        "previous": "20261224-225831-1.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 13
+      },
+      "syntaxCount": 13,
+      "plugin": {
+        "name": "FancySK",
+        "version": "1.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+      "minecraft": "26.3",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "FancyHolograms",
+        "FancyNpcs"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-25T22:59:27Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261224-225831-1.1",
       "release": {

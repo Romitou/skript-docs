@@ -1,0 +1,633 @@
+{
+  "formatVersion": 1,
+  "addon": "displayentityutils",
+  "generation": "20261225-225927-3.8.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsInAnimationCamera",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondValidTag",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondSpawnedGroupIsInLoadedChunk",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasTag",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondTextDisplayIsShadowed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondPartIsDisplayPart",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondInteractionHasCommands",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveGroupIsVisibleByDefault",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: '{_activegroup} is visible by default'"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveGroupIsRegistered",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: '{_group} is registered'"
+    },
+    {
+      "category": "condition",
+      "id": "CondInteractionIsResponsive",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondSpawnedGroupIsSpawned",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondTextDisplaySeeThrough",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveGroupIsAnimating",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondSpawnedGroupAllowsPersistenceOverride",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAnimatorLooping",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondInteractionCommandType",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondSpawnedGroupIsPersistent",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondPartIsMaster",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveIsPacketBased",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondActiveGroupAnimatorIsActive",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondPartHasTag",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast \"The part has the \"head\" part tag!\""
+    },
+    {
+      "category": "condition",
+      "id": "CondPlayerCanSeeActive",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnedGroupUnregisterOverride",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffInteractionResponsive",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupStopAnimationCamera",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupRespectStop",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupPersistence",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'persistent'"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupDismount",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupUnregister",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPacketGroupAutoShow",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPartSelectionResetRefreshRemove",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupStopAllAnimations",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPacketGroupPersistentUpdate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffTextDisplayShadow",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffTextDisplaySeeThrough",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActivePartTag",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerStopAllPacketAnimations",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPartFilterItemsBlocks",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set block filter of {_partfilter} with stone"
+    },
+    {
+      "category": "effect",
+      "id": "EffPartSelectionFilterPartTypes",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set part type filter of {_partfilter} to text_display"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupTeleport",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActivePlayerVisibility",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnedGroupMerge",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: merge {_spawnedgroupA} with {_spawnedgroupB}"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupClone",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'a clone of {_activegroup}'"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveTranslate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupStopAnimation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPartSelectionFilterTags",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: add filter to {_partfilter} with tag \"head\" and without tag \"eye\""
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupRideEntity",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveRotate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupScale",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: deu scale {_activegroup}'s by to 1.25 for {_player}"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGlow",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: make {_activegroup} glow for 35 ticks"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupPlayAnimation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupRespectEntity",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.ArrayIndexOutOfBoundsException: Index 4 out of bounds for length 4"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupSetFrame",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActiveGroupPlayAnimationCamera",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: play camera on {_activegroup} using {_animation} for {_player} starting at frame 3"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAnimatorAnimation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveInterpolation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: deu set interpolation duration of {_activepart} to 5 ticks"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGetGroup",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSelectedPart",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveViewRange",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set {_activegroup}'s view range multiplier to 5"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupFromPlaced",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartTransLocation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartTags",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupToSaved",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPersistentPacketGroupId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartEntityId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnedPartOfEntity",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: '{_entity}'s spawned part'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveBillboard",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextDisplayLineWidth",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSavedFromLoadMethod",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPersistentPacketGroupFromId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextDisplayOpacity",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartMasterFromGroup",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveDirection",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: deu set {_activegroup}'s yaw with interaction pivot to 35"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitySpawnedGroupPassengers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFramePointsFromFrame",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInteractionDimensions",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSelectedAnimation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSelectedGroup",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'player's selected spawned group'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartType",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: This part represents a block display entity!"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGlowColor",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockDisplayBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupLocation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: '{_packetgroup}'s true location'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemDisplayItem",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayAnimator",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTextDisplayText",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartsFromActive",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTag",
+      "status": "refused",
+      "context": "on load",
+      "error": "\"mynewgrouptag\" can't be set to anything"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivePartUUID",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemDisplayTransform",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveTeleportDuration",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupRideOffset",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveRotation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnedPartAsEntity",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: '{_spawnedpart}'s true entity'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActiveGroupCreatePartFilter",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'a new spawned part selection from {_spawnedgroup}'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSpawnedGroupNearLocation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFramePointFromFrame",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFramePointRelativeLocation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: '{_framepoint}'s location relative to {_activegroup}'"
+    },
+    {
+      "category": "section",
+      "id": "EffBDEModelToSpawned",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'bdengine model \"mymodel\" spawned at {_location}'"
+    },
+    {
+      "category": "section",
+      "id": "SecSpawnGroup",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "parttype",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

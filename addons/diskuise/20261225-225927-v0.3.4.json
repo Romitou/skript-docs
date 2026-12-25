@@ -1,0 +1,2587 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Diskuise",
+    "version": "0.3.4",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [
+    {
+      "id": "on_disguise",
+      "name": "On On Disguise",
+      "documented": true,
+      "description": [
+        "This event gets called when an entity disguises",
+        "(Cancellable)"
+      ],
+      "patterns": [
+        "[entity] disguise [(of|for) %entity types%]"
+      ],
+      "examples": [
+        "on entity disguise:",
+        "\tbroadcast \"%event-entity% disguised as %type of event-disguise%!\""
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "cancellable": true
+    },
+    {
+      "id": "on_undisguise",
+      "name": "On On Undisguise",
+      "documented": true,
+      "description": [
+        "This event gets called when an entity undisguises",
+        "(Cancellable)"
+      ],
+      "patterns": [
+        "[entity] undisguise [(of|for) %entity types%]"
+      ],
+      "examples": [
+        "on entity undisguise:",
+        "\tbroadcast \"%event-entity% undisguised from %type of event-disguise%!\""
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "cancellable": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsDisguised",
+      "name": "Is Disguised",
+      "documented": true,
+      "description": [
+        "Checks if an entity is disguised"
+      ],
+      "patterns": [
+        "%entities% (is|are) [currently] disguised",
+        "%entities% (isn't|is not|aren't|are not) [currently] disguised"
+      ],
+      "examples": [
+        "if player is disguised:",
+        "\tundisguise player"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsAge",
+      "name": "Ageable Disguise - Is Age",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise is an adult or a baby"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) ([an] adult|[a] baby)",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) ([an] adult|[a] baby)"
+      ],
+      "examples": [
+        "if player's disguise is baby"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondHasArms",
+      "name": "Armor Stand Disguise - Has Arms",
+      "documented": true,
+      "description": [
+        "Checks whether an armor stand disguise has its arms shown"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (has|have) arms",
+        "[disguise[s]] %disguises% (doesn't|does not|do not|don't) have arms"
+      ],
+      "examples": [
+        "if player's disguise has arms"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondHasBasePlate",
+      "name": "Armor Stand Disguise - Has Base Plate",
+      "documented": true,
+      "description": [
+        "Checks whether an armor stand disguise has its base plate shown"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (has|have) [a] base[ ]plate",
+        "[disguise[s]] %disguises% (doesn't|does not|do not|don't) have [a] base[ ]plate"
+      ],
+      "examples": [
+        "if player's disguise has a base plate"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsMarker",
+      "name": "Armor Stand Disguise - Is Marker",
+      "documented": true,
+      "description": [
+        "Checks whether an armor stand disguise is a marker"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) [a] marker",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) [a] marker"
+      ],
+      "examples": [
+        "if player's disguise is a marker"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsSmall",
+      "name": "Armor Stand Disguise - Is Small",
+      "documented": true,
+      "description": [
+        "Checks whether an armor stand disguise is small"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) small",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) small"
+      ],
+      "examples": [
+        "if player's disguise is small"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsCritical",
+      "name": "Arrow Disguise - Is Critical",
+      "documented": true,
+      "description": [
+        "Checks whether the arrow disguise is a critical arrow"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) [a] critical [arrow]",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) [a] critical [arrow]"
+      ],
+      "examples": [
+        "if player's disguise is critical"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsPlayingDead",
+      "name": "Axolotl Disguise - Is Playing Dead",
+      "documented": true,
+      "description": [
+        "Checks whether the axolotl disguise is playing dead"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) playing dead",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) playing dead"
+      ],
+      "examples": [
+        "if player's disguise is playing dead:"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsHanging",
+      "name": "Bat Disguise - Is Hanging",
+      "documented": true,
+      "description": [
+        "Checks whether the bat disguise is hanging upside down"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) hanging [upside[( |-)]down]",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) hanging [upside[( |-)]down]"
+      ],
+      "examples": [
+        "if player's disguise is hanging upside down:"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondHasNectar",
+      "name": "Bee Disguise - Has Nectar",
+      "documented": true,
+      "description": [
+        "Check whether the bee disguise has nectar"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (has|have) nectar",
+        "[disguise[s]] %disguises% (doesn't|does not|do not|don't) have nectar"
+      ],
+      "examples": [
+        "if player's disguise has nectar"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondHasStinger",
+      "name": "Bee Disguise - Has Stinger",
+      "documented": true,
+      "description": [
+        "Check whether the bee disguise has stinger"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (has|have) stinger",
+        "[disguise[s]] %disguises% (doesn't|does not|do not|don't) have stinger"
+      ],
+      "examples": [
+        "if player's disguise has stinger"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsFlipped",
+      "name": "Bee Disguise - Is Flipped",
+      "documented": true,
+      "description": [
+        "Check whether the bee disguise is flipped"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) flipped",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) flipped"
+      ],
+      "examples": [
+        "if player's disguise is flipped"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondHasBottom",
+      "name": "Ender Crystal Disguise - Has Bottom",
+      "documented": true,
+      "description": [
+        "Checks whether an ender crystal disguise has the bottom shown"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (has|have) [a] bottom",
+        "[disguise[s]] %disguises% (doesn't|does not|do not|don't) have [a] bottom"
+      ],
+      "examples": [
+        "if player's disguise has a bottom"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsGridLocked",
+      "name": "Falling Block Disguise - Is Grid Locked",
+      "documented": true,
+      "description": [
+        "Checks whether a falling block disguise is locked to a grid."
+      ],
+      "patterns": [
+        "grid of [disguise[s]] %disguises% (is|are) locked",
+        "grid of [disguise[s]] %disguises% (isn't|is not|aren't|are not) locked"
+      ],
+      "examples": [
+        "if grid of player's disguise is locked"
+      ],
+      "since": [
+        "0.2-beta1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondHasCustomName",
+      "name": "Disguise - Has Custom Name",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise has a custom name"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (has|have) [a] [custom[ ]]name",
+        "[disguise[s]] %disguises% (doesn't|does not|do not|don't) have [a] [custom[ ]]name"
+      ],
+      "examples": [
+        "if player's disguise has custom name:"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsBurning",
+      "name": "Disguise - Is Burning",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise is burning"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) (burning|on fire)",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) (burning|on fire)"
+      ],
+      "examples": [
+        "if player's disguise is burning:"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsCustomNameVisible",
+      "name": "Disguise - Is Custom Name Visible",
+      "documented": true,
+      "description": [
+        "Checks whether the custom name of a disguise is visible"
+      ],
+      "patterns": [
+        "[custom[ ]]name of [disguise[s]] %disguises% (is|are) visible",
+        "[custom[ ]]name of [disguise[s]] %disguises% (isn't|is not|aren't|are not) visible",
+        "[custom[ ]]name of [disguise[s]] %disguises% (isn't|is not|aren't|are not) invisible",
+        "[custom[ ]]name of [disguise[s]] %disguises% (is|are) invisible"
+      ],
+      "examples": [
+        "if custom name of player's disguise is visible:"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsGlowing",
+      "name": "Disguise - Is Glowing",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise is glowing"
+      ],
+      "patterns": [
+        "%disguises% (is|are) glowing [%color%]",
+        "%disguises% (isn't|is not|aren't|are not) glowing [%color%]"
+      ],
+      "examples": [
+        "if player's disguise is glowing:",
+        "if {disguise} is glowing red:"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsInvisible",
+      "name": "Disguise - Is Invisible",
+      "documented": true,
+      "description": [
+        "Checks whether a disguise is invisible"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) invisible",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) invisible",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) visible",
+        "[disguise[s]] %disguises% (is|are) visible"
+      ],
+      "examples": [
+        "if player's disguise is invisible:"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsRotationLocked",
+      "name": "Disguise - Is Rotation Locked",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise's yaw or pitch axis are locked'"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) (pitch|yaw) locked",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) (pitch|yaw) locked"
+      ],
+      "examples": [
+        "if player's disguise is pitch locked:"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsSleeping",
+      "name": "Disguise - Is Sleeping",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise is sleeping"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) sleeping",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) sleeping"
+      ],
+      "examples": [
+        "if player's disguise is sleeping:"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsSneaking",
+      "name": "Disguise - Is Sneaking",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise is sneaking"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) (sneaking|crouching)",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) (sneaking|crouching)"
+      ],
+      "examples": [
+        "if player's disguise is sneaking:"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsSprinting",
+      "name": "Disguise - Is Sprinting",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise is sprinting"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) sprinting",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) sprinting"
+      ],
+      "examples": [
+        "if player's disguise is sprinting:"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsSwimming",
+      "name": "Disguise - Is Swimming",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise is swimming"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) swimming",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) swimming"
+      ],
+      "examples": [
+        "if player's disguise is swimming:"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsUpsideDown",
+      "name": "Disguise - Is Upside Down",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise is upside down"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) upside( |-)down",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) upside( |-)down"
+      ],
+      "examples": [
+        "if player's disguise is upside down:"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsAggressive",
+      "name": "Hostile Disguise - Is Aggressive",
+      "documented": true,
+      "description": [
+        "Checks whether a hostile disguise is aggressive."
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) aggressive",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) aggressive"
+      ],
+      "examples": [
+        "if {_disguise} is aggressive"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsEnraged",
+      "name": "Hostile Disguise - Is Enraged",
+      "documented": true,
+      "description": [
+        "Checks whether a hostile disguise is enraged."
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) enraged",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) enraged"
+      ],
+      "examples": [
+        "if {_disguise} is enraged"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsSpinning",
+      "name": "Living Disguise - Is Spinning",
+      "documented": true,
+      "description": [
+        "Checks whether the disguise is spinning"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) spinning",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) spinning"
+      ],
+      "examples": [
+        "if player's disguise is spinning:"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsAimingBow",
+      "name": "Pillager Disguise - Is Aiming Bow",
+      "documented": true,
+      "description": [
+        "Check whether a pillager disguise is aiming a bow"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) aiming [a] bow",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) aiming [a] bow"
+      ],
+      "examples": [
+        "if player's disguise is aiming a bow"
+      ],
+      "since": [
+        "0.3.2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsDisplayedInTab",
+      "name": "Player Disguise - Is Displayed In Tab",
+      "documented": true,
+      "description": [
+        "Checks whether a player disguise is displayed in tab"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) display(ed|ing) in tab",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) display(ed|ing) in tab"
+      ],
+      "examples": [
+        "if player's disguise is displayed in tab"
+      ],
+      "since": [
+        "0.2-beta2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsDominantHand",
+      "name": "Player Disguise - Is Dominant Hand",
+      "documented": true,
+      "description": [
+        "Checks the dominant hand of a player disguise"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) (right|left) handed",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) (right|left) handed"
+      ],
+      "examples": [
+        "if player's disguise is right handed"
+      ],
+      "since": [
+        "0.2-beta2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "CondIsBlueSkull",
+      "name": "Wither Skull Disguise - Is Blue Skull",
+      "documented": true,
+      "description": [
+        "Checks whether the wither skull disguise is a blue skull"
+      ],
+      "patterns": [
+        "[disguise[s]] %disguises% (is|are) [a] blue skull",
+        "[disguise[s]] %disguises% (isn't|is not|aren't|are not) [a] blue skull"
+      ],
+      "examples": [
+        "if player's disguise is a blue skull:"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffDisguiseEntity",
+      "name": "Disguise Entity",
+      "documented": true,
+      "description": [
+        "Disguises the specified entity into another entity"
+      ],
+      "patterns": [
+        "disguise %entities% (to|as) %disguise/entity type/text% [(for|to) %players%] [for %time span%]",
+        "set %entities%'[s] disguise to %disguise/entity type/text% [(for|to) %players%] [for %time span%]",
+        "set disguise of %entities% to %disguise/entity type/text% [(for|to) %players%] [for %time span%]"
+      ],
+      "examples": [
+        "disguise all players as a cow disguise",
+        "disguise target entity to zombie",
+        "disguise all players as \"_tud\""
+      ],
+      "since": [
+        "0.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffUndisguiseEntity",
+      "name": "Undisguise Entity",
+      "documented": true,
+      "description": [
+        "Undisguises an entity"
+      ],
+      "patterns": [
+        "undisguise %entities%"
+      ],
+      "examples": [
+        "undisguise all players"
+      ],
+      "since": [
+        "0.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeAge",
+      "name": "Ageable Disguise - Make Age",
+      "documented": true,
+      "description": [
+        "Set the age of a disguise"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% ([an] adult|[a] baby)"
+      ],
+      "examples": [
+        "make {dis} an adult"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeMarker",
+      "name": "Armor Stand Disguise - Make Marker",
+      "documented": true,
+      "description": [
+        "Set whether an armor stand disguise is a marker"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] [a] marker"
+      ],
+      "examples": [
+        "make player's disguise a marker"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeSmall",
+      "name": "Armor Stand Disguise - Make Small",
+      "documented": true,
+      "description": [
+        "Set whether an armor stand disguise is small"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] small"
+      ],
+      "examples": [
+        "make player's disguise small"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffShowHideArms",
+      "name": "Armor Stand Disguise - Arms Visibility",
+      "documented": true,
+      "description": [
+        "Set whether an armor stand disguise has its arms shown"
+      ],
+      "patterns": [
+        "(show|hide) [the] arms of [disguise[s]] %disguises%",
+        "(show|hide) [disguise[s]] %disguises%'[s] arms"
+      ],
+      "examples": [
+        "show the arms of player's disguise"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffShowHideBasePlate",
+      "name": "Armor Stand Disguise - Base Plate Visibility",
+      "documented": true,
+      "description": [
+        "Set whether an armor stand disguise has its base plate shown"
+      ],
+      "patterns": [
+        "(show|hide) [the] base[ ]plate of [disguise[s]] %disguises%",
+        "(show|hide) [disguise[s]] %disguises%'[s] base[ ]plate"
+      ],
+      "examples": [
+        "hide base plate of player's disguise"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeCritical",
+      "name": "Arrow Disguise - Make Critical",
+      "documented": true,
+      "description": [
+        "Set whether the arrow disguise is a critical arrow"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] [a] critical [arrow]"
+      ],
+      "examples": [
+        "make player's disguise a critical arrow"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakePlayDead",
+      "name": "Axolotl Disguise - Make Play Dead",
+      "documented": true,
+      "description": [
+        "Sets whether the axolotl disguise is playing dead"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] play dead"
+      ],
+      "examples": [
+        "make player's disguise play dead"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeHang",
+      "name": "Bat Disguise - Make Hang",
+      "documented": true,
+      "description": [
+        "Sets whether the bat disguise is hanging upside down"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] hang[ing] [upside[( |-)]down]"
+      ],
+      "examples": [
+        "make player's disguise hang upside down"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeFlipped",
+      "name": "Make Flipped",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] flipped"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffMakeHaveNectar",
+      "name": "Bee Disguise - Have Nectar",
+      "documented": true,
+      "description": [
+        "Set whether the bee disguise has nectar"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] have nectar"
+      ],
+      "examples": [
+        "make {_disguise} have nectar"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeHaveStinger",
+      "name": "Bee Disguise - Have Stinger",
+      "documented": true,
+      "description": [
+        "Set whether the bee disguise has stinger"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] have [a] stinger"
+      ],
+      "examples": [
+        "make {_disguise} have stinger"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffShowHideBottom",
+      "name": "Ender Crystal Disguise - Bottom",
+      "documented": true,
+      "description": [
+        "Set whether an ender crystal disguise has the bottom shown"
+      ],
+      "patterns": [
+        "(show|hide) [the] bottom of [disguise[s]] %disguises%",
+        "(show|hide) [disguise[s]] %disguises%'[s] bottom"
+      ],
+      "examples": [
+        "show the bottom of player's disguise"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffLockGrid",
+      "name": "Falling Block Disguise - Lock Grid",
+      "documented": true,
+      "description": [
+        "Sets whether a falling block disguise is locked to a grid."
+      ],
+      "patterns": [
+        "[un]lock grid of [disguise[s]] %disguises%",
+        "[un]lock [disguise[s]] %disguises%'[s] grid",
+        "make [disguise[s]] %disguises% [not] grid[ ]lock[ed]"
+      ],
+      "examples": [
+        "make player's disguise grid locked",
+        "lock {_dis}'s grid"
+      ],
+      "since": [
+        "0.2-beta1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeBurn",
+      "name": "Disguise - Make Burn",
+      "documented": true,
+      "description": [
+        "Sets whether the disguise is burning"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] (burn|on fire)"
+      ],
+      "examples": [
+        "make player's disguise burn"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeCustomNameVisible",
+      "name": "Disguise - Make Custom Name Visible",
+      "documented": true,
+      "description": [
+        "Sets whether the custom name of a disguise is visible"
+      ],
+      "patterns": [
+        "make [custom[ ]]name of [disguise[s]] %disguises% [(not |in)]visible",
+        "(show|hide) [custom[ ]]name of [disguise[s]] %disguises%",
+        "(show|hide) [disguise[s]] %disguises%'[s] [custom[ ]]name"
+      ],
+      "examples": [
+        "make custom name of player's disguise not visible"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeGlow",
+      "name": "Disguise - Make Glow",
+      "documented": true,
+      "description": [
+        "Sets whether the disguise is glowing"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] glow [%color%]"
+      ],
+      "examples": [
+        "make player's disguise glow",
+        "make {_disguise} glow red"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeInvisible",
+      "name": "Disguise - Make Invisible",
+      "documented": true,
+      "description": [
+        "Sets whether the disguise is invisible"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [(not |in)]visible"
+      ],
+      "examples": [
+        "make player's disguise invisible"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeSleep",
+      "name": "Disguise - Make Sleep",
+      "documented": true,
+      "description": [
+        "Sets whether the disguise is sleeping"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% ([not] sleep|wake up)"
+      ],
+      "examples": [
+        "make player's disguise sleep"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeSneak",
+      "name": "Disguise - Make Sneak",
+      "documented": true,
+      "description": [
+        "Sets whether the disguise is sneaking"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [(not |un)](sneak|crouch)"
+      ],
+      "examples": [
+        "make player's disguise sneak"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeSwim",
+      "name": "Disguise - Make Swim",
+      "documented": true,
+      "description": [
+        "Sets whether the disguise is swimming"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] swim"
+      ],
+      "examples": [
+        "make player's disguise swim"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeUpsideDown",
+      "name": "Disguise - Make Upside Down",
+      "documented": true,
+      "description": [
+        "Sets whether the disguise is upside down"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% ([not] upside( |-)down|right[ ]side( |-)up)"
+      ],
+      "examples": [
+        "make player's disguise upside down"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeAggressive",
+      "name": "Hostile Disguise - Make Aggressive",
+      "documented": true,
+      "description": [
+        "Sets whether a hostile disguise is aggressive."
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] aggressive"
+      ],
+      "examples": [
+        "make player's disguise aggressive"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeEnraged",
+      "name": "Hostile Disguise - Make Enraged",
+      "documented": true,
+      "description": [
+        "Sets whether a hostile disguise is enraged."
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] enraged"
+      ],
+      "examples": [
+        "make player's disguise enraged"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeSpin",
+      "name": "Living Disguise - Make Spin",
+      "documented": true,
+      "description": [
+        "Sets whether the disguise is spinning"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] spin"
+      ],
+      "examples": [
+        "make player's disguise spin"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeAimBow",
+      "name": "Pillager Disguise - Make Aim Bow",
+      "documented": true,
+      "description": [
+        "Set whether a pillager disguise is aiming a bow"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] aim [a] bow"
+      ],
+      "examples": [
+        "make player's disguise aim a bow"
+      ],
+      "since": [
+        "0.3.2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffDisplayInTab",
+      "name": "Player Disguise - Make Display In Tab",
+      "documented": true,
+      "description": [
+        "Set whether a player disguise is displayed in tab"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [not] display[ed] in tab"
+      ],
+      "examples": [
+        "make player's disguise display in tab"
+      ],
+      "since": [
+        "0.2-beta2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffDominantHand",
+      "name": "Player Disguise - Make Dominant Hand",
+      "documented": true,
+      "description": [
+        "Set the dominant hand of a player disguise"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% (right|left) handed"
+      ],
+      "examples": [
+        "make player's disguise left handed"
+      ],
+      "since": [
+        "0.2-beta2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    },
+    {
+      "id": "EffMakeBlueSkull",
+      "name": "Wither Skull Disguise - Make Blue Skull",
+      "documented": true,
+      "description": [
+        "Set whether the wither skull disguise is a blue skull"
+      ],
+      "patterns": [
+        "make [disguise[s]] %disguises% [a] ([not] blue|black) skull"
+      ],
+      "examples": [
+        "make player's disguise a blue skull"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastCreatedDisguise",
+      "name": "Last Created Disguise",
+      "documented": true,
+      "description": [
+        "Returns the last created disguise"
+      ],
+      "patterns": [
+        "[the] [last[ly]] created disguise"
+      ],
+      "examples": [
+        "make last created disguise glow"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Disguise"
+    },
+    {
+      "id": "ExprCreateDisguise",
+      "name": "Create Disguise",
+      "documented": true,
+      "description": [
+        "Creates a new customizable disguise"
+      ],
+      "patterns": [
+        "[a] [new] %*entity type% disguise",
+        "[a] [new] disguise from %entity type%",
+        "[a] [new] [player] disguise from %text/offline player%"
+      ],
+      "examples": [
+        "command /disguise \u003centitytype\u003e:",
+        "\ttrigger:",
+        "\t\tset {_disguise} to disguise from arg 1",
+        "\t\tdisguise player as {_disguise}",
+        "set {_disguise} to disguise from \"_tud\"",
+        "disguise player as {_disguise}",
+        "create a new zombie disguise:",
+        "\tset burning of disguise to true",
+        "\tmake disguise glow red",
+        "\tdisguise all players as disguise"
+      ],
+      "since": [
+        "0.1, 0.3 (Section)"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Disguise"
+    },
+    {
+      "id": "ExprDisguiseOfEntity",
+      "name": "Disguise Of Entity",
+      "documented": true,
+      "description": [
+        "Returns the disguise of an entity"
+      ],
+      "patterns": [
+        "disguise[s] of %entities% [for %players%]",
+        "%entities%'[s] disguise[s] [for %players%]"
+      ],
+      "examples": [
+        "broadcast player's disguise"
+      ],
+      "since": [
+        "0.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Disguise"
+    },
+    {
+      "id": "ExprAge",
+      "name": "Ageable Disguise - Age",
+      "documented": true,
+      "description": [
+        "Set or get the age of a disguise"
+      ],
+      "patterns": [
+        "[the] age of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] age"
+      ],
+      "examples": [
+        "set age of disguise {dis} to adult"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Age"
+    },
+    {
+      "id": "ExprMarker",
+      "name": "Armor Stand Disguise - Marker",
+      "documented": true,
+      "description": [
+        "Set or get whether an armor stand disguise is a marker"
+      ],
+      "patterns": [
+        "[the] [is] marker [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [is] marker [state]"
+      ],
+      "examples": [
+        "set marker of player's disguise to true"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprPose",
+      "name": "Armor Stand Disguise - Pose",
+      "documented": true,
+      "description": [
+        "Set or get the pose of an armor stand disguise"
+      ],
+      "patterns": [
+        "[the] (head|body|right arm|left arm|right leg|left leg) pose of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] (head|body|right arm|left arm|right leg|left leg) pose"
+      ],
+      "examples": [
+        "set head pose of player's disguise to vector(90, 0, 0)"
+      ],
+      "since": [
+        "0.3.1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Vector"
+    },
+    {
+      "id": "ExprCritical",
+      "name": "Arrow Disguise - Critical",
+      "documented": true,
+      "description": [
+        "Set or get whether the arrow disguise is a critical arrow"
+      ],
+      "patterns": [
+        "[the] critical [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] critical [state]"
+      ],
+      "examples": [
+        "set critical of player's disguise to true"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprTippedArrowColor",
+      "name": "Arrow Disguise - Tipped Arrow Color",
+      "documented": true,
+      "description": [
+        "Set or get the tip particle color of an arrow disguise"
+      ],
+      "patterns": [
+        "[the] [arrow] tip color of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [arrow] tip color"
+      ],
+      "examples": [
+        "set tip color of player's disguise to blue"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprAxolotlVariant",
+      "name": "Axolotl Disguise - Variant",
+      "documented": true,
+      "description": [
+        "Set or get the variant of an axolotl disguise"
+      ],
+      "patterns": [
+        "[the] axolotl variant of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] axolotl variant"
+      ],
+      "examples": [
+        "set axolotl variant of player's disguise to lucy"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Axolotl Variant"
+    },
+    {
+      "id": "ExprPlayingDead",
+      "name": "Axolotl Disguise - Playing Dead",
+      "documented": true,
+      "description": [
+        "Set or get whether the axolotl disguise is playing dead"
+      ],
+      "patterns": [
+        "[the] play[ing] dead [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] play[ing] dead [state]"
+      ],
+      "examples": [
+        "set playing dead of player's disguise to true"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprHanging",
+      "name": "Bat Disguise - Hanging",
+      "documented": true,
+      "description": [
+        "Set or get whether the bat disguise is hanging upside down"
+      ],
+      "patterns": [
+        "[the] hang[ing] [upside[( |-)]down] [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] hang[ing] [upside[( |-)]down] [state]"
+      ],
+      "examples": [
+        "set hanging upside down of player's disguise to true"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprBeeAnger",
+      "name": "Bee Disguise - Anger",
+      "documented": true,
+      "description": [
+        "Set or get the anger of a bee disguise"
+      ],
+      "patterns": [
+        "[the] [bee] anger [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [bee] anger [state]"
+      ],
+      "examples": [
+        "set anger of player's disguise to true"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprFlipped",
+      "name": "Bee Disguise - Flipped",
+      "documented": true,
+      "description": [
+        "Set or get whether the bee disguise is flipped"
+      ],
+      "patterns": [
+        "[the] flipped [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] flipped [state]"
+      ],
+      "examples": [
+        "set flipped state of player's disguise to true"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprNectar",
+      "name": "Bee Disguise - Nectar",
+      "documented": true,
+      "description": [
+        "Set or get whether the bee disguise has nectar"
+      ],
+      "patterns": [
+        "[the] [has] nectar [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [has] nectar [state]"
+      ],
+      "examples": [
+        "set has nectar state of player's disguise to true"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprStinger",
+      "name": "Bee Disguise - Stinger",
+      "documented": true,
+      "description": [
+        "Set or get whether the bee disguise has stinger"
+      ],
+      "patterns": [
+        "[the] [has] stinger [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [has] stinger [state]"
+      ],
+      "examples": [
+        "set has stinger state of player's disguise to true"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprBeamTarget",
+      "name": "Ender Crystal Disguise - Beam Target",
+      "documented": true,
+      "description": [
+        "Get or set the target location of an ender crystal disguise's beam"
+      ],
+      "patterns": [
+        "[the] beam target of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] beam target"
+      ],
+      "examples": [
+        "set beam target of player's disguise to {_loc}"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprGridLock",
+      "name": "Falling Block Disguise - Grid Lock State",
+      "documented": true,
+      "description": [
+        "Set or get whether a falling block disguise is locked to a grid."
+      ],
+      "patterns": [
+        "[the] grid lock [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] grid lock [state]"
+      ],
+      "examples": [
+        "set grid lock state of player's disguise to true"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprBlock",
+      "name": "Disguise - Block",
+      "documented": true,
+      "description": [
+        "Set or get the block of a disguise.",
+        "This expression only works on falling block and minecart disguise",
+        "NOTE: This expression also supports block data."
+      ],
+      "patterns": [
+        "[the] block [type] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] block [type]"
+      ],
+      "examples": [
+        "set the block of {_dis} to diamond block"
+      ],
+      "since": [
+        "0.2-beta1, 0.3.3 (minecart)"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprBlockData",
+      "name": "Disguise - Block Data",
+      "documented": true,
+      "description": [
+        "Set or get the block data of a disguise.",
+        "This expression only works on falling block and minecart disguise"
+      ],
+      "patterns": [
+        "[the] block[ ]data of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] block[ ]data"
+      ],
+      "examples": [
+        "set the falling block of {_dis} to furnace[lit=true]"
+      ],
+      "since": [
+        "0.2-beta1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Block Data"
+    },
+    {
+      "id": "ExprBurning",
+      "name": "Disguise - Burning",
+      "documented": true,
+      "description": [
+        "Set or get whether the disguise is burning"
+      ],
+      "patterns": [
+        "[the] (burn[ing]|on fire) [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] (burn[ing]|on fire) [state]"
+      ],
+      "examples": [
+        "set burning of disguise {dis} to true"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCustomName",
+      "name": "Disguise - Custom Name",
+      "documented": true,
+      "description": [
+        "Set or get the custom name of a disguise"
+      ],
+      "patterns": [
+        "[the] [custom[ ]]name of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [custom[ ]]name"
+      ],
+      "examples": [
+        "set {_name} to custom name of player's disguise"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprCustomNameVisibility",
+      "name": "Disguise - Custom Name Visibility",
+      "documented": true,
+      "description": [
+        "Set or get whether the custom name of a disguise is visible"
+      ],
+      "patterns": [
+        "[the] [custom[ ]]name visibility [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [custom[ ]]name visibility [state]"
+      ],
+      "examples": [
+        "set custom name visibility of disguise {dis} to true"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprEquipment",
+      "name": "Disguise - Equipment",
+      "documented": true,
+      "description": [
+        "Get or set the item in a disguise's equipment slot."
+      ],
+      "patterns": [
+        "[the] ((boot[s]|shoe[s])|leg[ging][s]|chestplate[s]|helm[et][s]|[main[( |-)]]hand|off[( |-)]hand) [(item|slot)] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] ((boot[s]|shoe[s])|leg[ging][s]|chestplate[s]|helm[et][s]|[main[( |-)]]hand|off[( |-)]hand) [(item|slot)]"
+      ],
+      "examples": [
+        "set helmet slot of {_disguise} to iron helmet",
+        "set chestplate slot of {_disguise} to iron chestplate",
+        "set leggings slot of {_disguise} to iron leggings",
+        "set boots slot of {_disguise} to iron boots",
+        "set main hand slot of {_disguise} to iron sword",
+        "set offhand slot of {_disguise} to shield"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprGlowColor",
+      "name": "Disguise - Glowing Color",
+      "documented": true,
+      "description": [
+        "Set or get the glow color of a disguise"
+      ],
+      "patterns": [
+        "[the] glow[ing] color of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] glow[ing] color"
+      ],
+      "examples": [
+        "set glowing color of disguise {dis} to red"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Color"
+    },
+    {
+      "id": "ExprGlowing",
+      "name": "Disguise - Glowing",
+      "documented": true,
+      "description": [
+        "Set or get whether the disguise is glowing"
+      ],
+      "patterns": [
+        "[the] glow[ing] [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] glow[ing] [state]"
+      ],
+      "examples": [
+        "set glowing of disguise {dis} to true"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprItemStack",
+      "name": "Disguise - Item Stack",
+      "documented": true,
+      "description": [
+        "Set or get the item of a disguise.",
+        "For Dropped Item Disguises, it returns the item of it.",
+        "For Item Frame Disguises, it returns the item inside the frame.",
+        "For throwable projectiles (eggs, snowballs, enderpearls, etc.), it returns the displayed item.",
+        "Other disguises don't have items associated with them."
+      ],
+      "patterns": [
+        "[the] [dropped] item [stack] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [dropped] item [stack]"
+      ],
+      "examples": [
+        "set the dropped item of {_dis} to diamond sword"
+      ],
+      "since": [
+        "0.2-beta1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Item Type"
+    },
+    {
+      "id": "ExprSize",
+      "name": "Disguise - Size",
+      "documented": true,
+      "description": [
+        "Set or get the size of a disguise.",
+        "This only works on a phantom or slime disguise"
+      ],
+      "patterns": [
+        "[the] size of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] size"
+      ],
+      "examples": [
+        "set the size of {_dis} to 25"
+      ],
+      "since": [
+        "0.3.2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprSleeping",
+      "name": "Disguise - Sleeping",
+      "documented": true,
+      "description": [
+        "Set or get whether the disguise is sleeping"
+      ],
+      "patterns": [
+        "[the] sleeping [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] sleeping [state]"
+      ],
+      "examples": [
+        "set sleeping of disguise {dis} to true"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprSwimming",
+      "name": "Disguise - Swimming",
+      "documented": true,
+      "description": [
+        "Set or get whether the disguise is swimming"
+      ],
+      "patterns": [
+        "[the] swim[ming] [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] swim[ming] [state]"
+      ],
+      "examples": [
+        "set swimming of disguise {dis} to true"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprVisibility",
+      "name": "Disguise - Visibility",
+      "documented": true,
+      "description": [
+        "Set or get whether the disguise is visible"
+      ],
+      "patterns": [
+        "[the] visibility [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] visibility [state]"
+      ],
+      "examples": [
+        "set visibility of disguise {dis} to true"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprDarkTicksRemaining",
+      "name": "Glow Squid Disguise - Dark Time Remaining",
+      "documented": true,
+      "description": [
+        "Set or get the remaining dark time of a glow squid disguise"
+      ],
+      "patterns": [
+        "[the] dark (ticks|time) remaining of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] dark (ticks|time) remaining"
+      ],
+      "examples": [
+        "set dark time remaining of player's disguise to 10 seconds"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Timespan"
+    },
+    {
+      "id": "ExprLaserTarget",
+      "name": "Guardian Disguise - Laser Beam",
+      "documented": true,
+      "description": [
+        "Set or get the targeted entity of a guardian disguise laser beam"
+      ],
+      "patterns": [
+        "[the] (laser|guardian) beam [target] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] (laser|guardian) beam [target]"
+      ],
+      "examples": [
+        "set laser beam target of player's disguise to {_entity}"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprAggressive",
+      "name": "Hostile Disguise - Aggressive",
+      "documented": true,
+      "description": [
+        "Set or get whether a hostile disguise is aggressive."
+      ],
+      "patterns": [
+        "[the] [is] aggressive [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [is] aggressive [state]"
+      ],
+      "examples": [
+        "set aggressive of player's disguise to true"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprEnraged",
+      "name": "Hostile Disguise - Enraged",
+      "documented": true,
+      "description": [
+        "Set or get whether a hostile disguise is enraged."
+      ],
+      "patterns": [
+        "[the] [is] enrage[d] [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [is] enrage[d] [state]"
+      ],
+      "examples": [
+        "set enraged of player's disguise to true"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCracks",
+      "name": "Iron Golem Disguise - Cracks",
+      "documented": true,
+      "description": [
+        "Set or get the cracks in an iron golem disguise",
+        "The stages go from 1-4 (1 being no cracks and 4 being full of cracks)"
+      ],
+      "patterns": [
+        "[the] [iron[ ]golem] crack[s] [stage] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [iron[ ]golem] crack[s] [stage]"
+      ],
+      "examples": [
+        "set the golem cracks of {_dis} to 3"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprRotation",
+      "name": "Item Frame Disguise - Rotation",
+      "documented": true,
+      "description": [
+        "Set or get the rotation of an item frame disguise"
+      ],
+      "patterns": [
+        "[the] frame rotation of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] frame rotation"
+      ],
+      "examples": [
+        "set frame rotation of player's disguise to 5"
+      ],
+      "since": [
+        "0.2-beta2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprSpinning",
+      "name": "Living Disguise - Spinning",
+      "documented": true,
+      "description": [
+        "Set or get whether the disguise is spinning"
+      ],
+      "patterns": [
+        "[the] spin[ning] [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] spin[ning] [state]"
+      ],
+      "examples": [
+        "set spinning of player's disguise to true"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprYOffset",
+      "name": "Minecart Disguise - Y Block Offset",
+      "documented": true,
+      "description": [
+        "Set or get the y block offset of a minecart disguise"
+      ],
+      "patterns": [
+        "[the] y [block] offset of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] y [block] offset"
+      ],
+      "examples": [
+        "add 10 to y block offset of player's disguise"
+      ],
+      "since": [
+        "0.3.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "integer"
+    },
+    {
+      "id": "ExprArt",
+      "name": "Painting Disguise - Art",
+      "documented": true,
+      "description": [
+        "Set or get the 'art' of a painting disguise"
+      ],
+      "patterns": [
+        "[the] [painting] art of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [painting] art"
+      ],
+      "examples": [
+        "set art player's disguise creebet"
+      ],
+      "since": [
+        "0.2-beta2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Painting Art"
+    },
+    {
+      "id": "ExprAimingBow",
+      "name": "Pillager Disguise - Aiming Bow",
+      "documented": true,
+      "description": [
+        "Set or get whether a pillager disguise is aiming a bow"
+      ],
+      "patterns": [
+        "[the] aiming [a] bow [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] aiming [a] bow [state]"
+      ],
+      "examples": [
+        "set aiming bow state of player's disguise to true"
+      ],
+      "since": [
+        "0.3.2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprCape",
+      "name": "Player Disguise - Cape",
+      "documented": true,
+      "description": [
+        "Set or get whether the cape of a player disguise is enabled"
+      ],
+      "patterns": [
+        "[the] cape [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] cape [state]"
+      ],
+      "examples": [
+        "set cape of player's disguise to true"
+      ],
+      "since": [
+        "0.2-beta2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprSkin",
+      "name": "Player Disguise - Skin",
+      "documented": true,
+      "description": [
+        "Set the displayed skin of a player disguise"
+      ],
+      "patterns": [
+        "[the] skin of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] skin"
+      ],
+      "examples": [
+        "set skin of player's disguise to \"_tud\" parsed as offline player",
+        "set skin of disguise {_disguise} to \"skin.png\"",
+        "set skin of {_disguise} to \"skin\"",
+        "set skin of target entity's disguise to \"https://crafatar.com/skins/2a50f585-2dd2-4043-a72b-6e20a6795a6d\"",
+        "set player's disguise's skin to \"2a50f585-2dd2-4043-a72b-6e20a6795a6d\""
+      ],
+      "since": [
+        "0.2-beta2, 0.3.3 (expression)"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPufferState",
+      "name": "Puffer Fish Disguise - Puff State",
+      "documented": true,
+      "description": [
+        "Set or get the puff state of a puffer fish disguise (how infalted it is)",
+        "The stages go from 1-3"
+      ],
+      "patterns": [
+        "[the] [puffer[ ]fish] puff state of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] [puffer[ ]fish] puff state"
+      ],
+      "examples": [
+        "set the puffer stage of {_dis} to 3"
+      ],
+      "since": [
+        "0.3.2"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Number"
+    },
+    {
+      "id": "ExprBlueSkull",
+      "name": "Wither Skull Disguise - Blue Skull",
+      "documented": true,
+      "description": [
+        "Set or get whether the wither skull disguise is a blue skull"
+      ],
+      "patterns": [
+        "[the] blue skull [state] of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] blue skull [state]"
+      ],
+      "examples": [
+        "set blue skull of player's disguise to true"
+      ],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprDisguiseClone",
+      "name": "Clone Disguise",
+      "documented": true,
+      "description": [
+        "Clones an already existing disguise"
+      ],
+      "patterns": [
+        "[the] clone of %disguise% [disguise]",
+        "cloned %disguise% [disguise]"
+      ],
+      "examples": [
+        "set {anotherDisguise} to clone of {disguise}"
+      ],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Disguise"
+    },
+    {
+      "id": "ExprDisguiseKeepOnDeath",
+      "name": "Keep On Death",
+      "documented": true,
+      "description": [
+        "Get or set if a player keeps their disguise on death"
+      ],
+      "patterns": [
+        "[the] keep on (death|dying) of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] keep on (death|dying)"
+      ],
+      "examples": [
+        "set keep on death of {_disguise} to true"
+      ],
+      "since": [
+        "0.2-beta1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    },
+    {
+      "id": "ExprEntitiesOfDisguise",
+      "name": "Entities Of Disguise",
+      "documented": true,
+      "description": [
+        "Returns the entities of a disguise"
+      ],
+      "patterns": [
+        "[(all [of the]|the)] [disguised] entities of [disguise] %disguises%",
+        "[disguise] %disguises%'[s] entities"
+      ],
+      "examples": [
+        "set {_list::*} to entities of disguise {_dis}"
+      ],
+      "since": [
+        "0.2-beta1"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Entity"
+    },
+    {
+      "id": "ExprEntityTypeOfDisguise",
+      "name": "Entity Type Of Disguise",
+      "documented": true,
+      "description": [
+        "Returns the entity type of a disguise"
+      ],
+      "patterns": [
+        "[the] entity[( |-)]type of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] entity[( |-)]type"
+      ],
+      "examples": [
+        "broadcast player's disguise"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Entity Type with Amount"
+    },
+    {
+      "id": "ExprViewSelfOfDisguise",
+      "name": "View Self Of Disguise",
+      "documented": true,
+      "description": [
+        "Get or set whether a player sees their own disguise"
+      ],
+      "patterns": [
+        "[the] view[ing] self of [disguise[s]] %disguises%",
+        "[disguise[s]] %disguises%'[s] view[ing] self"
+      ],
+      "examples": [
+        "set view self of {_disguise} to false"
+      ],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ],
+      "returnType": "Boolean"
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecCreateDisguise",
+      "name": "Create Disguise",
+      "documented": true,
+      "description": [
+        "Creates a new customizable disguise"
+      ],
+      "patterns": [
+        "[create] [a] [new] %*entity type% disguise",
+        "[create] [a] [new] disguise from %entity type%",
+        "[create] [a] [new] [player] disguise from %text/offline player%"
+      ],
+      "examples": [
+        "command /disguise \u003centitytype\u003e:",
+        "\ttrigger:",
+        "\t\tset {_disguise} to disguise from arg 1",
+        "\t\tdisguise player as {_disguise}",
+        "set {_disguise} to disguise from \"_tud\"",
+        "disguise player as {_disguise}",
+        "create a new zombie disguise:",
+        "\tset burning of disguise to true",
+        "\tmake disguise glow red",
+        "\tdisguise all players as disguise"
+      ],
+      "since": [
+        "0.1, 0.3 (Section)"
+      ],
+      "requiredPlugins": [
+        "LibsDisguises"
+      ]
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "age",
+      "name": "Age",
+      "documented": true,
+      "description": [
+        "The age of a disguise"
+      ],
+      "patterns": [
+        "baby, adult"
+      ],
+      "examples": [],
+      "since": [
+        "0.3"
+      ],
+      "requiredPlugins": [],
+      "codeName": "age"
+    },
+    {
+      "id": "axolotlvariant",
+      "name": "Axolotl Variant",
+      "documented": true,
+      "description": [
+        "Represents the variant of an axolotl"
+      ],
+      "patterns": [
+        "wild axolotl, gold axolotl, aqua axolotl, cyan axolotl, blue axolotl, lucy axolotl"
+      ],
+      "examples": [],
+      "since": [
+        "0.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "codeName": "axolotlvariant"
+    },
+    {
+      "id": "disguise",
+      "name": "Disguise",
+      "documented": true,
+      "description": [
+        "A customizable disguise"
+      ],
+      "patterns": [
+        "disguise"
+      ],
+      "examples": [
+        "set {disguise} to a new cow disguise",
+        "set view self of disguise {disguise} to false",
+        "set age of disguise {disguise} to baby",
+        "disguise player as {disguise}"
+      ],
+      "since": [
+        "0.1"
+      ],
+      "requiredPlugins": [],
+      "codeName": "disguise"
+    },
+    {
+      "id": "notifybar",
+      "name": "Notify Bar",
+      "documented": true,
+      "description": [
+        "Change the notify bar of a disguise"
+      ],
+      "patterns": [
+        "bossbar, action bar, boss bar, none, actionbar"
+      ],
+      "examples": [],
+      "since": [
+        "0.2-beta0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "notifybar"
+    },
+    {
+      "id": "paintingart",
+      "name": "Painting Art",
+      "documented": true,
+      "description": [
+        "Represents the art of a painting"
+      ],
+      "patterns": [
+        "pigscene, burning_skull, wasteland, graham, bomb, alban, skull and roses, sea, fighters, skeleton, wanderer, bust, pointer, void, burning skull, pool, match, aztec, aztec2, courbet, donkey_kong, creebet, skull_and_roses, stage, plant, sunset, donkey kong, kebab, wither"
+      ],
+      "examples": [],
+      "since": [
+        "0.2-beta2"
+      ],
+      "requiredPlugins": [],
+      "codeName": "paintingart"
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 119,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

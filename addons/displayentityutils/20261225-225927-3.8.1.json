@@ -1,0 +1,4982 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "DisplayEntityUtils",
+    "version": "3.8.1",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "pre_group_spawned",
+      "name": "On Pre Group Spawned",
+      "documented": true,
+      "description": [
+        "Called before a spawned group is spawned and created"
+      ],
+      "patterns": [
+        "pre [spawned] [display] group spawn[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "pre [spawned] [display] group spawn[ed]"
+          }
+        ],
+        "values": [
+          "savedgroup",
+          "groupspawnreason",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "packet_animation_loop_start",
+      "name": "On Packet Animation Loop Start",
+      "documented": true,
+      "description": [
+        "Called when a display animator begins a new animation loop using packets.",
+        "If players are not specified, the animation is shown to all players who can see the group."
+      ],
+      "patterns": [
+        "[deu] packet anim[ation] loop start[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] packet anim[ation] loop start[ed]"
+          }
+        ],
+        "values": [
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "spawnedgroup",
+          "packetgroup",
+          "displayanimator",
+          "deuanimation",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholders",
+          "nameables",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "group_spawned",
+      "name": "On Group Spawned",
+      "documented": true,
+      "description": [
+        "Called when a spawned group is spawned from a saved group"
+      ],
+      "patterns": [
+        "[spawned] [display] group spawn[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[spawned] [display] group spawn[ed]"
+          }
+        ],
+        "values": [
+          "location",
+          "spawnedgroup",
+          "groupspawnreason",
+          "activegroup",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "packet_animation_start",
+      "name": "On Packet Animation Start",
+      "documented": true,
+      "description": [
+        "Called when a display animator starts playing an animation using packets.",
+        "If players are not specified, the animation is shown to all players who can see the group"
+      ],
+      "patterns": [
+        "[deu] packet anim[ation] start[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "3.2.1"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] packet anim[ation] start[ed]"
+          }
+        ],
+        "values": [
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "spawnedgroup",
+          "displayanimator",
+          "deuanimation",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholders",
+          "nameables",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "group_ride_entity",
+      "name": "On Group Ride Entity",
+      "documented": true,
+      "description": [
+        "Called when a spawned group is mounted on an entity"
+      ],
+      "patterns": [
+        "[spawned[-| ]]group (mount|ride) entity"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[spawned[-| ]]group (mount|ride) entity"
+          }
+        ],
+        "values": [
+          "projectile",
+          "itementity",
+          "vehicle",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "spawnedgroup",
+          "livingentity",
+          "offlineplayer",
+          "activegroup",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "pre_interaction_click",
+      "name": "On Pre Interaction Click",
+      "documented": true,
+      "description": [
+        "Called when an interaction entity is clicked before the Interaction Click Event, but does not load commands"
+      ],
+      "patterns": [
+        "pre interaction [entity] click[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "pre interaction [entity] click[ed]"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "interactionclicktype",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "group_registered",
+      "name": "On Group Registered",
+      "documented": true,
+      "description": [
+        "Called when a spawned group is registered by when automatically detected, nearby selection, or spawned from a saved group"
+      ],
+      "patterns": [
+        "[spawned] [display] group register[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[spawned] [display] group register[ed]"
+          }
+        ],
+        "values": [
+          "location",
+          "spawnedgroup",
+          "activegroup",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "entity_ride_group",
+      "name": "On Entity Ride Group",
+      "documented": true,
+      "description": [
+        "Called when an entity is mounted on a spawned group"
+      ],
+      "patterns": [
+        "entity (mount|ride) [spawned[-| ]]group"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "entity (mount|ride) [spawned[-| ]]group"
+          }
+        ],
+        "values": [
+          "projectile",
+          "itementity",
+          "vehicle",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "spawnedgroup",
+          "livingentity",
+          "offlineplayer",
+          "activegroup",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "packet_animation_frame_end",
+      "name": "On Packet Animation Frame End",
+      "documented": true,
+      "description": [
+        "Called when a frame ends animating on an active group.",
+        "Ignores frame delay and is called after translation of parts.",
+        "If players are not specified, the animation is shown to all players who can see the group."
+      ],
+      "patterns": [
+        "[deu] packet anim[ation] frame (complete[d]|end[ed])"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0, 3.5.0 (Frame Id)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] packet anim[ation] frame (complete[d]|end[ed])"
+          }
+        ],
+        "values": [
+          "long",
+          "double",
+          "float",
+          "short",
+          "byte",
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "spawnedgroup",
+          "packetgroup",
+          "displayanimator",
+          "deuanimation",
+          "deuanimationframe",
+          "frameid",
+          "integer",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "number",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholders",
+          "nameables",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "animation_camera_start",
+      "name": "On Animation Camera Start",
+      "documented": true,
+      "description": [
+        "Called when an animation camera begins for players."
+      ],
+      "patterns": [
+        "[deu] animation camera start[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "3.3.6"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] animation camera start[ed]"
+          }
+        ],
+        "values": [
+          "string",
+          "uuid",
+          "world",
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "textcomponent",
+          "spawnedgroup",
+          "packetgroup",
+          "displayanimator",
+          "deuanimation",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholder",
+          "metadataholders",
+          "nameables",
+          "audience",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "animation_camera_remove_player",
+      "name": "On Animation Camera Remove Player",
+      "documented": true,
+      "description": [
+        "Called when an animation camera has a player removed from it."
+      ],
+      "patterns": [
+        "[deu] animation camera player remove[d]"
+      ],
+      "examples": [],
+      "since": [
+        "3.3.6"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] animation camera player remove[d]"
+          }
+        ],
+        "values": [
+          "string",
+          "uuid",
+          "world",
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "textcomponent",
+          "spawnedgroup",
+          "packetgroup",
+          "deuanimation",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholder",
+          "metadataholders",
+          "nameables",
+          "audience",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "packet_animation_complete",
+      "name": "On Packet Animation Complete",
+      "documented": true,
+      "description": [
+        "Called at the completion of a packet-based animation. This is not called for looping animations/animators.",
+        "If players are not specified, the animation is shown to all players who can see the group."
+      ],
+      "patterns": [
+        "[deu] packet anim[ation] (complete[d]|end[ed])"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] packet anim[ation] (complete[d]|end[ed])"
+          }
+        ],
+        "values": [
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "spawnedgroup",
+          "packetgroup",
+          "displayanimator",
+          "deuanimation",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholders",
+          "nameables",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "chunk_register_group",
+      "name": "On Chunk Register Group",
+      "documented": true,
+      "description": [
+        "Called when a chunk loads a spawned group and registers it"
+      ],
+      "patterns": [
+        "chunk register[ing] [spawned] [display] group"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "chunk register[ing] [spawned] [display] group"
+          }
+        ],
+        "values": [
+          "chunk",
+          "location",
+          "spawnedgroup",
+          "activegroup",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "animation_camera_stop",
+      "name": "On Animation Camera Stop",
+      "documented": true,
+      "description": [
+        "Called when an animation camera stops for all of its players."
+      ],
+      "patterns": [
+        "[deu] animation camera (stop[ped]|complete[d]|end[ed])"
+      ],
+      "examples": [],
+      "since": [
+        "3.3.6"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] animation camera (stop[ped]|complete[d]|end[ed])"
+          }
+        ],
+        "values": [
+          "string",
+          "uuid",
+          "world",
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "textcomponent",
+          "spawnedgroup",
+          "packetgroup",
+          "deuanimation",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholder",
+          "metadataholders",
+          "nameables",
+          "audience",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "bdengine_datapack_converted",
+      "name": "On BDEngine Datapack Converted",
+      "documented": true,
+      "description": [
+        "Called when a BDEngine datapack is converted to a format usable by this plugin"
+      ],
+      "patterns": [
+        "bde datapack converted"
+      ],
+      "examples": [],
+      "since": [
+        "3.5.3"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "bde datapack converted"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "spawnedgroup",
+          "savedgroup",
+          "deuanimations",
+          "livingentity",
+          "offlineplayer",
+          "activegroup",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "pre_packet_group_created",
+      "name": "On Pre Packet Group Created",
+      "documented": true,
+      "description": [
+        "Called before a packet-based group is created"
+      ],
+      "patterns": [
+        "pre packet [display] group (created[ed]|spawn[ed])"
+      ],
+      "examples": [],
+      "since": [
+        "3.3.6"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "pre packet [display] group (created[ed]|spawn[ed])"
+          }
+        ],
+        "values": [
+          "savedgroup",
+          "groupspawnreason",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "animation_complete",
+      "name": "On Animation Complete",
+      "documented": true,
+      "description": [
+        "Called at the completion of an animation. This is not called for looping animations/animators"
+      ],
+      "patterns": [
+        "[deu] anim[ation] (complete[d]|end[ed])"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] anim[ation] (complete[d]|end[ed])"
+          }
+        ],
+        "values": [
+          "location",
+          "spawnedgroup",
+          "packetgroup",
+          "displayanimator",
+          "deuanimation",
+          "activegroup"
+        ]
+      }
+    },
+    {
+      "id": "group_unregistered",
+      "name": "On Group Unregistered",
+      "documented": true,
+      "description": [
+        "Called when a spawned based group is unregistered"
+      ],
+      "patterns": [
+        "[spawned] [display] group unregister[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[spawned] [display] group unregister[ed]"
+          }
+        ],
+        "values": [
+          "location",
+          "spawnedgroup",
+          "activegroup",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "packet_group_send",
+      "name": "On Packet Group Send",
+      "documented": true,
+      "description": [
+        "Called when a packet-based group is sent to players"
+      ],
+      "patterns": [
+        "packet [display] group (spawn[ed]|sent|create[d])"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "packet [display] group (spawn[ed]|sent|create[d])"
+          }
+        ],
+        "values": [
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "packetgroup",
+          "groupspawnreason",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholders",
+          "nameables",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "animation_frame_end",
+      "name": "On Animation Frame End",
+      "documented": true,
+      "description": [
+        "Called when a frame ends animating on an active group.",
+        "Ignores frame delay and is called after translation of parts"
+      ],
+      "patterns": [
+        "[deu] anim[ation] frame (complete[d]|end[ed])"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2, 3.5.0 (Frame Id)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] anim[ation] frame (complete[d]|end[ed])"
+          }
+        ],
+        "values": [
+          "long",
+          "double",
+          "float",
+          "short",
+          "byte",
+          "location",
+          "spawnedgroup",
+          "packetgroup",
+          "displayanimator",
+          "deuanimation",
+          "deuanimationframe",
+          "frameid",
+          "integer",
+          "activegroup",
+          "number"
+        ]
+      }
+    },
+    {
+      "id": "packet_group_destroyed",
+      "name": "On Packet Group Destroyed",
+      "documented": true,
+      "description": [
+        "Called when a packet-based group is hidden from players"
+      ],
+      "patterns": [
+        "packet [display] group (destroy[ed]|remove[d]|hid(e|den))"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "packet [display] group (destroy[ed]|remove[d]|hid(e|den))"
+          }
+        ],
+        "values": [
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "packetgroup",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholders",
+          "nameables",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "bdengine_api_converted",
+      "name": "On BDEngine API Converted",
+      "documented": true,
+      "description": [
+        "Called when an imported BDEngine project is converted to a format usable by this plugin"
+      ],
+      "patterns": [
+        "bde (api|import) converted"
+      ],
+      "examples": [],
+      "since": [
+        "3.5.3"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "bde (api|import) converted"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "spawnedgroup",
+          "savedgroup",
+          "deuanimations",
+          "livingentity",
+          "offlineplayer",
+          "activegroup",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "animation_frame_start",
+      "name": "On Animation Frame Start",
+      "documented": true,
+      "description": [
+        "Called when a frame begins animating on an active group"
+      ],
+      "patterns": [
+        "[deu] anim[ation] frame start[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2, 3.5.0 (Frame Id)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] anim[ation] frame start[ed]"
+          }
+        ],
+        "values": [
+          "long",
+          "double",
+          "float",
+          "short",
+          "byte",
+          "location",
+          "spawnedgroup",
+          "packetgroup",
+          "displayanimator",
+          "deuanimation",
+          "deuanimationframe",
+          "frameid",
+          "integer",
+          "activegroup",
+          "number"
+        ]
+      }
+    },
+    {
+      "id": "animation_start",
+      "name": "On Animation Start",
+      "documented": true,
+      "description": [
+        "Called when a display animator starts playing an animation"
+      ],
+      "patterns": [
+        "[deu] anim[ation] start[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "3.2.1"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] anim[ation] start[ed]"
+          }
+        ],
+        "values": [
+          "location",
+          "spawnedgroup",
+          "displayanimator",
+          "deuanimation",
+          "activegroup"
+        ]
+      }
+    },
+    {
+      "id": "interaction_click",
+      "name": "On Interaction Click",
+      "documented": true,
+      "description": [
+        "Called when an interaction entity is clicked. Interaction commands can only be retrieved AFTER version 2.7.7"
+      ],
+      "patterns": [
+        "interaction [entity] click[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "interaction [entity] click[ed]"
+          }
+        ],
+        "values": [
+          "strings",
+          "worlds",
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "textcomponents",
+          "interactioncommands",
+          "interactionclicktype",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "metadataholders",
+          "nameable",
+          "audience",
+          "audiences",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "animation_loop_start",
+      "name": "On Animation Loop Start",
+      "documented": true,
+      "description": [
+        "Called when a display animator begins a new animation loop"
+      ],
+      "patterns": [
+        "[deu] anim[ation] loop start[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] anim[ation] loop start[ed]"
+          }
+        ],
+        "values": [
+          "location",
+          "spawnedgroup",
+          "packetgroup",
+          "displayanimator",
+          "deuanimation",
+          "activegroup"
+        ]
+      }
+    },
+    {
+      "id": "item_place_group_event",
+      "name": "On Item Place Group Event",
+      "documented": true,
+      "description": [
+        "Called when a player places a packet-based using an item"
+      ],
+      "patterns": [
+        "item place[d] [packet] [display] group"
+      ],
+      "examples": [],
+      "since": [
+        "3.4.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "item place[d] [packet] [display] group"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "spawnedgroup",
+          "packetgroup",
+          "livingentity",
+          "offlineplayer",
+          "activegroup",
+          "entity",
+          "itemtype",
+          "entitydata",
+          "named",
+          "numbered",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "itemstack",
+          "nameable",
+          "equippablecomponent",
+          "audience",
+          "itemcomponent"
+        ]
+      }
+    },
+    {
+      "id": "packet_animation_frame_start",
+      "name": "On Packet Animation Frame Start",
+      "documented": true,
+      "description": [
+        "Called when a frame begins animating on a spawned group using packets.",
+        "If players are not specified, the animation is shown to all players who can see the group."
+      ],
+      "patterns": [
+        "[deu] packet anim[ation] frame start[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0, 3.5.0 (Frame Id)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] packet anim[ation] frame start[ed]"
+          }
+        ],
+        "values": [
+          "long",
+          "double",
+          "float",
+          "short",
+          "byte",
+          "blocks",
+          "inventories",
+          "location",
+          "locations",
+          "players",
+          "displays",
+          "spawnedgroup",
+          "packetgroup",
+          "displayanimator",
+          "deuanimation",
+          "deuanimationframe",
+          "frameid",
+          "integer",
+          "livingentities",
+          "offlineplayers",
+          "activegroup",
+          "number",
+          "entities",
+          "entitydatas",
+          "commandsenders",
+          "inventoryholders",
+          "metadataholders",
+          "nameables",
+          "audiences",
+          "object",
+          "objects"
+        ]
+      }
+    },
+    {
+      "id": "pre_item_place_group_event",
+      "name": "On Pre Item Place Group Event",
+      "documented": true,
+      "description": [
+        "Called before a player places a packet-based using an item"
+      ],
+      "patterns": [
+        "pre item place[d] [packet] [display] group"
+      ],
+      "examples": [],
+      "since": [
+        "3.4.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "pre item place[d] [packet] [display] group"
+          }
+        ],
+        "values": [
+          "string",
+          "world",
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "textcomponent",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "itemtype",
+          "entitydata",
+          "named",
+          "numbered",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "itemstack",
+          "nameable",
+          "equippablecomponent",
+          "audience",
+          "itemcomponent"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsInAnimationCamera",
+      "name": "Is In Animation Camera?",
+      "documented": true,
+      "description": [
+        "Check if a player is in an animation camera"
+      ],
+      "patterns": [
+        "%player% (is|is(n't| not)) in [a[n]] animation camera"
+      ],
+      "examples": [
+        "if {_player} is in an animation camera:",
+        "\tbroadcast \"The player is viewing an animation from its camera!\""
+      ],
+      "since": [
+        "3.3.6"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%player% (1¦is|2¦is(n't| not)) in [a[n]] animation camera"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondValidTag",
+      "name": "Valid Tag",
+      "documented": true,
+      "description": [
+        "Check if a tag is valid and can be applied to any deu object that uses tags"
+      ],
+      "patterns": [
+        "%text% (is|is(n't| not)) [a] valid deu tag"
+      ],
+      "examples": [
+        "if \"my_special_tag\" is a valid deu tag:",
+        "\tbroadcast \"The tag is valid!\""
+      ],
+      "since": [
+        "3.6.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%string% (1¦is|2¦is(n't| not)) [a] valid deu tag"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondSpawnedGroupIsInLoadedChunk",
+      "name": "Spawned Group - Is In Loaded Chunk",
+      "documented": true,
+      "description": [
+        "Check if a spawned group is in a loaded chunk"
+      ],
+      "patterns": [
+        "%spawnedgroup% (is|is(n't| not)) in [a] loaded chunk"
+      ],
+      "examples": [
+        "if {_group} is in a loaded chunk:",
+        "\tbroadcast \"The group is in a loaded chunk!\""
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%spawnedgroup% (1¦is|2¦is(n't| not)) in [a] loaded chunk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondHasTag",
+      "name": "Has Tag",
+      "documented": true,
+      "description": [
+        "Check if a group or animation has a tag"
+      ],
+      "patterns": [
+        "%activegroup/savedgroup/deuanimation% (has|(has no|does(n't| not) have)) [a] tag"
+      ],
+      "examples": [
+        "if {_savedgroup} has tag:",
+        "\tbroadcast \"This group has a tag!\"",
+        "if {_animation} doesn't have a tag:",
+        "\tbroadcast \"This animation is tagless!\""
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activegroup/savedgroup/deuanimation% (1¦has|2¦(has no|does(n't| not) have)) [a] tag"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondTextDisplayIsShadowed",
+      "name": "Text Display Part - Has Shadows",
+      "documented": true,
+      "description": [
+        "Check if an text display part's text has shadows"
+      ],
+      "patterns": [
+        "%activepart/display% ((is|has)|(has no|does(n't| not) have)) deu [text] [drop] shadow[ed|s]"
+      ],
+      "examples": [
+        "if {_activepart} has deu text shadows:",
+        "\tbroadcast \"This text display part has text shadow!\""
+      ],
+      "since": [
+        "3.5.0, 3.5.2 (Text Displays Entities)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activepart/display% (1¦(is|has)|2¦(has no|does(n't| not) have)) deu [text] [drop] shadow[ed|s]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondPartIsDisplayPart",
+      "name": "Active Part - Is Display Type",
+      "documented": true,
+      "description": [
+        "Check if an active part is of a display entity type (block, item, text)"
+      ],
+      "patterns": [
+        "%activepart% (is|is(n't| not)) a display [entity] part"
+      ],
+      "examples": [
+        "if {_activepart} is a display part:",
+        "\tbroadcast \"This part is a block, item, or text display!\""
+      ],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activepart% (1¦is|2¦is(n't| not)) a display [entity] part"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondInteractionHasCommands",
+      "name": "Interaction Part - Has Commands",
+      "documented": true,
+      "description": [
+        "Check if an interaction part/entity has commands that will run when clicked"
+      ],
+      "patterns": [
+        "%activepart/entity% (has|(has no|does(n't| not) have)) [click] commands"
+      ],
+      "examples": [
+        "if {_activepart} is deu_interaction:",
+        "\tif {_activepart} has click commands:",
+        "\t\tbroadcast \"The interaction has commands!\""
+      ],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activepart/entity% (1¦has|2¦(has no|does(n't| not) have)) [click] commands"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondActiveGroupIsVisibleByDefault",
+      "name": "Active Group - Is Visible By Default",
+      "documented": true,
+      "description": [
+        "Check if an active group is visible by default"
+      ],
+      "patterns": [
+        "deu [group] %activegroup% (is|is(n't| not)) visible by default"
+      ],
+      "examples": [
+        "if deu {_activegroup} is visible by default:",
+        "\tbroadcast \"Players can see the group by default!\"",
+        "#3.4.3 and earlier",
+        "if {_activegroup} is visible by default:",
+        "\tbroadcast \"Players can see the group by default!\""
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu [group] %activegroup% (1¦is|2¦is(n't| not)) visible by default"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondActiveGroupIsRegistered",
+      "name": "Active Group - Is Registered",
+      "documented": true,
+      "description": [
+        "Check if an active group is registered and usable"
+      ],
+      "patterns": [
+        "deu [group] %activegroup% (is|is(n't| not)) registered"
+      ],
+      "examples": [
+        "if deu {_group} is registered:",
+        "\tbroadcast \"This group is registered\"",
+        "#3.4.3 and earlier",
+        "if {_group} is registered:",
+        "\tbroadcast \"This group is registered!\""
+      ],
+      "since": [
+        "2.6.2, 3.5.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu [group] %activegroup% (1¦is|2¦is(n't| not)) registered"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondInteractionIsResponsive",
+      "name": "Interaction Part - Is Responsive",
+      "documented": true,
+      "description": [
+        "Check if an interaction part/entity is responsive"
+      ],
+      "patterns": [
+        "%activepart/entity% (is|is(n't| not)) deu responsive"
+      ],
+      "examples": [
+        "if {_activepart} is deu_interaction:",
+        "\tif {_activepart} is deu responsive:",
+        "\t\tbroadcast \"The interaction is responsive!\"",
+        "\telse:",
+        "\t\tbroadcast \"The interaction is not responsive!\""
+      ],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activepart/entity% (1¦is|2¦is(n't| not)) deu responsive"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondSpawnedGroupIsSpawned",
+      "name": "Spawned Group - Is Spawned",
+      "documented": true,
+      "description": [
+        "Check if a spawned group is present in the game world"
+      ],
+      "patterns": [
+        "%spawnedgroup% (is|is(n't| not)) spawned"
+      ],
+      "examples": [
+        "if {_group} is spawned:",
+        "\tbroadcast \"The group is spawned in the world!\""
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%spawnedgroup% (1¦is|2¦is(n't| not)) spawned"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondTextDisplaySeeThrough",
+      "name": "Text Display Part - Visible Through Blocks",
+      "documented": true,
+      "description": [
+        "Check if an text display part is visible through blocks"
+      ],
+      "patterns": [
+        "%activepart/display% (is|is(n't| not)) deu visible through (blocks|walls)"
+      ],
+      "examples": [
+        "if {_activepart} is deu visible through blocks:",
+        "\tbroadcast \"This text display part is visible through walls!\""
+      ],
+      "since": [
+        "3.5.0, 3.5.2 (Text Displays Entities)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activepart/display% (1¦is|2¦is(n't| not)) deu visible through (blocks|walls)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondActiveGroupIsAnimating",
+      "name": "Active Group - Is Animating",
+      "documented": true,
+      "description": [
+        "Check if an active group is animating"
+      ],
+      "patterns": [
+        "%activegroup% (is|is(n't| not)) animating"
+      ],
+      "examples": [
+        "if {_group} is animating:",
+        "\tbroadcast \"It's animating, wow!\""
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activegroup% (1¦is|2¦is(n't| not)) animating"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondSpawnedGroupAllowsPersistenceOverride",
+      "name": "Spawned Group - Allows Persistence Override",
+      "documented": true,
+      "description": [
+        "Check if a spawned group allows chunk loading to override its persistence"
+      ],
+      "patterns": [
+        "%spawnedgroup% ((is|allows)|(is(n't| not) [allowing])) [chunk] persistence override"
+      ],
+      "examples": [
+        "if {_group} allows persistence override:",
+        "\tbroadcast \"The group's persistence will be overriden by config settings'!\""
+      ],
+      "since": [
+        "2.6.3"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%spawnedgroup% (1¦(is|allows)|2¦(is(n't| not) [allowing])) [chunk] persistence override"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondIsAnimatorLooping",
+      "name": "DisplayAnimator - Is Looping",
+      "documented": true,
+      "description": [
+        "Check if an animator is looping"
+      ],
+      "patterns": [
+        "%displayanimator%['s] anim[ation] type (is|is(n't| not)) looping"
+      ],
+      "examples": [
+        "if {_displayanimator}'s animation type is looping:",
+        "\tbroadcast \"The animator's type is looping!\""
+      ],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%displayanimator%['s] anim[ation] type (1¦is|2¦is(n't| not)) looping"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondInteractionCommandType",
+      "name": "Interaction Command Type",
+      "documented": true,
+      "description": [
+        "Check an interaction command's type"
+      ],
+      "patterns": [
+        "%interactioncommand% (is|is(n't| not)) (player|console) c(ommand|md)"
+      ],
+      "examples": [
+        "if {_interactioncmd} is player cmd:",
+        "\tbroadcast \"The player will execute the command!\""
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%interactioncommand% (1¦is|2¦is(n't| not)) (:player|console) c(ommand|md)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondSpawnedGroupIsPersistent",
+      "name": "Active Group - Is Persistent",
+      "documented": true,
+      "description": [
+        "Check if a spawned group is persistent"
+      ],
+      "patterns": [
+        "deu [group] %activegroup% (is|is(n't| not)) persistent"
+      ],
+      "examples": [
+        "if deu {_activegroup} is persistent:",
+        "\tbroadcast \"The group wont despawn!\"",
+        "#3.4.3 and earlier",
+        "if {_activegroup} is persistent:",
+        "\tbroadcast \"The group wont despawn!\""
+      ],
+      "since": [
+        "2.6.2, 3.3.4 (Packet-Group)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu [group] %activegroup% (1¦is|2¦is(n't| not)) persistent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondPartIsMaster",
+      "name": "Active Part - Is Master/Parent",
+      "documented": true,
+      "description": [
+        "Check if an active part or a display entity is the master/parent part of an active group"
+      ],
+      "patterns": [
+        "%activepart/display% (is|is(n't| not)) [the] (master|parent) part [of a [active] group]"
+      ],
+      "examples": [
+        "if {_activepart} is the master part:",
+        "\tbroadcast \"All other parts are the passengers of this one!\""
+      ],
+      "since": [
+        "2.6.2, 3.5.0 (parent)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activepart/display% (1¦is|2¦is(n't| not)) [the] (master|parent) part [of a [active] group]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondActiveIsPacketBased",
+      "name": "Is Fake / Packet Based",
+      "documented": true,
+      "description": [
+        "Check if an active group/part/filter is packet-based"
+      ],
+      "patterns": [
+        "%activegroup/partfilter/activepart% (is|is(n't| not)) (fake|packet [based])"
+      ],
+      "examples": [
+        "if {_group} is packet based:",
+        "\tbroadcast \"This group is packet based!\"",
+        "if {_partfilter} is not packet based:",
+        "\tbroadcast \"This partfilter is not packet based!\""
+      ],
+      "since": [
+        "3.0.0, 3.6.0 (Fake)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activegroup/partfilter/activepart% (1¦is|2¦is(n't| not)) (fake|packet [based])"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondActiveGroupAnimatorIsActive",
+      "name": "DisplayAnimator - Is Animating",
+      "documented": true,
+      "description": [
+        "Check if a displayanimator is animating an active group"
+      ],
+      "patterns": [
+        "%displayanimator% (is|is(n't| not)) (animating|[a[n]] active animation) [on|of] %activegroup%"
+      ],
+      "examples": [
+        "if {_animator} is animating {_group}:",
+        "\tbroadcast \"The animator is animating the group!\""
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%displayanimator% (1¦is|2¦is(n't| not)) (animating|[a[n]] active animation) [on|of] %activegroup%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondPartHasTag",
+      "name": "Active Part - Has Part Tag",
+      "documented": true,
+      "description": [
+        "Check if an active part entity has a part tag"
+      ],
+      "patterns": [
+        "%activepart/entity% (has|(has no|does(n't| not) have)) part tag %text%"
+      ],
+      "examples": [
+        "if {_activepart} has part tag \"head\":",
+        "\tbroadcast \"The part has the \"head\" part tag!\""
+      ],
+      "since": [
+        "3.6.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activepart/entity% (1¦has|2¦(has no|does(n't| not) have)) part tag %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondPlayerCanSeeActive",
+      "name": "Active Group/Part - Can See",
+      "documented": true,
+      "description": [
+        "Check if a player can see an active group or active part"
+      ],
+      "patterns": [
+        "%player% (can|can(t|( )not)) see [the] deu %activegroup/activepart%"
+      ],
+      "examples": [
+        "if {_player} can see the deu {_group}:",
+        "\tbroadcast \"The player can see this group\""
+      ],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%player% (1¦can|2¦can(t|( )not)) see [the] deu %activegroup/activepart%"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffSpawnedGroupUnregisterOverride",
+      "name": "Override Group Unregister Despawn",
+      "documented": true,
+      "description": [
+        "Override the possible despawning of part entities when a non-packet group is unregistered"
+      ],
+      "patterns": [
+        "[deu] [dis]allow group despawn"
+      ],
+      "examples": [
+        "on display group unregistered:",
+        "\tdisallow group despawn"
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] [:dis]allow group despawn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffInteractionResponsive",
+      "name": "Interaction Part - Responsiveness",
+      "documented": true,
+      "description": [
+        "Set whether a interaction part should be visible through walls"
+      ],
+      "patterns": [
+        "deu make %activepart% [interaction] responsive",
+        "deu (stop|prevent|block) %activepart/entities% from being [interaction] responsive"
+      ],
+      "examples": [
+        "deu make {_activepart} responsive",
+        "deu stop {_activepart} from being responsive"
+      ],
+      "since": [
+        "3.5.0,  3.5.2 (Interaction Entities)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu make %activeparts% [interaction] responsive"
+          },
+          {
+            "pattern": "deu (stop|prevent|block) %activeparts/entities% from being [interaction] responsive"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupStopAnimationCamera",
+      "name": "Animation - Stop Camera",
+      "documented": true,
+      "description": [
+        "Stop players from viewing an animation camera"
+      ],
+      "patterns": [
+        "stop [animation] camera for %players%"
+      ],
+      "examples": [
+        "stop animation camera for {_player}",
+        "stop animation camera for {_players::*}"
+      ],
+      "since": [
+        "3.3.6"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stop [animation] camera for %players%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupRespectStop",
+      "name": "Active Group - Stop Respecting Entity",
+      "documented": true,
+      "description": [
+        "Make an active group stop respecting an entity's looking direction"
+      ],
+      "patterns": [
+        "make %activegroup% (stop|end) (follow|respect)[ing] [entit(y|ies)]"
+      ],
+      "examples": [
+        "make {_spawnedgroup} stop following entity",
+        "make {_activegroup} stop following",
+        "#3.4.3+",
+        "make {_activegroup} stop respecting entity",
+        "make {_activegroup} end respect"
+      ],
+      "since": [
+        "3.2.1"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make %activegroups% (stop|end) (follow|respect)[ing] [entit(y|ies)]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupPersistence",
+      "name": "Active Group - Persistence",
+      "documented": true,
+      "description": [
+        "Change the persistence state of a active group.",
+        "Persisting a packet-based group causes it to be saved in chunk data and it cannot ride entities.",
+        "Any changes made to a persistent packet-based group must be applied using \"\""
+      ],
+      "patterns": [
+        "deu (force|make) %activegroup% [to] [not] persist[ent]"
+      ],
+      "examples": [
+        "deu make {_activegroup} persist",
+        "deu make {_activegroup} not persist",
+        "#3.4.3 and earlier",
+        "set {_activegroup} to persistent"
+      ],
+      "since": [
+        "2.6.3, 3.3.4 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu (force|make) %activegroups% [to] [:not] persist[ent]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupDismount",
+      "name": "Active Group - Dismount",
+      "documented": true,
+      "description": [
+        "Make an active group stop riding an entity"
+      ],
+      "patterns": [
+        "deu dismount %activegroup%"
+      ],
+      "examples": [
+        "deu dismount {_activegroup}"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu dismount %activegroup%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupUnregister",
+      "name": "Active Group - Unregister",
+      "documented": true,
+      "description": [
+        "Unregister an active group, making the group unusable. Packet based groups do not require forced chunk loading, and will always despawn."
+      ],
+      "patterns": [
+        "[deu] unregister %activegroup% [[and ]despawn [[with|and] forced [chunk loading]]]"
+      ],
+      "examples": [
+        "deu unregister {_activegroup}",
+        "deu unregister {_activegroup} and despawn",
+        "deu unregister {_activegroup} and despawn with forced chunk loading"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[deu] unregister %activegroup% [d:[and ]despawn [f:[with|and] forced [chunk loading]]]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPacketGroupAutoShow",
+      "name": "Packet Group Autoshow/Visibility",
+      "documented": true,
+      "description": [
+        "Determine if a Packet Group should automatically reveal itself to players"
+      ],
+      "patterns": [
+        "make %packetgroup% [stop] autoshow[ing] [and hide from current [players|viewers]]"
+      ],
+      "examples": [
+        "make {_packetgroup} autoshow",
+        "make {_packetgroup} stop autoshowing",
+        "#3.3.4+",
+        "make {_packetgroup} stop autoshowing and hide from current viewers"
+      ],
+      "since": [
+        "3.2.0, 3.3.4 (Hide)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make %packetgroups% [:stop] autoshow[ing] [h:and hide from current [players|viewers]]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPartSelectionResetRefreshRemove",
+      "name": "Part Filter - Reset/Refresh/Remove",
+      "documented": true,
+      "description": [
+        "Reset, refresh, or remove a partfilter"
+      ],
+      "patterns": [
+        "(refresh|reset|remove) %partfilter%"
+      ],
+      "examples": [
+        "#Ensure filtered parts are up to date with the applied filters",
+        "refresh {_partfilter}",
+        "#Reset applied filters",
+        "reset {_partfilter}",
+        "#Remove a partfilter, manually unregistering it",
+        "remove {_partfilter}"
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(1¦refresh|2¦reset|3¦remove) %partfilters%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupStopAllAnimations",
+      "name": "Animation - Stop All",
+      "documented": true,
+      "description": [
+        "Stop all animations playing on an active group"
+      ],
+      "patterns": [
+        "stop [all] animations on %activegroup% [[and ]remove from [state] machine]"
+      ],
+      "examples": [
+        "stop all animations on {_spawnedgroup}",
+        "stop animations on {_spawnedgroup} and remove from state machine",
+        "#3.0.0 and later",
+        "stop all animations on {_packetgroup}"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stop [all] animations on %activegroup% [r:[and ]remove from [state] machine]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPacketGroupPersistentUpdate",
+      "name": "Update Persistent Packet Group",
+      "documented": true,
+      "description": [
+        "Confirm any changes made to a persistent packet group, making them persist in future game sessions. \nThis does nothing if the packet group is not persistent."
+      ],
+      "patterns": [
+        "(update|confirm) persistent [packet group] %packetgroup%"
+      ],
+      "examples": [
+        "update persistent packet group {_packetgroup}"
+      ],
+      "since": [
+        "3.3.4, 3.5.0 (confirm)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(update|confirm) persistent [packet group] %packetgroups%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffTextDisplayShadow",
+      "name": "Text Display Part - Shadow",
+      "documented": true,
+      "description": [
+        "Set whether a text display part's text should have a shadow"
+      ],
+      "patterns": [
+        "deu (apply|add) (drop|text) shadow to %activepart/displays%['s] text",
+        "deu (remove|clear) (drop|text) shadow from %activepart/displays%['s] text"
+      ],
+      "examples": [
+        "deu add text shadow to {_activepart}'s text",
+        "deu remove text shadow from {_activepart}'s text"
+      ],
+      "since": [
+        "3.5.0, 3.5.2 (Text Displays Entities)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu (apply|add) (drop|text) shadow to %activeparts/displays%['s] text"
+          },
+          {
+            "pattern": "deu (remove|clear) (drop|text) shadow from %activeparts/displays%['s] text"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffTextDisplaySeeThrough",
+      "name": "Text Display Part - Visible Through Blocks",
+      "documented": true,
+      "description": [
+        "Set whether a text display part should be visible through walls"
+      ],
+      "patterns": [
+        "deu make %activepart/displays% visible through (blocks|walls)",
+        "deu (stop|prevent|block) %activepart/displays% from being (visible|seen) through (blocks|walls)"
+      ],
+      "examples": [
+        "deu make {_activepart} visible through blocks",
+        "deu stop {_activepart} from being seen through walls"
+      ],
+      "since": [
+        "3.5.0, 3.5.2 (Text Displays Entities)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu make %activeparts/displays% visible through (blocks|walls)"
+          },
+          {
+            "pattern": "deu (stop|prevent|block) %activeparts/displays% from being (visible|seen) through (blocks|walls)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActivePartTag",
+      "name": "Active Part - Part Tag",
+      "documented": true,
+      "description": [
+        "Add/Remove a part tag from an active part"
+      ],
+      "patterns": [
+        "(add|remove) [part][-| ]tag[s] %texts% (to|from) %activepart%"
+      ],
+      "examples": [
+        "add part tag \"newtag\" to {_activepart}",
+        "remove tag \"i_dont_want_this_tag\" from {_activepart}"
+      ],
+      "since": [
+        "2.6.2, 3.3.4 (Packet-Parts)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(:add|remove) [part][-| ]tag[s] %strings% (to|from) %activeparts%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlayerStopAllPacketAnimations",
+      "name": "Animations - Stop for Player",
+      "documented": true,
+      "description": [
+        "Stop all packet animations playing on an active group for a player"
+      ],
+      "patterns": [
+        "stop [all] packet animations from %displayanimator% for %players%"
+      ],
+      "examples": [
+        "stop packet animations from {_displayanimator} for {_player::*}"
+      ],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stop [all] packet animations from %displayanimator% for %players%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPartFilterItemsBlocks",
+      "name": "Part Filter - Filter Items/Blocks",
+      "documented": true,
+      "description": [
+        "Set the items/blocks that should be filtered in a partfilter"
+      ],
+      "patterns": [
+        "deu filter %partfilter% with[out] (block|item)[s] %item types%"
+      ],
+      "examples": [
+        "deu filter {_partfilter} with block stone",
+        "deu filter {_partfilter} without blocks tag contents of minecraft tag \"impermeable\"",
+        "deu filter {_partfilter} with items tag contents of minecraft tag \"swords\"",
+        "#3.4.3 and earlier",
+        "set block filter of {_partfilter} with stone",
+        "set block filter of {_partfilter} with tag contents of minecraft tag \"impermeable\"",
+        "set item filter of {_partfilter} with tag contents of minecraft tag \"swords\""
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu filter %partfilter% with[:out] (:block|item)[s] %itemtypes%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPartSelectionFilterPartTypes",
+      "name": "Part Filter - Filter Part/Entity Types",
+      "documented": true,
+      "description": [
+        "Set the part types of parts that should be filtered in a partfilter"
+      ],
+      "patterns": [
+        "deu filter %partfilter% with[out] type[s] %part type%"
+      ],
+      "examples": [
+        "deu filter {_partfilter} with type item_display",
+        "deu filter {_partfilter} without types deu_interaction and text_display",
+        "#3.4.3 and earlier",
+        "set part type filter of {_partfilter} to text_display",
+        "set type filter of {_partfilter} to exclude block_display and item_display"
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu filter %partfilter% with[:out] type[s] %parttypes%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupTeleport",
+      "name": "Active Group - Teleport",
+      "documented": true,
+      "description": [
+        "Teleport an Active Group to a location"
+      ],
+      "patterns": [
+        "deu teleport %activegroup% to %location% [[and] (keep|respect) group (facing|direction|orientation)]"
+      ],
+      "examples": [
+        "deu teleport {_activegroup} to player",
+        "deu teleport {_activegroup} to {_location} and respect group direction"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.3.5 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu teleport %activegroups% to %location% [r:[and] (keep|respect) group (facing|direction|orientation)]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActivePlayerVisibility",
+      "name": "Active Group/Part/Filter - Show/Hide",
+      "documented": true,
+      "description": [
+        "Show or hide an active group/part/filter to/from a player"
+      ],
+      "patterns": [
+        "deu ((show|reveal)|hide) %activegroup/activepart/partfilter% (to|from) %players%"
+      ],
+      "examples": [
+        "deu hide {_partfilter} from player",
+        "deu show {_activepart} to player"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu (1¦(show|reveal)|2¦hide) %activegroups/activeparts/partfilters% (to|from) %players%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSpawnedGroupMerge",
+      "name": "Merge Spawned Groups",
+      "documented": true,
+      "description": [
+        "Merge two non-packet based groups as a single group"
+      ],
+      "patterns": [
+        "deu (merge|combine) %spawnedgroup% with %spawnedgroup%"
+      ],
+      "examples": [
+        "#Merge Group B's parts into Group A. Group B will become unregistered and unusable afterwards",
+        "deu merge {_spawnedgroupA} with {_spawnedgroupB}",
+        "#3.4.3 and earlier",
+        "merge {_spawnedgroupA} with {_spawnedgroupB}"
+      ],
+      "since": [
+        "3.3.3"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu (merge|combine) %spawnedgroup% with %spawnedgroup%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupClone",
+      "name": "Active Group - Clone",
+      "documented": true,
+      "description": [
+        "Create a clone of an active group"
+      ],
+      "patterns": [
+        "deu clone %activegroup% [at %location%] [[and] store[d] [it |the result] in %objects%]"
+      ],
+      "examples": [
+        "deu clone {_activegroup}",
+        "deu clone {_activegroup} at {_location}",
+        "deu clone {_activegroup} at {_location} and store the result in {_clonegroup}",
+        "#3.4.3 and earlier",
+        "set {_clonegroup} to a clone of {_activegroup}",
+        "set {_clonegroup} to a clone of {_activegroup} at {_location}"
+      ],
+      "since": [
+        "2.6.2, 3.3.1 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu clone %activegroup% [loc:at %-location%] [store:[and] store[d] [it |the result] in %-objects%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveTranslate",
+      "name": "Translate",
+      "documented": true,
+      "description": [
+        "Change the translation of an active group/filter's parts, or of an active part"
+      ],
+      "patterns": [
+        "add %vector% to %activegroup/activepart/partfilter%['s] translation [(for|over|with) [duration] %time span%]"
+      ],
+      "examples": [
+        "add {_vector} to {_activegroup}'s translation",
+        "add {_vector} to {_partfilter}'s translation over 20 ticks"
+      ],
+      "since": [
+        "2.7.3, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "add %vector% to %activegroups/activeparts/partfilters%['s] translation [time:(for|over|with) [duration] %-timespan%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupStopAnimation",
+      "name": "Animation - Stop",
+      "documented": true,
+      "description": [
+        "Stop an animation playing on an active group"
+      ],
+      "patterns": [
+        "stop [packet] animation on %activegroup% from %displayanimator% [for %players%] [and (stop|end) cam[era]]"
+      ],
+      "examples": [
+        "stop animation on {_spawnedgroup} from {_displayanimator}",
+        "#3.0.0 and later",
+        "stop packet animation on {_packetgroup} from {_displayanimator} for {_players::*}",
+        "#3.3.6 and later",
+        "stop animation on {_activegroup} from {_displayanimator} for {_players::*} and stop camera"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.3.6 (Animation Camera)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stop [packet] animation on %activegroup% from %displayanimator% [f:for %-players%] [cam:and (stop|end) cam[era]]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPartSelectionFilterTags",
+      "name": "Part Filter - Filter Part Tags",
+      "documented": true,
+      "description": [
+        "Filter parts by part tags in a partfilter"
+      ],
+      "patterns": [
+        "deu filter %partfilter% [with [part( |-)?]tag[s] %texts%] [[and ]without [part( |-)?]tag[s] %texts%]"
+      ],
+      "examples": [
+        "#Filter parts with the tag \"head\" but exclude if they have \"eye\"",
+        "deu filter {_partfilter} with tag \"head\" and without tag \"eye\"",
+        "#Filter all parts except ones with the tag \"head\"",
+        "deu filter {_partfilter} without tag \"head\"",
+        "#3.4.3 and earlier",
+        "#Filter parts with the tag \"head\" but exclude if they have \"eye\"",
+        "add filter to {_partfilter} with tag \"head\" and without tag \"eye\"",
+        "#Filter all parts except ones with the tag \"head\"",
+        "add filter to {_partfilter} without tag \"head\""
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu filter %partfilter% [in:with [part( |-)?]tag[s] %-strings%] [ex:[and ]without [part( |-)?]tag[s] %-strings%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupRideEntity",
+      "name": "Active Group - Ride",
+      "documented": true,
+      "description": [
+        "Make an active group ride an entity or vice versa"
+      ],
+      "patterns": [
+        "deu make %activegroup/entity% (mount|ride) %activegroup/entity% [using controller [with id] %text%]"
+      ],
+      "examples": [
+        "#Use \"mount\" instead of \"ride\" if you experience unexpected behavior",
+        "#Spawned/Packet Group Ride Entity",
+        "deu make {_packetgroup} ride {_entity}",
+        "deu make {_spawnedgroup} mount {_entity} using controller with id \"mycontroller\"",
+        "#Entity Ride Spawned Group",
+        "deu make {_entity} mount {_spawnedgroup}",
+        "deu make {_entity} ride {_spawnedgroup} using controller \"mycontroller2\""
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu make %activegroup/entity% (mount|ride) %activegroup/entity% [c:using controller [with id] %-string%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveRotate",
+      "name": "Rotate/Pivot",
+      "documented": true,
+      "description": [
+        "Update the axis rotation of an active group/part or display entity, in degrees. \nIn groups, this only applies to display entity parts and display entities.\nUsing this on a non-display entity will pivot it around a location, as long as location is provided."
+      ],
+      "patterns": [
+        "deu rotate [world] (x|y|z) [axis] (on|of) %activegroup/activepart/partfilter/entities% [(with|including|and) [its] non( |-)displays] by %number% [degrees] [[pivot(ed|ing)] around %location%]"
+      ],
+      "examples": [
+        "deu rotate y of {_activegroup} by 45 degrees",
+        "deu rotate y of {_activegroup} and its non-displays by 60 degrees",
+        "deu rotate world y axis of {_partfilter} by 30 degrees around {_pivotlocation}",
+        "deu rotate z axis of {_display} by 90 degrees around {_pivotlocation}",
+        "deu rotate world y on {_interaction} by 60 degrees around {_pivotlocation}",
+        "#Before 3.6.0",
+        "deu rotate y of {_activegroup} by 45",
+        "deu rotate z of {_activepart} by 20",
+        "deu rotate world y of {_activepart} by 90"
+      ],
+      "since": [
+        "3.4.3, 3.6.0 (Rotate around, more types)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu rotate [:world] (:x|:y|:z) [axis] (on|of) %activegroups/activeparts/partfilters/entities% [n:(with|including|and) [its] non( |-)displays] by %number% [degrees] [a:[pivot(ed|ing)] around %-location%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupScale",
+      "name": "Active Group - Scale",
+      "documented": true,
+      "description": [
+        "Change the scale multiplier of an active group"
+      ],
+      "patterns": [
+        "deu scale %activegroup%['s] by [multiplier] %number% (for %players%|(for|over) %time span%) [and [scale] (non( |-)displays)]"
+      ],
+      "examples": [
+        "deu scale {_activegroup} by 2 over 0 ticks",
+        "deu scale {_activegroup} by 5 over 0 ticks and scale non-displays",
+        "#Additional scaling for player (group's scale * 1.25)",
+        "deu scale {_activegroup}'s by to 1.25 for {_player}",
+        "#Before 3.6.0 (Non-Displays)",
+        "deu scale {_activegroup} by 5 over 0 ticks and scale interactions",
+        "#3.4.3 and earlier",
+        "set {_activegroup}'s scale multiplier to 7 over 0 ticks",
+        "set {_activegroup}'s scale multiplier 0.5 over 10 ticks"
+      ],
+      "since": [
+        "2.6.3, 3.0.0 (Packet), 3.5.0 (Player), 3.6.0 (Non-Displays)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu scale %activegroup%['s] by [multiplier] %number% (1¦for %-players%|2¦(for|over) %-timespan%) [n:and [scale] (non( |-)displays)]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGlow",
+      "name": "Glow",
+      "documented": true,
+      "description": [
+        "Set the glowing of an active group/part/filter"
+      ],
+      "patterns": [
+        "deu make %activegroup/activepart/partfilter% (glow[ing] [for %time span%] [for %players%]|unglow[ing] [for %players%])"
+      ],
+      "examples": [
+        "deu make {_activegroup} glow for 35 ticks",
+        "deu make {_activegroup} glow for 20 ticks for {_players::*}",
+        "deu make {_activepart} unglow for {_player}",
+        "#Before 3.0.0",
+        "make {_activegroup} glow for 35 ticks",
+        "make {_partselection} glow with interactions and with marker particles",
+        "make {_activepart} unglow"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu make %activegroups/activeparts/partfilters% (1¦glow[ing] [t:for %-timespan%] [p:for %-players%]|2¦unglow[ing] [p:for %-players%])"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupPlayAnimation",
+      "name": "Animation - Play",
+      "documented": true,
+      "description": [
+        "Play an animation on an active group with a display animator"
+      ],
+      "patterns": [
+        "(start|play) [packet] anim[ation] on %activegroup% (using|with) %displayanimator% [[starting] (at|on) frame %number%] [for %players% [and (with|us(e|ing)) cam[era]]]"
+      ],
+      "examples": [
+        "play animation on {_activegroup} using {_displayanimator}",
+        "#3.0.0 or later",
+        "start packet animation on {_packetgroup} with {_displayanimator} starting at frame 3",
+        "start packet animation on {_activegroup} using {_displayanimator} for {_player}",
+        "#3.3.6 or later",
+        "start packet animation on {_packetgroup} with {_displayanimator} for {_player} and use camera"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.3.6 (Animation Camera)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(start|play) [p:packet] anim[ation] on %activegroup% (using|with) %displayanimator% [frame:[starting] (at|on) frame %-number%] [f:for %-players% [cam:and (with|us(e|ing)) cam[era]]]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupRespectEntity",
+      "name": "Active Group - Respect Entity Direction",
+      "documented": true,
+      "description": [
+        "Make an active group respect an entity's looking direction, matching its body yaw, pitch and/or yaw. \nIN VERSIONS BELOW v3.3.5, EACH TYPE IS PREFIXED WITH \"ft\": \"ft_body\", \"ft_pitch\", \"ft_yaw\", and \"ft_pitch_and_yaw\"!\n3.4.2+ replaces \"pitch_and_yaw\" with \"pitch and yaw\""
+      ],
+      "patterns": [
+        "make %activegroup% (follow|respect) %entity% (with|using) (pitch|yaw|pitch and yaw|body [yaw]) [ [and] flip group] [ [and] (with|using) (teleport[ation] duration|smoothness) [of] %number%] [ [and] [after death] despawn after %time span%]"
+      ],
+      "examples": [
+        "make {_activegroup} respect {_entity} using body yaw",
+        "make {_activegroup} respect {_entity} using pitch and flip group",
+        "make {_activegroup} respect {_entity} using yaw and with teleport duration of 2",
+        "make {_activegroup} respect {_entity} using pitch and yaw and after death despawn after 2 seconds",
+        "#Combined",
+        "make {_activegroup} respect {_entity} using yaw and flip group and with smoothness of 2 and after death despawn after 1 second"
+      ],
+      "since": [
+        "3.2.1, 3.3.5 (No \"ft\" prefix)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make %activegroups% (follow|respect) %entity% (with|using) (1¦pitch|2¦yaw|3¦pitch and yaw|4¦body [yaw]) [f: [and] flip group] [t: [and] (with|using) (teleport[ation] duration|smoothness) [of] %-number%] [d: [and] [after death] despawn after %-timespan%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupSetFrame",
+      "name": "Active Group - Show Animation Frame",
+      "documented": true,
+      "description": [
+        "Show an animation frame on an active group, optionally with custom duration and delay."
+      ],
+      "patterns": [
+        "show frame with id %number% on %activegroup% (with|from) [anim[ation]] %deuanimation% [[and] with duration %time span% and delay %time span%] [for %players%]"
+      ],
+      "examples": [
+        "show frame with id 5 on {_spawnedgroup} from {_animation}",
+        "#3.0.0 and later",
+        "show frame with id 12 on {_activegroup} with {_animation} for {_player}"
+      ],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "show frame with id %number% on %activegroup% (with|from) [anim[ation]] %deuanimation% [d:[and] with duration %-timespan% and delay %-timespan%] [f:for %-players%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffActiveGroupPlayAnimationCamera",
+      "name": "Animation - Play Camera",
+      "documented": true,
+      "description": [
+        "Make players follow an animation's camera on an active group using a display animator or animation"
+      ],
+      "patterns": [
+        "(start|play) [anim[ation]] camera on %activegroup% (using|with) %displayanimator/deuanimation% [[starting] (at|on) frame %number%] for %players% [[and] [with] [a[n]] start[ing] transition of %time span%] [[and] [with] [a[n]] end[ing] delay of %time span%]"
+      ],
+      "examples": [
+        "play camera on {_packetgroup} with {_animator} for {_player}",
+        "play camera on {_activegroup} using {_animation} for {_player} starting at frame 3",
+        "play camera on {_activegroup} using {_animation} for {_player} with a start transition of 3 ticks and end delay of 2 seconds",
+        "play camera on {_activegroup} using {_animation} for {_player} starting at frame 8 with a start transition of 3 seconds and an end delay of 10 ticks"
+      ],
+      "since": [
+        "3.3.6"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(start|play) [anim[ation]] camera on %activegroup% (using|with) %displayanimator/deuanimation% [frame:[starting] (at|on) frame %-number%] for %players% [sd:[and] [with] [a[n]] start[ing] transition of %-timespan%] [ed:[and] [with] [a[n]] end[ing] delay of %-timespan%]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAnimatorAnimation",
+      "name": "Animation of Display Animator",
+      "documented": true,
+      "description": [
+        "Get the animation set for a display animator."
+      ],
+      "patterns": [
+        "[the] deu animation of %displayanimator%",
+        "%displayanimator%'[s] deu animation"
+      ],
+      "examples": [
+        "set {_animation} to {_displayanimator}'s deu animation"
+      ],
+      "since": [
+        "3.3.1, 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Animation",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu animation of %displayanimators%",
+            "single": true
+          },
+          {
+            "pattern": "%displayanimators%'[s] deu animation",
+            "single": true
+          }
+        ],
+        "returns": "deuanimation",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActiveInterpolation",
+      "name": "Interpolation Duration/Delay",
+      "documented": true,
+      "description": [
+        "Get/Set the interpolation duration/delay of an active group/part/filter"
+      ],
+      "patterns": [
+        "[the] deu interpolation (duration|delay) of %activegroup/activepart/partfilter%",
+        "%activegroup/activepart/partfilter%'[s] deu interpolation (duration|delay)"
+      ],
+      "examples": [
+        "set deu interpolation duration of {_activepart} to 5 ticks",
+        "set {_activegroup}'s deu interpolation delay to 2 ticks",
+        "#The interpolation duration/delay can only be retrieved from an active part",
+        "set {_delay} to {_activepart}'s deu interpolation delay",
+        "#3.4.3 and earlier",
+        "deu set interpolation duration of {_activepart} to 5 ticks",
+        "deu set {_activegroup}'s interpolation delay to 2 ticks"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu interpolation (:duration|delay) of %activegroups/activeparts/partfilters%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups/activeparts/partfilters%'[s] deu interpolation (:duration|delay)",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "reset": [],
+          "set": [
+            "timespan"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActiveGetGroup",
+      "name": "Active Group From Part/Filter/Entity",
+      "documented": true,
+      "description": [
+        "Get the active group of a active part, part filter, or an eligible part entity"
+      ],
+      "patterns": [
+        "[the] active[ |-]group of %activepart/partfilter/entities%",
+        "%activepart/partfilter/entities%'[s] active[ |-]group"
+      ],
+      "examples": [
+        "set {_activegroup} to {_activepart}'s active group",
+        "set {_activegroup} to {_partfilter}'s active group",
+        "set {_activegroup} to {_displayentity}'s active group"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Active Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] active[ |-]group of %activeparts/partfilters/entities%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts/partfilters/entities%'[s] active[ |-]group",
+            "single": true
+          }
+        ],
+        "returns": "activegroup",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPlayerSelectedPart",
+      "name": "Player's Selected Part",
+      "documented": true,
+      "description": [
+        "Get the selected active part of a player"
+      ],
+      "patterns": [
+        "[the] selected [active] part of %players%",
+        "%players%'[s] selected [active] part"
+      ],
+      "examples": [
+        "set {_activepart} to player's selected part"
+      ],
+      "since": [
+        "3.4.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Active Part",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] selected [active] part of %players%",
+            "single": true
+          },
+          {
+            "pattern": "%players%'[s] selected [active] part",
+            "single": true
+          }
+        ],
+        "returns": "activepart",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActiveViewRange",
+      "name": "View Range",
+      "documented": true,
+      "description": [
+        "Get/Set the view range of an active group/part/filter"
+      ],
+      "patterns": [
+        "[the] deu view range [multiplier] of %activegroup/activepart/partfilter%",
+        "%activegroup/activepart/partfilter%'[s] deu view range [multiplier]"
+      ],
+      "examples": [
+        "set deu view range of {_activepart} to 5",
+        "set {_activegroup}'s deu view range multiplier to 2",
+        "#The view range can only be retrieved from an active part",
+        "set {_delay} to {_activepart}'s deu view range",
+        "#3.4.3 and earlier",
+        "set {_activegroup}'s view range multiplier to 5",
+        "make {_activepart}'s view range multiplier 0.5"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu view range [multiplier] of %activegroups/activeparts/partfilters%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups/activeparts/partfilters%'[s] deu view range [multiplier]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActiveGroupFromPlaced",
+      "name": "Active Group From Placed Block",
+      "documented": true,
+      "description": [
+        "Get the active group manually placed down at a block by a player. A player must have been holding a placeable group block item for the group at the specified block location to return the appropriate group."
+      ],
+      "patterns": [
+        "[player] placed [active] group at %location%"
+      ],
+      "examples": [
+        "set {_activegroup} to player placed group at {_location}"
+      ],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Active Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[player] placed [active] group at %location%",
+            "single": true
+          }
+        ],
+        "returns": "activegroup",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActivePartTransLocation",
+      "name": "Active Part / Entity - Translated Location",
+      "documented": true,
+      "description": [
+        "Get the location relative to a active part's true location, based off of its translation."
+      ],
+      "patterns": [
+        "[the] translated location of %activepart/displays%",
+        "%activepart/displays%'[s] translated location"
+      ],
+      "examples": [
+        "set {_loc} to {_activepart}'s translated location",
+        "set {_loc} to {_displayentity}'s translated location"
+      ],
+      "since": [
+        "3.1.2, 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] translated location of %activeparts/displays%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts/displays%'[s] translated location",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActivePartTags",
+      "name": "Active Part - Part Tags",
+      "documented": true,
+      "description": [
+        "Get all the tags of a part"
+      ],
+      "patterns": [
+        "[the] [active] part tags of %activepart%",
+        "%activepart%'[s] [active] part tags"
+      ],
+      "examples": [
+        "set {_tags::*} to {_activepart}'s part tags"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [active] part tags of %activeparts%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts%'[s] [active] part tags",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActiveGroupToSaved",
+      "name": "Active Group - Save",
+      "documented": true,
+      "description": [
+        "Get an unmodifiable version of an Active Group"
+      ],
+      "patterns": [
+        "%activegroup% as saved[ |-]group"
+      ],
+      "examples": [
+        "set {_savedgroup} to {_activegroup} as saved group"
+      ],
+      "since": [
+        "3.3.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Saved Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%activegroup% as saved[ |-]group",
+            "single": true
+          }
+        ],
+        "returns": "savedgroup",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPersistentPacketGroupId",
+      "name": "Persistent Packet Group Id",
+      "documented": true,
+      "description": [
+        "Get the id of a persistent packet-based group, which can be used to get the group at the later time, even in different sessions."
+      ],
+      "patterns": [
+        "[the] persistent [global] id of %packetgroup%",
+        "%packetgroup%'[s] persistent [global] id"
+      ],
+      "examples": [
+        "set {id} to {_packetgroup}'s persistent id"
+      ],
+      "since": [
+        "3.3.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] persistent [global] id of %packetgroup%",
+            "single": true
+          },
+          {
+            "pattern": "%packetgroup%'[s] persistent [global] id",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActivePartEntityId",
+      "name": "Active Part - Entity Id",
+      "documented": true,
+      "description": [
+        "Get the entity id of an active part. This can be used in packet operations."
+      ],
+      "patterns": [
+        "[the] deu entity id of %activepart%",
+        "%activepart%'[s] deu entity id"
+      ],
+      "examples": [
+        "set {_id} to {_spawnedpart}'s deu entity id",
+        "set {_id} to {_packetpart}'s deu entity id"
+      ],
+      "since": [
+        "3.2.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu entity id of %activeparts%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts%'[s] deu entity id",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSpawnedPartOfEntity",
+      "name": "Active Part of Entity",
+      "documented": true,
+      "description": [
+        "Get the spawned part that represents a part-eligible entity"
+      ],
+      "patterns": [
+        "[the] deu part of %entities%",
+        "%entities%'[s] deu part"
+      ],
+      "examples": [
+        "set {_foundpart} to {_entity}'s deu part",
+        "#3.4.3 or earlier",
+        "set {_foundpart} to {_entity}'s spawned part"
+      ],
+      "since": [
+        "2.6.2, 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Spawned Part",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu part of %entities%",
+            "single": true
+          },
+          {
+            "pattern": "%entities%'[s] deu part",
+            "single": true
+          }
+        ],
+        "returns": "spawnedpart",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActiveBillboard",
+      "name": "Billboard",
+      "documented": true,
+      "description": [
+        "Get/Set the billboard of an active group/part/filter"
+      ],
+      "patterns": [
+        "[the] deu billboard of %activegroup/activepart/partfilter%",
+        "%activegroup/activepart/partfilter%'[s] deu billboard"
+      ],
+      "examples": [
+        "set {_activepart}'s deu billboard to vertical",
+        "set {_activegroup}'s deu billboard to center",
+        "set {_billboard} to {_activepart}'s billboard",
+        "#3.4.3 and earlier",
+        "set {_activepart}'s billboard to vertical",
+        "set {_activegroup}'s billboard to center"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet Types), 3.5.0 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Display Billboard",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu billboard of %activegroups/activeparts/partfilters%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups/activeparts/partfilters%'[s] deu billboard",
+            "single": true
+          }
+        ],
+        "returns": "billboard",
+        "changers": {
+          "reset": [],
+          "set": [
+            "billboard"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprTextDisplayLineWidth",
+      "name": "Text Display Part - Line Width",
+      "documented": true,
+      "description": [
+        "Set the line width of a text display part."
+      ],
+      "patterns": [
+        "[the] deu text [display] line width of %activepart/displays%",
+        "%activepart/displays%'[s] deu text [display] line width"
+      ],
+      "examples": [
+        "if {_activepart}'s part type is text_display:",
+        "\tset {_activepart}'s deu text line width to 50"
+      ],
+      "since": [
+        "3.5.0, 3.5.2 (Text Displays Entities)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu text [display] line width of %activeparts/displays%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts/displays%'[s] deu text [display] line width",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprSavedFromLoadMethod",
+      "name": "Get Group/Animation From Storage",
+      "documented": true,
+      "description": [
+        "Get a saved group/animation from a load method (local, mongodb, mysql)"
+      ],
+      "patterns": [
+        "(saved group|anim[ation]) [tagged] %text% from (local|mysql|mongo[db]) [storage]"
+      ],
+      "examples": [
+        "set {_savedanim} to animation tagged \"myanimation\" from mysql storage",
+        "set {_savedgroup} to saved group tagged \"mygroup\" from local storage"
+      ],
+      "since": [
+        "3.3.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(g:saved group|anim[ation]) [tagged] %string% from (1¦local|2¦mysql|3¦mongo[db]) [storage]",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPersistentPacketGroupFromId",
+      "name": "Persistent Packet Group From Id",
+      "documented": true,
+      "description": [
+        "Get a persistent packet-based Group from its ID"
+      ],
+      "patterns": [
+        "persistent packet group (from|with) [global] id %text%"
+      ],
+      "examples": [
+        "#Save the persistent packet group's ID",
+        "set {id} to {_packetgroupA}'s persistent id",
+        "#Use the {id} to get the persistent packet group at any time",
+        "set {_packetgroupB} to persistent packet group with id {id}"
+      ],
+      "since": [
+        "3.3.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Packet Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "persistent packet group (from|with) [global] id %string%",
+            "single": true
+          }
+        ],
+        "returns": "packetgroup",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTextDisplayOpacity",
+      "name": "Text Display Part - Opacity",
+      "documented": true,
+      "description": [
+        "Set the opacity of a text display part."
+      ],
+      "patterns": [
+        "[the] deu [text] [display] opacity of %activepart/displays%",
+        "%activepart/displays%'[s] deu [text] [display] opacity"
+      ],
+      "examples": [
+        "if {_activepart}'s part type is text_display:",
+        "\tset {_activepart}'s deu opacity to 105"
+      ],
+      "since": [
+        "3.5.0, 3.5.2 (Text Displays Entities)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu [text] [display] opacity of %activeparts/displays%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts/displays%'[s] deu [text] [display] opacity",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "remove": [
+            "number"
+          ],
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActivePartMasterFromGroup",
+      "name": "Active Group - Master/Part Part",
+      "documented": true,
+      "description": [
+        "Get the master/parent part of an active group, which all other parts are passengers of"
+      ],
+      "patterns": [
+        "[the] (parent|master) [active] part of %activegroup%",
+        "%activegroup%'[s] (parent|master) [active] part"
+      ],
+      "examples": [
+        "set {_masterpart} to {_spawnedgroup}'s master part"
+      ],
+      "since": [
+        "3.3.2, 3.0.0 (Packet), 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Active Part",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (parent|master) [active] part of %activegroups%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups%'[s] (parent|master) [active] part",
+            "single": true
+          }
+        ],
+        "returns": "activepart",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActiveDirection",
+      "name": "Direction (Pitch, Yaw, Pivot)",
+      "documented": true,
+      "description": [
+        "Get/Set the pitch and yaw of an active group/part/filter. Optionally pivot non-display entities"
+      ],
+      "patterns": [
+        "[the] deu (yaw|pitch) [with [(interaction|non( |-)display)] pivot] of %activegroup/activepart/partfilter%",
+        "%activegroup/activepart/partfilter%'[s] deu (yaw|pitch) [with [(interaction|non( |-)display)] pivot]"
+      ],
+      "examples": [
+        "set {_activegroup}'s deu pitch to -45",
+        "set {_activegroup}'s deu yaw to 73",
+        "set {_activegroup}'s deu yaw with pivot to 25",
+        "set {_activegroup}'s deu pitch with non-display pivot to -15",
+        "#3.4.3 and earlier",
+        "deu set {_activegroup}'s yaw with interaction pivot to 35",
+        "deu set {_activepart}'s pitch to -90"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.6.0 (Pitch Pivot)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu (1¦yaw|2¦pitch) [p:with [(interaction|non( |-)display)] pivot] of %activegroups/activeparts/partfilters%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups/activeparts/partfilters%'[s] deu (1¦yaw|2¦pitch) [p:with [(interaction|non( |-)display)] pivot]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEntitySpawnedGroupPassengers",
+      "name": "Group Passengers",
+      "documented": true,
+      "description": [
+        "Get the non-packet based groups riding an entity"
+      ],
+      "patterns": [
+        "[the] spawned[ |-]group passengers of %entities%",
+        "%entities%'[s] spawned[ |-]group passengers"
+      ],
+      "examples": [
+        "set {_spawnedgroups::*} to spawned group passengers of {_entity}",
+        "set {_spawnedgroups::*} to {_entity}'s spawned group passengers"
+      ],
+      "since": [
+        "2.6.2, 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Spawned Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] spawned[ |-]group passengers of %entities%",
+            "single": true
+          },
+          {
+            "pattern": "%entities%'[s] spawned[ |-]group passengers",
+            "single": true
+          }
+        ],
+        "returns": "spawnedgroup",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprFramePointsFromFrame",
+      "name": "Frame Points",
+      "documented": true,
+      "description": [
+        "Get the Frame Points of an animation frame"
+      ],
+      "patterns": [
+        "[the] anim[ation] [frame[ |-]]points of %deuanimationframe%",
+        "%deuanimationframe%'[s] anim[ation] [frame[ |-]]points"
+      ],
+      "examples": [
+        "set {_framepoints::*} to {_animationframe}'s animation frame points"
+      ],
+      "since": [
+        "3.2.1, 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Frame Point",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] anim[ation] [frame[ |-]]points of %deuanimationframes%",
+            "single": true
+          },
+          {
+            "pattern": "%deuanimationframes%'[s] anim[ation] [frame[ |-]]points",
+            "single": true
+          }
+        ],
+        "returns": "framepoint",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprInteractionDimensions",
+      "name": "Interaction Part - Height/Width",
+      "documented": true,
+      "description": [
+        "Get/Set the height or width of an interaction part."
+      ],
+      "patterns": [
+        "[the] deu interaction (height|width) of %activepart/entities%",
+        "%activepart/entities%'[s] deu interaction (height|width)"
+      ],
+      "examples": [
+        "if {_activepart}'s part type is deu_interaction:",
+        "\tset {_activepart}'s deu interaction height to 2"
+      ],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu interaction (:height|width) of %activeparts/entities%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts/entities%'[s] deu interaction (:height|width)",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "reset": [],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprPlayerSelectedAnimation",
+      "name": "Player's Selected Animation",
+      "documented": true,
+      "description": [
+        "Get/Set the selected animation of a player"
+      ],
+      "patterns": [
+        "[the] selected anim[ation] of %players%",
+        "%players%'[s] selected anim[ation]"
+      ],
+      "examples": [
+        "#Get selected animation",
+        "set {_animation} to player's selected animation",
+        "#Set selected animation",
+        "set player's selected anim to {_animation}",
+        "#Reset selected animation",
+        "reset player's selected animation"
+      ],
+      "since": [
+        "2.6.3, 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Animation",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] selected anim[ation] of %players%",
+            "single": true
+          },
+          {
+            "pattern": "%players%'[s] selected anim[ation]",
+            "single": true
+          }
+        ],
+        "returns": "deuanimation",
+        "changers": {
+          "reset": [
+            "deuanimation"
+          ],
+          "set": [
+            "deuanimation"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprPlayerSelectedGroup",
+      "name": "Player's Selected Group",
+      "documented": true,
+      "description": [
+        "Get/Set the selected active group of a player"
+      ],
+      "patterns": [
+        "[the] selected [active] [display] [entity] group of %players%",
+        "%players%'[s] selected [active] [display] [entity] group"
+      ],
+      "examples": [
+        "#Get selected group",
+        "set {_activegroup} to player's selected group",
+        "#Set selected group",
+        "set player's selected group to {_activegroup}",
+        "#Reset group selection",
+        "reset player's selected group",
+        "#Pre-3.3.4",
+        "set {_spawnedgroup} to player's selected spawned group"
+      ],
+      "since": [
+        "2.6.2, 3.3.2 (Plural), 3.3.4 (Packet Group)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Active Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] selected [active] [display] [entity] group of %players%",
+            "single": true
+          },
+          {
+            "pattern": "%players%'[s] selected [active] [display] [entity] group",
+            "single": true
+          }
+        ],
+        "returns": "activegroup",
+        "changers": {
+          "reset": [
+            "activegroup"
+          ],
+          "set": [
+            "activegroup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActivePartType",
+      "name": "Active Part - Type",
+      "documented": true,
+      "description": [
+        "Get the active part's type"
+      ],
+      "patterns": [
+        "[the] [active] part[- | ]type of %activepart%",
+        "%activepart%'[s] [active] part[- | ]type"
+      ],
+      "examples": [
+        "set {_type} to {_spawnedpart}'s active part type",
+        "if {_type} is block_display:",
+        "\tThis part represents a block display entity!"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Part Type",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [active] part[- | ]type of %activeparts%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts%'[s] [active] part[- | ]type",
+            "single": true
+          }
+        ],
+        "returns": "parttype",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprActiveGlowColor",
+      "name": "Glow Color",
+      "documented": true,
+      "description": [
+        "Set the glow color of a active or packet-based group, part, or part filter. Or get the glow color of a active group"
+      ],
+      "patterns": [
+        "[the] deu glow[ing] colo[u]r [override] of %activegroup/activepart/partfilter%",
+        "%activegroup/activepart/partfilter%'[s] deu glow[ing] colo[u]r [override]"
+      ],
+      "examples": [
+        "set {_spawnedpart}'s deu glow color to red",
+        "set {_color} to {_spawnedgroup}'s deu glow color",
+        "#3.0.0 or later",
+        "set {_packetgroup}'s deu glow color to green"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Color",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu glow[ing] colo[u]r [override] of %activegroups/activeparts/partfilters%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups/activeparts/partfilters%'[s] deu glow[ing] colo[u]r [override]",
+            "single": true
+          }
+        ],
+        "returns": "color",
+        "changers": {
+          "reset": [
+            "color"
+          ],
+          "set": [
+            "color"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprBlockDisplayBlock",
+      "name": "Block Display Part - Block",
+      "documented": true,
+      "description": [
+        "Set the block of a block display part."
+      ],
+      "patterns": [
+        "[the] deu block [data] of %activepart/displays%",
+        "%activepart/displays%'[s] deu block [data]"
+      ],
+      "examples": [
+        "if {_activepart}'s part type is block_display:",
+        "\tset {_activepart}'s deu block to stone"
+      ],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Block Data",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu block [data] of %activeparts/displays%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts/displays%'[s] deu block [data]",
+            "single": true
+          }
+        ],
+        "returns": "blockdata",
+        "changers": {
+          "set": [
+            "blockdata"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActiveGroupLocation",
+      "name": "Active Group - Location",
+      "documented": true,
+      "description": [
+        "Get the location of an active group"
+      ],
+      "patterns": [
+        "[the] deu [true] location of %activegroup%",
+        "%activegroup%'[s] deu [true] location"
+      ],
+      "examples": [
+        "set {_location} to {_spawnedgroup}'s deu location",
+        "#3.4.3 and earlier",
+        "set {_location} to {_packetgroup}'s true location"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu [true] location of %activegroups%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups%'[s] deu [true] location",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprItemDisplayItem",
+      "name": "Item Display Part - Item",
+      "documented": true,
+      "description": [
+        "Set the item of a item display part."
+      ],
+      "patterns": [
+        "[the] deu item [display] [item] of %activepart/displays%",
+        "%activepart/displays%'[s] deu item [display] [item]"
+      ],
+      "examples": [
+        "if {_activepart}'s part type is item_display:",
+        "\tset {_activepart}'s deu item to diamond_sword",
+        "if {_activepart}'s part type is item_display:",
+        "\tset {_activepart}'s deu item display item to stick"
+      ],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu item [display] [item] of %activeparts/displays%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts/displays%'[s] deu item [display] [item]",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {
+          "reset": [],
+          "set": [
+            "itemstack"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprDisplayAnimator",
+      "name": "Display Animator",
+      "documented": true,
+      "description": [
+        "Create a display animator to play animations on an active group"
+      ],
+      "patterns": [
+        "[a] [new] (linear|loop[ing]) [display] animator using [anim[ation]] %deuanimation% [without (data|texture) change[s]]"
+      ],
+      "examples": [
+        "set {_animator} to a new linear display animator using {_animation}",
+        "set {_loopanimator} to a loop animator using {_animation}",
+        "#3.5.2 and later",
+        "#Play an animation and ONLY update transformation, not textures/text/data",
+        "set {_animator} to a linear animator using {_animation} without data changes"
+      ],
+      "since": [
+        "2.6.2, 3.5.2 (Data Changes)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "DisplayAnimator",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] [new] (linear|loop:loop[ing]) [display] animator using [anim[ation]] %deuanimation% [d:without (data|texture) change[s]]",
+            "single": true
+          }
+        ],
+        "returns": "displayanimator",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTextDisplayText",
+      "name": "Text Display Part - Text",
+      "documented": true,
+      "description": [
+        "Set the text of a text display part."
+      ],
+      "patterns": [
+        "[the] deu text [display] [text] of %activepart/displays%",
+        "%activepart/displays%'[s] deu text [display] [text]"
+      ],
+      "examples": [
+        "if {_activepart}'s part type is text_display:",
+        "\tset {_activepart}'s deu text to \"\u0026aMy New Text\""
+      ],
+      "since": [
+        "3.5.0, 3.5.2 (Text Displays Entities)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text Component",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu text [display] [text] of %activeparts/displays%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts/displays%'[s] deu text [display] [text]",
+            "single": true
+          }
+        ],
+        "returns": "textcomponent",
+        "changers": {
+          "reset": [],
+          "set": [
+            "textcomponents"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActivePartsFromActive",
+      "name": "Active Parts of Group / Part Filter",
+      "documented": true,
+      "description": [
+        "Get the parts of a group or part filter"
+      ],
+      "patterns": [
+        "[the] [active] parts of %activegroup/partfilter%",
+        "%activegroup/partfilter%'[s] [active] parts"
+      ],
+      "examples": [
+        "set {_parts::*} to {_activegroup}'s parts"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Active Part",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [active] parts of %activegroups/partfilters%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups/partfilters%'[s] [active] parts",
+            "single": true
+          }
+        ],
+        "returns": "activepart",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTag",
+      "name": "Get/Set Tag",
+      "documented": true,
+      "description": [
+        "Get or set the tag of a group/animation. Only the tag of a active group/animation can be changed"
+      ],
+      "patterns": [
+        "[the] deu tag of %activegroup/savedgroup/deuanimation/framepoint%",
+        "%activegroup/savedgroup/deuanimation/framepoint%'[s] deu tag"
+      ],
+      "examples": [
+        "reset {_spawnedgroup}'s deu tag",
+        "set {_savedgrouptag} to {_savedgroup}'s deu tag",
+        "set {_animation}'s deu tag to \"newTag\"",
+        "#3.0.0 and later",
+        "set \"mynewgrouptag\" to {_packetgroup}'s deu tag"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.2.1 (Frame Point), 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu tag of %activegroups/savedgroups/deuanimations/framepoints%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups/savedgroups/deuanimations/framepoints%'[s] deu tag",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "reset": [
+            "string"
+          ],
+          "set": [
+            "string"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActivePartUUID",
+      "name": "Active Part - Part UUID",
+      "documented": true,
+      "description": [
+        "Get the part uuid of an active part, used to identify the part in its group and for animations. \nThis is different than the uuid of the entity a part represents.\nPart UUIDs are typically used to identify which part is which internally for animations"
+      ],
+      "patterns": [
+        "[the] part uuid of %activepart%",
+        "%activepart%'[s] part uuid"
+      ],
+      "examples": [
+        "set {_uuid} to {_spawnedpart}'s part uuid",
+        "#3.0.0 and later",
+        "set {_uuid} to {_packetpart}'s part uuid"
+      ],
+      "since": [
+        "2.6.2, 3.0.0 (Packet), 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "UUID",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] part uuid of %activeparts%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts%'[s] part uuid",
+            "single": true
+          }
+        ],
+        "returns": "uuid",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprItemDisplayTransform",
+      "name": "Item Display Part - Transform",
+      "documented": true,
+      "description": [
+        "Set the item display transform of a part, if it's of a item display type."
+      ],
+      "patterns": [
+        "[the] deu item [display] transform of %activepart/displays%",
+        "%activepart/displays%'[s] deu item [display] transform"
+      ],
+      "examples": [
+        "if {_activepart}'s part type is item_display:",
+        "\tset {_activepart}'s deu item transform to first person left handed"
+      ],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item Display Transforms",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu item [display] transform of %activeparts/displays%",
+            "single": true
+          },
+          {
+            "pattern": "%activeparts/displays%'[s] deu item [display] transform",
+            "single": true
+          }
+        ],
+        "returns": "itemdisplaytransform",
+        "changers": {
+          "reset": [],
+          "set": [
+            "itemdisplaytransform"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActiveTeleportDuration",
+      "name": "Teleport Duration",
+      "documented": true,
+      "description": [
+        "Get/Set the teleportation duration of an active group, part or parts in a part filter. Get the duration on an active group/part."
+      ],
+      "patterns": [
+        "[the] deu teleport[ation][ |-]duration of %activegroup/activepart/partfilter%",
+        "%activegroup/activepart/partfilter%'[s] deu teleport[ation][ |-]duration"
+      ],
+      "examples": [
+        "#Set",
+        "set {_activegroup}'s deu teleport duration to 5 ticks",
+        "#Reset",
+        "reset {_active}'s deu teleport duration"
+      ],
+      "since": [
+        "2.7.2, 3.0.0 (Packet), 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu teleport[ation][ |-]duration of %activegroups/activeparts/partfilters%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups/activeparts/partfilters%'[s] deu teleport[ation][ |-]duration",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "reset": [],
+          "set": [
+            "timespan"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActiveGroupRideOffset",
+      "name": "Active Group - Ride Offset",
+      "documented": true,
+      "description": [
+        "Get or set the translation offset to apply to a group when its riding an entity. This should be used before making a group ride any entities"
+      ],
+      "patterns": [
+        "[the] deu (rid(ing|e)|mount) [translation] offset of %activegroup%",
+        "%activegroup%'[s] deu (rid(ing|e)|mount) [translation] offset"
+      ],
+      "examples": [
+        "#This should be set BEFORE a group rides an entity",
+        "set {_offsetvector} to {_activegroup}'s deu ride offset",
+        "set {_activegroup}'s deu ride offset to vector(0,1,0)"
+      ],
+      "since": [
+        "3.4.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu (rid(ing|e)|mount) [translation] offset of %activegroups%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups%'[s] deu (rid(ing|e)|mount) [translation] offset",
+            "single": true
+          }
+        ],
+        "returns": "vector",
+        "changers": {
+          "reset": [],
+          "set": [
+            "vector"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActiveRotation",
+      "name": "Active Group/Part - Rotation",
+      "documented": true,
+      "description": [
+        "Get/Set the local, transformation space rotation of an active group or active part. Vectors can be used to set the rotation, and its values must be in degrees."
+      ],
+      "patterns": [
+        "[the] deu [display|transform[ation]] [x|y|z] rotation [degrees] of %activegroup/activepart%",
+        "%activegroup/activepart%'[s] deu [display|transform[ation]] [x|y|z] rotation [degrees]"
+      ],
+      "examples": [
+        "set {_activepart}'s deu y rotation to 90 degrees",
+        "set {_activegroup}'s deu x rotation to 45 degrees",
+        "set {_activegroup}'s deu rotation to {_vector}",
+        "set {_activepart}'s deu rotation to {_quaternion}",
+        "set {_quaternion} to {_activepart}'s deu rotation",
+        "set {_quaternion} to {_activegroup}'s deu display rotation"
+      ],
+      "since": [
+        "3.7.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Quaternion",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] deu [display|transform[ation]] [:x|:y|:z] rotation [degrees] of %activegroups/activeparts%",
+            "single": true
+          },
+          {
+            "pattern": "%activegroups/activeparts%'[s] deu [display|transform[ation]] [:x|:y|:z] rotation [degrees]",
+            "single": true
+          }
+        ],
+        "returns": "quaternion",
+        "changers": {
+          "reset": [],
+          "set": [
+            "number",
+            "quaternion",
+            "vector"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprSpawnedPartAsEntity",
+      "name": "Entity of Active Part",
+      "documented": true,
+      "description": [
+        "Get the Display or Interaction entity that a part represents. \nThis should only be done on non-packet based parts"
+      ],
+      "patterns": [
+        "[the] [true] [spawned] part entity of %spawnedpart%",
+        "%spawnedpart%'[s] [true] [spawned] part entity"
+      ],
+      "examples": [
+        "set {_entity} to {_spawnedpart}'s true entity",
+        "#3.3.2 and later",
+        "set {_entity} to {_spawnedpart}'s spawned part entity"
+      ],
+      "since": [
+        "2.6.2, 3.3.2 (Plural)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [true] [spawned] part entity of %spawnedparts%",
+            "single": true
+          },
+          {
+            "pattern": "%spawnedparts%'[s] [true] [spawned] part entity",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprActiveGroupCreatePartFilter",
+      "name": "Active Group - Part Filter",
+      "documented": true,
+      "description": [
+        "Create a selection of parts from an active group, which can later be filtered"
+      ],
+      "patterns": [
+        "[a] [new] part[ |-](filter|selection) [from|using|of] %activegroup%"
+      ],
+      "examples": [
+        "set {_partfilter} to a new part filter from {_activegroup}",
+        "#3.3.3 and earlier",
+        "set {_partselection} to a new part selection using {_activegroup}",
+        "set {_partselection} to a new part selection of {_activegroup}",
+        "#2.7.7 and earlier",
+        "set {_partselection} to a new spawned part selection from {_spawnedgroup}"
+      ],
+      "since": [
+        "2.6.2, 3.3.4 (Filter Syntax)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Part Filter",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] [new] part[ |-](filter|selection) [from|using|of] %activegroup%",
+            "single": true
+          }
+        ],
+        "returns": "partfilter",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSpawnedGroupNearLocation",
+      "name": "Spawned Group Near Location",
+      "documented": true,
+      "description": [
+        "Get, and optionally register, the nearest or all nearby non-packet groups within a location"
+      ],
+      "patterns": [
+        "(all|nearest) [registered] spawned[ |-]group[s] within %number% [block[s]] of %location%"
+      ],
+      "examples": [
+        "set {_nearbygroups::*} to all spawned groups within 5 blocks of {_location}",
+        "set {_nearbygroups::*} to all registered spawned groups within 8 blocks of {_location}",
+        "set {_nearest} to nearest spawned group within 2 blocks of {_location}",
+        "set {_nearest} to nearest registered spawned group within 6 blocks of {_location}"
+      ],
+      "since": [
+        "2.6.2, 3.4.3 (Registered)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Spawned Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(1¦all|2¦nearest) [r:registered] spawned[ |-]group[s] within %number% [block[s]] of %location%",
+            "single": true
+          }
+        ],
+        "returns": "spawnedgroup",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprFramePointFromFrame",
+      "name": "Frame Point",
+      "documented": true,
+      "description": [
+        "Get a Frame Point, of a given tag, from an Animation Frame"
+      ],
+      "patterns": [
+        "[frame[ |-]]point with tag %text% from %deuanimationframe%"
+      ],
+      "examples": [
+        "set {_framepoint} to point with tag \"myframepoint\" from {_animationframe}"
+      ],
+      "since": [
+        "3.2.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Frame Point",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[frame[ |-]]point with tag %string% from %deuanimationframe%",
+            "single": true
+          }
+        ],
+        "returns": "framepoint",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprFramePointRelativeLocation",
+      "name": "Frame Point - Relative Location",
+      "documented": true,
+      "description": [
+        "Get the location of a Frame Point relative to a group or location. \nThe provided location is more accurate when used on an Active Group since group scale is included in calculation."
+      ],
+      "patterns": [
+        "%framepoint% location relative [to|of] %activegroup/location%"
+      ],
+      "examples": [
+        "set {_loc} to {_framepoint}'s location relative to {_activegroup}",
+        "set {_loc} to {_framepoint}'s location relative to {_location}"
+      ],
+      "since": [
+        "3.2.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%framepoint% location relative [to|of] %activegroup/location%",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "EffBDEModelToSpawned",
+      "name": "BDEngine Model - Spawn from File",
+      "documented": true,
+      "description": [
+        "Spawn a BDEngine Model, from a file, at a location, with specified options",
+        "**Entries**",
+        "`packet` = whether the group should be packet-based. False by default",
+        "`teleport-duration` = the teleport-duration of display entities in the group. 0 by default",
+        "`billboard` = the billboard of display entities in the group. FIXED by default",
+        "`glowing` = whether **all** entities in the group should glow. False by default",
+        "`persistent` = the persistence of **all** entities in the group. True by default",
+        "`visible` = whether the group should be visible. True by default",
+        "`brightness` = the brightness of display entities in the group. Use `-1 and -1` for default brightness",
+        "`spawnanimation` = whether the group should play its spawn animation. True by default",
+        "If a group is packet-based it's persistence cannot be set within the section and must be set afterwards."
+      ],
+      "patterns": [
+        "deu spawn bde[ngine] model %text% at %location% [[and] store[d] [it |the result] in %objects%]"
+      ],
+      "examples": [
+        "deu spawn bde model \"mymodel\" at {_location}",
+        "deu spawn bde model \"mymodel\" at {_location} stored in {_activegroup}",
+        "deu spawn bde model \"mymodel\" at {_location} stored in {_activegroup}:",
+        "\tpacket: false",
+        "\tteleport-duration: 2",
+        "\tbillboard: VERTICAL",
+        "\tglowing: true",
+        "\tpersistent: true",
+        "\tvisible: true",
+        "\tbrightness: 10 and 5 #Block and Sky, -1 and -1 to reset",
+        "\tspawnanimation: true",
+        "#3.4.3 and earlier",
+        "set {_activegroup} to bdengine model \"mymodel\" spawned at {_location}",
+        "set {_activegroup} to bde model \"model.bdengine\" spawned at {_location}"
+      ],
+      "since": [
+        "3.3.0, 3.5.0 (New Syntax), 3.5.1 (Section), 3.6.0 (Glowing)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu spawn bde[ngine] model %string% at %location% [store:[and] store[d] [it |the result] in %-objects%]"
+          }
+        ],
+        "body": "optional"
+      }
+    },
+    {
+      "id": "SecSpawnGroup",
+      "name": "Active Group - Spawn",
+      "documented": true,
+      "description": [
+        "Spawn a DEU Group/Model at a location, with specified options",
+        "**Entries**",
+        "`packet` = whether the group should be packet-based. False by default",
+        "`teleport-duration` = the teleport-duration of display entities in the group. 0 by default",
+        "`billboard` = the billboard of display entities in the group. FIXED by default",
+        "`glowing` = whether **all** entities in the group should glow. False by default",
+        "`persistent` = the persistence of **all** entities in the group. True by default",
+        "`visible` = whether the group should be visible. True by default",
+        "`brightness` = the brightness of display entities in the group. Use `-1 and -1` for default brightness",
+        "`spawnanimation` = whether the group should play its spawn animation. True by default",
+        "If a group is packet-based it's persistence cannot be set within the section and must be set afterwards."
+      ],
+      "patterns": [
+        "deu spawn %savedgroup% at %location% [[and] store[d] [it |the result] in %objects%]"
+      ],
+      "examples": [
+        "deu spawn {_savedgroup} at {_location}",
+        "deu spawn {_savedgroup} at {_location} and store the result in {_activegroup}",
+        "deu spawn {_savedgroup} at {_location} and store the result in {_activegroup}:",
+        "\tpacket: false",
+        "\tteleport-duration: 2",
+        "\tbillboard: VERTICAL",
+        "\tglowing: true",
+        "\tpersistent: true",
+        "\tvisible: true",
+        "\tbrightness: 10 and 5 #Block and Sky, -1 and -1 to reset",
+        "\tspawnanimation: true"
+      ],
+      "since": [
+        "3.5.0, 3.6.0 (Glowing)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "deu spawn %savedgroup% at %location% [store:[and] store[d] [it |the result] in %-objects%]"
+          }
+        ],
+        "body": "optional"
+      }
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "spawnedgroup",
+      "name": "Spawned Group",
+      "documented": true,
+      "description": [
+        "Represents a Display Entity Group/Model spawned in the game world"
+      ],
+      "patterns": [
+        "spawnedgroup"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "codeName": "spawnedgroup",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "location",
+          "activegroup"
+        ]
+      }
+    },
+    {
+      "id": "packetgroup",
+      "name": "Packet Group",
+      "documented": true,
+      "description": [
+        "Represents a packet-based Display Entity Group/Model"
+      ],
+      "patterns": [
+        "packetgroup"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "packetgroup",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "location",
+          "activegroup"
+        ]
+      }
+    },
+    {
+      "id": "savedgroup",
+      "name": "Saved Group",
+      "documented": true,
+      "description": [
+        "Represents a saved Display Entity Group/Model"
+      ],
+      "patterns": [
+        "savedgroup"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "codeName": "savedgroup",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "spawnedpart",
+      "name": "Spawned Part",
+      "documented": true,
+      "description": [
+        "Represents an individual entity from an active Display Entity Group/Model.",
+        "A spawned part can be used as an entity in other expressions, effects, etc."
+      ],
+      "patterns": [
+        "spawnedpart"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "codeName": "spawnedpart",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "projectile",
+          "itementity",
+          "vehicle",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "livingentity",
+          "offlineplayer",
+          "activepart",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "packetpart",
+      "name": "Packet Part",
+      "documented": true,
+      "description": [
+        "Represents an individual entity from a packet-based active group."
+      ],
+      "patterns": [
+        "packetpart"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "packetpart",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "activepart"
+        ]
+      }
+    },
+    {
+      "id": "partfilter",
+      "name": "Part Filter",
+      "documented": true,
+      "description": [
+        "Represents a selection of filtered parts from an Active Group. This may be packet based."
+      ],
+      "patterns": [
+        "partfilter"
+      ],
+      "examples": [],
+      "since": [
+        "3.1.1 (multipartselection), 3.3.4 (multipartfilter), 3.5.0 (partfilter)"
+      ],
+      "requiredPlugins": [],
+      "codeName": "partfilter",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "displayanimator",
+      "name": "DisplayAnimator",
+      "documented": true,
+      "description": [
+        "Used to play an animation on activegroups"
+      ],
+      "patterns": [
+        "displayanimator"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "codeName": "displayanimator",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "deuanimation",
+      "name": "Animation",
+      "documented": true,
+      "description": [
+        "Represents an animation that can be played on an activegroup"
+      ],
+      "patterns": [
+        "deuanimation"
+      ],
+      "examples": [],
+      "since": [
+        "3.3.1 (animation), 3.5.0 (deuanimation)"
+      ],
+      "requiredPlugins": [],
+      "codeName": "deuanimation",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "deuanimationframe",
+      "name": "Animation Frame",
+      "documented": true,
+      "description": [
+        "Represents an Animation Frame from an Animation"
+      ],
+      "patterns": [
+        "deuanimationframe"
+      ],
+      "examples": [],
+      "since": [
+        "3.3.1 (animationframe), 3.5.0 (deuanimationframe)"
+      ],
+      "requiredPlugins": [],
+      "codeName": "deuanimationframe",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "framepoint",
+      "name": "Frame Point",
+      "documented": true,
+      "description": [
+        "Represents a Frame Point from an Animation Frame"
+      ],
+      "patterns": [
+        "framepoint"
+      ],
+      "examples": [],
+      "since": [
+        "3.2.1"
+      ],
+      "requiredPlugins": [],
+      "codeName": "framepoint",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "frameid",
+      "name": "Frame Id",
+      "documented": true,
+      "description": [
+        "Represents the frame id of ab Animation Frame"
+      ],
+      "patterns": [
+        "frameid"
+      ],
+      "examples": [],
+      "since": [
+        "3.5.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "frameid",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "long",
+          "double",
+          "float",
+          "short",
+          "byte",
+          "integer",
+          "number"
+        ]
+      }
+    },
+    {
+      "id": "interactioncommand",
+      "name": "Interaction Command",
+      "documented": true,
+      "description": [
+        "Represents an Interaction Command stored on an Interaction Entity"
+      ],
+      "patterns": [
+        "interactioncommand"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "codeName": "interactioncommand",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "string",
+          "world",
+          "textcomponent",
+          "metadataholder",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "parttype",
+      "name": "Part Type",
+      "documented": true,
+      "description": [
+        "Represents a part's (display, interaction, etc.) type"
+      ],
+      "patterns": [
+        "block_display, deu_interaction, deu_mannequin, item_display, text_display"
+      ],
+      "examples": [
+        "if {_activepart}'s active part type is deu_interaction:",
+        "\tbroadcast \"this part is an interaction!\"",
+        "if {_activepart}'s active part type is text_display:",
+        "\tbroadcast \"this part is a text display!\""
+      ],
+      "since": [
+        "2.6.2, 3.3.6 (Removed \"parttype_\" prefix), 3.4.0 (Mannequin)"
+      ],
+      "requiredPlugins": [],
+      "codeName": "parttype",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "block display",
+          "block_display",
+          "deu_interaction",
+          "deu_mannequin",
+          "item display",
+          "item_display",
+          "text display",
+          "text_display"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "interactionclicktype",
+      "name": "Interaction Click Type",
+      "documented": true,
+      "description": [
+        "Represents a interaction click type of LEFT or RIGHT"
+      ],
+      "patterns": [
+        "iclicktype_left, iclicktype_right"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2"
+      ],
+      "requiredPlugins": [],
+      "codeName": "interactionclicktype",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "iclicktype_left",
+          "iclicktype_right"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "groupspawnreason",
+      "name": "Group Spawn Reason",
+      "documented": true,
+      "description": [
+        "Represents a spawn reason when a saved Group/Model is spawned."
+      ],
+      "patterns": [
+        "gsr_chunk_load_placed, gsr_clone, gsr_command, gsr_custom, gsr_display_controller, gsr_internal, gsr_itemstack, gsr_player_sent_chunk, gsr_player_sent_passenger_group, gsr_skript"
+      ],
+      "examples": [],
+      "since": [
+        "2.6.2, 3.0.0 (INTERNAL)"
+      ],
+      "requiredPlugins": [],
+      "codeName": "groupspawnreason",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "gsr_chunk_load_placed",
+          "gsr_clone",
+          "gsr_command",
+          "gsr_custom",
+          "gsr_display_controller",
+          "gsr_internal",
+          "gsr_itemstack",
+          "gsr_player_sent_chunk",
+          "gsr_player_sent_passenger_group",
+          "gsr_skript"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "activegroup",
+      "name": "Active Group",
+      "documented": true,
+      "description": [
+        "An ambiguous representation of a Spawned Group or Packet Group"
+      ],
+      "patterns": [
+        "activegroup"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "activegroup",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [
+          "spawnedgroup",
+          "packetgroup"
+        ],
+        "to": [
+          "location",
+          "spawnedgroup",
+          "packetgroup"
+        ]
+      }
+    },
+    {
+      "id": "activepart",
+      "name": "Active Part",
+      "documented": true,
+      "description": [
+        "Represents an entity from an active Display Entity Group/Model.",
+        "\nThis can be packet-based."
+      ],
+      "patterns": [
+        "activepart"
+      ],
+      "examples": [],
+      "since": [
+        "3.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "activepart",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [
+          "spawnedpart",
+          "packetpart"
+        ],
+        "to": [
+          "projectile",
+          "itementity",
+          "vehicle",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "spawnedpart",
+          "packetpart",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 145,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

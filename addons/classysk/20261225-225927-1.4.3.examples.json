@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "addon": "classysk",
+  "generation": "20261225-225927-1.4.3",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondInstanceOf",
+      "status": "refused",
+      "context": "on load",
+      "error": "Class named myclass does not exist"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSelf",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "SecExprNewInstance",
+      "status": "refused",
+      "context": "on load",
+      "error": "Class 'Myclass' does not exist"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprClass",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't compare 'if class of {_instance}' with a class reference"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClass",
+      "status": "refused",
+      "context": "on load",
+      "error": "Class named 'Myclass' does not exist"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCast",
+      "status": "refused",
+      "context": "on load",
+      "error": "Cannot recognise the type 'X instance'"
+    },
+    {
+      "category": "structure",
+      "id": "StructClass",
+      "status": "accepted"
+    },
+    {
+      "category": "type",
+      "id": "classinstance",
+      "status": "refused",
+      "error": "Cannot recognise the type 'PlayerManager instance'"
+    }
+  ]
+}

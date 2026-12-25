@@ -1,0 +1,273 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "FancySK",
+    "version": "1.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffRefreshNPC",
+      "name": "Refresh NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "refresh [the] npc [named] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "refresh [the] npc [named] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRemoveNPC",
+      "name": "Remove NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(remove|delete) [the] npc [named] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(remove|delete) [the] npc [named] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffAddLine",
+      "name": "Add Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add[ ]line %text% to holo[gram] [named] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "add[ ]line %string% to holo[gram] [named] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetNPCScale",
+      "name": "Set NPC Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] scale of [the] npc [named] %text% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set [the] scale of [the] npc [named] %string% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffTeleportHologram",
+      "name": "Teleport Hologram",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "teleport [the] holo[gram] [named] %text% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "teleport [the] holo[gram] [named] %string% to %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetHologramScale",
+      "name": "Set Hologram Scale",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] scale of holo[gram] [named] %text% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set [the] scale of holo[gram] [named] %string% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetNPCSkin",
+      "name": "Set NPC Skin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] skin of npc [named] %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set [the] skin of npc [named] %string% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRemoveLine",
+      "name": "Remove Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove line %integer% from %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove line %integer% from %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetNPCDisplayName",
+      "name": "Set NPC Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] [display] name of [the] npc [named] %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set [the] [display] name of [the] npc [named] %string% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetText",
+      "name": "Set Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set text of [the] holo[gram] [named] %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set text of [the] holo[gram] [named] %string% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffCreateNPC",
+      "name": "Create NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [an] npc [named] %text% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create [an] npc [named] %string% at %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffTeleportNPC",
+      "name": "Teleport NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "teleport [the] npc [named] %text% to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "teleport [the] npc [named] %string% to %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetNPCAttribute",
+      "name": "Set NPC Attribute",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [the] attribute %text% of npc [named] %text% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set [the] attribute %string% of npc [named] %string% to %string%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 13,
+    "ambiguous": 0,
+    "undocumented": 13
+  }
+}

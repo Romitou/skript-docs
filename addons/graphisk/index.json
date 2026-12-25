@@ -3,8 +3,77 @@
   "slug": "graphisk",
   "name": "Graphisk",
   "repo": "TheLimeGlass/Graphisk",
-  "latest": "20261224-225831-2.0.0-ALPHA",
+  "latest": "20261225-225927-2.0.0-ALPHA",
   "generations": [
+    {
+      "id": "20261225-225927-2.0.0-ALPHA",
+      "release": {
+        "tag": "2.0.0-ALPHA",
+        "name": "2.0.0-ALPHA",
+        "url": "https://github.com/TheLimeGlass/Graphisk/releases/tag/2.0.0-ALPHA",
+        "prerelease": true,
+        "publishedAt": "2023-03-31T10:50:15Z"
+      },
+      "assetId": 101742555,
+      "assetName": "Graphisk-2.0.0-ALPHA.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Graphisk/releases/download/2.0.0-ALPHA/Graphisk-2.0.0-ALPHA.jar",
+      "jarSha256": "815699436409555ccc8be109ba981ad161d634577b7268fba3f3b7bb0889ac3b",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-225927-2.0.0-ALPHA.json",
+      "changes": "20261225-225927-2.0.0-ALPHA.changes.json",
+      "changeSummary": {
+        "previous": "20261224-225831-2.0.0-ALPHA",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 15
+      },
+      "syntaxCount": 15,
+      "plugin": {
+        "name": "Graphisk",
+        "version": "2.0.0-ALPHA",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7",
+      "minecraft": "1.20.4",
+      "skript": "2.8.7",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7"
+        }
+      ],
+      "dependencies": [
+        "DecentHolograms"
+      ],
+      "warnings": [
+        "Graphisk did not work on Minecraft 1.21.11 with Skript 2.17.2 (TARGET_NOT_ENABLED)",
+        "Graphisk did not work on Minecraft 26.3 with Skript 2.17.2 (TARGET_NOT_ENABLED)",
+        "Graphisk did not work on Minecraft 1.21.11 with Skript 2.14.3 (TARGET_NOT_ENABLED)",
+        "Graphisk did not work on Minecraft 1.21.4 with Skript 2.10.2 (TARGET_NOT_ENABLED)",
+        "Optional dependencies absent from deps.json: Holograms, HolographicDisplays. The syntaxes Graphisk only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-12-25T22:59:27Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261224-225831-2.0.0-ALPHA",
       "release": {

@@ -3,8 +3,75 @@
   "slug": "beamer",
   "name": "Beamer",
   "repo": "TheLimeGlass/Beamer",
-  "latest": "20261224-225831-1.1.0",
+  "latest": "20261225-225927-1.1.0",
   "generations": [
+    {
+      "id": "20261225-225927-1.1.0",
+      "release": {
+        "tag": "1.1.0",
+        "name": "1.1.0",
+        "url": "https://github.com/TheLimeGlass/Beamer/releases/tag/1.1.0",
+        "publishedAt": "2023-04-17T10:48:30Z"
+      },
+      "assetId": 104051055,
+      "assetName": "Beamer-1.1.0.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Beamer/releases/download/1.1.0/Beamer-1.1.0.jar",
+      "jarSha256": "87a515e27535cef8def062ca89f0607cf40a29de9b186ecc281b337c8801d7e8",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-225927-1.1.0.json",
+      "changes": "20261225-225927-1.1.0.changes.json",
+      "changeSummary": {
+        "previous": "20261224-225831-1.1.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 8
+      },
+      "syntaxCount": 8,
+      "plugin": {
+        "name": "Beamer",
+        "version": "1.1.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7",
+      "minecraft": "1.20.4",
+      "skript": "2.8.7",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7"
+        }
+      ],
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [
+        "Beamer did not work on Minecraft 1.21.11 with Skript 2.17.2 (TARGET_NOT_ENABLED)",
+        "Beamer did not work on Minecraft 26.3 with Skript 2.17.2 (TARGET_NOT_ENABLED)",
+        "Beamer did not work on Minecraft 1.21.11 with Skript 2.14.3 (TARGET_NOT_ENABLED)",
+        "Beamer did not work on Minecraft 1.21.4 with Skript 2.10.2 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-25T22:59:27Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261224-225831-1.1.0",
       "release": {

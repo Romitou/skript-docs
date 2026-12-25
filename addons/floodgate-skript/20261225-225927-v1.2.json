@@ -1,0 +1,123 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Floodgate-Skript",
+    "version": "2.3",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "IsFloodgatePlayer",
+      "name": "Is from Floodgate",
+      "documented": true,
+      "description": [
+        "Condition to check if a player is a Floodgate player"
+      ],
+      "patterns": [
+        "%player% (is|is(n't| not)) [from] floodgate"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%player% (1¦is|2¦is(n't| not)) [from] floodgate"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "GetBedrockPlatform",
+      "name": "get Bedrock platform",
+      "documented": true,
+      "description": [
+        "Returns the device that the Floodgate player is playing on"
+      ],
+      "patterns": [
+        "[the] [bedrock] (platform|device) of [the] [floodgate] %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [bedrock] (platform|device) of [the] [floodgate] %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetBedrockVersion",
+      "name": "get Bedrock version",
+      "documented": true,
+      "description": [
+        "Returns the Bedrock version that the client is playing on"
+      ],
+      "patterns": [
+        "[the] [bedrock] version of [the] [floodgate] %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [bedrock] version of [the] [floodgate] %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetBedrockLocale",
+      "name": "get Bedrock locale",
+      "documented": true,
+      "description": [
+        "Returns the Bedrock language of the client"
+      ],
+      "patterns": [
+        "[the] [bedrock] (locale|language) of [the] [floodgate] %player%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [bedrock] (locale|language) of [the] [floodgate] %player%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 4,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

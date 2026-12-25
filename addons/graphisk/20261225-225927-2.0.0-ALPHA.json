@@ -1,0 +1,278 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Graphisk",
+    "version": "2.0.0-ALPHA",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondDeleted",
+      "name": "Hologram is deleted",
+      "documented": true,
+      "description": [
+        "Check if a hologram is deleted."
+      ],
+      "patterns": [
+        "%hologram% (is|are) deleted",
+        "%hologram% (isn't|is not|aren't|are not) deleted"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondIsVisible",
+      "name": "Hologram Visible",
+      "documented": true,
+      "description": [
+        "Check if holograms are visible to players."
+      ],
+      "patterns": [
+        "%hologram% (is|are) visible to %players%",
+        "%hologram% (isn't|is not|aren't|are not) visible to %players%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffAppendItemLine",
+      "name": "Hologram append item line",
+      "documented": true,
+      "description": [
+        "Add a hologram line of an item to the hologram(s)."
+      ],
+      "patterns": [
+        "(append|add) item [line] %item stacks% to holo[gram][s] %hologram% [(in|at) line %numbers%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffAppendTextLine",
+      "name": "Hologram append text line",
+      "documented": true,
+      "description": [
+        "Add a line of text to the hologram(s)."
+      ],
+      "patterns": [
+        "(append|add) text [line] %texts% to holo[gra(m|phic display)][s] %hologram% [(in|at) line %numbers%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffClearLines",
+      "name": "Clear hologram lines",
+      "documented": true,
+      "description": [
+        "Clears the lines of hologram(s)."
+      ],
+      "patterns": [
+        "clear [all [of]] [the] lines of holo[gram][s] %hologram%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffTeleport",
+      "name": "Teleport Hologram",
+      "documented": true,
+      "description": [
+        "teleport holograms to locations."
+      ],
+      "patterns": [
+        "teleport holo[gram][s] %hologram% to %location%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffUnregisterHologram",
+      "name": "Unregister hologram",
+      "documented": true,
+      "description": [
+        "Unregister/Delete hologram(s) from existance."
+      ],
+      "patterns": [
+        "unregister [holo[gra(m|phic display)][s]] %hologram%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "SetHologramGlobalVisibility",
+      "name": "Hologram visible default",
+      "documented": true,
+      "description": [
+        "Boolean to determine if hologram(s) are visible by default. This is for everyone."
+      ],
+      "patterns": [
+        "set (global visib(ility|le)|visible by default) of %hologram% to %boolean (yes/no)%",
+        "make %hologram% (global visib(ility|le)|visible by default)"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprHologram",
+      "name": "Create hologram",
+      "documented": true,
+      "description": [
+        "Create a hologram at a location."
+      ],
+      "patterns": [
+        "[create] [a] [new] holo[gram] named %text% at %location%"
+      ],
+      "examples": [
+        "set {_hologram} to a new hologram named \"example\" at player's location"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Holograms"
+    },
+    {
+      "id": "ExprHologramLine",
+      "name": "Hologram Line",
+      "documented": true,
+      "description": [
+        "Modify a line of a hologram."
+      ],
+      "patterns": [
+        "[the] line %numbers% [on page %number%] of [holo[gram[s]]] %hologram%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object"
+    },
+    {
+      "id": "ExprHolograms",
+      "name": "All Holograms",
+      "documented": true,
+      "description": [
+        "Grabs all the holograms currently registered"
+      ],
+      "patterns": [
+        "[all [of]] [the] holo[gram]s"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Holograms"
+    },
+    {
+      "id": "ExprHologramLocation",
+      "name": "Hologram Location",
+      "documented": true,
+      "description": [
+        "Returns the locations of the holograms."
+      ],
+      "patterns": [
+        "[the] location of %hologram%",
+        "%hologram%'[s] location"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    },
+    {
+      "id": "ExprHologramName",
+      "name": "Hologram Name",
+      "documented": true,
+      "description": [
+        "Returns the names of the holograms."
+      ],
+      "patterns": [
+        "[the] name[s] of %hologram%",
+        "%hologram%'[s] name[s]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprHologramVisibility",
+      "name": "Hologram viewers",
+      "documented": true,
+      "description": [
+        "A modifiable list of players that can view the hologram."
+      ],
+      "patterns": [
+        "[the] [all [of]] [the] (viewer[s]|visibil(e|ity) [list]) of %hologram%",
+        "%hologram%'[s] [all [of]] [the] (viewer[s]|visibil(e|ity) [list])"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "hologram",
+      "name": "Holograms",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "hologram"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "hologram"
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 15,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

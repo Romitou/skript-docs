@@ -3,8 +3,63 @@
   "slug": "fawesk",
   "name": "Fawesk",
   "repo": "TheLimeGlass/Fawesk",
-  "latest": "20261224-225831-2.5",
+  "latest": "20261225-225927-2.5",
   "generations": [
+    {
+      "id": "20261225-225927-2.5",
+      "release": {
+        "tag": "2.5",
+        "name": "2.5",
+        "url": "https://github.com/TheLimeGlass/Fawesk/releases/tag/2.5",
+        "publishedAt": "2026-04-16T03:32:47Z"
+      },
+      "assetId": 397490041,
+      "assetName": "Fawesk-2.5.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Fawesk/releases/download/2.5/Fawesk-2.5.jar",
+      "jarSha256": "c6cb304b46e39f9b7a623b92a7f16465f8c89d882727acadfb9963f1a636ad42",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-225927-2.5.json",
+      "changes": "20261225-225927-2.5.changes.json",
+      "changeSummary": {
+        "previous": "20261224-225831-2.5",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 8
+      },
+      "examples": "20261225-225927-2.5.examples.json",
+      "exampleSummary": {
+        "accepted": 2,
+        "refused": 1,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 8,
+      "plugin": {
+        "name": "Fawesk",
+        "version": "2.5",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "FastAsyncWorldEdit"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 1 library from plugin.yml (org.jetbrains.kotlin:kotlin-stdlib:2.3.20)."
+      ],
+      "generatedAt": "2026-12-25T22:59:27Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261224-225831-2.5",
       "release": {

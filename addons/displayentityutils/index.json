@@ -3,8 +3,68 @@
   "slug": "displayentityutils",
   "name": "DisplayEntityUtils",
   "repo": "PZDonny/DisplayEntityUtils",
-  "latest": "20261224-225831-3.8.1",
+  "latest": "20261225-225927-3.8.1",
   "generations": [
+    {
+      "id": "20261225-225927-3.8.1",
+      "release": {
+        "tag": "3.8.1",
+        "name": "3.8.1",
+        "url": "https://github.com/PZDonny/DisplayEntityUtils/releases/tag/3.8.1",
+        "publishedAt": "2026-10-21T13:27:17Z"
+      },
+      "assetId": 662599016,
+      "assetName": "displayentityutils-3.8.1.jar",
+      "jarUrl": "https://github.com/PZDonny/DisplayEntityUtils/releases/download/3.8.1/displayentityutils-3.8.1.jar",
+      "jarSha256": "1ddab26258903ee1db8a0c584648ceb3f3c953a52c0258c5b0f1063c51104d7e",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261225-225927-3.8.1.json",
+      "changes": "20261225-225927-3.8.1.changes.json",
+      "changeSummary": {
+        "previous": "20261224-225831-3.8.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 145
+      },
+      "examples": "20261225-225927-3.8.1.examples.json",
+      "exampleSummary": {
+        "accepted": 75,
+        "refused": 25,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 145,
+      "plugin": {
+        "name": "DisplayEntityUtils",
+        "version": "3.8.1",
+        "apiVersion": "1.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "packetevents",
+        "LibsDisguises",
+        "MythicMobs",
+        "PlaceholderAPI",
+        "ViaVersion",
+        "FastAsyncWorldEdit"
+      ],
+      "warnings": [
+        "Downloaded beforehand: 4 libraries from plugin.yml (net.kyori:adventure-api:4.16.0, net.kyori:adventure-platform-bukkit:4.3.2, net.kyori:adventure-text-minimessage:4.16.0, net.kyori:adventure-text-serializer-gson:4.16.0)."
+      ],
+      "generatedAt": "2026-12-25T22:59:27Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261224-225831-3.8.1",
       "release": {

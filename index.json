@@ -7,15 +7,15 @@
       "repo": "DRAGNIL68/animated-skript",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.4.3",
+        "generation": "20261225-225927-1.4.3",
         "release": "1.4.3",
-        "file": "addons/animated-skript/20261224-225831-1.4.3.json",
+        "file": "addons/animated-skript/20261225-225927-1.4.3.json",
         "syntaxCount": 76,
         "jarSha256": "f2eccc01df1b5ff205fd7e3195d2d56dd489cdb8f4c40b689ecd28b1be4ba036",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.4.3",
+        "generation": "20261225-225927-1.4.3",
         "release": "1.4.3",
         "status": "succeeded"
       }
@@ -26,15 +26,15 @@
       "repo": "TheLimeGlass/Beamer",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.1.0",
+        "generation": "20261225-225927-1.1.0",
         "release": "1.1.0",
-        "file": "addons/beamer/20261224-225831-1.1.0.json",
+        "file": "addons/beamer/20261225-225927-1.1.0.json",
         "syntaxCount": 8,
         "jarSha256": "87a515e27535cef8def062ca89f0607cf40a29de9b186ecc281b337c8801d7e8",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.1.0",
+        "generation": "20261225-225927-1.1.0",
         "release": "1.1.0",
         "status": "succeeded"
       }
@@ -45,15 +45,15 @@
       "repo": "ZorgBtw/BungeeSK",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.1.0",
+        "generation": "20261225-225927-1.1.0",
         "release": "1.1.0",
-        "file": "addons/bungeesk/20261224-225831-1.1.0.json",
+        "file": "addons/bungeesk/20261225-225927-1.1.0.json",
         "syntaxCount": 44,
         "jarSha256": "274ccb555c68f7ed4f18aa079cf4ca84bc6d1a5079b99a356c90c7c9ba9eaa2e",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.1.0",
+        "generation": "20261225-225927-1.1.0",
         "release": "1.1.0",
         "status": "succeeded"
       }
@@ -64,15 +64,15 @@
       "repo": "novystar/ClassySK",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.4.3",
+        "generation": "20261225-225927-1.4.3",
         "release": "1.4.3",
-        "file": "addons/classysk/20261224-225831-1.4.3.json",
+        "file": "addons/classysk/20261225-225927-1.4.3.json",
         "syntaxCount": 12,
         "jarSha256": "f9f1cb6c4739773f48aa8a81aef0ed6447196d4fdc18c9be54188df8dcf083aa",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.4.3",
+        "generation": "20261225-225927-1.4.3",
         "release": "1.4.3",
         "status": "succeeded"
       }
@@ -83,15 +83,15 @@
       "repo": "Rothes/CoreProtectSkAddon",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.2.0",
+        "generation": "20261225-225927-1.2.0",
         "release": "1.2.0",
-        "file": "addons/coreprotectskaddon/20261224-225831-1.2.0.json",
+        "file": "addons/coreprotectskaddon/20261225-225927-1.2.0.json",
         "syntaxCount": 28,
         "jarSha256": "e5db0702ce0f9a990f5182da41ac8784114961d77a9bac281268f5526caf3cb7",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.2.0",
+        "generation": "20261225-225927-1.2.0",
         "release": "1.2.0",
         "status": "succeeded"
       }
@@ -115,15 +115,15 @@
       "repo": "romix42/DirtyLeaderboards",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.3",
+        "generation": "20261225-225927-1.3",
         "release": "1.3",
-        "file": "addons/dirtyleaderboards/20261224-225831-1.3.json",
+        "file": "addons/dirtyleaderboards/20261225-225927-1.3.json",
         "syntaxCount": 7,
         "jarSha256": "f7118cfe8faf7db4b9dea2c27f76916373f6a3a129633f3983249a6e2046302e",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.3",
+        "generation": "20261225-225927-1.3",
         "release": "1.3",
         "status": "succeeded"
       }
@@ -134,15 +134,15 @@
       "repo": "UnderscoreTud/diskuise",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-v0.3.4",
+        "generation": "20261225-225927-v0.3.4",
         "release": "v0.3.4",
-        "file": "addons/diskuise/20261224-225831-v0.3.4.json",
+        "file": "addons/diskuise/20261225-225927-v0.3.4.json",
         "syntaxCount": 119,
         "jarSha256": "2bb4b7cb3945e50a84eb79c1b3a57553e08d9d8ca179e7bf08f4468a0c1fd3cb",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-v0.3.4",
+        "generation": "20261225-225927-v0.3.4",
         "release": "v0.3.4",
         "status": "succeeded"
       }
@@ -153,15 +153,15 @@
       "repo": "DiSkyOrg/DiSky",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-4.29.0",
+        "generation": "20261225-225927-4.29.0",
         "release": "4.29.0",
-        "file": "addons/disky/20261224-225831-4.29.0.json",
+        "file": "addons/disky/20261225-225927-4.29.0.json",
         "syntaxCount": 745,
         "jarSha256": "6799ee343f5eecd3bdb7e68ecd5eb255ed14f43cec1170182b0e19bf06d170b1",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-4.29.0",
+        "generation": "20261225-225927-4.29.0",
         "release": "4.29.0",
         "status": "succeeded"
       }
@@ -172,15 +172,15 @@
       "repo": "PZDonny/DisplayEntityUtils",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-3.8.1",
+        "generation": "20261225-225927-3.8.1",
         "release": "3.8.1",
-        "file": "addons/displayentityutils/20261224-225831-3.8.1.json",
+        "file": "addons/displayentityutils/20261225-225927-3.8.1.json",
         "syntaxCount": 145,
         "jarSha256": "1ddab26258903ee1db8a0c584648ceb3f3c953a52c0258c5b0f1063c51104d7e",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-3.8.1",
+        "generation": "20261225-225927-3.8.1",
         "release": "3.8.1",
         "status": "succeeded"
       }
@@ -191,15 +191,15 @@
       "repo": "PTOM76/ellipsiSk",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.0.0",
+        "generation": "20261225-225927-1.0.0",
         "release": "1.0.0",
-        "file": "addons/ellipsisk/20261224-225831-1.0.0.json",
+        "file": "addons/ellipsisk/20261225-225927-1.0.0.json",
         "syntaxCount": 3,
         "jarSha256": "2ae5a73beb75a5594be89caec76d5e1c60e5bb3c4bb1797561d17dd4dee65448",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.0.0",
+        "generation": "20261225-225927-1.0.0",
         "release": "1.0.0",
         "status": "succeeded"
       }
@@ -210,15 +210,15 @@
       "repo": "lostsucks/FancySK",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.1",
+        "generation": "20261225-225927-1.1",
         "release": "1.1",
-        "file": "addons/fancysk/20261224-225831-1.1.json",
+        "file": "addons/fancysk/20261225-225927-1.1.json",
         "syntaxCount": 13,
         "jarSha256": "557899caa77360c6fcff75b78547554b670d167be023a3816ef386c968bb77bc",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.1",
+        "generation": "20261225-225927-1.1",
         "release": "1.1",
         "status": "succeeded"
       }
@@ -229,15 +229,15 @@
       "repo": "TheLimeGlass/Fawesk",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-2.5",
+        "generation": "20261225-225927-2.5",
         "release": "2.5",
-        "file": "addons/fawesk/20261224-225831-2.5.json",
+        "file": "addons/fawesk/20261225-225927-2.5.json",
         "syntaxCount": 8,
         "jarSha256": "c6cb304b46e39f9b7a623b92a7f16465f8c89d882727acadfb9963f1a636ad42",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-2.5",
+        "generation": "20261225-225927-2.5",
         "release": "2.5",
         "status": "succeeded"
       }
@@ -248,15 +248,15 @@
       "repo": "kejonaMC/floodgate-skript",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-v1.2",
+        "generation": "20261225-225927-v1.2",
         "release": "v1.2",
-        "file": "addons/floodgate-skript/20261224-225831-v1.2.json",
+        "file": "addons/floodgate-skript/20261225-225927-v1.2.json",
         "syntaxCount": 4,
         "jarSha256": "d65292118e6ca864a9012803f68ee1a71db75818c5ed8feb7bd985580a9d364d",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-v1.2",
+        "generation": "20261225-225927-v1.2",
         "release": "v1.2",
         "status": "succeeded"
       }
@@ -267,15 +267,15 @@
       "repo": "",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.1",
+        "generation": "20261225-225927-1.1",
         "release": "1.1",
-        "file": "addons/fslinky/20261224-225831-1.1.json",
+        "file": "addons/fslinky/20261225-225927-1.1.json",
         "syntaxCount": 2,
         "jarSha256": "3fb62f3277aec96921be2017ab621144461de3332c451bbb04f9ced68cbde2e8",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.1",
+        "generation": "20261225-225927-1.1",
         "release": "1.1",
         "status": "succeeded"
       }
@@ -286,15 +286,15 @@
       "repo": "FunnyGuilds/FunnySkAddon",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-2.5.3",
+        "generation": "20261225-225927-2.5.3",
         "release": "2.5.3",
-        "file": "addons/funnyskaddon/20261224-225831-2.5.3.json",
+        "file": "addons/funnyskaddon/20261225-225927-2.5.3.json",
         "syntaxCount": 139,
         "jarSha256": "0f6e79c2797c464935c5eb47be79d979449a1609d4074b39bc40d329b63082bc",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-2.5.3",
+        "generation": "20261225-225927-2.5.3",
         "release": "2.5.3",
         "status": "succeeded"
       }
@@ -305,15 +305,15 @@
       "repo": "TheLimeGlass/Graphisk",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-2.0.0-ALPHA",
+        "generation": "20261225-225927-2.0.0-ALPHA",
         "release": "2.0.0-ALPHA",
-        "file": "addons/graphisk/20261224-225831-2.0.0-ALPHA.json",
+        "file": "addons/graphisk/20261225-225927-2.0.0-ALPHA.json",
         "syntaxCount": 15,
         "jarSha256": "815699436409555ccc8be109ba981ad161d634577b7268fba3f3b7bb0889ac3b",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-2.0.0-ALPHA",
+        "generation": "20261225-225927-2.0.0-ALPHA",
         "release": "2.0.0-ALPHA",
         "status": "succeeded"
       }
@@ -324,15 +324,15 @@
       "repo": "VenomGrave/HexVG-DataComponents",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-HexVG",
+        "generation": "20261225-225927-HexVG",
         "release": "HexVG",
-        "file": "addons/hexvg-datacomponents/20261224-225831-HexVG.json",
+        "file": "addons/hexvg-datacomponents/20261225-225927-HexVG.json",
         "syntaxCount": 20,
         "jarSha256": "152726ae41ceccf996418e95dddaef78bc9018880bfc68712c4f95ac4341c23c",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-HexVG",
+        "generation": "20261225-225927-HexVG",
         "release": "HexVG",
         "status": "succeeded"
       }
@@ -343,15 +343,15 @@
       "repo": "Pesekjak/Hippo",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.3.1",
+        "generation": "20261225-225927-1.3.1",
         "release": "1.3.1",
-        "file": "addons/hippo/20261224-225831-1.3.1.json",
+        "file": "addons/hippo/20261225-225927-1.3.1.json",
         "syntaxCount": 20,
         "jarSha256": "f22c6f8eb6e474d66d47e66878f8443331d11d1af4288fc7d7edc23aef1ca32c",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.3.1",
+        "generation": "20261225-225927-1.3.1",
         "release": "1.3.1",
         "status": "succeeded"
       }
@@ -362,15 +362,15 @@
       "repo": "ff6f8d68/illusion",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-1.2.1",
+        "generation": "20261225-225927-1.2.1",
         "release": "1.2.1",
-        "file": "addons/illusion/20261224-225831-1.2.1.json",
+        "file": "addons/illusion/20261225-225927-1.2.1.json",
         "syntaxCount": 159,
         "jarSha256": "2f7dd3c5c77e91ddaf83b9883fae3948de8c45f1d318253450f65323d8ac4444",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-1.2.1",
+        "generation": "20261225-225927-1.2.1",
         "release": "1.2.1",
         "status": "succeeded"
       }
@@ -2685,16 +2685,16 @@
       "repo": "SkriptLang/Skript",
       "tracked": true,
       "latest": {
-        "generation": "20261224-225831-2.17.1",
-        "release": "2.17.1",
-        "file": "addons/skript/20261224-225831-2.17.1.json",
-        "syntaxCount": 1210,
+        "generation": "20261225-225927-2.17.2",
+        "release": "2.17.2",
+        "file": "addons/skript/20261225-225927-2.17.2.json",
+        "syntaxCount": 1211,
         "jarSha256": "",
-        "generatedAt": "2026-12-24T22:58:31Z"
+        "generatedAt": "2026-12-25T22:59:27Z"
       },
       "last": {
-        "generation": "20261224-225831-2.17.1",
-        "release": "2.17.1",
+        "generation": "20261225-225927-2.17.2",
+        "release": "2.17.2",
         "status": "succeeded"
       }
     },

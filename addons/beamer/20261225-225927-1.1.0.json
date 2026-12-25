@@ -1,0 +1,144 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Beamer",
+    "version": "1.1.0",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondBeamIsViewing",
+      "name": "Beam - is viewing",
+      "documented": true,
+      "description": [
+        "Check if the player is currently viewing the beam."
+      ],
+      "patterns": [
+        "%beam% (1Â¦is|2Â¦is(n't|not)) [currently] [being] viewed by %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "CondBeamIsActive",
+      "name": "Beam - is active",
+      "documented": true,
+      "description": [
+        "Check if the beam is active."
+      ],
+      "patterns": [
+        "%beam% (1Â¦is|2Â¦is(n't|not)) active"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffUpdateBeam",
+      "name": "Beam update",
+      "documented": true,
+      "description": [
+        "Update Guardian Beam."
+      ],
+      "patterns": [
+        "update [guardian] [beam[s]] %beams%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    },
+    {
+      "id": "EffStartStopBeam",
+      "name": "Beam start and stop",
+      "documented": true,
+      "description": [
+        "Starts or stops a Guardian Beam."
+      ],
+      "patterns": [
+        "(1Â¦start|2Â¦stop) [guardian] [beam[s]] %beams%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprNewGlobalBeam",
+      "name": "GuardianBeam - New beam",
+      "documented": true,
+      "description": [
+        "Creates a new beam."
+      ],
+      "patterns": [
+        "[a] [new] [global] beam (between|from) %location% (to|and) %location% [[(with|in)] radius %number% [and] update delay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "beam"
+    },
+    {
+      "id": "ExprNewClientBeam",
+      "name": "GuardianBeam - New client beam",
+      "documented": true,
+      "description": [
+        "Creates a new beam for only the defined players."
+      ],
+      "patterns": [
+        "[a] [new] [client] beam (between|from) %location% (to|and) %location% for %player% [[(with|in)] radius %number% [and] update delay %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "beam"
+    },
+    {
+      "id": "ExprBeamLocation",
+      "name": "Beam start and ending locations",
+      "documented": true,
+      "description": [
+        "Returns/Sets the starting or ending location of the beam."
+      ],
+      "patterns": [
+        "[Beamer] [(all [[of] the]|the)] (1Â¦starting|2Â¦ending) (location|postions)[s] (of|from|in) [guardian] [beam[s]] %beams%",
+        "[Beamer] %beams%'[s] [guardian] [beam[s]] (1Â¦starting|2Â¦ending) (location|postions)[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "beam",
+      "name": "beam",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "beam"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "beam"
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 8,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

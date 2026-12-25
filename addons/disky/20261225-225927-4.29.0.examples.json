@@ -1,0 +1,1644 @@
+{
+  "formatVersion": 1,
+  "addon": "disky",
+  "generation": "20261225-225927-4.29.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "MessageOrigin",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsSpoiler",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.message in an on script load/unload event."
+    },
+    {
+      "category": "condition",
+      "id": "CondIsVideo",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.message in an on script load/unload event."
+    },
+    {
+      "category": "condition",
+      "id": "CondIsImage",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.message in an on script load/unload event."
+    },
+    {
+      "category": "condition",
+      "id": "BotMemberIsInThread",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "HasRole",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "HasPermissions",
+      "status": "unconfirmed",
+      "context": "on disky command",
+      "error": "event-types.channel is not a types.guild"
+    },
+    {
+      "category": "condition",
+      "id": "UserIsIdentityEnabled",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "HasBanner",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'banner url of {_profile}'"
+    },
+    {
+      "category": "condition",
+      "id": "CondState_5",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "EmoteIsEmote",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "EmoteIsAnimated",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "IsDeafen",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "CondTagRequired",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "CondState_1",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsPosted",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsEphemeral",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsTTS",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "CondState_3",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "isInline",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "BotIsLoaded",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "ThreadIsPublic",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsEdited",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "IsTimeout",
+      "status": "accepted",
+      "context": "on modal click"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsVoiceMessage",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsPinned",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "IsBot",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "MessageIsForwarded",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "IsMuted",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsAudio",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "CondState_7",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "condition",
+      "id": "ReactionIsSelf",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.message in an on script load/unload event."
+    },
+    {
+      "category": "condition",
+      "id": "MemberCanInteract",
+      "status": "accepted",
+      "context": "on modal click"
+    },
+    {
+      "category": "effect",
+      "id": "DeferInteraction",
+      "status": "accepted",
+      "context": "on modal click"
+    },
+    {
+      "category": "effect",
+      "id": "PublishMessage",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "UnregisterClient",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "StopBot",
+      "status": "refused",
+      "context": "on load",
+      "error": "\"name\" is not a types.bot"
+    },
+    {
+      "category": "effect",
+      "id": "ArchiveUnarchiveThread",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "EndPoll",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "PinMessage",
+      "status": "unconfirmed",
+      "context": "on disky command",
+      "error": "Can't understand this condition/effect: unpin last message in event-channel"
+    },
+    {
+      "category": "effect",
+      "id": "MuteMember",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "SuppressEmbed",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "PurgeMessages",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "ScreenDescription",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "DestroyEntity",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "LockUnlockThread",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "SendTyping",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "EffAttDownload",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveStartMessage",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "EditMessage",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveWebhooks_effect",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "MoveMember",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "EffEnableDisableCommand",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: disable command{_cmd1}"
+    },
+    {
+      "category": "effect",
+      "id": "ConnectBot",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveOwner",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "UnbanMember",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveThreadMessage",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveApplicationInfo",
+      "status": "refused",
+      "context": "on load",
+      "error": "\"MyBot\" is not a types.bot"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterEmbedTemplate",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: make a new embed using template named \"embed_name\" and store it in {_new_embed}"
+    },
+    {
+      "category": "effect",
+      "id": "OpenPrivateChannel",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "effect",
+      "id": "UnregisterCommand",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "MoveRole",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "MakeBotLeave",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "CreateAction",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "KickMember",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveRoleMemberCount",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveEventValue",
+      "status": "unconfirmed",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "effect",
+      "id": "LoadMembers",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveInvites",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveBans",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "SuppressReaction",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveUser",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveMessages",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveProfile",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "TimeOutMember",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveEmotes",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveInterestedMembers",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: retrieve interested members of event-scheduledevent and store them in {_members::*}"
+    },
+    {
+      "category": "effect",
+      "id": "BanMember",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveStickers",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "ForwardMessage",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveThreads",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveThreadMembers",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrievePinnedMessages",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RegisterClient",
+      "status": "refused",
+      "context": "on load",
+      "error": "\"MyBot\" is not a types.bot"
+    },
+    {
+      "category": "effect",
+      "id": "AddScreenChannel",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "FindMembersWithNickname",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveLogs",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: retrieve audit logs from event-guild and store it in {_logs::*}"
+    },
+    {
+      "category": "effect",
+      "id": "CreateEmote",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveMember",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrievePollVoters",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveMessage",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveSticker",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "RetrieveInvite",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "CreateInvite",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "CreatePost",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "CreateThread",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "MakeClientSpeak",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "PostMessage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "CreateScheduledEvent",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "effect",
+      "id": "AwaitEffect",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this expression: 'mention tag \"test\" with id \"000\"'"
+    },
+    {
+      "category": "expression",
+      "id": "UsedPrefix",
+      "status": "refused",
+      "context": "on load",
+      "error": "The used prefix can only used in a discord command trigger section."
+    },
+    {
+      "category": "expression",
+      "id": "UsedArgument",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: send \"You typed: %used argument%\" to event-channel"
+    },
+    {
+      "category": "expression",
+      "id": "LastDiSkyException",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "UsedAlias",
+      "status": "refused",
+      "context": "on load",
+      "error": "The used alias can only used in a discord command trigger section."
+    },
+    {
+      "category": "expression",
+      "id": "ThreadTags",
+      "status": "unconfirmed",
+      "context": "on disky command",
+      "error": "Can't understand this condition/effect: add new tag named \"resolved\" with reaction \"x\" to tags of forum with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "ChannelThreads",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: threads of event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArgument",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "'user-argument' can only be used in the on unknown command execution event, the on command event or the on command event"
+    },
+    {
+      "category": "expression",
+      "id": "UserMutualGuilds",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this expression: size of mutual guilds event-user"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedEmotes",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: mentioned emotes of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedRoles",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: mentioned roles of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "UserBadges",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "GuildBoosters",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedFields",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: fields of last embed"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedUsers",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: mentioned users of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "MessageEmbeds_expression",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: embeds of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "GuildTextChannels",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: all text channels of event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "MessageReactions",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: reactions of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelMembers",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: audio members of event-channel"
+    },
+    {
+      "category": "expression",
+      "id": "GuildNewsChannels",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: all news channels of event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "AutomodResponse",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "MemberActivities",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "expression",
+      "id": "GuildGuildChannels",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: guild channels of event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "DiscordMembersOf",
+      "status": "unconfirmed",
+      "context": "on disky command",
+      "error": "Can't understand this condition/effect: discord members of event-channel"
+    },
+    {
+      "category": "expression",
+      "id": "GuildVoiceChannels",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: all voice channels of event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "GuildStageChannels",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: all stage channels of event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedMembers",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: mentioned members of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "GuildScheduledEvents",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: all scheduled events of event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedVoiceChannels",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: mentioned voice channels of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "DiscordRoles",
+      "status": "unconfirmed",
+      "context": "on modal click",
+      "error": "There are multiple types.role in an on modal received event. Did you mean 'event-types.role'?"
+    },
+    {
+      "category": "expression",
+      "id": "MessageMentionedChannels",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: mentioned text channels of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "MessageAttachments_expression",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: attachments of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "NewTag",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: new forum tag named \"solved\" with reaction \"white_check_mark\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmoji",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: reaction \"joy\""
+    },
+    {
+      "category": "expression",
+      "id": "GetAutoModRule",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: automod rule with id \"000\" in event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "GetTag",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: tag named \"v4\" from forum channel with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewButton",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "UserLocal",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: the user locale"
+    },
+    {
+      "category": "expression",
+      "id": "EmbedToJSON",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GetBot",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: get bot \"name\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewUserCommand",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: new user command named \"Warn User\""
+    },
+    {
+      "category": "expression",
+      "id": "ComponentValue",
+      "status": "accepted",
+      "context": "on modal click"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMessageCommand",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: new message command named \"Warn Message\""
+    },
+    {
+      "category": "expression",
+      "id": "GetTextChannel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: text channel with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetGuild",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: guild with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetThread",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: thread with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetCategory",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: category with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetMember",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: member with id \"000\" in event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewLocaleData",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: new locale data for \"FR\" as \"niveau\""
+    },
+    {
+      "category": "expression",
+      "id": "GetUser",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: user with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetVoiceChannel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: voice channel with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "MembersWithRoles",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "expression",
+      "id": "GetScheduledEvent",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: scheduled event with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetGuildChannel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: guild channel with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetChannel",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewOptionChoice",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GetAudioChannel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: audio channel with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "ArgValue",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'argument \"time\" as integer'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewRadioGroup",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "GetUserInGuild",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: event-user in event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "GetRole",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: role with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetNewsChannel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: news channel with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewDropdown",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: new dropdown with id \"string\""
+    },
+    {
+      "category": "expression",
+      "id": "GetForumChannel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: forum channel with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetSticker",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: sticker named \"meliodas\" from event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "GetStageChannel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: stage channel with id \"000\""
+    },
+    {
+      "category": "expression",
+      "id": "GetMessageChannel",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewLabel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set {_att} to new attachment upload builder with id \"test\" min size 3 and max size 10"
+    },
+    {
+      "category": "expression",
+      "id": "NewFileUpload",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewCheckboxGroup",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewComponentOption",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewAttachmentUpload",
+      "status": "refused",
+      "context": "on button click",
+      "error": "Can't understand this condition/effect: set {_att} to new attachment upload builder with id \"test\" min size 3 and max size 10"
+    },
+    {
+      "category": "expression",
+      "id": "InlineMessageBuilder",
+      "status": "unconfirmed",
+      "context": "on member boost",
+      "error": "Can't understand this condition/effect: post components new danger button with id \"id\" named \"Hey\" to event-channel"
+    },
+    {
+      "category": "expression",
+      "id": "MessageContent",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: content of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "EmoteName",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: emote name of event-emote"
+    },
+    {
+      "category": "expression",
+      "id": "AvatarURL",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: avatar of event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityTimestampEnd",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "Can't understand this condition/effect: reply with activity end time of event-activity"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityLargeImage",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "The effect reply effect can only be used in a message event."
+    },
+    {
+      "category": "expression",
+      "id": "MessageMember",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: member writer of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "MemberJoinDate",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.member in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "InviteMaxAge",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.invite in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "ActivityLargeText",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "The effect reply effect can only be used in a message event."
+    },
+    {
+      "category": "expression",
+      "id": "InviteCode",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.invite in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "DiscordId",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: discord id of event-channel"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_15",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: alert message id of event-automod"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_10",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: matched content of event-automod"
+    },
+    {
+      "category": "expression",
+      "id": "PropRoleColor",
+      "status": "accepted",
+      "context": "on role create"
+    },
+    {
+      "category": "expression",
+      "id": "MemberColors",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: reply with tertiary role color of (member colors of event-member)"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityState",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "The effect reply effect can only be used in a message event."
+    },
+    {
+      "category": "expression",
+      "id": "GuildOf",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: guild of event-member"
+    },
+    {
+      "category": "expression",
+      "id": "EmoteURL",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: emote image url of event-emote"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityPartySize",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "Can't understand this condition/effect: reply with activity party current size of event-activity"
+    },
+    {
+      "category": "expression",
+      "id": "DiscordName",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: discord name of event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "UserTagIconUrl",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "expression",
+      "id": "MessageAuthor",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: author of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "ThreadMessageCount",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_9",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.automod in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_11",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: matched keyword of event-automod"
+    },
+    {
+      "category": "expression",
+      "id": "PropState_8",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTagRequired",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "expression",
+      "id": "InviteCreationDate",
+      "status": "unconfirmed",
+      "context": "on guild invite create",
+      "error": "Can't understand this condition/effect: reply with invite creation date of event-invite"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_4",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: logged user of event-logentry"
+    },
+    {
+      "category": "expression",
+      "id": "InviteMaxUses",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.invite in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "DefaultEmoji",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "expression",
+      "id": "ActivitySmallText",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "The effect reply effect can only be used in a message event."
+    },
+    {
+      "category": "expression",
+      "id": "GuildBoostRole",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "CreationDate",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: creation date of event-user"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityTimestampStart",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "Can't understand this condition/effect: reply with activity start time of event-activity"
+    },
+    {
+      "category": "expression",
+      "id": "PropState_2",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "InviteURL",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.invite in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "GuildBoostCount",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "MessageJumpURL",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: jump url of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "UserDiscriminator",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "UserTag",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_6",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: logged id of event-logentry"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_8",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: logged reason of event-logentry"
+    },
+    {
+      "category": "expression",
+      "id": "ChannelJumpURL",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "ThreadOwner",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no thread in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "MemberEffectiveName",
+      "status": "accepted",
+      "context": "on modal click"
+    },
+    {
+      "category": "expression",
+      "id": "ColorOf",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set embed color of embed to red"
+    },
+    {
+      "category": "expression",
+      "id": "InviteUses",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.invite in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "ActivityDetails",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "The effect reply effect can only be used in a message event."
+    },
+    {
+      "category": "expression",
+      "id": "ActivitySmallImage",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "The effect reply effect can only be used in a message event."
+    },
+    {
+      "category": "expression",
+      "id": "PropState_4",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_5",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: logged guild of event-logentry"
+    },
+    {
+      "category": "expression",
+      "id": "MemberNickname",
+      "status": "accepted",
+      "context": "on modal click"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_12",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: automod response of event-automod"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReceivedAttachments",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "GetTimeBoosted",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "expression",
+      "id": "PropState_6",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "MessageGuild",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: guild of event-message"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_7",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: logged action of event-logentry"
+    },
+    {
+      "category": "expression",
+      "id": "MentionTag",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: mention tag of event-channel"
+    },
+    {
+      "category": "expression",
+      "id": "InviteInviter",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "There's no types.invite in an on script load/unload event."
+    },
+    {
+      "category": "expression",
+      "id": "ColorFromHex",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set embed color of embed to hex \"ff0000\""
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_13",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: rule id of event-automod"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_16",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: pinned date of {_msg}"
+    },
+    {
+      "category": "expression",
+      "id": "GuildEveryone",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "ActivityPartyMax",
+      "status": "unconfirmed",
+      "context": "on user activity end",
+      "error": "Can't understand this condition/effect: reply with activity party max of event-activity"
+    },
+    {
+      "category": "expression",
+      "id": "GuildVerificationLevel",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "expression",
+      "id": "ReflectProperty_14",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: automod action of event-automod"
+    },
+    {
+      "category": "expression",
+      "id": "SelfMember",
+      "status": "unconfirmed",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: self member of event-bot in event-guild"
+    },
+    {
+      "category": "expression",
+      "id": "PermissionsOf",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "section",
+      "id": "SecTry",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "section",
+      "id": "CreateRow",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "ModifySection",
+      "status": "accepted"
+    },
+    {
+      "category": "section",
+      "id": "CreateMessage",
+      "status": "unconfirmed",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "section",
+      "id": "EmbedSection",
+      "status": "accepted"
+    },
+    {
+      "category": "section",
+      "id": "FindMemberSection",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "section",
+      "id": "ReplyWith",
+      "status": "accepted",
+      "context": "on member boost"
+    },
+    {
+      "category": "section",
+      "id": "ReactSection",
+      "status": "accepted",
+      "context": "on disky command"
+    },
+    {
+      "category": "event",
+      "id": "discord_command",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: discord command move \u003cmember\u003e \u003cvoicechannel\u003e"
+    },
+    {
+      "category": "event",
+      "id": "disky_command",
+      "status": "accepted"
+    },
+    {
+      "category": "type",
+      "id": "buttonstyle",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: unknown, primary, secondary, success, danger, link, premium"
+    }
+  ]
+}

@@ -1,0 +1,860 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "HexVG-DataComponents",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "data_component_remove",
+      "name": "On Data Component Remove",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "data component remove"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "data component remove"
+          }
+        ],
+        "values": [
+          "string",
+          "world",
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "textcomponent",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "itemtype",
+          "entitydata",
+          "named",
+          "numbered",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "itemstack",
+          "nameable",
+          "equippablecomponent",
+          "audience",
+          "itemcomponent"
+        ]
+      }
+    },
+    {
+      "id": "data_component_change",
+      "name": "On Data Component Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "data component change"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "data component change"
+          }
+        ],
+        "values": [
+          "long",
+          "longs",
+          "double",
+          "doubles",
+          "float",
+          "floats",
+          "boolean",
+          "booleans",
+          "short",
+          "shorts",
+          "byte",
+          "bytes",
+          "string",
+          "strings",
+          "uuid",
+          "uuids",
+          "weathertype",
+          "weathertypes",
+          "time",
+          "times",
+          "timeperiod",
+          "timeperiods",
+          "date",
+          "dates",
+          "direction",
+          "directions",
+          "color",
+          "colors",
+          "treetype",
+          "treetypes",
+          "experience",
+          "experiences",
+          "gamerulevalue",
+          "gamerulevalues",
+          "config",
+          "configs",
+          "node",
+          "nodes",
+          "function",
+          "functions",
+          "valued",
+          "valueds",
+          "containing",
+          "containings",
+          "projectile",
+          "projectiles",
+          "world",
+          "worlds",
+          "inventoryaction",
+          "inventoryactions",
+          "clicktype",
+          "clicktypes",
+          "inventorytype",
+          "inventorytypes",
+          "gamemode",
+          "gamemodes",
+          "itementity",
+          "itementities",
+          "material",
+          "materials",
+          "teleportcause",
+          "teleportcauses",
+          "spawnreason",
+          "spawnreasons",
+          "respawnreason",
+          "respawnreasons",
+          "cachedservericon",
+          "cachedservericons",
+          "fireworktype",
+          "fireworktypes",
+          "fireworkeffect",
+          "fireworkeffects",
+          "difficulty",
+          "difficulties",
+          "resourcepackstate",
+          "resourcepackstates",
+          "soundcategory",
+          "soundcategories",
+          "healreason",
+          "healreasons",
+          "gamerule",
+          "gamerules",
+          "attributetype",
+          "attributetypes",
+          "environment",
+          "environments",
+          "moonphase",
+          "moonphases",
+          "quitreason",
+          "quitreasons",
+          "inventoryclosereason",
+          "inventoryclosereasons",
+          "transformreason",
+          "transformreasons",
+          "unleashreason",
+          "unleashreasons",
+          "itemflag",
+          "itemflags",
+          "experiencecooldownchangereason",
+          "experiencecooldownchangereasons",
+          "villagerprofession",
+          "villagerprofessions",
+          "entitysnapshot",
+          "entitysnapshots",
+          "bannerpattern",
+          "bannerpatterns",
+          "bannerpatterntype",
+          "bannerpatterntypes",
+          "vehicle",
+          "vehicles",
+          "equipmentslot",
+          "equipmentslots",
+          "villagercareerchangereason",
+          "villagercareerchangereasons",
+          "script",
+          "scripts",
+          "quaternion",
+          "quaternions",
+          "queue",
+          "queues",
+          "block",
+          "blocks",
+          "chunk",
+          "chunks",
+          "inventory",
+          "inventories",
+          "location",
+          "locations",
+          "player",
+          "players",
+          "slot",
+          "slots",
+          "vector",
+          "vectors",
+          "keyedbossbar",
+          "keyedbossbars",
+          "bossbarstyle",
+          "bossbarstyles",
+          "damagesource",
+          "damagesources",
+          "damagetype",
+          "damagetypes",
+          "enchantment",
+          "enchantments",
+          "enchantmenttype",
+          "enchantmenttypes",
+          "enchantmentoffer",
+          "enchantmentoffers",
+          "teleportflag",
+          "teleportflags",
+          "display",
+          "displays",
+          "billboard",
+          "billboards",
+          "textalignment",
+          "textalignments",
+          "itemdisplaytransform",
+          "itemdisplaytransforms",
+          "fishingstate",
+          "fishingstates",
+          "inputkey",
+          "inputkeys",
+          "itemrarity",
+          "itemrarities",
+          "loottable",
+          "loottables",
+          "lootcontext",
+          "lootcontexts",
+          "gameeffect",
+          "gameeffects",
+          "entityeffect",
+          "entityeffects",
+          "bukkitparticle",
+          "bukkitparticles",
+          "convergingparticle",
+          "convergingparticles",
+          "directionalparticle",
+          "directionalparticles",
+          "scalableparticle",
+          "scalableparticles",
+          "skriptpotioneffect",
+          "skriptpotioneffects",
+          "potioneffect",
+          "potioneffects",
+          "potioneffecttype",
+          "potioneffecttypes",
+          "potioncause",
+          "potioncauses",
+          "potionaction",
+          "potionactions",
+          "potioneffecttypecategory",
+          "potioneffecttypecategories",
+          "minecrafttag",
+          "minecrafttags",
+          "textcomponent",
+          "textcomponents",
+          "worldborder",
+          "worldborders",
+          "cattype",
+          "cattypes",
+          "chickenvariant",
+          "chickenvariants",
+          "cowvariant",
+          "cowvariants",
+          "frogvariant",
+          "frogvariants",
+          "gene",
+          "genes",
+          "pigvariant",
+          "pigvariants",
+          "wolfvariant",
+          "wolfvariants",
+          "zombienautilusvariant",
+          "zombienautilusvariants",
+          "integer",
+          "integers",
+          "timespan",
+          "timespans",
+          "executable",
+          "executables",
+          "livingentity",
+          "livingentities",
+          "offlineplayer",
+          "offlineplayers",
+          "bossbar",
+          "bossbars",
+          "particle",
+          "particles",
+          "number",
+          "numbers",
+          "entity",
+          "entities",
+          "itemtype",
+          "itemtypes",
+          "entitydata",
+          "entitydatas",
+          "entitytype",
+          "entitytypes",
+          "classinfo",
+          "classinfoes",
+          "named",
+          "nameds",
+          "numbered",
+          "numbereds",
+          "blockdata",
+          "blockdatas",
+          "commandsender",
+          "commandsenders",
+          "inventoryholder",
+          "inventoryholders",
+          "metadataholder",
+          "metadataholders",
+          "itemstack",
+          "itemstacks",
+          "nameable",
+          "nameables",
+          "equippablecomponent",
+          "equippablecomponents",
+          "audience",
+          "audiences",
+          "damagecause",
+          "damagecauses",
+          "itemcomponent",
+          "itemcomponents",
+          "biome",
+          "biomes",
+          "villagertype",
+          "villagertypes",
+          "object",
+          "objects"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsValidComponent",
+      "name": "Is Valid Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%text% is a valid data component",
+        "%text% is a known data component",
+        "%text% is(n't| not) a valid data component",
+        "%text% is(n't| not) a known data component"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%string% is a valid data component"
+          },
+          {
+            "pattern": "%string% is a known data component"
+          },
+          {
+            "pattern": "%string% is(n't| not) a valid data component"
+          },
+          {
+            "pattern": "%string% is(n't| not) a known data component"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondEntityHasComponent",
+      "name": "Entity Has Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entity% has entity component %text%",
+        "%entity% doesn't have entity component %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%entity% has entity component %string%"
+          },
+          {
+            "pattern": "%entity% doesn't have entity component %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondHasDataComponent",
+      "name": "Has Data Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stack% has data component %text%",
+        "%item stack% (doesn't have|does not have) data component %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%itemstack% has data component %string%"
+          },
+          {
+            "pattern": "%itemstack% (doesn't have|does not have) data component %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondComponentEquals",
+      "name": "Component Equals",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "data component %text% of %item stack% (is|equals) %object%",
+        "data component %text% of %item stack% (isn't|is not|does not equal) %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "data component %string% of %itemstack% (is|equals) %object%"
+          },
+          {
+            "pattern": "data component %string% of %itemstack% (isn't|is not|does not equal) %object%"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCancelComponentChange",
+      "name": "Cancel Component Change",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "cancel [the] [data] component (change|modification)",
+        "cancel [the] [data] component removal"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "cancel [the] [data] component (change|modification)"
+          },
+          {
+            "pattern": "cancel [the] [data] component removal"
+          }
+        ],
+        "onlyIn": [
+          "data_component_remove",
+          "data_component_change"
+        ]
+      }
+    },
+    {
+      "id": "EffRemoveEntityComponent",
+      "name": "Remove Entity Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove entity component %text% from %entity%",
+        "reset entity component %text% of %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove entity component %string% from %entity%"
+          },
+          {
+            "pattern": "reset entity component %string% of %entity%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRemoveDataComponent",
+      "name": "Remove Data Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove data component %text% from %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove data component %string% from %itemstack%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetDataComponent",
+      "name": "Set Data Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set data component %text% of %item stack% to %texts%",
+        "set data component %text% of %item stack% to %number%",
+        "set data component %text% of %item stack% to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set data component %string% of %itemstack% to %strings%"
+          },
+          {
+            "pattern": "set data component %string% of %itemstack% to %number%"
+          },
+          {
+            "pattern": "set data component %string% of %itemstack% to %boolean%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetEntityComponent",
+      "name": "Set Entity Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set entity component %text% of %entity% to %texts%",
+        "set entity component %text% of %entity% to %number%",
+        "set entity component %text% of %entity% to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set entity component %string% of %entity% to %strings%"
+          },
+          {
+            "pattern": "set entity component %string% of %entity% to %number%"
+          },
+          {
+            "pattern": "set entity component %string% of %entity% to %boolean%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprEventComponentName",
+      "name": "Event Component Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [event-]component name",
+        "[the] [event-]data component name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [event-]component name",
+            "single": true
+          },
+          {
+            "pattern": "[the] [event-]data component name",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {},
+        "onlyIn": [
+          "data_component_remove",
+          "data_component_change"
+        ]
+      }
+    },
+    {
+      "id": "ExprKnownComponents",
+      "name": "Known Components",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all known data components",
+        "all registered data components"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all known data components",
+            "single": false
+          },
+          {
+            "pattern": "all registered data components",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEventComponentOldValue",
+      "name": "Event Component Old Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [event-]old component value",
+        "[the] [event-]previous component value"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [event-]old component value",
+            "single": true
+          },
+          {
+            "pattern": "[the] [event-]previous component value",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {},
+        "onlyIn": [
+          "data_component_remove",
+          "data_component_change"
+        ]
+      }
+    },
+    {
+      "id": "ExprEventComponentNewValue",
+      "name": "Event Component New Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [event-]new component value",
+        "[the] [event-]component value"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [event-]new component value",
+            "single": true
+          },
+          {
+            "pattern": "[the] [event-]component value",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {
+          "set": [
+            "object"
+          ]
+        },
+        "onlyIn": [
+          "data_component_change"
+        ]
+      }
+    },
+    {
+      "id": "ExprComponentCount",
+      "name": "Component Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] data component count of %item stack%",
+        "[the] number of data components of %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] data component count of %itemstack%",
+            "single": true
+          },
+          {
+            "pattern": "[the] number of data components of %itemstack%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAllDataComponents",
+      "name": "All Data Components",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all data components of %item stack%",
+        "data components of %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all data components of %itemstack%",
+            "single": false
+          },
+          {
+            "pattern": "data components of %itemstack%",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEntityComponent",
+      "name": "Entity Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity component %text% of %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "entity component %string% of %entity%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {
+          "delete": [
+            "objects"
+          ],
+          "set": [
+            "objects"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprDataComponent",
+      "name": "Data Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "data component %text% of %item stack%",
+        "[all] data component values %text% of %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "data component %string% of %itemstack%",
+            "single": true
+          },
+          {
+            "pattern": "[all] data component values %string% of %itemstack%",
+            "single": false
+          }
+        ],
+        "returns": "object",
+        "changers": {
+          "delete": [
+            "objects"
+          ],
+          "set": [
+            "objects"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprItemWithComponent",
+      "name": "Item With Component",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stack% with data component %text% set to %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%itemstack% with data component %string% set to %object%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 20,
+    "ambiguous": 0,
+    "undocumented": 20
+  }
+}

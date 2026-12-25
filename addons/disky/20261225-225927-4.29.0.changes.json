@@ -1,0 +1,1118 @@
+{
+  "formatVersion": 1,
+  "addon": "disky",
+  "generation": "20261225-225927-4.29.0",
+  "previous": "20261224-225831-4.29.0",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "category": "event",
+      "id": "user_activity_order_update_event",
+      "name": "On User Activity Order Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_boost_event",
+      "name": "On Member Boost Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_remove_event",
+      "name": "On Role Remove Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_default_thread_slowmode_update_event",
+      "name": "On Channel Default Thread Slowmode Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_avatar_update_event",
+      "name": "On User Avatar Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "message_edit",
+      "name": "On Message Edit",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_create_event",
+      "name": "On Channel Create Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "poll_vote_add",
+      "name": "On Poll Vote Add",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_parent_update_event",
+      "name": "On Channel Parent Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_cover_image_update",
+      "name": "On Scheduled Event Cover Image Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "emoji_remove",
+      "name": "On Emoji Remove",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_voice_join_event",
+      "name": "On Member Voice Join Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_default_reaction_update_event",
+      "name": "On Channel Default Reaction Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_self_deafen_event",
+      "name": "On Member Self Deafen Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_boost_tier_update",
+      "name": "On Guild Boost Tier Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_sticker_add",
+      "name": "On Guild Sticker Add",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_afk_channel_event",
+      "name": "On Guild AFK Channel Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_status_update",
+      "name": "On Scheduled Event Status Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_description_update",
+      "name": "On Scheduled Event Description Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_create",
+      "name": "On Scheduled Event Create",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_create_event",
+      "name": "On Role Create Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_name_update_event",
+      "name": "On Channel Name Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "modal_received",
+      "name": "On Modal Received",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_accept_screen_event",
+      "name": "On Member Accept Screen Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_activity_end_event",
+      "name": "On User Activity End Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_sticker_description_update",
+      "name": "On Guild Sticker Description Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "button_click",
+      "name": "On Button Click",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "message_delete",
+      "name": "On Message Delete",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "bot_join_event",
+      "name": "On Bot Join Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_default_sort_order_update_event",
+      "name": "On Channel Default Sort Order Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_delete_event",
+      "name": "On Role Delete Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "emoji_name_update",
+      "name": "On Emoji Name Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_nickname_event",
+      "name": "On Member Nickname Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "message_command",
+      "name": "On Message Command",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_boost_count_update",
+      "name": "On Guild Boost Count Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_applied_tags_update_event",
+      "name": "On Channel Applied Tags Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_delete_event",
+      "name": "On Channel Delete Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "invite_create_event",
+      "name": "On Invite Create Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "reaction_remove",
+      "name": "On Reaction Remove",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "slash_command",
+      "name": "On Slash Command",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_region_update_event",
+      "name": "On Channel Region Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_primary_guild_update_event",
+      "name": "On User Primary Guild Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_banner_event",
+      "name": "On Guild Banner Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_voice_deafen_event",
+      "name": "On Guild Voice Deafen Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_name_update_event",
+      "name": "On User Name Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_add_event",
+      "name": "On Role Add Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_nsfw_update_event",
+      "name": "On Channel NSFW Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_sticker_name_update",
+      "name": "On Guild Sticker Name Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_name_update_event",
+      "name": "On Role Name Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_topic_update_event",
+      "name": "On Channel Topic Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_archive_timestampdate_update_event",
+      "name": "On Channel Archive Timestamp/Date Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_online_status_update_event",
+      "name": "On User Online Status Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_position_update_event",
+      "name": "On Role Position Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_afk_timeout_event",
+      "name": "On Guild AFK Timeout Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_boost_time_update_event",
+      "name": "On Member Boost Time Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_name_update",
+      "name": "On Scheduled Event Name Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_owner_event",
+      "name": "On Guild Owner Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_hoisted_update_event",
+      "name": "On Role Hoisted Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "message_receive",
+      "name": "On Message Receive",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_discriminator_update_event",
+      "name": "On User Discriminator Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_avatar_event",
+      "name": "On Member Avatar Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_icon_update_event",
+      "name": "On Role Icon Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_log_entry_create_event",
+      "name": "On Guild Log Entry Create Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "bot_shutdown_event",
+      "name": "On Bot Shutdown Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_splash_event",
+      "name": "On Guild Splash Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_color_update_event",
+      "name": "On Role Color Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_sticker_tags_update",
+      "name": "On Guild Sticker Tags Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_user_limit_update_event",
+      "name": "On Channel User Limit Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_mentionable_update_event",
+      "name": "On Role Mentionable Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_join_event",
+      "name": "On Guild Join Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_ready_event",
+      "name": "On Guild Ready Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_position_update_event",
+      "name": "On Channel Position Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_sticker_available_state_update",
+      "name": "On Guild Sticker Available State Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_timeout_event",
+      "name": "On Member Timeout Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_type_update_event",
+      "name": "On Channel Type Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "string_dropdown_click_event",
+      "name": "On String Dropdown Click Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_global_name_update_event",
+      "name": "On User Global Name Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_flags_update_event",
+      "name": "On Channel Flags Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_location_update",
+      "name": "On Scheduled Event Location Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "entity_dropdown_click_event",
+      "name": "On Entity Dropdown Click Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_sticker_remove",
+      "name": "On Guild Sticker Remove",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_archived_update_event",
+      "name": "On Channel Archived Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_join_event",
+      "name": "On Member Join Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_user_remove",
+      "name": "On Scheduled Event User Remove",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_unban_event",
+      "name": "On Guild Unban Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_voice_server_mute_event",
+      "name": "On Guild Voice Server Mute Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_default_layout_update_event",
+      "name": "On Channel Default Layout Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_self_mute_event",
+      "name": "On Member Self Mute Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_leave_event",
+      "name": "On Member Leave Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "reaction_add",
+      "name": "On Reaction Add",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_start_time_update",
+      "name": "On Scheduled Event Start Time Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_voice_request_to_speak_event",
+      "name": "On Guild Voice Request To Speak Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "role_permissions_update_event",
+      "name": "On Role Permissions Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "bot_ready_event",
+      "name": "On Bot Ready Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_slowmode_update_event",
+      "name": "On Channel Slowmode Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "poll_vote_remove",
+      "name": "On Poll Vote Remove",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_delete",
+      "name": "On Scheduled Event Delete",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "emoji_roles_update",
+      "name": "On Emoji Roles Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "thread_leave_event",
+      "name": "On Thread Leave Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "automod_execution",
+      "name": "On AutoMod Execution",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "emoji_add",
+      "name": "On Emoji Add",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_auto_archive_duration_update_event",
+      "name": "On Channel Auto Archive Duration Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_voice_status_update_event",
+      "name": "On Channel Voice Status Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "slash_command_completion_event",
+      "name": "On Slash Command Completion Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_name_event",
+      "name": "On Guild Name Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_command",
+      "name": "On User Command",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_typing_event",
+      "name": "On User Typing Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_invitable_update_event",
+      "name": "On Channel Invitable Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "invite_delete_event",
+      "name": "On Invite Delete Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_bitrate_update_event",
+      "name": "On Channel Bitrate Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_voice_stream_event",
+      "name": "On Guild Voice Stream Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_icon_event",
+      "name": "On Guild Icon Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_end_time_update",
+      "name": "On Scheduled Event End Time Update",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "thread_join_event",
+      "name": "On Thread Join Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "bot_leave_event",
+      "name": "On Bot Leave Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "reaction_remove_all",
+      "name": "On Reaction Remove All",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_ban_event",
+      "name": "On Guild Ban Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "member_voice_leave_event",
+      "name": "On Member Voice Leave Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_voice_video_event",
+      "name": "On Guild Voice Video Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "channel_locked_update_event",
+      "name": "On Channel Locked Update Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "user_activity_start_event",
+      "name": "On User Activity Start Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "guild_voice_mute_event",
+      "name": "On Guild Voice Mute Event",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    },
+    {
+      "category": "event",
+      "id": "scheduled_event_user_add",
+      "name": "On Scheduled Event User Add",
+      "fields": [
+        "documented",
+        "description"
+      ]
+    }
+  ],
+  "unchanged": 622
+}

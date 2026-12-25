@@ -1,0 +1,66 @@
+{
+  "formatVersion": 1,
+  "addon": "illusion",
+  "generation": "20261225-225927-1.2.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "type",
+      "id": "tessellator",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "mesh",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "scene",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "renderpipeline",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "vertexbuffer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "indexbuffer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "screenmonitor",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'new screen monitor'"
+    },
+    {
+      "category": "type",
+      "id": "particleemitter",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'new particle emitter'"
+    },
+    {
+      "category": "type",
+      "id": "chair",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'new chair at player's location'"
+    }
+  ]
+}
