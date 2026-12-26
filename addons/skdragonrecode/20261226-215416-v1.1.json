@@ -1,0 +1,1986 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkDragonRecode",
+    "version": "1.1",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondParticleIsDirectional",
+      "name": "Particles - Is Directional",
+      "documented": true,
+      "description": [
+        "Checks whether a particle is directional."
+      ],
+      "patterns": [
+        "particle %particle% is directional",
+        "particle %particle% is not directional"
+      ],
+      "examples": [
+        "particle redstone is directional"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "particle %particle% is directional"
+          },
+          {
+            "pattern": "particle %particle% is not directional"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondEffectIsActive",
+      "name": "Particles - Effect is active",
+      "documented": true,
+      "description": [
+        "Checks whether a particle effect with a given id is active."
+      ],
+      "patterns": [
+        "particle effect id %text% is active",
+        "particle effect id %text% is not active"
+      ],
+      "examples": [
+        "particle effect id \"%player%\" is active"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "particle effect id %string% is active"
+          },
+          {
+            "pattern": "particle effect id %string% is not active"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ParticleSection",
+      "name": "Particle Section",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(create|make) [a] [new] particle (of|from|using) %particle%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(create|make) [a] [new] particle (of|from|using) %particle%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondParticleIsDirectional-2",
+      "name": "Particles - Is Directional",
+      "documented": true,
+      "description": [
+        "Checks whether a particle is directional."
+      ],
+      "patterns": [
+        "particle %particle% is colo[u]rable",
+        "particle %particle% is not colo[u]rable"
+      ],
+      "examples": [
+        "particle redstone is directional"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "particle %particle% is colo[u]rable"
+          },
+          {
+            "pattern": "particle %particle% is not colo[u]rable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondParticleRequiresData",
+      "name": "Particles - Requires material",
+      "documented": true,
+      "description": [
+        "Checks whether a particle requires material."
+      ],
+      "patterns": [
+        "particle %particle% requires material",
+        "particle %particle% does not require material"
+      ],
+      "examples": [
+        "particle redstone requires material #returns false"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "particle %particle% requires material"
+          },
+          {
+            "pattern": "particle %particle% does not require material"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ParticleEffectSection",
+      "name": "Particle Effect Section",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(create|make|register) [a] [new] particle effect %particleeffect% with id %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(create|make|register) [a] [new] particle effect %particleeffect% with id %string%"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffRemoveParticleEffects",
+      "name": "Remove particle effects",
+      "documented": true,
+      "description": [
+        "Removes all particle effects or one of a given ID name"
+      ],
+      "patterns": [
+        "(unregister|remove) particle effect [(with id|named)] %text%",
+        "(unregister|remove) all particle effects"
+      ],
+      "examples": [
+        "unregister particle effect \"%player%\"",
+        "unregister all particle effects"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(unregister|remove) particle effect [(with id|named)] %string%"
+          },
+          {
+            "pattern": "(unregister|remove) all particle effects"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffStopParticleEffects",
+      "name": "Stop particle effects",
+      "documented": true,
+      "description": [
+        "Stops all particle effects or one of a given ID name"
+      ],
+      "patterns": [
+        "stop particle effect [(with id|named)] %text%",
+        "stop all particle effects"
+      ],
+      "examples": [
+        "stop particle effect \"%player%\"",
+        "stop all particle effects"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stop particle effect [(with id|named)] %string%"
+          },
+          {
+            "pattern": "stop all particle effects"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRegisterNewParticleEffect",
+      "name": "Register new particle effect",
+      "documented": true,
+      "description": [
+        "Registers a new particle effect, once it is registered you can start or stop it using those expressions. Optionally you can also set the particles it uses however you can do this any time before or after starting the effect."
+      ],
+      "patterns": [
+        "(create|make|register) [a] [new] particle effect %particleeffect% with id %text% [using %particles%]"
+      ],
+      "examples": [
+        "register new particle effect circle with id \"%player%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(create|make|register) [a] [new] particle effect %particleeffect% with id %string% [using %-particles%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSpawnCurrentParticle",
+      "name": "Particles - Draw last created/current particle",
+      "documented": true,
+      "description": [
+        "Draws the last created particle"
+      ],
+      "patterns": [
+        "(draw|send) [the] ([last] created|current) particle (at|to) %objects% [with [a] displacement [of] %vector%] [for %players%] [delayed by %time span%] [repeat(ed|ing) (for %time span%|%number% times) with [an] interval of %time span%]"
+      ],
+      "examples": [
+        "create particle of flame:",
+        "   set count of particle to 100",
+        "   set offset of particle to vector 1, 1 and 1",
+        "draw current particle at player",
+        "#draw current particle at player repeating 100 times with an interval of 1 tick",
+        "#draw current particle at player repeating for 5 seconds with an interval of 1 tick"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(draw|send) [the] ([last] created|current) particle (at|to) %objects% [with [a] displacement [of] %-vector%] [for %-players%] [delayed by %-timespan%] [repeat(ed|ing) (for %-timespan%|%-number% times) with [an] interval of %-timespan%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffStartParticleEffect",
+      "name": "Start particle effect",
+      "documented": true,
+      "description": [
+        "Starts a particle effect of a given id name.",
+        "   - Using the sync optional makes the effect play in a synchronous runnable instead",
+        "   - Adding a delay makes the effect start later",
+        "   - The effect will play only once unless you add the repeating option",
+        "   - The repeating option will play infinitely unless the number of times option is used",
+        "   - When using repeat the interval is used to determine how fast between iterations",
+        "   - The targeting option is only used for certain effects"
+      ],
+      "patterns": [
+        "(start|run) [sync] particle effect %text% at %objects% [targeting %objects%] [delayed by %time span%] [repeat(ed|ing) [(for %time span%|%number% times)] with [an] interval of %time span%]"
+      ],
+      "examples": [
+        "start particle effect \"unique_name\" at location of player",
+        "start sync particle effect \"%player%\"",
+        "start particle effect \"%player%\" delayed by 10 ticks",
+        "start particle effect \"%player%\" repeating with an interval of 1 tick",
+        "start particle effect \"%player%\" repeating 5 times with an interval of 0 ticks",
+        "start sync particle effect \"%player%\" delayed by 10 ticks repeating 5 times with an interval of 5 ticks"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(start|run) [sync] particle effect %string% at %objects% [targeting %-objects%] [delayed by %-timespan%] [repeat(ed|ing) [(for %-timespan%|%-number% times)] with [an] interval of %-timespan%]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprCurrentParticle",
+      "name": "Particles - Current/last created particle",
+      "documented": true,
+      "description": [
+        "Gets the last created particle for use in particle sections"
+      ],
+      "patterns": [
+        "[the] ([last] created|current) particle"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] ([last] created|current) particle",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAllActiveEffectIDs",
+      "name": "Particles - All active effects",
+      "documented": true,
+      "description": [
+        "Lists all currently running effects"
+      ],
+      "patterns": [
+        "[all] active particle effects"
+      ],
+      "examples": [
+        "set {list::*} to all active particle effects"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] active particle effects",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAllParticleTypeNames",
+      "name": "All particle names",
+      "documented": true,
+      "description": [
+        "Gets a list of all particle names used in skDragon"
+      ],
+      "patterns": [
+        "[all] particle names"
+      ],
+      "examples": [
+        "all particle names"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] particle names",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAllEffectTypeNames",
+      "name": "All particle effect type names",
+      "documented": true,
+      "description": [
+        "Gets a list of all particle effect type names used in skDragon ie. circle, dot, sphere"
+      ],
+      "patterns": [
+        "[all] particle effect names"
+      ],
+      "examples": [
+        "all particle effect names"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] particle effect names",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprCurrentParticleEffectID",
+      "name": "Particles - Current/last created particle effect ID",
+      "documented": true,
+      "description": [
+        "Gets the last created particle effect ID for use in particle effect sections"
+      ],
+      "patterns": [
+        "[the] ([last] created|current) particle effect id"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] ([last] created|current) particle effect id",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewVector",
+      "name": "New Vector",
+      "documented": true,
+      "description": [
+        "Constructs a new vector either from a location/entity"
+      ],
+      "patterns": [
+        "[new] vector from %object%"
+      ],
+      "examples": [
+        "new vector from location of player",
+        "new vector from player"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[new] vector from %object%",
+            "single": true
+          }
+        ],
+        "returns": "vector",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAllParticleProperties",
+      "name": "Particles - Property",
+      "documented": true,
+      "description": [
+        "Lists any properties this particle has if any"
+      ],
+      "patterns": [
+        "[all] particle propert(y|ies) of %particle%"
+      ],
+      "examples": [
+        "set {list::*} to particle properties of redstone"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] particle propert(y|ies) of %particle%",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewColor",
+      "name": "New Color",
+      "documented": true,
+      "description": [
+        "Constructs a new color"
+      ],
+      "patterns": [
+        "[a] custom colo[u]r (using|from) ((rgb|(hsb|hsv)) %number%, %number%, %number%|hex %text%)",
+        "[a] random [%number%] colo[u]r[s] [(using|from) ((rgb|(hsb|hsv)) %number%, %number%, %number%|hex %text%|%color%)]",
+        "(darken[ed]|brighten[ed]) %color% [by %number% percent]",
+        "([a] gradient|colo[u]rs) between %colors% [with %number% steps]",
+        "(rainbow|heat|jet) (gradient|colo[u]rs) [with %number% steps]",
+        "complementary colo[u]rs of %color%"
+      ],
+      "examples": [
+        "custom color using rgb 255, 0, 0",
+        "gradient between custom color using rgb 255, 0, 0 and custom color using rgb 255, 255, 0 with 100 steps"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Color",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] custom colo[u]r (using|from) ((1¦rgb|2¦(hsb|hsv)) %-number%, %-number%, %-number%|3¦hex %-string%)",
+            "single": true
+          },
+          {
+            "pattern": "[a] random [%-number%] colo[u]r[s] [(using|from) ((1¦rgb|2¦(hsb|hsv)) %-number%, %-number%, %-number%|3¦hex %-string%|4¦%-color%)]",
+            "single": false
+          },
+          {
+            "pattern": "(1¦darken[ed]|2¦brighten[ed]) %color% [by %-number% percent]",
+            "single": true
+          },
+          {
+            "pattern": "([a] gradient|colo[u]rs) between %colors% [with %-number% steps]",
+            "single": false
+          },
+          {
+            "pattern": "(1¦rainbow|2¦heat|3¦jet) (gradient|colo[u]rs) [with %-number% steps]",
+            "single": false
+          },
+          {
+            "pattern": "complementary colo[u]rs of %color%",
+            "single": false
+          }
+        ],
+        "returns": "color",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEffectRotationalVelocity",
+      "name": "Particles - Effect rotation vector",
+      "documented": true,
+      "description": [
+        "Rotates specific effects using a vector, requires auto rotation expression for the effect be set to true"
+      ],
+      "patterns": [
+        "[the] rotation vector of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] rotation vector",
+        "rotation vector of [the] [particle] effect"
+      ],
+      "examples": [
+        "set rotation vector of effect \"uniqueID\" to vector 20, 50 and 100"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] rotation vector of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] rotation vector",
+            "single": true
+          },
+          {
+            "pattern": "rotation vector of [the] [particle] effect"
+          }
+        ],
+        "returns": "vector",
+        "changers": {
+          "set": [
+            "vector"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectDisplacement",
+      "name": "Particles - Vector displacement",
+      "documented": true,
+      "description": [
+        "Sets or gets the displacement of a given particle effect from its location"
+      ],
+      "patterns": [
+        "[the] displacement [vector] of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] displacement [vector]",
+        "displacement [vector] of [the] [particle] effect"
+      ],
+      "examples": [
+        "set displacement vector of effect \"uniqueID\" to vector 0, 1 and 0"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] displacement [vector] of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] displacement [vector]",
+            "single": true
+          },
+          {
+            "pattern": "displacement [vector] of [the] [particle] effect"
+          }
+        ],
+        "returns": "vector",
+        "changers": {
+          "set": [
+            "vector"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectRotation",
+      "name": "Particles - Effect rotation axis",
+      "documented": true,
+      "description": [
+        "Rotates specific effects using a vector"
+      ],
+      "patterns": [
+        "[the] rotation axis of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] rotation axis",
+        "rotation axis of [the] [particle] effect"
+      ],
+      "examples": [
+        "set rotation axis of effect \"uniqueID\" to {_v}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] rotation axis of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] rotation axis",
+            "single": true
+          },
+          {
+            "pattern": "rotation axis of [the] [particle] effect"
+          }
+        ],
+        "returns": "vector",
+        "changers": {
+          "set": [
+            "vector"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectLocationFromVector",
+      "name": "Particles - Vector location",
+      "documented": true,
+      "description": [],
+      "patterns": [
+        "[the] location (from|as) vector of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] location (from|as) vector",
+        "location (from|as) vector of [the] [particle] effect"
+      ],
+      "examples": [
+        "set vector location of effect \"uniqueID\" to {_v}",
+        "add {_v} to vector location of effect \"uniqueID\"",
+        "remove {_v} from vector location of effect \"uniqueID\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] location (from|as) vector of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] location (from|as) vector",
+            "single": true
+          },
+          {
+            "pattern": "location (from|as) vector of [the] [particle] effect"
+          }
+        ],
+        "returns": "vector",
+        "changers": {
+          "add": [
+            "vector"
+          ],
+          "delete": [],
+          "remove": [
+            "vector"
+          ],
+          "remove_all": [],
+          "reset": [],
+          "set": [
+            "vector"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectRotateWithPlayer",
+      "name": "Particles - Auto yaw",
+      "documented": true,
+      "description": [
+        "Make certain particle effects turn with the player or turn to face the player(depending on the effect type)"
+      ],
+      "patterns": [
+        "[the] auto face of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] auto face",
+        "auto face of [the] [particle] effect"
+      ],
+      "examples": [
+        "set auto face of effect \"uniqueID\" to true"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] auto face of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] auto face",
+            "single": true
+          },
+          {
+            "pattern": "auto face of [the] [particle] effect"
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectAllPlayers",
+      "name": "Particles - Clientside/visible players of effect",
+      "documented": true,
+      "description": [
+        "Gets, sets, adds to and removes from the list of players able to see an effect, if the list is deleted all players can see the effect"
+      ],
+      "patterns": [
+        "[the] [(clientside|visible)] player[s] of [the] [particle] effect %texts%",
+        "[particle] effect %texts%'[s] [(clientside|visible)] player[s]",
+        "[(clientside|visible)] player[s] of [the] [particle] effect"
+      ],
+      "examples": [
+        "set {_players::*} to players of effect \"uniqueid\"",
+        "set clientside players of effect \"uniqueid\" to {_players::*}",
+        "add player to clientside players of effect \"uniqueid\"",
+        "remove player from clientside players of effect \"uniqueid\"",
+        "delete clientside players of effect \"uniqueid\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [(clientside|visible)] player[s] of [the] [particle] effect %strings%",
+            "single": false
+          },
+          {
+            "pattern": "[particle] effect %strings%'[s] [(clientside|visible)] player[s]",
+            "single": false
+          },
+          {
+            "pattern": "[(clientside|visible)] player[s] of [the] [particle] effect"
+          }
+        ],
+        "returns": "player",
+        "changers": {
+          "add": [
+            "players"
+          ],
+          "delete": [
+            "players"
+          ],
+          "remove": [
+            "players"
+          ],
+          "remove_all": [
+            "players"
+          ],
+          "reset": [
+            "players"
+          ],
+          "set": [
+            "players"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectSolidMode",
+      "name": "Particles - Effect solid mode",
+      "documented": true,
+      "description": [
+        "Some effects particles can either appear solid or moves along its path, such as the circle or other simple effects."
+      ],
+      "patterns": [
+        "[the] solid [mode] of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] solid [mode]",
+        "solid [mode] of [the] [particle] effect"
+      ],
+      "examples": [
+        "set solid mode of effect \"uniqueID\" to true"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] solid [mode] of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] solid [mode]",
+            "single": true
+          },
+          {
+            "pattern": "solid [mode] of [the] [particle] effect"
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectWingProperies",
+      "name": "Particles - Wing effect properties",
+      "documented": true,
+      "description": [
+        "Get or set the angle, flap range and flap step of a wing effect",
+        " - Flap range is how far the wings will flap back and forth, default is 20",
+        " - Flap step is how fast the wings flap, default is 0.3"
+      ],
+      "patterns": [
+        "[the] wing (angle|flap range|flap step) of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] wing (angle|flap range|flap step)",
+        "wing (angle|flap range|flap step) of [the] [particle] effect"
+      ],
+      "examples": [
+        "set wing angle of effect \"uniqueID\" to 10",
+        "set wing flap range of effect \"uniqueID\" to 10",
+        "set wing flap step of effect \"uniqueID\" to 1"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] wing (1¦angle|2¦flap range|3¦flap step) of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] wing (1¦angle|2¦flap range|3¦flap step)",
+            "single": true
+          },
+          {
+            "pattern": "wing (1¦angle|2¦flap range|3¦flap step) of [the] [particle] effect"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectOrbitProperties",
+      "name": "Particles - Effect orbit properties",
+      "documented": true,
+      "description": [
+        "Get or set the orbit radius or density of an effect that uses this property"
+      ],
+      "patterns": [
+        "[the] orbit (radius|density) of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] orbit (radius|density)",
+        "orbit (radius|density) of [the] [particle] effect"
+      ],
+      "examples": [
+        "set orbit radius of effect \"uniqueID\" to 3.0",
+        "set orbit density of effect \"uniqueID\" to 50"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] orbit (1¦radius|2¦density) of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] orbit (1¦radius|2¦density)",
+            "single": true
+          },
+          {
+            "pattern": "orbit (1¦radius|2¦density) of [the] [particle] effect"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectFill",
+      "name": "Particles - Effect fill",
+      "documented": true,
+      "description": [
+        "Some effects particles can fill to a solid shape, such as the circle or other simple effects."
+      ],
+      "patterns": [
+        "[the] fill of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] fill",
+        "fill of [the] [particle] effect"
+      ],
+      "examples": [
+        "set fill of effect \"uniqueID\" to true"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] fill of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] fill",
+            "single": true
+          },
+          {
+            "pattern": "fill of [the] [particle] effect"
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectLocation",
+      "name": "Particles - Location",
+      "documented": true,
+      "description": [
+        "Similar to the location vector expression this one instead sets the location from either another location or an entity. Adding and removing locations instead of to the location"
+      ],
+      "patterns": [
+        "[the] location[s] of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] location[s]",
+        "location[s] of [the] [particle] effect"
+      ],
+      "examples": [
+        "set location of effect \"uniqueID\" to location of player"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] location[s] of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] location[s]",
+            "single": true
+          },
+          {
+            "pattern": "location[s] of [the] [particle] effect"
+          }
+        ],
+        "returns": "object",
+        "changers": {
+          "add": [
+            "objects"
+          ],
+          "remove": [
+            "objects"
+          ],
+          "reset": [
+            "objects"
+          ],
+          "set": [
+            "objects"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectRotationXYZ",
+      "name": "Particles - Rotation XYZ values",
+      "documented": true,
+      "description": [
+        "Rotates specific effects using a specific x, y, z values",
+        "This allows you to set the x, y or z value individually without changing the other values"
+      ],
+      "patterns": [
+        "[the] (x|y|z) rotation value of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] (x|y|z) rotation value",
+        "(x|y|z) rotation value of [the] [particle] effect"
+      ],
+      "examples": [
+        "set the x rotation value of the particle effect \"uniqueID\" to 1.7"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (1¦x|2¦y|3¦z) rotation value of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] (1¦x|2¦y|3¦z) rotation value",
+            "single": true
+          },
+          {
+            "pattern": "(1¦x|2¦y|3¦z) rotation value of [the] [particle] effect"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectRotate",
+      "name": "Particles - Auto rotation",
+      "documented": true,
+      "description": [
+        "If an effect uses this it makes the effect rotate using the rotation vector expression"
+      ],
+      "patterns": [
+        "[the] auto rotation of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] auto rotation",
+        "auto rotation of [the] [particle] effect"
+      ],
+      "examples": [
+        "set auto rotation of effect \"uniqueID\" to true"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] auto rotation of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] auto rotation",
+            "single": true
+          },
+          {
+            "pattern": "auto rotation of [the] [particle] effect"
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectSwing",
+      "name": "Particles - Effect swing",
+      "documented": true,
+      "description": [
+        "Makes the effect run back and forth once it reaches its density"
+      ],
+      "patterns": [
+        "[the] (swing|oscillate) of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] (swing|oscillate)",
+        "(swing|oscillate) of [the] [particle] effect"
+      ],
+      "examples": [
+        "set swing of effect \"uniqueID\" to true"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (swing|oscillate) of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] (swing|oscillate)",
+            "single": true
+          },
+          {
+            "pattern": "(swing|oscillate) of [the] [particle] effect"
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectReverse",
+      "name": "Particles - Effect reverse",
+      "documented": true,
+      "description": [
+        "Makes the effect run in reverse"
+      ],
+      "patterns": [
+        "[the] reverse of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] reverse",
+        "reverse of [the] [particle] effect"
+      ],
+      "examples": [
+        "set reverse of effect \"uniqueID\" to true"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] reverse of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] reverse",
+            "single": true
+          },
+          {
+            "pattern": "reverse of [the] [particle] effect"
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectStyle",
+      "name": "Particles - Effect style",
+      "documented": true,
+      "description": [
+        "Get or set the style number of an effect returns 1 if that effect only has one style"
+      ],
+      "patterns": [
+        "[the] style of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] style",
+        "style of [the] [particle] effect"
+      ],
+      "examples": [
+        "set style of effect \"uniqueID\" to 2"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] style of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] style",
+            "single": true
+          },
+          {
+            "pattern": "style of [the] [particle] effect"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectOrbitVelocity",
+      "name": "Particles - Effect orbit axis",
+      "documented": true,
+      "description": [
+        "Makes an effect orbit around an axis"
+      ],
+      "patterns": [
+        "[the] orbit axis of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] orbit axis",
+        "orbit axis of [the] [particle] effect"
+      ],
+      "examples": [
+        "set orbit axis of effect \"uniqueID\" to vector 20, 50 and 100"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] orbit axis of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] orbit axis",
+            "single": true
+          },
+          {
+            "pattern": "orbit axis of [the] [particle] effect"
+          }
+        ],
+        "returns": "vector",
+        "changers": {
+          "set": [
+            "vector"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprParticleSpeed",
+      "name": "Particles - Particle speed",
+      "documented": true,
+      "description": [
+        "Some particle types have a speed option that changes how the particle moves along its preset path"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle speed of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle speed",
+        "[%number%(st|nd|rd|th)] particle speed of [the] [particle] effect",
+        "speed of [the] particle",
+        "particle speed"
+      ],
+      "examples": [
+        "set particle speed of effect \"uniqueID\" to .05"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle speed of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle speed",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle speed of [the] [particle] effect"
+          },
+          {
+            "pattern": "speed of [the] particle"
+          },
+          {
+            "pattern": "particle speed"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectRadius",
+      "name": "Particles - Effect radius",
+      "documented": true,
+      "description": [
+        "Sets or gets the radius of most effects",
+        "Also used for parametric equation effect types as well(can use negative numbers)"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] radius [(start|end|step amount)] of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] radius [(start|end|step amount)]",
+        "[%number%(st|nd|rd|th)] radius [(start|end|step amount)] of [the] [particle] effect"
+      ],
+      "examples": [
+        "set radius of effect \"uniqueID\" to 2"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] radius [(1¦start|2¦end|3¦step amount)] of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] radius [(1¦start|2¦end|3¦step amount)]",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] radius [(1¦start|2¦end|3¦step amount)] of [the] [particle] effect"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectDensity",
+      "name": "Particles - Effect density",
+      "documented": true,
+      "description": [
+        "Get or set the density of an effect if it has this property"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] density of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] density",
+        "[%number%(st|nd|rd|th)] density of [the] [particle] effect"
+      ],
+      "examples": [
+        "set 1st density of effect \"uniqueID\" to 20"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] density of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] density",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] density of [the] [particle] effect"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprParticleOffsetXYZ",
+      "name": "Particles - Offset XYZ values",
+      "documented": true,
+      "description": [
+        "Similar to the other particle offset expression this one lets you change the individual x, y or z values separately"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle (x|y|z) offset value of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle (x|y|z) offset value",
+        "[%number%(st|nd|rd|th)] particle (x|y|z) offset value of [the] [particle] effect",
+        "(x|y|z) offset value of [the] particle",
+        "particle (x|y|z) offset value"
+      ],
+      "examples": [
+        "set the 1st particle x offset value of the particle effect \"uniqueID\" to 1.7"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle (1¦x|2¦y|3¦z) offset value of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle (1¦x|2¦y|3¦z) offset value",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle (1¦x|2¦y|3¦z) offset value of [the] [particle] effect"
+          },
+          {
+            "pattern": "(1¦x|2¦y|3¦z) offset value of [the] particle"
+          },
+          {
+            "pattern": "particle (1¦x|2¦y|3¦z) offset value"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprParticleColors",
+      "name": "Particles - Colors",
+      "documented": true,
+      "description": [
+        "Gets and sets a single color or list of colors from one of the particles of a particle effect"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle colo[u]r of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle colo[u]r",
+        "[%number%(st|nd|rd|th)] particle colo[u]r of [the] [particle] effect",
+        "colo[u]r of [the] particle",
+        "particle colo[u]r"
+      ],
+      "examples": [
+        "set the 1st particle color of the particle effect \"uniqueID\" to custom color using rgb 255, 255, 0",
+        "set the 2nd particle color of the particle effect \"uniqueID\" to custom color using rgb 255, 255, 0 and custom color using rgb 255, 0, 255 and custom color using rgb 255, 0, 0",
+        "set the 3rd particle color of the particle effect \"uniqueID\" to gradient between custom color using rgb 255, 0, 0 and custom color using rgb 255, 255, 0 with 100 steps"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Color",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle colo[u]r of [the] [particle] effect %string%",
+            "single": false
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle colo[u]r",
+            "single": false
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle colo[u]r of [the] [particle] effect"
+          },
+          {
+            "pattern": "colo[u]r of [the] particle"
+          },
+          {
+            "pattern": "particle colo[u]r"
+          }
+        ],
+        "returns": "color",
+        "changers": {
+          "add": [
+            "colors"
+          ],
+          "delete": [
+            "colors"
+          ],
+          "remove": [
+            "colors"
+          ],
+          "remove_all": [
+            "colors"
+          ],
+          "reset": [
+            "colors"
+          ],
+          "set": [
+            "colors"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprParticleMaterial",
+      "name": "Particles - Material type",
+      "documented": true,
+      "description": [
+        "Certain particles allow you to change the material type they use ie. blockcrack etc.."
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle material of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle material",
+        "[%number%(st|nd|rd|th)] particle material of [the] [particle] effect",
+        "material of [the] particle",
+        "particle material"
+      ],
+      "examples": [
+        "set particle material of effect \"uniqueID\" to dirt block"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle material of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle material",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle material of [the] [particle] effect"
+          },
+          {
+            "pattern": "material of [the] particle"
+          },
+          {
+            "pattern": "particle material"
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {
+          "set": [
+            "itemstack"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprParticleOffset",
+      "name": "Particles - Offset vector",
+      "documented": true,
+      "description": [
+        "This property works best when the amount of particles is more than 1, it makes the particle offset randomly between the start location and the offset value"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle offset [vector] of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle offset [vector]",
+        "[%number%(st|nd|rd|th)] particle offset [vector] of [the] [particle] effect",
+        "offset [vector] of [the] particle",
+        "particle offset [vector]"
+      ],
+      "examples": [
+        "set the 1st particle offset of the particle effect \"uniqueID\" to {_v}"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle offset [vector] of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle offset [vector]",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle offset [vector] of [the] [particle] effect"
+          },
+          {
+            "pattern": "offset [vector] of [the] particle"
+          },
+          {
+            "pattern": "particle offset [vector]"
+          }
+        ],
+        "returns": "vector",
+        "changers": {
+          "set": [
+            "vector"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprParticleColorRGB",
+      "name": "Particles - Color RGB values",
+      "documented": true,
+      "description": [
+        "Gets the current color of a particle, setting a color with this expression will make it a solid color"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle (r[ed]|g[reen]|b[lue]) value of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle (r[ed]|g[reen]|b[lue]) value",
+        "[%number%(st|nd|rd|th)] particle (r[ed]|g[reen]|b[lue]) value of [the] [particle] effect",
+        "(r[ed]|g[reen]|b[lue]) value of [the] particle",
+        "particle (r[ed]|g[reen]|b[lue]) value"
+      ],
+      "examples": [
+        "set the 1st particle red value of the particle effect \"uniqueID\" to 255"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle (1¦r[ed]|2¦g[reen]|3¦b[lue]) value of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle (1¦r[ed]|2¦g[reen]|3¦b[lue]) value",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle (1¦r[ed]|2¦g[reen]|3¦b[lue]) value of [the] [particle] effect"
+          },
+          {
+            "pattern": "(1¦r[ed]|2¦g[reen]|3¦b[lue]) value of [the] particle"
+          },
+          {
+            "pattern": "particle (1¦r[ed]|2¦g[reen]|3¦b[lue]) value"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprParticleType",
+      "name": "Particles - Particle type",
+      "documented": true,
+      "description": [
+        "Gets or sets the particle type used. Some data may be lost, for example if you change the particle type from Colorable to Normal it will lose its color data"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle type of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle type",
+        "[%number%(st|nd|rd|th)] particle type of [the] [particle] effect",
+        "type of [the] particle",
+        "particle type"
+      ],
+      "examples": [
+        "set particle type of effect \"uniqueID\" to dust",
+        "set the 1st particle type of the particle effect \"uniqueID\" to dust"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "bukkit particle",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle type of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle type",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle type of [the] [particle] effect"
+          },
+          {
+            "pattern": "type of [the] particle"
+          },
+          {
+            "pattern": "particle type"
+          }
+        ],
+        "returns": "bukkitparticle",
+        "changers": {
+          "set": [
+            "bukkitparticle"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprParticleCount",
+      "name": "Particles - Particle amount/count",
+      "documented": true,
+      "description": [
+        "The amount of a single particle type to be displayed"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle (amount|count) of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle (amount|count)",
+        "[%number%(st|nd|rd|th)] particle (amount|count) of [the] [particle] effect",
+        "(amount|count) of [the] particle",
+        "particle (amount|count)"
+      ],
+      "examples": [
+        "set particle amount of effect \"uniqueID\" to 20"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle (amount|count) of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle (amount|count)",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle (amount|count) of [the] [particle] effect"
+          },
+          {
+            "pattern": "(amount|count) of [the] particle"
+          },
+          {
+            "pattern": "particle (amount|count)"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectParticle",
+      "name": "Particles - Particle type",
+      "documented": true,
+      "description": [
+        "Gets or sets the particles in an effect, some effects have more than one particle"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle",
+        "[%number%(st|nd|rd|th)] particle of [the] [particle] effect"
+      ],
+      "examples": [
+        "set 3rd particle of effect \"uniqueID\" to flame"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle of [the] [particle] effect"
+          }
+        ],
+        "returns": "object",
+        "changers": {
+          "add": [],
+          "delete": [],
+          "remove": [],
+          "remove_all": [],
+          "reset": [],
+          "set": [
+            "object"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectRadiusTypes",
+      "name": "Particles - Effect radius types",
+      "documented": true,
+      "description": [
+        "Sets or gets the radius types that are active for the effects use them",
+        "Oscillation/swing makes the effects radius \"swing\" back and forth between the start and end radius values",
+        "Repeat makes the radius reset to the start radius when it reaches the end or vise versa in reverse",
+        "Both of these options require that start and end radius properties be set",
+        "Setting either oscillation or repeat will disable the other if it is enabled"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] radius ((oscillation|swing)|repeat) of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] radius ((oscillation|swing)|repeat)",
+        "[%number%(st|nd|rd|th)] radius ((oscillation|swing)|repeat) of [the] [particle] effect"
+      ],
+      "examples": [
+        "set radius oscillation of effect \"uniqueID\" to true",
+        "set radius repeat of effect \"uniqueID\" to true"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] radius (1¦(oscillation|swing)|2¦repeat) of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] radius (1¦(oscillation|swing)|2¦repeat)",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] radius (1¦(oscillation|swing)|2¦repeat) of [the] [particle] effect"
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprEffectExtra",
+      "name": "Particles - Effect extra value",
+      "documented": true,
+      "description": [
+        "Get or set the extra value of an effect if it has this property. To learn more please see the individual particle effects!"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] extra [value] of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] extra [value]",
+        "[%number%(st|nd|rd|th)] extra [value] of [the] [particle] effect"
+      ],
+      "examples": [
+        "set extra value of effect \"uniqueID\" to 20"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] extra [value] of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] extra [value]",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] extra [value] of [the] [particle] effect"
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprParticleDirection",
+      "name": "Particles - Particle Direction",
+      "documented": true,
+      "description": [
+        "Some particle types have a direction option that changes how the particle moves along its preset path"
+      ],
+      "patterns": [
+        "[the] [%number%(st|nd|rd|th)] particle direction of [the] [particle] effect %text%",
+        "[particle] effect %text%'[s] [%number%(st|nd|rd|th)] particle direction",
+        "[%number%(st|nd|rd|th)] particle direction of [the] [particle] effect",
+        "direction of [the] particle",
+        "particle direction"
+      ],
+      "examples": [
+        "set particle direction of \"uniqueID\" to vector from player"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Vector",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [%-number%(st|nd|rd|th)] particle direction of [the] [particle] effect %string%",
+            "single": true
+          },
+          {
+            "pattern": "[particle] effect %string%'[s] [%-number%(st|nd|rd|th)] particle direction",
+            "single": true
+          },
+          {
+            "pattern": "[%-number%(st|nd|rd|th)] particle direction of [the] [particle] effect"
+          },
+          {
+            "pattern": "direction of [the] particle"
+          },
+          {
+            "pattern": "particle direction"
+          }
+        ],
+        "returns": "vector",
+        "changers": {
+          "set": [
+            "vector"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "hiddenTypes": [
+    {
+      "codeName": "particleeffect",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "astroid",
+          "atom",
+          "band",
+          "blackhole",
+          "circle",
+          "dragon breath",
+          "dragon_breath",
+          "ellipse",
+          "epicycloid",
+          "heart",
+          "hypocycloid",
+          "hypotrochoid",
+          "lasers",
+          "lightning",
+          "lissajous",
+          "meteor",
+          "nyan cat",
+          "nyan_cat",
+          "planet",
+          "rings",
+          "sphere",
+          "spherical wave",
+          "spherical_wave",
+          "spiral",
+          "spiral circle",
+          "spiral_circle",
+          "spirograph",
+          "target arc",
+          "target lightning",
+          "target line",
+          "target_arc",
+          "target_lightning",
+          "target_line",
+          "tornado",
+          "wings"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 50,
+    "ambiguous": 0,
+    "undocumented": 2
+  }
+}

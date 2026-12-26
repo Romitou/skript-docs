@@ -1,0 +1,333 @@
+{
+  "formatVersion": 1,
+  "addon": "skhttp",
+  "generation": "20261226-215416-v1.6.1",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondJsonHas",
+      "status": "refused",
+      "context": "on load",
+      "error": "The return statement cannot be used here"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsHttpClientTerminated",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsInputOutputClosed",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: if output is input closed"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloseHttpClient",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffWebsocketAbort",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendWebsocketRequest",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendDiscordWebhook",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDownloadFile",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveServerEndpoint",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffServerLifecycle",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffWebsocketSendStatus",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffExchangeRespond",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffJsonEdit",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastResponse",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastHttpContext",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastHttpExchange",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastHttpServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventResponse",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastWebsocket",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHttpClient",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'a new http client.'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventExchange",
+      "status": "refused",
+      "context": "on load",
+      "error": "'httpexchange' can not be used outside of Create Endpoint Event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewHttpServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewJson",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExchangeAttribute",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadersByKey",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedField",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set {_field} to field with text \"Hi\" and with url \"https://aabss.lol\" and with icon \"https://aabss.lol/assets/aabss.jpg\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedFooter",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetJson",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParameterByKey",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmbedAuthor",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVersion",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMethod",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStatusCode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBody",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExchangeProtocol",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPreviousResponse",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHttpContextServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHttpAddress",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURL",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHttpContextPath",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecWebhookBuilder",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecEmbedBuilder",
+      "status": "refused",
+      "context": "on load",
+      "error": "'true' is not a text"
+    },
+    {
+      "category": "section",
+      "id": "SecRequestBuilder",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecHttpClientBuilder",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.NullPointerException: Cannot invoke \"ch.njol.skript.config.SectionNode.iterator()\" because \"node\" is null"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateEndpoint",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecWebsocketRequestBuilder",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 1 tab, but found 2 tabs"
+    },
+    {
+      "category": "section",
+      "id": "EffSecSendHttpRequest",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "websocket_error_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "websocket_binary_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "websocket_ping_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "websocket_open_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "websocket_pong_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "websocket_text_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "websocket_close_event",
+      "status": "accepted"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "addon": "skematic",
+  "generation": "20261226-215416-v3.0.5",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffSave",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPaste",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinecraftVersion",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDimensions",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

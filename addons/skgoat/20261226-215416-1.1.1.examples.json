@@ -1,0 +1,63 @@
+{
+  "formatVersion": 1,
+  "addon": "skgoat",
+  "generation": "20261226-215416-1.1.1",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondInvClickEvent",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondInvDragEvent",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "exprBlockSpread",
+      "status": "refused",
+      "error": "There's no command sender in an on block spread event"
+    },
+    {
+      "category": "expression",
+      "id": "exprInvInstantMove",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "exprDragSlots",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "exprNextChunk",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "exprChunksBetween",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "exprChunksEdge",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: loop-value"
+    },
+    {
+      "category": "event",
+      "id": "inventory_instant_move",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "once_at_specific_time",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: once at 6:00"
+    }
+  ]
+}

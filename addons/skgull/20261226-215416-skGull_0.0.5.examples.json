@@ -1,0 +1,108 @@
+{
+  "formatVersion": 1,
+  "addon": "skgull",
+  "generation": "20261226-215416-skGull_0.0.5",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsVisible",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondInZone",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteZone",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAIControl",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: enable the ai of all zombies in radius 10"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeDull",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakeShiny",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntityDoorPower",
+      "status": "refused",
+      "context": "on load",
+      "error": "'all zombies' can only be a single entity, not more."
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateZone",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: create a new  zone named \"Sector-7\" from {loc1} to {loc2}"
+    },
+    {
+      "category": "effect",
+      "id": "EffPathfind",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetEntityPath",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEntityPatrol",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSphereRaycast",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffEmitSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAnimateArmorStand",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllZones",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitPart",
+      "status": "refused",
+      "error": "There are multiple command senders in an on player look at entity event. You must define which command sender to use."
+    }
+  ]
+}

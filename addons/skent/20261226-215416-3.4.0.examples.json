@@ -1,0 +1,318 @@
+{
+  "formatVersion": 1,
+  "addon": "skent",
+  "generation": "20261226-215416-3.4.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondZipIsEncrypted",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileExists",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsReadable",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsDir",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsWritable",
+      "status": "refused",
+      "error": "Can't compare a types.path with 'writable file'"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsSystem",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsWritable-2",
+      "status": "refused",
+      "error": "Can't compare a types.path with 'writable file'"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsHidden",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondProcessIsAlive",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsArchive",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsFile",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsExecutable",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffFetch",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffProcessDestroy",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteFileDir",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffAppendFile",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffRenameFileDir",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateFileDir",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffMoveFileDir",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCopyFileDir",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffDownloadFile",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffExecuteFile",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffInsertLine",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffZipFileDir",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnzipFileDir",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFetchedUrlContent",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFileDirectory",
+      "status": "refused",
+      "error": "file/directory \"plugins/Skript/scripts/test1.txt\" can't have anything removed from it"
+    },
+    {
+      "category": "expression",
+      "id": "ExprContent",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessWithPid",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLine",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllFileDirectory",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFileName",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: broadcast \"The name of the config file is %{_path}%\" (of course lol)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprExtension",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnallocatedSpace",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastModified",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessPid",
+      "status": "refused",
+      "error": "There's only one types.processe in an on file executed event. Did you mean 'event-types.processe'?"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTotalSpace",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAbsolutePath",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCreatedAt",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUsableSpace",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOwner",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessOutput",
+      "status": "refused",
+      "error": "There's only one types.processe in an on file executed event. Did you mean 'event-types.processe'?"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParent",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastAccess",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNormalizePath",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSize",
+      "status": "refused",
+      "error": "The expression 'file/directory \"plugins/Skript/config.sk\"' returns the following types that do not have the size property: types.path"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_changed",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_unziped",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_deleted",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_copied",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "file_execution_completed",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_renamed",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_created",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "file_fetched",
+      "status": "refused",
+      "error": "There's no types.path in an on file fetched event."
+    },
+    {
+      "category": "event",
+      "id": "file_downloaded",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_ziped",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "filedirectory_moved",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "file_executed",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "watch_filedirectory",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "cron_task",
+      "status": "accepted"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "formatVersion": 1,
+  "addon": "skdragonrecode",
+  "generation": "20261226-215416-v1.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondParticleIsDirectional",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: particle redstone is directional"
+    },
+    {
+      "category": "condition",
+      "id": "CondEffectIsActive",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondParticleIsDirectional-2",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: particle redstone is directional"
+    },
+    {
+      "category": "condition",
+      "id": "CondParticleRequiresData",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: particle redstone requires material"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveParticleEffects",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopParticleEffects",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterNewParticleEffect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnCurrentParticle",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: create particle of flame"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartParticleEffect",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: start sync particle effect \"%player%\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllActiveEffectIDs",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllParticleTypeNames",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: all particle names"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllEffectTypeNames",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: all particle effect names"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewVector",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: new vector from location of player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllParticleProperties",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'particle properties of redstone'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewColor",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: custom color using rgb 255, 0, 0"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotationalVelocity",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectDisplacement",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectLocationFromVector",
+      "status": "refused",
+      "context": "on load",
+      "error": "the location(s) of effect \"uniqueID\" is not a direction"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotateWithPlayer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectAllPlayers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectSolidMode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectWingProperies",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectOrbitProperties",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectFill",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectLocation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotationXYZ",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRotate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectSwing",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectReverse",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectStyle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectOrbitVelocity",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleSpeed",
+      "status": "refused",
+      "context": "on load",
+      "error": "the particle speed of effect \"uniqueID\" can't be set to '.05' because the latter is not a number"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRadius",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectDensity",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleOffsetXYZ",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleColors",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleMaterial",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleOffset",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleColorRGB",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleType",
+      "status": "refused",
+      "context": "on load",
+      "error": "the particle type of effect \"uniqueID\" can't be set to 'dust' because the latter is not a bukkit particle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleCount",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectParticle",
+      "status": "refused",
+      "context": "on load",
+      "error": "the particle of effect \"uniqueID\" can't be set to 'flame' because the latter is not an object"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectRadiusTypes",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEffectExtra",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprParticleDirection",
+      "status": "refused",
+      "context": "on load",
+      "error": "\"uniqueID\" is not a living entity"
+    }
+  ]
+}

@@ -3,8 +3,52 @@
   "slug": "skelocity",
   "name": "Skelocity",
   "repo": "TyladYT/Skelocity",
-  "latest": "20261129-193350-1.1",
+  "latest": "20261226-215416-1.1",
   "generations": [
+    {
+      "id": "20261226-215416-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "Release 1.1 (Experimental)",
+        "url": "https://github.com/TyladYT/Skelocity/releases/tag/1.1",
+        "publishedAt": "2025-11-14T22:07:12Z"
+      },
+      "assetId": 316552019,
+      "assetName": "Skelocity-1.0.jar",
+      "jarUrl": "https://github.com/TyladYT/Skelocity/releases/download/1.1/Skelocity-1.0.jar",
+      "jarSha256": "0f0045172c6adc69ecd6aef9bcbe1b496801e6aae471b17ddfd019a85f341367",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-215416-1.1.json",
+      "changes": "20261226-215416-1.1.changes.json",
+      "changeSummary": {
+        "previous": "20261129-193350-1.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 6
+      },
+      "syntaxCount": 6,
+      "plugin": {
+        "name": "Skelocity",
+        "version": "1.1-EXPERIMENTAL",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-26T21:54:16Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-193350-1.1",
       "release": {

@@ -3,8 +3,61 @@
   "slug": "skgull",
   "name": "skGull",
   "repo": "SerratedGull401/skGull",
-  "latest": "20261129-193350-skGull_0.0.5",
+  "latest": "20261226-215416-skGull_0.0.5",
   "generations": [
+    {
+      "id": "20261226-215416-skGull_0.0.5",
+      "release": {
+        "tag": "skGull_0.0.5",
+        "name": "skGull 0.0.5",
+        "url": "https://github.com/SerratedGull401/skGull/releases/tag/skGull_0.0.5",
+        "publishedAt": "2026-03-20T18:55:30Z"
+      },
+      "assetId": 378114513,
+      "assetName": "skGull-0.0.5.jar",
+      "jarUrl": "https://github.com/SerratedGull401/skGull/releases/download/skGull_0.0.5/skGull-0.0.5.jar",
+      "jarSha256": "004a03ff380a48f58620e1e40ab377e4352641bd1857d6fcf6e16839ce94734b",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-215416-skGull_0.0.5.json",
+      "changes": "20261226-215416-skGull_0.0.5.changes.json",
+      "changeSummary": {
+        "previous": "20261129-193350-skGull_0.0.5",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 29
+      },
+      "examples": "20261226-215416-skGull_0.0.5.examples.json",
+      "exampleSummary": {
+        "accepted": 12,
+        "refused": 4,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 29,
+      "plugin": {
+        "name": "skGull",
+        "version": "0.0.3",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-26T21:54:16Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-193350-skGull_0.0.5",
       "release": {

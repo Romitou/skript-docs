@@ -1,0 +1,140 @@
+{
+  "formatVersion": 1,
+  "addon": "skemail",
+  "generation": "20261226-215416-2.0",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffDisconnection",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffConnection",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendEmail",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastEmailCreated",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprService",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastEmailSent",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastConnection",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmail",
+      "status": "refused",
+      "context": "on load",
+      "error": "You can only use the 'email' expression inside a 'create message' section"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReceiversOfEmail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAuthorsOfEmail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastEmails",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAttachFilesOfEmail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIMAPPortOfService",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: make new email service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBodyOfEmail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIMAPAddressOfService",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: make new email service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNameOfService",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: make new email service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSentDateOfEmail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSMTPPortOfService",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: make new email service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSMTPAddressOfService",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: make new email service"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSubjectOfEmail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "ScopeEmailCreation",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set attach file of email to \"plugin/Test/myfile.txt\""
+    }
+  ]
+}

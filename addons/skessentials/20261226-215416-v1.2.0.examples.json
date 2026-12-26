@@ -1,0 +1,171 @@
+{
+  "formatVersion": 1,
+  "addon": "skessentials",
+  "generation": "20261226-215416-v1.2.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondVanished",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondGodMode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondJailed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondAfk",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffGod",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffVanish",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAfkStatus",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.ArrayIndexOutOfBoundsException: Index 1 out of bounds for length 1"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateJail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffJail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPrivateMessage",
+      "status": "refused",
+      "context": "on load",
+      "error": "'arg-1' can only be used in the on unknown command execution event, the on command event or the on command event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMessageSender",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVanishedPlayers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTPATarget",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGodModePlayers",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: all of the god mode players"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMessageRecipient",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTPARequester",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAfkPlayers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetJailCount",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetJailNames",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBalanceTopInteger",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: the essentials baltop from 2"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetJailLocation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNick",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "essentials_private_message_pre_sent",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "essentials_player_afk_status_change",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "essentials_private_message_sent",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "essentials_player_balance_change",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "essentials_tpa_request",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "essentials_jail",
+      "status": "accepted"
+    }
+  ]
+}

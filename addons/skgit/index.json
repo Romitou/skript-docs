@@ -3,8 +3,52 @@
   "slug": "skgit",
   "name": "SkGit",
   "repo": "ryanpeng69/SkGit",
-  "latest": "20261129-193350-1.0.0",
+  "latest": "20261226-215416-1.0.0",
   "generations": [
+    {
+      "id": "20261226-215416-1.0.0",
+      "release": {
+        "tag": "1.0.0",
+        "name": "1.0.0",
+        "url": "https://github.com/ryanpeng69/SkGit/releases/tag/1.0.0",
+        "publishedAt": "2026-11-17T14:58:14Z"
+      },
+      "assetId": 759476603,
+      "assetName": "SkGit-1.0.0.jar",
+      "jarUrl": "https://github.com/ryanpeng69/SkGit/releases/download/1.0.0/SkGit-1.0.0.jar",
+      "jarSha256": "a8fe2a6182a9e53016062e9d13f52dec0adb8937a01edcb29b2b2887af641836",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-215416-1.0.0.json",
+      "changes": "20261226-215416-1.0.0.changes.json",
+      "changeSummary": {
+        "previous": "20261129-193350-1.0.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 30
+      },
+      "syntaxCount": 30,
+      "plugin": {
+        "name": "SkGit",
+        "version": "1.0.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+      "minecraft": "26.3",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-26T21:54:16Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-193350-1.0.0",
       "release": {

@@ -1,0 +1,152 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkJvm",
+    "version": "2.0.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffEndJava",
+      "name": "End Java",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "end java"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "end java"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRunJv",
+      "name": "Run Jv",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "run jv %text%",
+        "include jv %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "run jv %string%"
+          },
+          {
+            "pattern": "include jv %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetVar",
+      "name": "Set Var",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "setVar %text% to %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "setVar %string% to %objects%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprGetVar",
+      "name": "Get Var",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "getVar %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "getVar %string%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecExecuteJava",
+      "name": "Execute Java",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "execute java"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "execute java"
+          }
+        ],
+        "body": "required"
+      }
+    },
+    {
+      "id": "SecJavaCallback",
+      "name": "Java Callback",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "java callback %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "java callback %string%"
+          }
+        ],
+        "body": "required"
+      }
+    }
+  ],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 6,
+    "ambiguous": 0,
+    "undocumented": 6
+  }
+}

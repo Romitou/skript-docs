@@ -3,8 +3,59 @@
   "slug": "skitch",
   "name": "Skitch",
   "repo": "TrasonCo/Skitch",
-  "latest": "20261129-193350-1.4.4",
+  "latest": "20261226-215416-1.4.4",
   "generations": [
+    {
+      "id": "20261226-215416-1.4.4",
+      "release": {
+        "tag": "1.4.4",
+        "name": "Support Update",
+        "url": "https://github.com/TrasonCo/Skitch/releases/tag/1.4.4",
+        "publishedAt": "2025-01-25T13:19:12Z"
+      },
+      "assetId": 223375343,
+      "assetName": "Skitch-1.4.4.jar",
+      "jarUrl": "https://github.com/TrasonCo/Skitch/releases/download/1.4.4/Skitch-1.4.4.jar",
+      "jarSha256": "596f0f800529b1c95b0c5f8c1f6559cdd7562d4f714fe9e9b796f7156a92f501",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-215416-1.4.4.json",
+      "changes": "20261226-215416-1.4.4.changes.json",
+      "changeSummary": {
+        "previous": "20261129-193350-1.4.4",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 71
+      },
+      "examples": "20261226-215416-1.4.4.examples.json",
+      "exampleSummary": {
+        "accepted": 48,
+        "refused": 16,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 71,
+      "plugin": {
+        "name": "Skitch",
+        "version": "1.4.4",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-26T21:54:16Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-193350-1.4.4",
       "release": {

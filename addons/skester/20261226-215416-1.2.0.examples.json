@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "addon": "skester",
+  "generation": "20261226-215416-1.2.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "ScopeTest",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssertNull",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssertEquals",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException"
+    },
+    {
+      "category": "effect",
+      "id": "EffFailTest",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssertTrueFalse",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException"
+    },
+    {
+      "category": "effect",
+      "id": "EffAssert",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException"
+    }
+  ]
+}

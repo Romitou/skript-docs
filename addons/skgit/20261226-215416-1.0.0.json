@@ -1,0 +1,929 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkGit",
+    "version": "1.0.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondGitIsClean",
+      "name": "Git Is Clean",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%git% (is|are) clean",
+        "%git% (isn't|is not|aren't|are not) clean"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%git% (is|are) clean"
+          },
+          {
+            "pattern": "%git% (isn't|is not|aren't|are not) clean"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffGitInit",
+      "name": "Git Init",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "git init[ialize] [(in|at) %text%]",
+        "init[ialize] git [repository] [(in|at) %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "git init[ialize] [(in|at) %-string%]"
+          },
+          {
+            "pattern": "init[ialize] git [repository] [(in|at) %-string%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffGitFetch",
+      "name": "Git Fetch",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[git] fetch %git% [[from] [the] [remote] %text%]",
+        "%git% fetch [[from] [the] [remote] %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[git] fetch %git% [[from] [the] [remote] %-string%]"
+          },
+          {
+            "pattern": "%git% fetch [[from] [the] [remote] %-string%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffGitCommit",
+      "name": "Git Commit",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[git] commit %git% [with [message|msg] %text%] [amend]",
+        "%git% commit [with [message|msg]|-m] %text% [amend]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[git] commit %git% [with [message|msg] %-string%] [:amend]"
+          },
+          {
+            "pattern": "%git% commit [with [message|msg]|-m] %-string% [:amend]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffGitAdd",
+      "name": "Git Add",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "git add (%texts%|all) (to|in) %git%",
+        "add (%texts%|all) (to|in) git %git%",
+        "%git% add (%texts%|all)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "git add (%-strings%|:all) (to|in) %git%"
+          },
+          {
+            "pattern": "add (%-strings%|:all) (to|in) git %git%"
+          },
+          {
+            "pattern": "%git% add (%-strings%|:all)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffGitRemove",
+      "name": "Git Remove",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "git (remove|rm) [and delete] (%texts%|all [files]) (from|in) %git%",
+        "(remove|rm) [and delete] (%texts%|all [files]) (from|in) git %git%",
+        "%git% (remove|rm) [and delete] (%texts%|all [files])"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "git (remove|rm) [:and delete] (%-strings%|all:all [files]) (from|in) %git%"
+          },
+          {
+            "pattern": "(remove|rm) [:and delete] (%-strings%|all:all [files]) (from|in) git %git%"
+          },
+          {
+            "pattern": "%git% (remove|rm) [:and delete] (%-strings%|all:all [files])"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffGitReset",
+      "name": "Git Reset",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%git% reset [with mode] (soft|mixed|hard) [and (set|change) [the] (ref|head) to %text%]",
+        "git reset %git% [with mode] (soft|mixed|hard) [and (set|change) [the] (ref|head) to %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%git% reset [with mode] :(soft|mixed|hard) [and (set|change) [the] (ref|head) to %-string%]"
+          },
+          {
+            "pattern": "git reset %git% [with mode] :(soft|mixed|hard) [and (set|change) [the] (ref|head) to %-string%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffGitPull",
+      "name": "Git Pull",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%git% pull [(rebase|[with strategy] (ours|theirs))]",
+        "git pull %git% [(rebase|[with strategy] (ours|theirs))]",
+        "%git% pull from branch %text% [[of [the]] [remote] %text%] [(rebase|[with strategy] (ours|theirs))]",
+        "git pull %git% from branch %text% [[of [the]] [remote] %text%] [(rebase|[with strategy] (ours|theirs))]",
+        "%git% pull from remote %text% [(rebase|[with strategy] (ours|theirs))]",
+        "git pull %git% from remote %text% [(rebase|[with strategy] (ours|theirs))]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%git% pull [(:rebase|strategy:[with strategy] :(ours|theirs))]"
+          },
+          {
+            "pattern": "git pull %git% [(:rebase|strategy:[with strategy] :(ours|theirs))]"
+          },
+          {
+            "pattern": "%git% pull from branch %string% [[of [the]] [remote] %-string%] [(:rebase|strategy:[with strategy] :(ours|theirs))]"
+          },
+          {
+            "pattern": "git pull %git% from branch %string% [[of [the]] [remote] %-string%] [(:rebase|strategy:[with strategy] :(ours|theirs))]"
+          },
+          {
+            "pattern": "%git% pull from remote %string% [(:rebase|strategy:[with strategy] :(ours|theirs))]"
+          },
+          {
+            "pattern": "git pull %git% from remote %string% [(:rebase|strategy:[with strategy] :(ours|theirs))]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffGitPush",
+      "name": "Git Push",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%git% (push [force]|[force] push)",
+        "git (push [force]|[force] push) %git%",
+        "%git% (push [force]|[force] push) from [[the] branch] %text% to [[the] branch] %text% [of [the [remote]] %text%]",
+        "git (push [force]|[force] push) %git% from [[the] branch] %text% to [[the] branch] %text% [of [the [remote]] %text%]",
+        "%git% (push [force]|[force] push) to remote %text%",
+        "git (push [force]|[force] push) %git% to remote %text%",
+        "%git% (push [force]|[force] push) to branch %text% [of [the [remote]] %text%]",
+        "git (push [force]|[force] push) %git% to branch %text% [of [the [remote]] %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%git% (push [:force]|[:force] push)"
+          },
+          {
+            "pattern": "git (push [:force]|[:force] push) %git%"
+          },
+          {
+            "pattern": "%git% (push [:force]|[:force] push) from [[the] branch] %string% to [[the] branch] %string% [of [the [remote]] %-string%]"
+          },
+          {
+            "pattern": "git (push [:force]|[:force] push) %git% from [[the] branch] %string% to [[the] branch] %string% [of [the [remote]] %-string%]"
+          },
+          {
+            "pattern": "%git% (push [:force]|[:force] push) to remote %string%"
+          },
+          {
+            "pattern": "git (push [:force]|[:force] push) %git% to remote %string%"
+          },
+          {
+            "pattern": "%git% (push [:force]|[:force] push) to branch %string% [of [the [remote]] %-string%]"
+          },
+          {
+            "pattern": "git (push [:force]|[:force] push) %git% to branch %string% [of [the [remote]] %-string%]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastInitializedGitRepository",
+      "name": "Last Initialized Git Repository",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "last [created|initialized] [git] repo[sitory]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gitrepository",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "last [created|initialized] [git] repo[sitory]",
+            "single": true
+          }
+        ],
+        "returns": "gitrepository",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitRemotes",
+      "name": "Git Remotes",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [git] remote[s] of %git%",
+        "%git%'[s] [git] remote[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gitremote",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [git] remote[s] of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] [git] remote[s]",
+            "single": false
+          }
+        ],
+        "returns": "gitremote",
+        "changers": {
+          "add": [
+            "gitremote"
+          ],
+          "remove": [
+            "gitremote"
+          ],
+          "remove_all": [
+            "gitremote"
+          ],
+          "set": [
+            "gitremote"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprGitStatusIgnored",
+      "name": "Git Status Ignored",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (ignored|excluded) files of %git%",
+        "%git%'[s] (ignored|excluded) files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (ignored|excluded) files of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] (ignored|excluded) files",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitRepo",
+      "name": "Git Repo",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [git] repo[sitory] of %git%",
+        "%git%'[s] [git] repo[sitory]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gitrepository",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [git] repo[sitory] of %git%",
+            "single": true
+          },
+          {
+            "pattern": "%git%'[s] [git] repo[sitory]",
+            "single": true
+          }
+        ],
+        "returns": "gitrepository",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitBranches",
+      "name": "Git Branches",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [git] branch[es] of %git%",
+        "%git%'[s] [git] branch[es]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [git] branch[es] of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] [git] branch[es]",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "add": [
+            "string"
+          ],
+          "remove": [
+            "string"
+          ],
+          "remove_all": [
+            "string"
+          ],
+          "set": [
+            "string"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprGitRepositoryAt",
+      "name": "Git Repository At",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [local] [git] repo[sitory] (at|in|of) ([path] %text%|root [dir|directory])"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gitrepository",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [local] [git] repo[sitory] (at|in|of) ([path] %-string%|root:root [dir|directory])",
+            "single": true
+          }
+        ],
+        "returns": "gitrepository",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPersonIdentTimeZoneOffset",
+      "name": "Person Ident Time Zone Offset",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [person] time[ ]zone offset of %personident%",
+        "%personident%'[s] [person] time[ ]zone offset"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [person] time[ ]zone offset of %personident%",
+            "single": true
+          },
+          {
+            "pattern": "%personident%'[s] [person] time[ ]zone offset",
+            "single": true
+          }
+        ],
+        "returns": "timespan",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprRepoGitInstance",
+      "name": "Repo Git Instance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] git [instance] of %gitrepository%",
+        "%gitrepository%'[s] git [instance]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "git",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] git [instance] of %gitrepository%",
+            "single": true
+          },
+          {
+            "pattern": "%gitrepository%'[s] git [instance]",
+            "single": true
+          }
+        ],
+        "returns": "git",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitStatusChanged",
+      "name": "Git Status Changed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (changed|modified) files of %git%",
+        "%git%'[s] (changed|modified) files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (changed|modified) files of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] (changed|modified) files",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitCommitMessage",
+      "name": "Git Commit Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [commit] (message|msg) of %gitcommit%",
+        "%gitcommit%'[s] [commit] (message|msg)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [commit] (message|msg) of %gitcommit%",
+            "single": true
+          },
+          {
+            "pattern": "%gitcommit%'[s] [commit] (message|msg)",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitStatusAdded",
+      "name": "Git Status Added",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (added|new) files of %git%",
+        "%git%'[s] (added|new) files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (added|new) files of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] (added|new) files",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitCommitAuthor",
+      "name": "Git Commit Author",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [commit] (author|creator) of %gitcommit%",
+        "%gitcommit%'[s] [commit] (author|creator)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "personident",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [commit] (author|creator) of %gitcommit%",
+            "single": true
+          },
+          {
+            "pattern": "%gitcommit%'[s] [commit] (author|creator)",
+            "single": true
+          }
+        ],
+        "returns": "personident",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitStatusMissing",
+      "name": "Git Status Missing",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] missing files of %git%",
+        "%git%'[s] missing files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] missing files of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] missing files",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitStatusUntracked",
+      "name": "Git Status Untracked",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] untracked files of %git%",
+        "%git%'[s] untracked files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] untracked files of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] untracked files",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitStatusConflicting",
+      "name": "Git Status Conflicting",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] conflicting files of %git%",
+        "%git%'[s] conflicting files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] conflicting files of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] conflicting files",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitCommitTime",
+      "name": "Git Commit Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [commit] creation (time|date) of %gitcommit%",
+        "%gitcommit%'[s] [commit] creation (time|date)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Date",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [commit] creation (time|date) of %gitcommit%",
+            "single": true
+          },
+          {
+            "pattern": "%gitcommit%'[s] [commit] creation (time|date)",
+            "single": true
+          }
+        ],
+        "returns": "date",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprRepoHead",
+      "name": "Repo Head",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] head [name] of %gitrepository%",
+        "%gitrepository%'[s] head [name]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] head [name] of %gitrepository%",
+            "single": true
+          },
+          {
+            "pattern": "%gitrepository%'[s] head [name]",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitCommits",
+      "name": "Git Commits",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [git] commit[s] of %git%",
+        "%git%'[s] [git] commit[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gitcommit",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [git] commit[s] of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] [git] commit[s]",
+            "single": false
+          }
+        ],
+        "returns": "gitcommit",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPersonIdentEmail",
+      "name": "Person Ident Email",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [person] email of %personident%",
+        "%personident%'[s] [person] email"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [person] email of %personident%",
+            "single": true
+          },
+          {
+            "pattern": "%personident%'[s] [person] email",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGitStatusRemoved",
+      "name": "Git Status Removed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (removed|deleted) files of %git%",
+        "%git%'[s] (removed|deleted) files"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (removed|deleted) files of %git%",
+            "single": false
+          },
+          {
+            "pattern": "%git%'[s] (removed|deleted) files",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTypeGitRemote",
+      "name": "Type Git Remote",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the|a|new|a new] [git] remote (named|with name) %text% with (uri|url|link) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "gitremote",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the|a|new|a new] [git] remote (named|with name) %string% with (uri|url|link) %string%",
+            "single": true
+          }
+        ],
+        "returns": "gitremote",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "hiddenTypes": [
+    {
+      "codeName": "gitrepository",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "git",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "gitremote",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "gitcommit",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "personident",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 30,
+    "ambiguous": 0,
+    "undocumented": 30
+  }
+}

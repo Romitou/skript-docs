@@ -1,0 +1,371 @@
+{
+  "formatVersion": 1,
+  "addon": "skitch",
+  "generation": "20261226-215416-1.4.4",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffSetUniqueChatMode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveChannelModerator",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveChannelVip",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddBlockedTerm",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffTwitchUnBan",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddChannelModerator",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetSubscribersOnlyMode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffLiveReply",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetFollowerOnlyMode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveBlockedTerm",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetEmoteOnlyMode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAddChannelVip",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendShoutOut",
+      "status": "refused",
+      "error": "There's no command sender in an on live chat message event."
+    },
+    {
+      "category": "effect",
+      "id": "EffSetSlowMode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteMessages",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendLiveMessage",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "effect",
+      "id": "EffAnnounce",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffTwitchBan",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "effect",
+      "id": "EffLoginTwitchBot",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: twitch login to client %string% with token %string% with secret %string% to overview %string%"
+    },
+    {
+      "category": "effect",
+      "id": "EffTimeout",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveUser",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetBlockedTerms",
+      "status": "accepted",
+      "context": "on twitch message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetSubscriberMonths",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSubscriber",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveChannel",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChatters",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'chatters'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUserImageUrl",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStreamTitle",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPredictionTopPredictor",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveUptime",
+      "status": "refused",
+      "error": "There's no liveuptime in an on live chat message event."
+    },
+    {
+      "category": "expression",
+      "id": "ExprChatColor",
+      "status": "accepted",
+      "context": "on twitch message"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPermissions",
+      "status": "refused",
+      "error": "There's no event-twitchperms in an on live chat message event."
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveThumbnail",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveMessage",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "expression",
+      "id": "ExprChannelVips",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveMessageId",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "expression",
+      "id": "ExprChannelImageUrl",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveChannelId",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRewardTitle",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGameTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClipTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLiveUserId",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGiftSubAmount",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastPrediction",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCheerBits",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSubTier",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprClipTitle-2",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRewardCost",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprViewerCount",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: ch.njol.skript.SkriptAPIException: The class 'string' does not provide a default expression. Either allow null (with %-string%) or make it mandatory [pattern: [event-]viewer[count] [of [the] [channel] %string%]]"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIsOnline",
+      "status": "refused",
+      "error": "There's no channel in an on live chat message event."
+    },
+    {
+      "category": "section",
+      "id": "SecPrediction",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "clip_create_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "live_chat_message",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "prediction_event",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "event",
+      "id": "game_change_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "raid_event",
+      "status": "refused",
+      "error": "There's no raidviewers in an on raid event event."
+    },
+    {
+      "category": "event",
+      "id": "subscription_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "stop_live",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "custom_reward_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "going_live",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "event",
+      "id": "gift_subscription_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "cheer_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "follow_event",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "private_message_event",
+      "status": "refused",
+      "error": "You cannot use event-livemessage outside an LiveMessage event!"
+    }
+  ]
+}

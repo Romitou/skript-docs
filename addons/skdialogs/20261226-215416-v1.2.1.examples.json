@@ -1,0 +1,97 @@
+{
+  "formatVersion": 1,
+  "addon": "skdialogs",
+  "generation": "20261226-215416-v1.2.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffListEntry",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffOption",
+      "status": "refused",
+      "context": "on load",
+      "error": "This can only be used inside a 'create dialog' section."
+    },
+    {
+      "category": "effect",
+      "id": "EffClose",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffServerLink",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffShow",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffOptionEntry",
+      "status": "refused",
+      "context": "on load",
+      "error": "'option' can only be used inside a dropdown input section."
+    },
+    {
+      "category": "effect",
+      "id": "EffBody",
+      "status": "refused",
+      "context": "on load",
+      "error": "This can only be used inside a 'create dialog' section."
+    },
+    {
+      "category": "effect",
+      "id": "EffButton",
+      "status": "refused",
+      "context": "on load",
+      "error": "This can only be used inside a 'create dialog' section."
+    },
+    {
+      "category": "effect",
+      "id": "EffInput",
+      "status": "refused",
+      "context": "on load",
+      "error": "This can only be used inside a 'create dialog' section."
+    },
+    {
+      "category": "expression",
+      "id": "ExprClicked",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInputValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecDialog",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecDropdown",
+      "status": "refused",
+      "context": "on load",
+      "error": "A dropdown section can only be used inside a 'create dialog' section."
+    },
+    {
+      "category": "event",
+      "id": "dialog_click",
+      "status": "accepted"
+    }
+  ]
+}

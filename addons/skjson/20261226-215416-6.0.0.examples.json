@@ -1,0 +1,292 @@
+{
+  "formatVersion": 1,
+  "addon": "skjson",
+  "generation": "20261226-215416-6.0.0",
+  "skript": "2.17.2",
+  "minecraft": "26.3",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondJsonType",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'parse \"{\\\"data\\\": {}}\" as json'"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonIsEmpty",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsCached",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonFileExist",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsListened",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't compare a JsonElement with 'watched'"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonHas",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondJsonPathExists",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendRequest",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 36 spaces, but found 22 spaces"
+    },
+    {
+      "category": "effect",
+      "id": "AEffSaveStorage",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: save json cache \"homesdb\""
+    },
+    {
+      "category": "effect",
+      "id": "EffVirtualStorage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "AEffHandleWatcher",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "AEffUnbindFile",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffNewFile",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveJsonPath",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "AEffBindFile",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffMergeJson",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffMapJson",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetJsonPath",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "JsonLoopExpression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPrettyPrint",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'parse \"{\\\"test\\\": \\\"skJson\\\", \\\"Object\\\" : {\\\"new\\\": \\\"data\\\"}}\" as json'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSortJson",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewJson",
+      "status": "refused",
+      "error": "Can't understand this expression: 'parse \"{\\\"test\\\": true}\" as json'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetCacheStorage",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 12 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJsonCopy",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArrayObject",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetAllKeys",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCountElements",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSimpleRequest",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 36 spaces, but found 22 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllJsonFiles",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJsonValues",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 12 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "JsonSupportElements",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFormattingJsonToVariable",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "propExprResponse",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "propExprResponseStatus",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 20 spaces, but found 14 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "ExprJsonSize",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'parse \"{\\\"sample\\\": {}, \\\"second\\\": []}\" as json'"
+    },
+    {
+      "category": "expression",
+      "id": "propExprResponseStatusCode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSimpleBody",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u003cb\u003eRequest\u003c/b\u003e\u003cbr /\u003e"
+    },
+    {
+      "category": "expression",
+      "id": "propExprAttachment",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSimpleHeaders",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: \u003cb\u003eRequest\u003c/b\u003e\u003cbr /\u003e"
+    },
+    {
+      "category": "expression",
+      "id": "propExprQueryParams",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStrictLiteralJson",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "*json_file_change",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: send changed json"
+    },
+    {
+      "category": "event",
+      "id": "*http_response_received",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "type",
+      "id": "requestmethod",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: prepare GET request on \"https://example.com/api\""
+    },
+    {
+      "category": "function",
+      "id": "attachment",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

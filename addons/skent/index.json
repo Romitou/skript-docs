@@ -3,8 +3,61 @@
   "slug": "skent",
   "name": "Skent",
   "repo": "Olyno/skent",
-  "latest": "20261129-193350-3.4.0",
+  "latest": "20261226-215416-3.4.0",
   "generations": [
+    {
+      "id": "20261226-215416-3.4.0",
+      "release": {
+        "tag": "3.4.0",
+        "name": "Skript 2.10+ support",
+        "url": "https://github.com/Olyno/skent/releases/tag/3.4.0",
+        "publishedAt": "2025-06-15T16:24:34Z"
+      },
+      "assetId": 264153178,
+      "assetName": "Skent.jar",
+      "jarUrl": "https://github.com/Olyno/skent/releases/download/3.4.0/Skent.jar",
+      "jarSha256": "223b6916d5c5590195111602128eb745f3c740356fc13a9b9f343fd6fda47068",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-215416-3.4.0.json",
+      "changes": "20261226-215416-3.4.0.changes.json",
+      "changeSummary": {
+        "previous": "20261129-193350-3.4.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 62
+      },
+      "examples": "20261226-215416-3.4.0.examples.json",
+      "exampleSummary": {
+        "accepted": 52,
+        "refused": 8,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 62,
+      "plugin": {
+        "name": "Skent",
+        "version": "3.4.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: SkriptMigrate. The syntaxes Skent only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-12-26T21:54:16Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-193350-3.4.0",
       "release": {

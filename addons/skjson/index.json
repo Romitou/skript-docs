@@ -3,8 +3,59 @@
   "slug": "skjson",
   "name": "SkJson",
   "repo": "cooffeeRequired/skJson",
-  "latest": "20261129-193350-6.0.0",
+  "latest": "20261226-215416-6.0.0",
   "generations": [
+    {
+      "id": "20261226-215416-6.0.0",
+      "release": {
+        "tag": "6.0.0",
+        "name": "SkJson 6.0.0 — HTTP reliability and core JSON",
+        "url": "https://github.com/cooffeeRequired/skJson/releases/tag/6.0.0",
+        "publishedAt": "2026-07-04T08:38:00Z"
+      },
+      "assetId": 466207350,
+      "assetName": "skjson.jar",
+      "jarUrl": "https://github.com/cooffeeRequired/skJson/releases/download/6.0.0/skjson.jar",
+      "jarSha256": "42ccb1d64706322b13076b9e0e27a7e25168b462217cd2673c7bfb04014c5e5d",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-215416-6.0.0.json",
+      "changes": "20261226-215416-6.0.0.changes.json",
+      "changeSummary": {
+        "previous": "20261129-193350-6.0.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 50
+      },
+      "examples": "20261226-215416-6.0.0.examples.json",
+      "exampleSummary": {
+        "accepted": 29,
+        "refused": 16,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 50,
+      "plugin": {
+        "name": "SkJson",
+        "version": "6.0.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+      "minecraft": "26.3",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-26T21:54:16Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-193350-6.0.0",
       "release": {

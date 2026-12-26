@@ -3,8 +3,59 @@
   "slug": "skester",
   "name": "Skester",
   "repo": "Olyno/skester",
-  "latest": "20261129-203342-1.2.0",
+  "latest": "20261226-215416-1.2.0",
   "generations": [
+    {
+      "id": "20261226-215416-1.2.0",
+      "release": {
+        "tag": "1.2.0",
+        "name": "Java 8 \u0026 Display",
+        "url": "https://github.com/Olyno/skester/releases/tag/1.2.0",
+        "publishedAt": "2020-11-16T05:07:21Z"
+      },
+      "assetId": 28355600,
+      "assetName": "skester-1.2.0-all.jar",
+      "jarUrl": "https://github.com/Olyno/skester/releases/download/1.2.0/skester-1.2.0-all.jar",
+      "jarSha256": "5f3bb84a26d21f148c25fecc569d20ddf612b2bb6ffe3899a613332222cdeae1",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-215416-1.2.0.json",
+      "changes": "20261226-215416-1.2.0.changes.json",
+      "changeSummary": {
+        "previous": "20261129-203342-1.2.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 6
+      },
+      "examples": "20261226-215416-1.2.0.examples.json",
+      "exampleSummary": {
+        "accepted": 0,
+        "refused": 6,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 6,
+      "plugin": {
+        "name": "Skester",
+        "version": "1.2.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-26T21:54:16Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-203342-1.2.0",
       "release": {
