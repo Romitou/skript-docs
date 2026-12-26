@@ -1,0 +1,557 @@
+{
+  "formatVersion": 1,
+  "addon": "skcrew",
+  "generation": "20261226-130424-4.4.2",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondChunkLoaded",
+      "status": "refused",
+      "error": "Unexpected entry 'broadcast \"%chunk at player is loaded%\"'. Check whether it's spelled correctly or remove it"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsSystem",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsWritable",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsExecutable",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasGUI",
+      "status": "refused",
+      "context": "on load",
+      "error": "You can't use 'gui' outside of a GUI make or open/close section."
+    },
+    {
+      "category": "condition",
+      "id": "CondIsDirectory",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsHidden",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsFile",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsEmpty",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondWorldExists",
+      "status": "refused",
+      "error": "Can't understand this expression: world \"world\" is exists"
+    },
+    {
+      "category": "condition",
+      "id": "CondExists",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondFileIsReadable",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondRegexMatched",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnloadWorld",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffEvalnode",
+      "status": "refused",
+      "error": "Invalid use of quotes (\"). If you want to use quotes in \"quoted text\", double them: \"\"."
+    },
+    {
+      "category": "effect",
+      "id": "EffRunSystemCommand",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteWorld",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadWorld",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffEvaluate",
+      "status": "refused",
+      "error": "Invalid use of quotes (\"). If you want to use quotes in \"quoted text\", double them: \"\"."
+    },
+    {
+      "category": "effect",
+      "id": "EffUnloadChunk",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadChunk",
+      "status": "refused",
+      "error": "Invalid amount or placement of brackets. Please make sure that each opening bracket has a corresponding closing bracket."
+    },
+    {
+      "category": "effect",
+      "id": "EffDuplicateWorld",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffDelete",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRunAsOp",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffGiveOrDrop",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCopy",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: async copy path \"plugins/Skript/original.txt\" to path \"plugins/Skript/backup.txt\""
+    },
+    {
+      "category": "effect",
+      "id": "EffZip",
+      "status": "refused",
+      "context": "on load",
+      "error": "\"plugins/Skript/data.zip\" is not a types.path"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnzip",
+      "status": "refused",
+      "context": "on load",
+      "error": "\"plugins/Skript/data/\" is not a types.path"
+    },
+    {
+      "category": "effect",
+      "id": "EffDamageWithArmor",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDownload",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: async download file from \"https://example.com/file.zip\" to path \"plugins/Skript/file.zip\""
+    },
+    {
+      "category": "effect",
+      "id": "EffCreate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRename",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffMove",
+      "status": "refused",
+      "context": "on load",
+      "error": "\"plugins/Skript/newFile.txt\" is not a types.path"
+    },
+    {
+      "category": "effect",
+      "id": "EffAsyncExecuteStatement",
+      "status": "refused",
+      "error": "'{_d::*}' can only be a single types.datasource, not more."
+    },
+    {
+      "category": "effect",
+      "id": "EffSyncExecuteStatement",
+      "status": "refused",
+      "error": "'{_d::*}' can only be a single types.datasource, not more."
+    },
+    {
+      "category": "effect",
+      "id": "EffsyncRequest",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateWorld",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffAsyncRequest",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChangedSlots",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessLoad",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUsedMemory",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxMemory",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerUptime",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewItems",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessorName",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRamInfo",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUIValues",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set the clicked-item to lava bucket"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProcessorCores",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSystemLoad",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastGUI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMainWorld",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNextGUISlot",
+      "status": "refused",
+      "context": "on load",
+      "error": "The 'next gui slot' expression must have a GUI specified unless it is used in a GUI section."
+    },
+    {
+      "category": "expression",
+      "id": "ExprListFilesInDirectory",
+      "status": "refused",
+      "context": "on load",
+      "error": "Invalid amount or placement of brackets. Please make sure that each opening bracket has a corresponding closing bracket."
+    },
+    {
+      "category": "expression",
+      "id": "ExprSize",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDiskSpace",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'total space of path \"plugins/Skript\"'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntitiesOfChunk",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFileContents",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFileExtension",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'extension of path \"plugins/eula.txt\"'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprName",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast name of path \"plugins/Skript/config.sk\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprParent",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'parent of path \"plugins/Skript/config.sk\"'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAbsolutePath",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReverseString",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCreationTime",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerProtocol",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerPermissions",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerVersion",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoadedChunks",
+      "status": "refused",
+      "error": "Can't understand this expression: amount of loaded chunk in world(\"world\")"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnaryComplement",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastAccessTime",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'last access time of path \"plugins/example.txt\"'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastModifiedTime",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'last modified time of path \"plugins/example.txt\"'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexSplit",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSplitEveryNumber",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLinesFromFile",
+      "status": "refused",
+      "context": "on load",
+      "error": "all lines from file/directory \"plugins/Skript/example.txt\" can only be set to one class java.lang.String, not more"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShift",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderSize",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLogical",
+      "status": "refused",
+      "error": "Can't understand this expression: 'true | false'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprXOR",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexReplace",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDataSource",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegexGroup",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldChunk",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestProperty",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestPropertyValue",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUIProperties",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "expression",
+      "id": "ExprRequestPropertyKey",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWorldBorderCenter",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForceLoadedChunk",
+      "status": "accepted"
+    },
+    {
+      "category": "section",
+      "id": "SecGUIOpenClose",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 1 tab, but found 2 tabs"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateGUI",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set the gui-inventory-name to \"New GUI Name!\""
+    },
+    {
+      "category": "section",
+      "id": "SecMakeGUI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "on_filedirectory_change",
+      "status": "refused",
+      "error": "Can't understand this structure: on file modification at \"config.yml\""
+    },
+    {
+      "category": "type",
+      "id": "guiinventory",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: See the GUI creation section."
+    },
+    {
+      "category": "type",
+      "id": "slottype",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: quickbar slot types, outside slot types, result slot types, fuel slot types, crafting slot types, armor slot types, container slot types"
+    },
+    {
+      "category": "type",
+      "id": "requestproperty",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'request property \"key\" \"value\".'"
+    }
+  ]
+}
