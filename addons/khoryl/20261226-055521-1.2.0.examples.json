@@ -1,0 +1,102 @@
+{
+  "formatVersion": 1,
+  "addon": "khoryl",
+  "generation": "20261226-055521-1.2.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondLeashed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondRiptiding",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondAI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffApplyBlockStateItem",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "effect",
+      "id": "SetPickupItems",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "SetAI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCombuster",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'type of combuster was lava'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCombustTime",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'type of combuster was lava'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprApplyBlockStateItem",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "expression",
+      "id": "ExprMerchantRecipe",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set {_recipe} to a new merchant recipe with result paper with lore \"\u00266Elder Scroll\" and 5 max uses from ingredients diamond and 5 sugar cane"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaximumAir",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRemainingAir",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFreezeTicks",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMaxFreezeTicks",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCollidableExemptions",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

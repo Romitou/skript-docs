@@ -381,15 +381,15 @@
       "repo": "Antasia-Network-FR/JobsSK",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.0.2",
+        "generation": "20261226-055521-1.0.2",
         "release": "1.0.2",
-        "file": "addons/jobssk/20261225-060439-1.0.2.json",
+        "file": "addons/jobssk/20261226-055521-1.0.2.json",
         "syntaxCount": 10,
         "jarSha256": "cf3ec66eb81cf9339692da84b501ed1e4414bec25470fcb1483c4107a792607f",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.0.2",
+        "generation": "20261226-055521-1.0.2",
         "release": "1.0.2",
         "status": "succeeded"
       }
@@ -400,15 +400,15 @@
       "repo": "TheLimeGlass/Khoryl",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.2.0",
+        "generation": "20261226-055521-1.2.0",
         "release": "1.2.0",
-        "file": "addons/khoryl/20261225-060439-1.2.0.json",
+        "file": "addons/khoryl/20261226-055521-1.2.0.json",
         "syntaxCount": 206,
         "jarSha256": "9c590c604ff0dc946bfee1ff9e213dbbb6274ee060ab5d6587878bf0652713fc",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.2.0",
+        "generation": "20261226-055521-1.2.0",
         "release": "1.2.0",
         "status": "succeeded"
       }
@@ -419,15 +419,15 @@
       "repo": "pqtriick/LabySK",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-2.6.3",
+        "generation": "20261226-055521-2.6.3",
         "release": "2.6.3",
-        "file": "addons/labysk/20261225-060439-2.6.3.json",
+        "file": "addons/labysk/20261226-055521-2.6.3.json",
         "syntaxCount": 38,
         "jarSha256": "9bedabaa6dca88cc122a24ee59d42efa3454eaf5292938efa80f0e5dacbdc029",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-2.6.3",
+        "generation": "20261226-055521-2.6.3",
         "release": "2.6.3",
         "status": "succeeded"
       }
@@ -438,15 +438,15 @@
       "repo": "Meekiavelique/LibImporter",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.0.0",
+        "generation": "20261226-055521-1.0.0",
         "release": "1.0.0",
-        "file": "addons/libimporter/20261225-060439-1.0.0.json",
+        "file": "addons/libimporter/20261226-055521-1.0.0.json",
         "syntaxCount": 8,
         "jarSha256": "05a53740954a9621957011d9dec364aeca19be341bf954a9551291a33cb17c88",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.0.0",
+        "generation": "20261226-055521-1.0.0",
         "release": "1.0.0",
         "status": "succeeded"
       }
@@ -457,15 +457,15 @@
       "repo": "TheMiniLuca/LucaSK",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.0.0",
+        "generation": "20261226-055521-1.0.0",
         "release": "1.0.0",
-        "file": "addons/lucask/20261225-060439-1.0.0.json",
+        "file": "addons/lucask/20261226-055521-1.0.0.json",
         "syntaxCount": 2,
         "jarSha256": "a3d77d2d1df6ac854e02c63510b1740ac3753e1e8eb4c0f1a50dd08b44c1d7de",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.0.0",
+        "generation": "20261226-055521-1.0.0",
         "release": "1.0.0",
         "status": "succeeded"
       }
@@ -489,15 +489,15 @@
       "repo": "JakeGBLP/Lusk",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.3.14",
+        "generation": "20261226-055521-1.3.14",
         "release": "1.3.14",
-        "file": "addons/lusk/20261225-060439-1.3.14.json",
+        "file": "addons/lusk/20261226-055521-1.3.14.json",
         "syntaxCount": 393,
         "jarSha256": "50e0ab6509ae0966cd1465e6ecc11a1f2b7f8ef16af0e06014eb1674999a06db",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.3.14",
+        "generation": "20261226-055521-1.3.14",
         "release": "1.3.14",
         "status": "succeeded"
       }
@@ -508,15 +508,15 @@
       "repo": "MineCheat/MineCheat-SkriptAddon",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.0.1",
+        "generation": "20261226-055521-1.0.1",
         "release": "1.0.1",
-        "file": "addons/minecheat-skriptaddon/20261225-060439-1.0.1.json",
+        "file": "addons/minecheat-skriptaddon/20261226-055521-1.0.1.json",
         "syntaxCount": 35,
         "jarSha256": "05ccf9356c5c65d055725bf47ed89e44f126535f04f4a1e97c962258b801f203",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.0.1",
+        "generation": "20261226-055521-1.0.1",
         "release": "1.0.1",
         "status": "succeeded"
       }
@@ -527,15 +527,15 @@
       "repo": "Romitou/MongoSK",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-2.5.0",
+        "generation": "20261226-055521-2.5.0",
         "release": "2.5.0",
-        "file": "addons/mongosk/20261225-060439-2.5.0.json",
+        "file": "addons/mongosk/20261226-055521-2.5.0.json",
         "syntaxCount": 52,
         "jarSha256": "a61d812b13223d09ee84bdd484190305005fbed2a99c431bbc0291e0fb79643c",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-2.5.0",
+        "generation": "20261226-055521-2.5.0",
         "release": "2.5.0",
         "status": "succeeded"
       }
@@ -546,15 +546,15 @@
       "repo": "MorkaZ/MorkazSk",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.4",
+        "generation": "20261226-055521-1.4",
         "release": "1.4",
-        "file": "addons/morkazsk/20261225-060439-1.4.json",
+        "file": "addons/morkazsk/20261226-055521-1.4.json",
         "syntaxCount": 62,
         "jarSha256": "40f7a2afa1b52dab05749a38595d4dd6ae541f61e41ff2249face7ab19d4c576",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.4",
+        "generation": "20261226-055521-1.4",
         "release": "1.4",
         "status": "succeeded"
       }
@@ -565,15 +565,15 @@
       "repo": "pranav158/MysticPlaceholders",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.0.0",
+        "generation": "20261226-055521-1.0.0",
         "release": "1.0.0",
-        "file": "addons/mysticplaceholders/20261225-060439-1.0.0.json",
+        "file": "addons/mysticplaceholders/20261226-055521-1.0.0.json",
         "syntaxCount": 6,
         "jarSha256": "9bb441a70272aa494e390a6902307df41d72151bbff9022e002b68394ff4b1d9",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.0.0",
+        "generation": "20261226-055521-1.0.0",
         "release": "1.0.0",
         "status": "succeeded"
       }
@@ -584,15 +584,15 @@
       "repo": "Andromedov/MythicSkriptAddon",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-v1.3.0",
+        "generation": "20261226-055521-v1.3.0",
         "release": "v1.3.0",
-        "file": "addons/mythicskriptaddon-reborn/20261225-060439-v1.3.0.json",
+        "file": "addons/mythicskriptaddon-reborn/20261226-055521-v1.3.0.json",
         "syntaxCount": 148,
         "jarSha256": "5269d06266cb453bc7cc5006f826e8282a556ef52d3dd06003df59e9ec3a98ea",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-v1.3.0",
+        "generation": "20261226-055521-v1.3.0",
         "release": "v1.3.0",
         "status": "succeeded"
       }
@@ -603,15 +603,15 @@
       "repo": "BerndiVader/MythicSkriptAddon",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-0.99.7",
+        "generation": "20261226-055521-0.99.7",
         "release": "0.99.7",
-        "file": "addons/mythicskriptaddon/20261225-060439-0.99.7.json",
+        "file": "addons/mythicskriptaddon/20261226-055521-0.99.7.json",
         "syntaxCount": 138,
         "jarSha256": "1d4aee45b5da1e4b6895ec8eb626506e574b2e89d67a66bf67b36f5f2b263067",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-0.99.7",
+        "generation": "20261226-055521-0.99.7",
         "release": "0.99.7",
         "status": "succeeded"
       }
@@ -635,15 +635,15 @@
       "repo": "nosssy-croissant/Nosssssk",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-v1.0.0",
+        "generation": "20261226-055521-v1.0.0",
         "release": "v1.0.0",
-        "file": "addons/nosssssk/20261225-060439-v1.0.0.json",
+        "file": "addons/nosssssk/20261226-055521-v1.0.0.json",
         "syntaxCount": 1,
         "jarSha256": "00630b619acaa7688d6624223f71e29088a0dbe6652d4c8c3be4c52344b44461",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-v1.0.0",
+        "generation": "20261226-055521-v1.0.0",
         "release": "v1.0.0",
         "status": "succeeded"
       }
@@ -654,15 +654,15 @@
       "repo": "byPixelTV/NoteSK",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-v1.3.2",
+        "generation": "20261226-055521-v1.3.2",
         "release": "v1.3.2",
-        "file": "addons/notesk/20261225-060439-v1.3.2.json",
+        "file": "addons/notesk/20261226-055521-v1.3.2.json",
         "syntaxCount": 17,
         "jarSha256": "9158940e5303c398bf13db0d8e32681461a2bbdaee093a8edd9052abf5a72d79",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-v1.3.2",
+        "generation": "20261226-055521-v1.3.2",
         "release": "v1.3.2",
         "status": "succeeded"
       }
@@ -705,15 +705,15 @@
       "repo": "sovdeeth/oopsk",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.0-beta2",
+        "generation": "20261226-055521-1.0-beta2",
         "release": "1.0-beta2",
-        "file": "addons/oopsk/20261225-060439-1.0-beta2.json",
+        "file": "addons/oopsk/20261226-055521-1.0-beta2.json",
         "syntaxCount": 8,
         "jarSha256": "1951d99a826a425f69414ef51237ae2e17d20bdace16553ac859d9202dcdf62f",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.0-beta2",
+        "generation": "20261226-055521-1.0-beta2",
         "release": "1.0-beta2",
         "status": "succeeded"
       }
@@ -724,15 +724,15 @@
       "repo": "3add/PacketEventsSK",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-1.1.3",
+        "generation": "20261226-055521-1.1.3",
         "release": "1.1.3",
-        "file": "addons/packeteventssk/20261225-060439-1.1.3.json",
+        "file": "addons/packeteventssk/20261226-055521-1.1.3.json",
         "syntaxCount": 26,
         "jarSha256": "5dbd48955442157a4fc918278b3c7436d3ea29e49606c7262d7af80eb493d557",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-1.1.3",
+        "generation": "20261226-055521-1.1.3",
         "release": "1.1.3",
         "status": "succeeded"
       }
@@ -743,15 +743,15 @@
       "repo": "iPlexy/PermSk",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-2.0.0",
+        "generation": "20261226-055521-2.0.0",
         "release": "2.0.0",
-        "file": "addons/permsk/20261225-060439-2.0.0.json",
+        "file": "addons/permsk/20261226-055521-2.0.0.json",
         "syntaxCount": 15,
         "jarSha256": "0a48e74952d14ab6aeba2a33031d3fccd181ce2bd12a5bb7c012e968235bafb0",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-2.0.0",
+        "generation": "20261226-055521-2.0.0",
         "release": "2.0.0",
         "status": "succeeded"
       }
@@ -762,15 +762,15 @@
       "repo": "szumielxd/PlaceholderSK",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-v1.5.0",
+        "generation": "20261226-055521-v1.5.0",
         "release": "v1.5.0",
-        "file": "addons/placeholdersk/20261225-060439-v1.5.0.json",
+        "file": "addons/placeholdersk/20261226-055521-v1.5.0.json",
         "syntaxCount": 6,
         "jarSha256": "78e2baace7cbe1fd10ec49e15c0e14563ec14a0305af20293255530d38e770db",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-v1.5.0",
+        "generation": "20261226-055521-v1.5.0",
         "release": "v1.5.0",
         "status": "succeeded"
       }
@@ -794,15 +794,15 @@
       "repo": "ThatPotatoDev/PotatoSK",
       "tracked": true,
       "latest": {
-        "generation": "20261225-060439-v1.0.2",
+        "generation": "20261226-055521-v1.0.2",
         "release": "v1.0.2",
-        "file": "addons/potatosk/20261225-060439-v1.0.2.json",
+        "file": "addons/potatosk/20261226-055521-v1.0.2.json",
         "syntaxCount": 4,
         "jarSha256": "9c49c14d7e5ad27325343b57379674f7752ff36c573e38ac353e8b05dd66cf41",
-        "generatedAt": "2026-12-25T06:04:39Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-060439-v1.0.2",
+        "generation": "20261226-055521-v1.0.2",
         "release": "v1.0.2",
         "status": "succeeded"
       }
@@ -813,15 +813,15 @@
       "repo": "Pryzmm/PriSKm",
       "tracked": true,
       "latest": {
-        "generation": "20261225-134720-1.2.0",
+        "generation": "20261226-055521-1.2.0",
         "release": "1.2.0",
-        "file": "addons/priskm/20261225-134720-1.2.0.json",
+        "file": "addons/priskm/20261226-055521-1.2.0.json",
         "syntaxCount": 21,
         "jarSha256": "f281075a2f44f4704e8ce64bf34f157de561984cb3bac1f3c6ec17ee5608c9b8",
-        "generatedAt": "2026-12-25T13:47:20Z"
+        "generatedAt": "2026-12-26T05:55:21Z"
       },
       "last": {
-        "generation": "20261225-134720-1.2.0",
+        "generation": "20261226-055521-1.2.0",
         "release": "1.2.0",
         "status": "succeeded"
       }

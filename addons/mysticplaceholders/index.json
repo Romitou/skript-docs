@@ -3,8 +3,73 @@
   "slug": "mysticplaceholders",
   "name": "MysticPlaceholders",
   "repo": "pranav158/MysticPlaceholders",
-  "latest": "20261225-060439-1.0.0",
+  "latest": "20261226-055521-1.0.0",
   "generations": [
+    {
+      "id": "20261226-055521-1.0.0",
+      "release": {
+        "tag": "1.0.0",
+        "name": "v1.0.0 — Initial Release",
+        "url": "https://github.com/pranav158/MysticPlaceholders/releases/tag/1.0.0",
+        "publishedAt": "2026-03-27T15:06:22Z"
+      },
+      "assetId": 382948869,
+      "assetName": "MysticPlaceholders-1.0.0.jar",
+      "jarUrl": "https://github.com/pranav158/MysticPlaceholders/releases/download/1.0.0/MysticPlaceholders-1.0.0.jar",
+      "jarSha256": "9bb441a70272aa494e390a6902307df41d72151bbff9022e002b68394ff4b1d9",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-055521-1.0.0.json",
+      "changes": "20261226-055521-1.0.0.changes.json",
+      "changeSummary": {
+        "previous": "20261225-060439-1.0.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 6
+      },
+      "examples": "20261226-055521-1.0.0.examples.json",
+      "exampleSummary": {
+        "accepted": 6,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 6,
+      "plugin": {
+        "name": "MysticPlaceholders",
+        "version": "1.0.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+      "minecraft": "1.21.11",
+      "skript": "2.14.3",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3"
+        }
+      ],
+      "dependencies": [
+        "MysticLib",
+        "PlaceholderAPI"
+      ],
+      "warnings": [
+        "MysticPlaceholders did not work on Minecraft 1.21.11 with Skript 2.17.2 (TARGET_NOT_ENABLED)",
+        "MysticPlaceholders did not work on Minecraft 26.3 with Skript 2.17.2 (TARGET_NOT_ENABLED)"
+      ],
+      "generatedAt": "2026-12-26T05:55:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261225-060439-1.0.0",
       "release": {

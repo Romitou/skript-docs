@@ -1,0 +1,2174 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "MorkazSk",
+    "version": "1.4",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "block_start_fall",
+      "name": "On Block Start Fall",
+      "documented": true,
+      "description": [
+        "Called when block starts falling."
+      ],
+      "patterns": [
+        "block start fall[ing]"
+      ],
+      "examples": [
+        "on block start falling:\n\tbroadcast \"BLOCK START FALLING %event-location%\"\n\tadd event-entity to {fallingblocks::*}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "block start fall[ing]"
+          }
+        ],
+        "values": [
+          "projectile",
+          "block",
+          "location",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "itementity",
+          "vehicle",
+          "display",
+          "livingentity",
+          "itemtype",
+          "named",
+          "numbered",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "itemstack",
+          "entitydata",
+          "equippablecomponent",
+          "itemcomponent"
+        ]
+      }
+    },
+    {
+      "id": "armor_stand_interact",
+      "name": "On Armor Stand Interact",
+      "documented": true,
+      "description": [
+        "Called when a player interacts with an armor stand and will either swap, retrieve or place an item.",
+        "Care! If you are using paper-spigot and armor stand ticking is disabled or somehow limited, event will not work correctly!"
+      ],
+      "patterns": [
+        "[morkazsk] armor[ ]stand (manipulate|interact)"
+      ],
+      "examples": [
+        "on armor stand interact:\n\tsend \"%event-armor-stand%, %player%, %event-item%\""
+      ],
+      "since": [
+        "1.3-beta1"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] armor[ ]stand (manipulate|interact)"
+          }
+        ],
+        "values": [
+          "projectile",
+          "block",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "itementity",
+          "vehicle",
+          "display",
+          "itemtype",
+          "named",
+          "numbered",
+          "entity",
+          "itemstack",
+          "entitydata",
+          "equippablecomponent",
+          "itemcomponent"
+        ]
+      }
+    },
+    {
+      "id": "block_stop_fall",
+      "name": "On Block Stop Fall",
+      "documented": true,
+      "description": [
+        "Called when block stops falling."
+      ],
+      "patterns": [
+        "block stop fall[ing]"
+      ],
+      "examples": [
+        "on block stop falling:\n\tbroadcast \"BLOCK STOPPED FALLING (%event-location%)\"\n\tremove event-entity from {fallingblocks::*}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "block stop fall[ing]"
+          }
+        ],
+        "values": [
+          "projectile",
+          "block",
+          "location",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "itementity",
+          "vehicle",
+          "display",
+          "livingentity",
+          "itemtype",
+          "named",
+          "numbered",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "itemstack",
+          "entitydata",
+          "equippablecomponent",
+          "itemcomponent"
+        ]
+      }
+    },
+    {
+      "id": "chunk_enterleave",
+      "name": "On Chunk Enter/Leave",
+      "documented": true,
+      "description": [
+        "Called when player moves between chunks (16x16 world areas).",
+        "Very good for protecting areas scripts like factions."
+      ],
+      "patterns": [
+        "[morkazsk] chunk (enter[ing]|leav[(e|ing)]|exit)"
+      ],
+      "examples": [
+        "on chunk enter:\n\tsend \"You entered %event-new-chunk% and leaved %event-previous-chunk%\" to player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] chunk (enter[ing]|leav[(e|ing)]|exit)"
+          }
+        ],
+        "values": [
+          "block",
+          "location",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "block_fall",
+      "name": "On Block Fall",
+      "documented": true,
+      "description": [
+        "Called when block starts or stops falling."
+      ],
+      "patterns": [
+        "block fall[ing]"
+      ],
+      "examples": [
+        "on block falling:\n\tif event-block is not air:\n\t\tbroadcast \"BLOCK START FALLING %event-location%\"\n\t\tadd event-entity to {fallingblocks::*}\n\telse:\n\t\tbroadcast \"BLOCK STOPED FALLING %event-location%\"\n\t\tremove event-entity from {fallingblocks::*}) # Make sure to purge it every some time."
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "block fall[ing]"
+          }
+        ],
+        "values": [
+          "projectile",
+          "block",
+          "location",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "itementity",
+          "vehicle",
+          "display",
+          "livingentity",
+          "itemtype",
+          "named",
+          "numbered",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "itemstack",
+          "entitydata",
+          "equippablecomponent",
+          "itemcomponent"
+        ]
+      }
+    },
+    {
+      "id": "player_jump",
+      "name": "On Player Jump",
+      "documented": true,
+      "description": [
+        "Called when player jumps."
+      ],
+      "patterns": [
+        "[morkazsk] [player] jump[ing]"
+      ],
+      "examples": [
+        "on player jump:\n\tsend \"You jumped!\" to player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] [player] jump[ing]"
+          }
+        ],
+        "values": [
+          "block",
+          "location",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "entity_hanging_destroy",
+      "name": "On Entity Hanging Destroy",
+      "documented": true,
+      "description": [
+        "Called when hanging entity is removed in world by other entity. If player is set, then it is removed by player."
+      ],
+      "patterns": [
+        "[entity] hang[ing] (break|destroy) by [other] entity"
+      ],
+      "examples": [
+        "on hanging break by other entity:\n\tif player is set:\n\t\tbroadcast \"HANGING ENTITY %hanging-entity% HAS BEEN REMOVED BY %player% AT %event-location%\"\n\telse:\n\t\tbroadcast \"HANGING ENTITY %hanging-entity% HAS BEEN REMOVED NOT BY A PLAYER!"
+      ],
+      "since": [
+        "1.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[entity] hang[ing] (break|destroy) by [other] entity"
+          }
+        ],
+        "values": [
+          "string",
+          "projectile",
+          "block",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "itementity",
+          "vehicle",
+          "display",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "url_response_catch_(callback)",
+      "name": "On URL Response Catch (Callback)",
+      "documented": true,
+      "description": [
+        "Called when there will be returned URL result sent with \"Call URL With Callback\" MorkazSk feature."
+      ],
+      "patterns": [
+        "[morkazsk] url value return"
+      ],
+      "examples": [
+        "command updatestatus:\n\ttrigger:\n\t\tcall url \"https://domain.com/test\" with callback index \"testcall1::%player%\"\n\t\tcall url \"https://domain.com/test\" with callback index \"testcall2::%player%\" to set variable \"{testvariable::%player%}\"",
+        "on url value return:\n\tbroadcast \"%return-url%, %return-url-value%, %return-url-index%, %event-string%\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] url value return"
+          }
+        ],
+        "values": [
+          "string",
+          "world",
+          "metadataholder",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "piston_push_block",
+      "name": "On Piston Push Block",
+      "documented": true,
+      "description": [
+        "Called when block is pushed by piston. Cancelling this event will prevent piston from pushing all blocks."
+      ],
+      "patterns": [
+        "(block piston|piston block) push"
+      ],
+      "examples": [
+        "on piston block pull:\n\tbroadcast \"PISTON HAS PULLED BLOCK AT %event-locationb%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(block piston|piston block) push"
+          }
+        ],
+        "values": [
+          "string",
+          "block",
+          "location",
+          "world",
+          "inventory",
+          "itemtype",
+          "named",
+          "numbered",
+          "inventoryholder",
+          "itemstack",
+          "metadataholder",
+          "equippablecomponent",
+          "itemcomponent"
+        ]
+      }
+    },
+    {
+      "id": "entity_hanging_place",
+      "name": "On Entity Hanging Place",
+      "documented": true,
+      "description": [
+        "Called when hanging entity is created in world."
+      ],
+      "patterns": [
+        "[entity] hang[ing] (place|create)"
+      ],
+      "examples": [
+        "on hanging place:\n\tbroadcast \"HANGING ENTITY %hanging-entity% HAS BEEN CREATED BY %player% AT %event-location% ON BLOCK %event-block%\""
+      ],
+      "since": [
+        "1.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[entity] hang[ing] (place|create)"
+          }
+        ],
+        "values": [
+          "projectile",
+          "block",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "itementity",
+          "vehicle",
+          "display",
+          "livingentity",
+          "itemtype",
+          "named",
+          "numbered",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "itemstack",
+          "metadataholder",
+          "entitydata",
+          "equippablecomponent",
+          "itemcomponent",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "piston_block_pull",
+      "name": "On Piston Block Pull",
+      "documented": true,
+      "description": [
+        "Called when block is pulled by piston. Cancelling this event will prevent piston from pulling block."
+      ],
+      "patterns": [
+        "(block piston|piston block) pull"
+      ],
+      "examples": [
+        "on piston block pull:\n\tbroadcast \"PISTON HAS PULLED BLOCK AT %event-locationb%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(block piston|piston block) pull"
+          }
+        ],
+        "values": [
+          "string",
+          "block",
+          "location",
+          "world",
+          "inventory",
+          "itemtype",
+          "named",
+          "numbered",
+          "inventoryholder",
+          "itemstack",
+          "metadataholder",
+          "equippablecomponent",
+          "itemcomponent"
+        ]
+      }
+    },
+    {
+      "id": "sponge_absorb_event",
+      "name": "On Sponge Absorb Event",
+      "documented": true,
+      "description": [
+        "Called when sponge absorbs water."
+      ],
+      "patterns": [
+        "sponge absorb[ing]"
+      ],
+      "examples": [
+        "on sponge absorb:\n\tbroadcast \"Sponge absorbed water at %location of event-block%\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "sponge absorb[ing]"
+          }
+        ],
+        "values": [
+          "block",
+          "location",
+          "world",
+          "inventory",
+          "itemtype",
+          "named",
+          "numbered",
+          "inventoryholder",
+          "itemstack",
+          "equippablecomponent",
+          "itemcomponent"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsUnbreakable",
+      "name": "Item Is Unbreakable",
+      "documented": true,
+      "description": [
+        "Checks if item is unbreakable."
+      ],
+      "patterns": [
+        "[morkazsk] %item stack% is unbreakable",
+        "[morkazsk] %item stack% is(n't| not) unbreakable"
+      ],
+      "examples": [
+        "if player's tool is unbreakable:",
+        "\tdamage player by 0.5"
+      ],
+      "since": [
+        "1.3-beta1"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] %itemstack% is unbreakable"
+          },
+          {
+            "pattern": "[morkazsk] %itemstack% is(n't| not) unbreakable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondInventoryContainItem",
+      "name": "Entity Having Potion Effect",
+      "documented": true,
+      "description": [
+        "Checks if living entity has applied given potion effect(s).",
+        "If one of this effects will exist on entity, return will be \"true\"."
+      ],
+      "patterns": [
+        "[morkazsk] %inventory% (has|have|contain[s]) at least %item stack%",
+        "[morkazsk] %inventory% (hasn(t|'t)|is((nt|n't)| not) having)|(does not|doesn[']t) contain at least %item stack%"
+      ],
+      "examples": [
+        "on damage:",
+        "\tif attacker has potion effect slow:",
+        "\t\tadd 1 to damage"
+      ],
+      "since": [
+        "1.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] %inventory% (has|have|contain[s]) at least %itemstack%"
+          },
+          {
+            "pattern": "[morkazsk] %inventory% (hasn(t|'t)|is((nt|n't)| not) having)|(does not|doesn[']t) contain at least %itemstack%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondIsEntityHavingPotionEffect",
+      "name": "Entity Having Potion Effect",
+      "documented": true,
+      "description": [
+        "Checks if living entity has applied given potion effect(s).",
+        "If one of this effects will exist on entity, return will be \"true\"."
+      ],
+      "patterns": [
+        "[morkazsk] [the] %living entity% (has|is having) potion effect %potion effect types%",
+        "[morkazsk] [the] %living entity% (hasn(t|'t)|is((nt|n't)| not) having) potion effect %potion effect types%"
+      ],
+      "examples": [
+        "on damage:",
+        "\tif attacker has potion effect slow:",
+        "\t\tadd 1 to damage"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] [the] %livingentity% (has|is having) potion effect %potioneffecttypes%"
+          },
+          {
+            "pattern": "[morkazsk] [the] %livingentity% (hasn(t|'t)|is((nt|n't)| not) having) potion effect %potioneffecttypes%"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffBreakBlock",
+      "name": "Naturally Break Block",
+      "documented": true,
+      "description": [
+        "This effect will naturally break given block.",
+        "It is possible to define specific tool which block will be broken (in this situation drop can be modified by this tool)."
+      ],
+      "patterns": [
+        "[morkazsk] [naturally] break %block%"
+      ],
+      "examples": [
+        "command break:",
+        "\ttrigger:",
+        "\t\tbreak target-block with player's tool"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] [naturally] break %block%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSoftURLCall",
+      "name": "Soft URL Call",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[mor.]call url %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[mor.]call url %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBetterRemoveItemFromInventory",
+      "name": "Better Remove Item From Inventory",
+      "documented": true,
+      "description": [
+        "This effect is created because Skript does not always want to remove given item from specific inventory or sometimes it removes wrong item.",
+        "Also, Skript's build in effect is very often bugged so this one is just always-working mirror to protect Skript users from troubles."
+      ],
+      "patterns": [
+        "[morkazsk] remove item %item stack% from %inventory%"
+      ],
+      "examples": [
+        "morkazsk remove item {mmo::gem.item::%player%} from player's inventory",
+        "remove item 7 of diamonds named \"My Diamond\" from player's inventory"
+      ],
+      "since": [
+        "1.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] remove item %itemstack% from %inventory%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffMakePlayerSendChatMessage",
+      "name": "Force Player To Send Chat Message",
+      "documented": true,
+      "description": [
+        "This effect will send custom message as player on chat."
+      ],
+      "patterns": [
+        "[morkazsk] (force|make) %player% to send chat message %text%"
+      ],
+      "examples": [
+        "command sudochat \u003cplayer\u003e \u003ctext\u003e:",
+        "\ttrigger:",
+        "\t\tforce player-argument to send chat message \"test\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] (force|make) %player% to send chat message %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBreakBlock-2",
+      "name": "Naturally Break Block",
+      "documented": true,
+      "description": [
+        "This effect will naturally break given block.",
+        "It is possible to define specific tool which block will be broken (in this situation drop can be modified by this tool)."
+      ],
+      "patterns": [
+        "[morkazsk] [naturally] break %block%",
+        "[morkazsk] [naturally] break %block% (using|with) %item stack%"
+      ],
+      "examples": [
+        "command break:",
+        "\ttrigger:",
+        "\t\tbreak target-block with player's tool"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] [naturally] break %block%"
+          },
+          {
+            "pattern": "[morkazsk] [naturally] break %block% (using|with) %itemstack%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDropItem",
+      "name": "Drop Item At Location",
+      "documented": true,
+      "description": [
+        "This effect is created because Skript does not always want to spawn dropped item.",
+        "Also, Skript's build in effect is very often bugged so this one is just always-working mirror to protect Skript users from troubles."
+      ],
+      "patterns": [
+        "[morkazsk] drop item %item stack% at %location%"
+      ],
+      "examples": [
+        "morkazsk drop item %itemstack% at %location%"
+      ],
+      "since": [
+        "1.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] drop item %itemstack% at %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffShowBlockBreakStage",
+      "name": "Show Block Break Stage to Player",
+      "documented": true,
+      "description": [
+        "This effect will show block break stage of block in given location."
+      ],
+      "patterns": [
+        "show block (damage|break) stage %number% at %location% (for|to) %players%"
+      ],
+      "examples": [
+        "on rightclick:",
+        "\tset {_block} to event-block",
+        "\tloop 6 times:",
+        "\t\tshow block break stage loop-number at {_block} to all players",
+        "\t\twait 2 tick",
+        "\tbreak {_block}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "show block (damage|break) stage %number% at %location% (for|to) %players%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDisguiseEntity",
+      "name": "Disguise Entity to Player With Skin",
+      "documented": true,
+      "description": [
+        "This effect will disguise given entities as player with custom name and skin.",
+        "Requires: LibDisguises \u0026 ProtocolLib plugins"
+      ],
+      "patterns": [
+        "[morkazsk] disguise %entities% as player (with name|named) %text% and [with] skin [of player named] %text%"
+      ],
+      "examples": [
+        "on join:"
+      ],
+      "since": [
+        "1.3-beta1"
+      ],
+      "requiredPlugins": [
+        "LibDisguises",
+        "ProtocolLib"
+      ],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] disguise %entities% as player (with name|named) %string% and [with] skin [of player named] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPushEntityFromLocation",
+      "name": "Push Player or Entity from Location",
+      "documented": true,
+      "description": [
+        "It will push living entity from location direction with specific force (if definded)."
+      ],
+      "patterns": [
+        "push [the] %living entity% from %location%",
+        "push [the] %living entity% from %location% with force %number%"
+      ],
+      "examples": [
+        "#Force above 2 is very strong",
+        "push player from location 1 meter behind and 1 meter below player with force 1.5",
+        "push victim from attacker",
+        "#Superman example",
+        "on leftclick:",
+        "\tpush player from location 1.5 meter behind player with force 2"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "push [the] %livingentity% from %location%"
+          },
+          {
+            "pattern": "push [the] %livingentity% from %location% with force %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSoftTextFromURL",
+      "name": "Call URL With Callback",
+      "documented": true,
+      "description": [
+        "This effect will send request to URL asynchronously and if data will be received, it will set variable and call \"on url catch:\" event.",
+        "Good if you want to use site api without affect on your server performance."
+      ],
+      "patterns": [
+        "[morkazsk] call url %text% with callback index %text%",
+        "[morkazsk] call url %text% with callback index %text% to set variable %text%"
+      ],
+      "examples": [
+        "command updatestatus:",
+        "\ttrigger:",
+        "\t\tcall url \"https://domain.com/test\" with callback index \"testcall1::%player%\"",
+        "\t\tcall url \"https://domain.com/test\" with callback index \"testcall2::%player%\" to set variable \"{testvariable::%player%}\"",
+        "on url value return:",
+        "\tbroadcast \"%return-url%, %return-url-value%, %return-url-index%, %event-string%\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] call url %string% with callback index %string%"
+          },
+          {
+            "pattern": "[morkazsk] call url %string% with callback index %string% to set variable %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlaySound",
+      "name": "Play Sound at Location",
+      "documented": true,
+      "description": [
+        "It will play sound at specific location with given pitch and volume for everyone.",
+        "Use bukkit \"Sound\" enum names as sound name.",
+        "List of names is here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html",
+        "Bukkit names may be in any case heigh and may be separated with \".\" instead of \"_\".",
+        "If sound name will be not recognized, error will NOT be thrown like in Skript's play sound, so your scripts will not crash and will be safe.",
+        "There will be notification in console in this case with given sound name that is invalid."
+      ],
+      "patterns": [
+        "[morkazsk] play [raw] sound %text% at %location% [with] pitch %number% [and] volume %number%"
+      ],
+      "examples": [
+        "on rightclick:",
+        "\tmorkazsk play sound \"entity_bat_death\" at player with pitch 2.0 and volume 2.0 #Make sure to prefix effects that may be identical as other addons syntaxes"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] play [raw] sound %string% at %location% [with] pitch %number% [and] volume %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlaySoundForPlayer",
+      "name": "Play Sound for Player",
+      "documented": true,
+      "description": [
+        "Plays sound only to single player."
+      ],
+      "patterns": [
+        "play [raw] sound %text% at %location% [with] pitch %number% [and] volume %number% (to|for) %player%",
+        "play %text% specifically (to|for) %player% [with] pitch %number% [and] volume %number%"
+      ],
+      "examples": [
+        "play sound \"ENTITY_BAT_DEATH\" specifically to player with pitch 2.0 and volume 1.0 #Easier syntax for faster usage",
+        "play sound \"ENTITY_BAT_DEATH\" at location of player with pitch 2.0 and volume 1.0 for player #You can define from where sound will be played"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "ProtocolLib"
+      ],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "play [raw] sound %string% at %location% [with] pitch %number% [and] volume %number% (to|for) %player%"
+          },
+          {
+            "pattern": "play %string% specifically (to|for) %player% [with] pitch %number% [and] volume %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSendJsonMessage",
+      "name": "Send Json Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% (with link|linked|with url) %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% then send [(second|next)] message %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% to run[ command] %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% (with link|linked|with url) %text% then send [(second|next)] message %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% then send [(second|next)] message %text% (with link|linked|with url) %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% (with link|linked|with url) %text% to run[ command] %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% to run[ command] %text% (with link|linked|with url) %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% to run[ command] %text% then send [(second|next)] message %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% then send [(second|next)] message %text% to run[ command] %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% (with link|linked|with url) %text% then send [(second|next)] message %text% to run[ command] %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% (with link|linked|with url) %text% to run[ command] %text% then send [(second|next)] message %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% then send [(second|next)] message %text% (with link|linked|with url) %text% to run[ command] %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% then send [(second|next)] message %text% to run[ command] %text% (with link|linked|with url) %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% to run[ command] %text% then send [(second|next)] message %text% (with link|linked|with url) %text%",
+        "[morkazsk] send json message %text% to %player% with (secred|tool[ ]tip|hidden)[ message] %text% to run[ command] %text% (with link|linked|with url) %text% then send [(second|next)] message %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% (with link|linked|with url) %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% then send [(second|next)] message %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% to run[ command] %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% (with link|linked|with url) %string% then send [(second|next)] message %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% then send [(second|next)] message %string% (with link|linked|with url) %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% (with link|linked|with url) %string% to run[ command] %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% to run[ command] %string% (with link|linked|with url) %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% to run[ command] %string% then send [(second|next)] message %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% then send [(second|next)] message %string% to run[ command] %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% (with link|linked|with url) %string% then send [(second|next)] message %string% to run[ command] %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% (with link|linked|with url) %string% to run[ command] %string% then send [(second|next)] message %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% then send [(second|next)] message %string% (with link|linked|with url) %string% to run[ command] %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% then send [(second|next)] message %string% to run[ command] %string% (with link|linked|with url) %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% to run[ command] %string% then send [(second|next)] message %string% (with link|linked|with url) %string%"
+          },
+          {
+            "pattern": "[morkazsk] send json message %string% to %player% with (secred|tool[ ]tip|hidden)[ message] %string% to run[ command] %string% (with link|linked|with url) %string% then send [(second|next)] message %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffShowParticleToPlayer",
+      "name": "Spawn Particle for Player",
+      "documented": true,
+      "description": [
+        "Spawn particle for single player at location."
+      ],
+      "patterns": [
+        "[morkazsk] (spawn|show) %number% [of] particle[s] %text% (to|for) %player% at %location% offset [by] %number%(, | and )%number%(, | and )%number% with speed %number%"
+      ],
+      "examples": [
+        "spawn 20 of particle \"FLAME\" for player at player offset by 0.2, 0.2, 0.2 with speed 0.05"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [
+        "ProtocolLib"
+      ],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] (spawn|show) %number% [of] particle[s] %string% (to|for) %player% at %location% offset [by] %number%(, | and )%number%(, | and )%number% with speed %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSpawnParticle",
+      "name": "Spawn Particle at Location",
+      "documented": true,
+      "description": [
+        "This effect will spawn specified particle with given options. It will be spawned for everyone",
+        "If chunk will be not loaded, it will not spawn particle, so it is safe and it will not affect your TPS that much like normal spawning may do.",
+        "Use bukkit \"Particle\" enum names as particle name. You can use dots and name do not have to be upper cased.",
+        "List of names is here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html"
+      ],
+      "patterns": [
+        "[morkazsk] (summon|play|create|activate|spawn) %number% [of] [particle] %number% offset (at|by|from) %number%, %number%(,| and) %number% at %location%",
+        "[morkazsk] (summon|play|create|activate|spawn) %number% [of] [particle] %text% offset (at|by|from) %number%, %number%(,| and) %number% with extra [data] %number% at %location%"
+      ],
+      "examples": [
+        "#0.01 value is speed in this case.",
+        "spawn 20 of \"flame\":0.01 offset by 0.2, 0.2, 0.2 at location 2 meter above player",
+        "spawn 20 of \"flame\" offset by 0.2, 0.2, 0.2 with extra 0.01 at location 2 meter above player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] (summon|play|create|activate|spawn) %number% [of] [particle] %string%:%number% offset (at|by|from) %number%, %number%(,| and) %number% at %location%"
+          },
+          {
+            "pattern": "[morkazsk] (summon|play|create|activate|spawn) %number% [of] [particle] %string% offset (at|by|from) %number%, %number%(,| and) %number% with extra [data] %number% at %location%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprBlockBreakBlockDropping",
+      "name": "Block Break Dropping Items",
+      "documented": true,
+      "description": [
+        "Returns boolean if block in \"on break\" event is dropping items.",
+        "To set dropping in this event just set this expression to true or false."
+      ],
+      "patterns": [
+        "event(-| )block(-| )dropping"
+      ],
+      "examples": [
+        "on break:",
+        "\tif event-block-dropping is true: #Condition example",
+        "\t\tif event-block is blue wool:",
+        "\t\t\tset event-block-dropping to false #Setting example",
+        "\t\t\tdrop 1 lapis lazuli at location of event-block",
+        "\t\t\t#Block will be destroyed but it will not drop default items.",
+        "\t\t\t#Use it if you want make your script compatible with other scripts/plugins.",
+        "\t\t\t#Also, do it this way if you want to manage block dropping without event canceling."
+      ],
+      "since": [
+        "1.1-beta1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event(-| )block(-| )dropping"
+          }
+        ],
+        "returns": "itemstack"
+      }
+    },
+    {
+      "id": "ExprBlockMovePistonBlock",
+      "name": "Piston Block",
+      "documented": true,
+      "description": [
+        "Returns piston block in piston events."
+      ],
+      "patterns": [
+        "event(-| )piston(-| )block"
+      ],
+      "examples": [
+        "on block piston push:",
+        "\tbroadcast \"piston %event-piston-block% at location: %location of event-piston-block% pushed block %event-block% at %event-location%"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Block",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event(-| )piston(-| )block"
+          }
+        ],
+        "returns": "block"
+      }
+    },
+    {
+      "id": "ExprChunkEnterPreviousChunk",
+      "name": "Previous Chunk of Chunk Enter Event",
+      "documented": true,
+      "description": [
+        "Returns previous chunk in event \"on chunk enter\"."
+      ],
+      "patterns": [
+        "[morkazsk] event(-| )(old|previous)(-| )chunk"
+      ],
+      "examples": [
+        "on chunk enter:",
+        "\tsend \"Your previous chunk is: %event-previous-chunk%\" to player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chunk",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] event(-| )(old|previous)(-| )chunk"
+          }
+        ],
+        "returns": "chunk"
+      }
+    },
+    {
+      "id": "ExprChunkEnterNewChunk",
+      "name": "Actual Chunk of Chunk Enter Event",
+      "documented": true,
+      "description": [
+        "Returns actual chunk of player's location in event \"on chunk enter\"."
+      ],
+      "patterns": [
+        "[morkazsk] event(-| )(new|actual)(-| )chunk"
+      ],
+      "examples": [
+        "on chunk enter:",
+        "\tsend \"Your actual chunk is: %event-actual-chunk%\" to player"
+      ],
+      "since": [
+        "1.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Chunk",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] event(-| )(new|actual)(-| )chunk"
+          }
+        ],
+        "returns": "chunk"
+      }
+    },
+    {
+      "id": "ExprFishingHook",
+      "name": "Fishing Hook",
+      "documented": true,
+      "description": [
+        "Return fishing hook as Entity in fishing event."
+      ],
+      "patterns": [
+        "fishing(-| )hook"
+      ],
+      "examples": [
+        "distance between location of fishing hook and player",
+        "block at location of fishing hook"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "fishing(-| )hook"
+          }
+        ],
+        "returns": "entity"
+      }
+    },
+    {
+      "id": "ExprURLCallbackURL",
+      "name": "URL of URL Callback",
+      "documented": true,
+      "description": [
+        "URL of \"on url return value\" MorkazSk event."
+      ],
+      "patterns": [
+        "return(-| )url"
+      ],
+      "examples": [
+        "command updatestatus:",
+        "\ttrigger:",
+        "\t\tcall url \"https://domain.com/test\" with callback index \"testcall1::%player%\"",
+        "\t\tcall url \"https://domain.com/test\" with callback index \"testcall2::%player%\" to set variable \"{testvariable::%player%}\"",
+        "on url value return:",
+        "\tbroadcast \"%return-url%, %return-url-value%, %return-url-index%, %event-string%\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "return(-| )url"
+          }
+        ],
+        "returns": "string"
+      }
+    },
+    {
+      "id": "ExprReplacedBlockOnPlaceEvent",
+      "name": "Replaced Block On Place Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[morkazsk] replaced block type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "material",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] replaced block type"
+          }
+        ],
+        "returns": "material"
+      }
+    },
+    {
+      "id": "ExprURLCallbackIndex",
+      "name": "URL Callback Index",
+      "documented": true,
+      "description": [
+        "URL Index of \"on url return value\" MorkazSk event."
+      ],
+      "patterns": [
+        "return(-| )url(-| )index"
+      ],
+      "examples": [
+        "command updatestatus:",
+        "\ttrigger:",
+        "\t\tcall url \"https://domain.com/test\" with callback index \"testcall1::%player%\"",
+        "\t\tcall url \"https://domain.com/test\" with callback index \"testcall2::%player%\" to set variable \"{testvariable::%player%}\"",
+        "on url value return:",
+        "\tbroadcast \"%return-url%, %return-url-value%, %return-url-index%, %event-string%\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "return(-| )url(-| )index"
+          }
+        ],
+        "returns": "string"
+      }
+    },
+    {
+      "id": "ExprURLCallbackReturnValue",
+      "name": "URL Callback Return Value",
+      "documented": true,
+      "description": [
+        "URL Return value of \"on url return value\" MorkazSk event."
+      ],
+      "patterns": [
+        "return(-| )url(-| )value"
+      ],
+      "examples": [
+        "command updatestatus:",
+        "\ttrigger:",
+        "\t\tcall url \"https://domain.com/test\" with callback index \"testcall1::%player%\"",
+        "\t\tcall url \"https://domain.com/test\" with callback index \"testcall2::%player%\" to set variable \"{testvariable::%player%}\"",
+        "on url value return:",
+        "\tbroadcast \"%return-url%, %return-url-value%, %return-url-index%, %event-string%\""
+      ],
+      "since": [
+        "1.4"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "return(-| )url(-| )value"
+          }
+        ],
+        "returns": "string"
+      }
+    },
+    {
+      "id": "ExprCalculatedDamage",
+      "name": "Final / Calculated Damage in Damage Event",
+      "documented": true,
+      "description": [
+        "Returns real final damage value in damage event. It includes all reductions."
+      ],
+      "patterns": [
+        "[morkazsk] [event(-| )](ultimate|calculated|real)(-| )damage"
+      ],
+      "examples": [
+        "on damage:",
+        "\tsend \"You got hit and lost: %event-calculated-damage% hp\" to victim"
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] [event(-| )](ultimate|calculated|real)(-| )damage"
+          }
+        ],
+        "returns": "double"
+      }
+    },
+    {
+      "id": "ExprArmorStandManipulateArmorStand",
+      "name": "Armor Stand Manipulate Armor Stand",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[morkazsk] event(-| )armor(-| )stand"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] event(-| )armor(-| )stand"
+          }
+        ],
+        "returns": "entity"
+      }
+    },
+    {
+      "id": "ExprFertilizedBlocks",
+      "name": "Fertilized Blocks",
+      "documented": true,
+      "description": [
+        "Returns blocks fertilized by use of bonemeal in \"on block fertilize\" event."
+      ],
+      "patterns": [
+        "[event(-| )]fertilized(-| )blocks"
+      ],
+      "examples": [
+        "on block fertilize:",
+        "\tbroadcast \"%fertilized-blocks%\""
+      ],
+      "since": [
+        "1.3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Block",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[event(-| )]fertilized(-| )blocks"
+          }
+        ],
+        "returns": "block"
+      }
+    },
+    {
+      "id": "ExprFishingCaughtEntity",
+      "name": "Fishing Caught Entity",
+      "documented": true,
+      "description": [
+        "Caught entity (hooked by fishing rod) in fishing event. It may be also fish drop item in specific fishing state."
+      ],
+      "patterns": [
+        "[fishing(-| )]caught(-| )entity"
+      ],
+      "examples": [
+        "on fishing:",
+        "\tif fishing state is \"CAUGHT_FISH\":",
+        "\t\tsend \"Wow, you caught %items within caught entity%!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[fishing(-| )]caught(-| )entity"
+          }
+        ],
+        "returns": "entity"
+      }
+    },
+    {
+      "id": "ExprHangingEntity",
+      "name": "Hanging entity",
+      "documented": true,
+      "description": [
+        "Return hanging entity in hanging events."
+      ],
+      "patterns": [
+        "hang[ing](-| )entity"
+      ],
+      "examples": [
+        "if hanging entity is a item frame:",
+        "\tsend \"It is item frame!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "hang[ing](-| )entity"
+          }
+        ],
+        "returns": "entity"
+      }
+    },
+    {
+      "id": "ExprFishingState",
+      "name": "Fishing State",
+      "documented": true,
+      "description": [
+        "Return fishing state as string in fishing event."
+      ],
+      "patterns": [
+        "fishing(-| )state"
+      ],
+      "examples": [
+        "if fishing state is \"CAUGHT_FISH\":",
+        "\tsend \"your fishing state: %fishing state%\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "fishing(-| )state"
+          }
+        ],
+        "returns": "string"
+      }
+    },
+    {
+      "id": "ExprLinesOfFile",
+      "name": "All Lines Of File",
+      "documented": true,
+      "description": [
+        "Return all lines of specific file.",
+        "Use %morkazskdir% to get path to plugins/MorkazSk directory."
+      ],
+      "patterns": [
+        "[morkazsk] [all] file lines of %text%"
+      ],
+      "examples": [
+        "all file lines of \"%%morkazskdir%%/myfile.txt\""
+      ],
+      "since": [
+        "1.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] [all] file lines of %string%",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLastLoginOfPlayer",
+      "name": "Last Login Date of Player",
+      "documented": true,
+      "description": [
+        "Returns date of last login of player.",
+        "If player never logged, it will be \u003cnone\u003e."
+      ],
+      "patterns": [
+        "last (login|played) [date] of %player%"
+      ],
+      "examples": [
+        "set {_date} to last login of player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "last (login|played) [date] of %player%",
+            "single": true
+          }
+        ],
+        "returns": "date",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprCursorItemOfPlayer",
+      "name": "Cursor Item of Player",
+      "documented": true,
+      "description": [
+        "Returns item in cursor while any gui is oppened."
+      ],
+      "patterns": [
+        "[morkazsk] cursor item of %player%"
+      ],
+      "examples": [
+        "set cursor item of player to air",
+        "if type of event-item is type of cursor item of player",
+        "delete cursor item of player #sets item in cursor to air",
+        "add 5 to cursor item of player #adds 5 to amount of item in cursor."
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] cursor item of %player%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {
+          "add": [
+            "itemstack"
+          ],
+          "delete": [
+            "itemstack"
+          ],
+          "remove": [
+            "itemstack"
+          ],
+          "set": [
+            "itemstack"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprShulkerBoxInventory",
+      "name": "Shulker Box Inventory",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[morkazsk] shulker[ box] inventory of %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Inventory",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] shulker[ box] inventory of %itemstack%",
+            "single": true
+          }
+        ],
+        "returns": "inventory",
+        "changers": {
+          "add": [
+            "inventories",
+            "itemtypes"
+          ],
+          "delete": [
+            "inventories",
+            "itemtypes"
+          ],
+          "remove": [
+            "inventories",
+            "itemtypes"
+          ],
+          "remove_all": [
+            "itemtypes"
+          ],
+          "set": [
+            "inventory",
+            "itemtypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprAgeOfBlock",
+      "name": "Growth Level/Age of Block",
+      "documented": true,
+      "description": [
+        "Returns age number of block. If block is crop, returns growth level. 1.14+"
+      ],
+      "patterns": [
+        "[morkazsk] (age[able]|growth level) of %block%"
+      ],
+      "examples": [
+        "set {_growth.level} to growth level of event-block",
+        "add 1 to age of event-block"
+      ],
+      "since": [
+        "1.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] (age[able]|growth level) of %block%",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [
+            "number"
+          ],
+          "remove": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprItemOfItemEntity",
+      "name": "Item of Dropped Item or Item Frame",
+      "documented": true,
+      "description": [
+        "Returns item from dropped item entity or item frame entity."
+      ],
+      "patterns": [
+        "[morkazsk] item[s] (of|within) %entity%"
+      ],
+      "examples": [
+        "set {_item} to item within caught entity #In fishing event",
+        "set {_item} to item within loop-entity",
+        "set {_item} to item of {_item.frame}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] item[s] (of|within) %entity%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {
+          "delete": [
+            "itemstack"
+          ],
+          "set": [
+            "itemstack"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprDateFromUnix",
+      "name": "Date from Unix Time",
+      "documented": true,
+      "description": [
+        "Return skript's date object from unix time number."
+      ],
+      "patterns": [
+        "date (from|of) unix [(timestamp|milis)] %number%"
+      ],
+      "examples": [
+        "date from unix {_long.number}"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "date (from|of) unix [(timestamp|milis)] %number%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprUnixFromDate",
+      "name": "Unix Time from Date",
+      "documented": true,
+      "description": [
+        "Returns unix time (long number) of skript's date object."
+      ],
+      "patterns": [
+        "[morkazsk] unix [(timestamp|milis)] (from|of) [date] %date%"
+      ],
+      "examples": [
+        "set {_unix.time} to unix of now"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] unix [(timestamp|milis)] (from|of) [date] %date%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprShieldWithPattern",
+      "name": "Shield with Banner",
+      "documented": true,
+      "description": [
+        "Return new itemstack which is shield with given banner pattern."
+      ],
+      "patterns": [
+        "[morkazsk] shield with banner pattern of %item stack%"
+      ],
+      "examples": [],
+      "since": [
+        "1.3-beta3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] shield with banner pattern of %itemstack%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLastLoginOfOfflinePlayer",
+      "name": "Last Login Date of Offline Player",
+      "documented": true,
+      "description": [
+        "Returns date of last login of offline player.",
+        "If offline player never logged, it will be \u003cnone\u003e."
+      ],
+      "patterns": [
+        "last (login|played) [date] of [the] %offline player%"
+      ],
+      "examples": [
+        "set {_date} to last login of \"Morkazoid\" parsed as offline player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Date",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "last (login|played) [date] of [the] %offlineplayer%",
+            "single": true
+          }
+        ],
+        "returns": "date",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPotionEffectsOfPotion",
+      "name": "Potion Effect Types of Potion Item",
+      "documented": true,
+      "description": [
+        "Returns all potion effect types in potion."
+      ],
+      "patterns": [
+        "[morkazsk] [all] potion effects of %item stack%"
+      ],
+      "examples": [
+        "set {_potion.effects::*} to potion effects of player's tool"
+      ],
+      "since": [
+        "1.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Potion Effect Type",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] [all] potion effects of %itemstack%",
+            "single": false
+          }
+        ],
+        "returns": "potioneffecttype",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAbsorptionHeartsOfPlayer",
+      "name": "Absorption Hearts Of Player",
+      "documented": true,
+      "description": [
+        "Returns number value of absorption hears of player."
+      ],
+      "patterns": [
+        "[morkazsk] absorption heart[s] of %player%",
+        "[morkazsk] %player%'s absorption heart[s]"
+      ],
+      "examples": [
+        "set {_absorption} to player's absorption hears",
+        "add 1 to absorption hearts of player"
+      ],
+      "since": [
+        "1.2-beta3"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] absorption heart[s] of %player%",
+            "single": true
+          },
+          {
+            "pattern": "[morkazsk] %player%'s absorption heart[s]",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "remove": [
+            "number"
+          ],
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprDropOfBlock",
+      "name": "Drops Of Block",
+      "documented": true,
+      "description": [
+        "Returns generated drop list of block. You can specify tool using second syntax."
+      ],
+      "patterns": [
+        "[morkazsk] drops of %block%",
+        "[morkazsk] drops of %block% (with|using) [tool] %item stack%"
+      ],
+      "examples": [
+        "set {_drops::*} to drops of block",
+        "set {_with.tool.drops::*} to drops of block with player's tool"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] drops of %block%",
+            "single": true
+          },
+          {
+            "pattern": "[morkazsk] drops of %block% (with|using) [tool] %itemstack%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSortWithCustomOutput",
+      "name": "Sorted List By Values With Custom Format",
+      "documented": true,
+      "description": [
+        "Returns sorted list with custom format of values.",
+        "Use @value and @index to manipulate content of variable list."
+      ],
+      "patterns": [
+        "sorted %numbers% from highest to lowest with (output|format) %text%",
+        "sorted %numbers% from lowest to highest with (output|format) %text%"
+      ],
+      "examples": [
+        "set {_top::*} to sorted {levels::players::*} from highest to lowest with format \"@index: @value LVL\"",
+        "loop {_top::*}:",
+        "\tsend \"%loop-value%\" to player"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "sorted %numbers% from highest to lowest with (output|format) %string%",
+            "single": false
+          },
+          {
+            "pattern": "sorted %numbers% from lowest to highest with (output|format) %string%",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprDurationOfPotionOnEntity",
+      "name": "Duration of Potion Effect",
+      "documented": true,
+      "description": [
+        "Returns duration of applied potion effect of entity."
+      ],
+      "patterns": [
+        "duration[s] of [potion [effect [type]]] %potion effect types% of %living entity%"
+      ],
+      "examples": [
+        "set {_duration} to duration of potion effect slow of player",
+        "\tif {_duration} \u003c 10 seconds:",
+        "\t\tsend \"Slow will disappear in %{_duration}%!\""
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Timespan",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "duration[s] of [potion [effect [type]]] %potioneffecttypes% of %livingentity%",
+            "single": true
+          }
+        ],
+        "returns": "timespan",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTierOfPotionOnEntity",
+      "name": "Tier/Level of Potion Effect of Entity",
+      "documented": true,
+      "description": [
+        "Returns tier level of given potion effect type applied to entity."
+      ],
+      "patterns": [
+        "tier[s] of [potion [effect [type]]] %potion effect types% of %living entity%"
+      ],
+      "examples": [
+        "set {_tier} to tier of potion effect slow of victim"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "tier[s] of [potion [effect [type]]] %potioneffecttypes% of %livingentity%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprStatisticOfPlayer",
+      "name": "Statistics of Player",
+      "documented": true,
+      "description": [
+        "Returns statistics of player. You can find all statistic names here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Statistic.html"
+      ],
+      "patterns": [
+        "[morkazsk] statistic %text% (from|of) %player%",
+        "[morkazsk] statistic %text% (from|of) %player% (of|with data) %object%"
+      ],
+      "examples": [
+        "set {_time.played} to statistic \"PLAY_ONE_MINUTE\" of player #Name is misleading, it returns ticks!",
+        "set {_time.played} to \"%{_time.played}% ticks\" parsed as timespan #Change raw ticks number to timespan",
+        "send \"%{_time.played}%\" to player # Precise output of play time of player",
+        "set {_mined.stones} to statistic \"MINE_BLOCK\" of player with data \"STONE\" parsed as material #Grabs amount of mined stones",
+        "send \"\u0026aYou have mined \u00263%{_mined.stones}\u0026a!%\" #NOTE - If one of your scripts/plugins cancel block break event, mined blocks will NOT be calculated propetly!"
+      ],
+      "since": [
+        "1.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[morkazsk] statistic %string% (from|of) %player%",
+            "single": true
+          },
+          {
+            "pattern": "[morkazsk] statistic %string% (from|of) %player% (of|with data) %object%",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {
+          "add": [
+            "integer"
+          ],
+          "delete": [
+            "integer"
+          ],
+          "remove": [
+            "integer"
+          ],
+          "set": [
+            "integer"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 62,
+    "ambiguous": 4,
+    "undocumented": 5
+  }
+}

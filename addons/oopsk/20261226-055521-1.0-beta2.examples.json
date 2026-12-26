@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "addon": "oopsk",
+  "generation": "20261226-055521-1.0-beta2",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsOfTemplate",
+      "status": "refused",
+      "context": "on load",
+      "error": "Template 'message' does not exist"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSecStructInstance",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'a message struct'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprThisStruct",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: struct Vector2"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFieldAccess",
+      "status": "refused",
+      "context": "on load",
+      "error": "No field with name 'name' found in any struct."
+    },
+    {
+      "category": "expression",
+      "id": "ExprStructTemplate",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'a message struct'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStructCopy",
+      "status": "refused",
+      "context": "on load",
+      "error": "No field with name 'playerdata' found in any struct."
+    },
+    {
+      "category": "structure",
+      "id": "StructStructTemplate",
+      "status": "refused",
+      "error": "indentation error: expected 0 spaces, but found 4 spaces"
+    }
+  ]
+}

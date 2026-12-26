@@ -3,8 +3,61 @@
   "slug": "lusk",
   "name": "Lusk",
   "repo": "JakeGBLP/Lusk",
-  "latest": "20261225-060439-1.3.14",
+  "latest": "20261226-055521-1.3.14",
   "generations": [
+    {
+      "id": "20261226-055521-1.3.14",
+      "release": {
+        "tag": "1.3.14",
+        "name": "1.3.14 - Skript 2.16 Support, Cleanup \u0026 Versioning",
+        "url": "https://modrinth.com/plugin/lusk/version/ofui29Kj",
+        "publishedAt": "2026-07-13T20:24:36.129062Z"
+      },
+      "assetId": 0,
+      "assetName": "Lusk-1.3.14.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/mn8WEUWe/versions/ofui29Kj/Lusk-1.3.14.jar",
+      "jarSha256": "50e0ab6509ae0966cd1465e6ecc11a1f2b7f8ef16af0e06014eb1674999a06db",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-055521-1.3.14.json",
+      "changes": "20261226-055521-1.3.14.changes.json",
+      "changeSummary": {
+        "previous": "20261225-060439-1.3.14",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 393
+      },
+      "examples": "20261226-055521-1.3.14.examples.json",
+      "exampleSummary": {
+        "accepted": 268,
+        "refused": 57,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 393,
+      "plugin": {
+        "name": "Lusk",
+        "version": "1.3.14",
+        "apiVersion": "1.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "ViaVersion"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-26T05:55:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261225-060439-1.3.14",
       "release": {

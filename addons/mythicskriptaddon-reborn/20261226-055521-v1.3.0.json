@@ -1,0 +1,3651 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "MythicSkriptAddon",
+    "version": "1.3.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "mythicspawner_spawn",
+      "name": "On MythicSpawner Spawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicspawner spawnevent"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicspawner spawnevent"
+          }
+        ],
+        "values": [
+          "activemob",
+          "mythicspawner"
+        ]
+      }
+    },
+    {
+      "id": "mythicmob_spawn",
+      "name": "On MythicMob Spawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicmob spawnevent"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicmob spawnevent"
+          }
+        ],
+        "values": [
+          "projectile",
+          "itementity",
+          "vehicle",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "activemob",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "mythicmobs_skript_condition",
+      "name": "On MythicMobs Skript Condition",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicmobs skriptconditionevent"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicmobs skriptconditionevent"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "mythicmob_loot_drop",
+      "name": "On MythicMob Loot Drop",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicmob lootdrop [event]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicmob lootdrop [event]"
+          }
+        ],
+        "values": [
+          "lootbag",
+          "activemob"
+        ]
+      }
+    },
+    {
+      "id": "mythicmob_death",
+      "name": "On MythicMob Death",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicmob deathevent"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicmob deathevent"
+          }
+        ],
+        "values": [
+          "projectile",
+          "itementity",
+          "vehicle",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "activemob",
+          "mobdrop",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "mythicmobs_skript_skill",
+      "name": "On MythicMobs Skript Skill",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicmobs skriptskillevent"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicmobs skriptskillevent"
+          }
+        ],
+        "values": [
+          "projectile",
+          "itementity",
+          "vehicle",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "HasThreatTable",
+      "name": "Has Threat Table",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "activemob %activemob% has threattable"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "activemob %activemob% has threattable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ActiveMobIsDead",
+      "name": "Active Mob Is Dead",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "activemob %activemob% isdead"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "activemob %activemob% isdead"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ActiveMobHasImmunityTable",
+      "name": "Active Mob Has Immunity Table",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "activemob %activemob% has immunitytable"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "activemob %activemob% has immunitytable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ItemStackisMythicItem",
+      "name": "Item Stackis Mythic Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stack% is [a ]mythic[ ]item",
+        "%item stack% is(n't| not) [a ]mythic[ ]item"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%itemstack% is [a ]mythic[ ]item"
+          },
+          {
+            "pattern": "%itemstack% is(n't| not) [a ]mythic[ ]item"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ConditionEntityIsActiveMob",
+      "name": "Entity Is Active Mob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%entity% [is ]instanceof activemob",
+        "%entity% is [an ]activemob"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%entity% [is ]instanceof activemob"
+          },
+          {
+            "pattern": "%entity% is [an ]activemob"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ConditionAmHasCustomSpawner",
+      "name": "Am Has Custom Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "activemob %activemob% has mythicspawner"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "activemob %activemob% has mythicspawner"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ConditionSpawnerContainsMob",
+      "name": "Spawner Contains Mob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicspawner %mythicspawner% contains activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicspawner %mythicspawner% contains activemob %activemob%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "IsSpecificMythicItem",
+      "name": "Is Specific Mythic Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%item stack% is [a ]mythic[ ]item %text%",
+        "%item stack% is(n't| not) [a ]mythic[ ]item %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%itemstack% is [a ]mythic[ ]item %string%"
+          },
+          {
+            "pattern": "%itemstack% is(n't| not) [a ]mythic[ ]item %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PlayerHasMythicItem",
+      "name": "Player Has Mythic Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%player% has mythic[ ]item %text% [with amount %number%]",
+        "%player% does(n't| not) have mythic[ ]item %text% [with amount %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%player% has mythic[ ]item %string% [with amount %-number%]"
+          },
+          {
+            "pattern": "%player% does(n't| not) have mythic[ ]item %string% [with amount %-number%]"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "ClearThreatTable",
+      "name": "Clear Threat Table",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear threattable of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "clear threattable of activemob %activemob%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MakeSpawnerSpawn",
+      "name": "Make Spawner Spawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make mythicspawner %mythicspawner% spawn"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make mythicspawner %mythicspawner% spawn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetConditionMeet",
+      "name": "Set Condition Meet",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set condition meet to %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set condition meet to %boolean%"
+          }
+        ],
+        "onlyIn": [
+          "mythicmobs_skript_condition"
+        ]
+      }
+    },
+    {
+      "id": "RemoveMythicFromEntity",
+      "name": "Remove Mythic From Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove mythic from activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove mythic from activemob %activemob%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DropCombat",
+      "name": "Drop Combat",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "dropcombat for activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "dropcombat for activemob %activemob%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RemoveMob",
+      "name": "Remove Mob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove activemob %activemob%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ActivateMythicSpawner",
+      "name": "Activate Mythic Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "activate mythicspawner %mythicspawner%",
+        "deactivate mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "activate mythicspawner %mythicspawner%"
+          },
+          {
+            "pattern": "deactivate mythicspawner %mythicspawner%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetArmor",
+      "name": "Set Armor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set armor of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set armor of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetFollowRange",
+      "name": "Set Follow Range",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set followrange of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set followrange of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetStance",
+      "name": "Set Stance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set stance of activemob %activemob% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set stance of activemob %activemob% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetDamage",
+      "name": "Set Damage",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set damage of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set damage of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AttachMobToSpawner",
+      "name": "Attach Mob To Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "attach activemob %activemob% to mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "attach activemob %activemob% to mythicspawner %mythicspawner%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetLevel",
+      "name": "Set Level",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set level of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set level of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RemoveThreatEntity",
+      "name": "Remove Threat Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove threat of %entity% from activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove threat of %entity% from activemob %activemob%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetFaction",
+      "name": "Set Faction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set faction of activemob %activemob% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set faction of activemob %activemob% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetAmount",
+      "name": "Set Amount",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set amount[ for ][dropdata] %dropdata% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set amount[ for ][dropdata] %dropdata% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetOwner",
+      "name": "Set Owner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set owner of activemob %activemob% to %entity%",
+        "set owner of activemob %activemob% to %text% by uuid"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set owner of activemob %activemob% to %entity%"
+          },
+          {
+            "pattern": "set owner of activemob %activemob% to %string% by uuid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetAttackSpeed",
+      "name": "Set Attack Speed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set attackspeed of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set attackspeed of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetPlayerKills",
+      "name": "Set Player Kills",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set kills of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set kills of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetSpeed",
+      "name": "Set Speed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set speed of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set speed of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetMobTypeOfSpawner",
+      "name": "Set Mob Type Of Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set mobtype of mythicspawner %mythicspawner% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set mobtype of mythicspawner %mythicspawner% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetHealth",
+      "name": "Set Health",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set health of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set health of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetMovLevelofSpawner",
+      "name": "Set Mov Levelof Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set moblevel of mythicspawner %mythicspawner% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set moblevel of mythicspawner %mythicspawner% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "WarmupMythicSpawner",
+      "name": "Warmup Mythic Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set warmup of mythicspawner %mythicspawner% to %number%",
+        "set remainingwarmup of mythicspawner %mythicspawner% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set warmup of mythicspawner %mythicspawner% to %number%"
+          },
+          {
+            "pattern": "set remainingwarmup of mythicspawner %mythicspawner% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetTarget",
+      "name": "Set Target",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set %entity% to new target of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set %entity% to new target of activemob %activemob%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ChangeMaterialOfMobItem",
+      "name": "Change Material Of Mob Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set material of mobitem %mobitem% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set material of mobitem %mobitem% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetDisplayname",
+      "name": "Set Displayname",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set display of [activemob] %activemob% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set display of [activemob] %activemob% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RemoveMobItem",
+      "name": "Remove Mob Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove mobitem %mobitem% from mobdrop %mobdrop%",
+        "clear mobdrop %mobdrop%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove mobitem %mobitem% from mobdrop %mobdrop%"
+          },
+          {
+            "pattern": "clear mobdrop %mobdrop%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CooldownMythicSpawner",
+      "name": "Cooldown Mythic Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set cooldown of mythicspawner %mythicspawner% to %number%",
+        "set remainingcooldown of mythicspawner %mythicspawner% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set cooldown of mythicspawner %mythicspawner% to %number%"
+          },
+          {
+            "pattern": "set remainingcooldown of mythicspawner %mythicspawner% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetKnockbackResist",
+      "name": "Set Knockback Resist",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set knockbackresist of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set knockbackresist of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddItemToMobDrop",
+      "name": "Add Item To Mob Drop",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "add item %item stack% to mobdrop %mobdrop%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "add item %itemstack% to mobdrop %mobdrop%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetMaxHealth",
+      "name": "Set Max Health",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set maxhealth of activemob %activemob% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set maxhealth of activemob %activemob% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetLastAggroCause",
+      "name": "Set Last Aggro Cause",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set lastaggro of activemob %activemob% to %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set lastaggro of activemob %activemob% to %entity%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ModThreatofEntity",
+      "name": "Mod Threatof Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "inc threat of %entity% by %number% from activemob %activemob%",
+        "dec threat of %entity% by %number% from activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "inc threat of %entity% by %number% from activemob %activemob%"
+          },
+          {
+            "pattern": "dec threat of %entity% by %number% from activemob %activemob%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendSignal",
+      "name": "Send Signal",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "send signal %text% to activemob %activemob% with trigger %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "send signal %string% to activemob %activemob% with trigger %entity%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DropMythicItem",
+      "name": "Drop Mythic Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "drop mythic[ ]item %text% [with amount %number%] at %locations%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "drop mythic[ ]item %string% [with amount %-number%] at %locations%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TriggerSkill",
+      "name": "Trigger Skill",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "trigger %text% for activemob %activemob%",
+        "trigger %text% for activemob %activemob% with triggerentity %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "trigger %string% for activemob %activemob%"
+          },
+          {
+            "pattern": "trigger %string% for activemob %activemob% with triggerentity %entity%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TakeMythicItem",
+      "name": "Take Mythic Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "take [amount %number%] mythic[ ]item %text% from %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "take [amount %-number%] mythic[ ]item %string% from %players%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GiveMythicItem",
+      "name": "Give Mythic Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "give mythic[ ]item %text% [with amount %number%] to %players%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "give mythic[ ]item %string% [with amount %-number%] to %players%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MakeMobCastSkill",
+      "name": "Make Mob Cast Skill",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make activemob %activemob% cast skill %text% with trigger %entity% at target %entity%",
+        "make activemob %activemob% cast skill %text% with trigger %entity% at location %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make activemob %activemob% cast skill %string% with trigger %entity% at target %entity%"
+          },
+          {
+            "pattern": "make activemob %activemob% cast skill %string% with trigger %entity% at location %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MakePlayerCastSkill",
+      "name": "Make Player Cast Skill",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make player %entity% cast skill %text% with trigger %entity% at entity %entity% with delay %number% and repeat %number%",
+        "make player %entity% cast skill %text% with trigger %entity% at location %location% with delay %number% and repeat %number%",
+        "make player %entity% cast skill %text% with trigger %entity% at self with delay %number% and repeat %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make player %entity% cast skill %string% with trigger %entity% at entity %entity% with delay %number% and repeat %number%"
+          },
+          {
+            "pattern": "make player %entity% cast skill %string% with trigger %entity% at location %location% with delay %number% and repeat %number%"
+          },
+          {
+            "pattern": "make player %entity% cast skill %string% with trigger %entity% at self with delay %number% and repeat %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetPhysicalLootForLootBag",
+      "name": "Set Physical Loot For Loot Bag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [physical] loot [for] [lootbag] %lootbag% to [(%item stack%|%item stacks%)]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set [physical] loot [for] [lootbag] %lootbag% to [(%-itemstack%|%-itemstacks%)]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SetOtherLootForLootBag",
+      "name": "Set Other Loot For Loot Bag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [other] loot [for] [lootbag] %lootbag% to [(%text%|%texts%)]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set [other] loot [for] [lootbag] %lootbag% to [(%-string%|%-strings%)]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ConditionArgs",
+      "name": "Args",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "condition-args"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "condition-args",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {},
+        "onlyIn": [
+          "mythicmobs_skript_condition"
+        ]
+      }
+    },
+    {
+      "id": "EventTrigger",
+      "name": "Trigger",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skill-trigger"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "skill-trigger",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        },
+        "onlyIn": [
+          "mythicmobs_skript_skill"
+        ]
+      }
+    },
+    {
+      "id": "ConditionActiveMob",
+      "name": "Active Mob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "condition-activemob"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemob",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "condition-activemob",
+            "single": true
+          }
+        ],
+        "returns": "activemob",
+        "changers": {},
+        "onlyIn": [
+          "mythicmobs_skript_condition"
+        ]
+      }
+    },
+    {
+      "id": "ConditionName",
+      "name": "Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "condition-name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "condition-name",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {},
+        "onlyIn": [
+          "mythicmobs_skript_condition"
+        ]
+      }
+    },
+    {
+      "id": "TargetType",
+      "name": "Target Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skill-targettype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "skill-targettype",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {},
+        "onlyIn": [
+          "mythicmobs_skript_skill"
+        ]
+      }
+    },
+    {
+      "id": "ConditionTargetEntity",
+      "name": "Target Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "condition-targetentity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "condition-targetentity",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        },
+        "onlyIn": [
+          "mythicmobs_skript_condition"
+        ]
+      }
+    },
+    {
+      "id": "EventSkillName",
+      "name": "Skill Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skill-name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "skill-name",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {},
+        "onlyIn": [
+          "mythicmobs_skript_skill"
+        ]
+      }
+    },
+    {
+      "id": "ConditionLocation",
+      "name": "Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "condition-location"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "condition-location",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {},
+        "onlyIn": [
+          "mythicmobs_skript_condition"
+        ]
+      }
+    },
+    {
+      "id": "MeetCondtion",
+      "name": "Meet Condtion",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "condition-meet"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "condition-meet",
+            "single": true
+          }
+        ],
+        "returns": "boolean",
+        "changers": {},
+        "onlyIn": [
+          "mythicmobs_skript_condition"
+        ]
+      }
+    },
+    {
+      "id": "ConditionEntity",
+      "name": "Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "condition-entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "condition-entity",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        },
+        "onlyIn": [
+          "mythicmobs_skript_condition"
+        ]
+      }
+    },
+    {
+      "id": "EventSkillArgs",
+      "name": "Skill Args",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skill-args"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "skill-args",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {},
+        "onlyIn": [
+          "mythicmobs_skript_skill"
+        ]
+      }
+    },
+    {
+      "id": "ConditionTargetLocation",
+      "name": "Target Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "condition-targetlocation"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "condition-targetlocation",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {},
+        "onlyIn": [
+          "mythicmobs_skript_condition"
+        ]
+      }
+    },
+    {
+      "id": "EventTarget",
+      "name": "Target",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skill-target"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "skill-target",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        },
+        "onlyIn": [
+          "mythicmobs_skript_skill"
+        ]
+      }
+    },
+    {
+      "id": "GetAllMythicMobs",
+      "name": "Get All Mythic Mobs",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all mythicmob types"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mythicmob",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all mythicmob types",
+            "single": false
+          }
+        ],
+        "returns": "mythicmob",
+        "changers": {}
+      }
+    },
+    {
+      "id": "DeathEventAttacker",
+      "name": "Death Event Attacker",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-killer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-killer",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        },
+        "onlyIn": [
+          "mythicmob_loot_drop",
+          "mythicmob_death"
+        ]
+      }
+    },
+    {
+      "id": "GetEntityOfMob",
+      "name": "Get Entity Of Mob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "entity of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GetLootBagOthers",
+      "name": "Get Loot Bag Others",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "other drop[s] [of] [lootbag] %lootbag%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "other drop[s] [of] [lootbag] %lootbag%",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetAllDrops",
+      "name": "Get All Drops",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all items of mobdrop %mobdrop%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mobitem",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all items of mobdrop %mobdrop%",
+            "single": false
+          }
+        ],
+        "returns": "mobitem",
+        "changers": {}
+      }
+    },
+    {
+      "id": "MobtypeOfSpawner",
+      "name": "Mobtype Of Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mobtype of mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mobtype of mythicspawner %mythicspawner%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "SpawnerWarmup",
+      "name": "Spawner Warmup",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "warmup of mythicspawner %mythicspawner%",
+        "remainingwarmup of mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "warmup of mythicspawner %mythicspawner%",
+            "single": true
+          },
+          {
+            "pattern": "remainingwarmup of mythicspawner %mythicspawner%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetDisplayName",
+      "name": "Get Display Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "displayname of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "displayname of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMythicSpawnerByActiveMob",
+      "name": "Get Mythic Spawner By Active Mob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicspawner of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mythicspawner",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicspawner of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "mythicspawner",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMobType",
+      "name": "Get Mob Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mobtype of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mobtype of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetStance",
+      "name": "Get Stance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "stance of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stance of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetTrigger",
+      "name": "Get Trigger",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] trigger [entity] [of] [skilldata] %skilldata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] trigger [entity] [of] [skilldata] %skilldata%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GetMobByUUID",
+      "name": "Get Mob By UUID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "activemob by uuid %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemob",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "activemob by uuid %string%",
+            "single": true
+          }
+        ],
+        "returns": "activemob",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetHealth",
+      "name": "Get Health",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "health of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "health of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMythicTypeOfItem",
+      "name": "Get Mythic Type Of Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the ]mythic[ ]type of %item stack%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the ]mythic[ ]type of %itemstack%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetOwner",
+      "name": "Get Owner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "owner of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "owner of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SpawnerCooldown",
+      "name": "Spawner Cooldown",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "cooldown of mythicspawner %mythicspawner%",
+        "remainingcooldown of mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "cooldown of mythicspawner %mythicspawner%",
+            "single": true
+          },
+          {
+            "pattern": "remainingcooldown of mythicspawner %mythicspawner%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetThreatTable",
+      "name": "Get Threat Table",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "get threattable of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "get threattable of activemob %activemob%",
+            "single": false
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SpawnerLocation",
+      "name": "Spawner Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "location of mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "location of mythicspawner %mythicspawner%",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetFaction",
+      "name": "Get Faction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "faction of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "faction of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetUUID",
+      "name": "Get UUID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "uuid of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "uuid of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMaxHealth",
+      "name": "Get Max Health",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "maxhealth of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "maxhealth of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetCaster",
+      "name": "Get Caster",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] caster [of] [skilldata] %skilldata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] caster [of] [skilldata] %skilldata%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GetMaxMobsFromSpawner",
+      "name": "Get Max Mobs From Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "number of activemobs from mythicspawner %mythicspawner%",
+        "number of maxmobs from mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "number of activemobs from mythicspawner %mythicspawner%",
+            "single": true
+          },
+          {
+            "pattern": "number of maxmobs from mythicspawner %mythicspawner%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ItemStackForMythicItemByName",
+      "name": "Item Stack For Mythic Item By Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[create ]itemstack for mythicitem [named ]%text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[create ]itemstack for mythicitem [named ]%string%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetDropper",
+      "name": "Get Dropper",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] dropper [of] [dropdata] %dropdata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] dropper [of] [dropdata] %dropdata%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GetMythicItemByName",
+      "name": "Get Mythic Item By Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get ]mythicitem [for ]name %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mythicitem",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get ]mythicitem [for ]name %string%",
+            "single": true
+          }
+        ],
+        "returns": "mythicitem",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetActiveMobs",
+      "name": "Get Active Mobs",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all activemobs in world %text%",
+        "all activemobs"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemob",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all activemobs in world %string%",
+            "single": false
+          },
+          {
+            "pattern": "all activemobs",
+            "single": false
+          }
+        ],
+        "returns": "activemob",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetCaster_expression",
+      "name": "Get Caster",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] caster [of] [dropdata] %dropdata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] caster [of] [dropdata] %dropdata%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GetLocation",
+      "name": "Get Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "location of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "location of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetSpawnerWorld",
+      "name": "Get Spawner World",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "world of mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "World",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "world of mythicspawner %mythicspawner%",
+            "single": true
+          }
+        ],
+        "returns": "world",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetLevel",
+      "name": "Get Level",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "level of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "level of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetCause",
+      "name": "Get Cause",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] cause [of] [skilldata] %skilldata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] cause [of] [skilldata] %skilldata%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetEntityType",
+      "name": "Get Entity Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entitytype of mythicmob %mythicmob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "entitytype of mythicmob %mythicmob%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetAllMobsFromSpawner",
+      "name": "Get All Mobs From Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all activemobs of mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemob",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all activemobs of mythicspawner %mythicspawner%",
+            "single": false
+          }
+        ],
+        "returns": "activemob",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetWorld",
+      "name": "Get World",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "world of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "World",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "world of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "world",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetPlayerKills",
+      "name": "Get Player Kills",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "playerkills of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "playerkills of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetLastAggro",
+      "name": "Get Last Aggro",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "lastaggro of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "lastaggro of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GetSignal",
+      "name": "Get Signal",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "lastsignal of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "lastsignal of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMythicMobByName",
+      "name": "Get Mythic Mob By Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicmob with name %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mythicmob",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicmob with name %string%",
+            "single": true
+          }
+        ],
+        "returns": "mythicmob",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetAmount",
+      "name": "Get Amount",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] amount [of] [dropdata] %dropdata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] amount [of] [dropdata] %dropdata%",
+            "single": true
+          }
+        ],
+        "returns": "float",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetActiveMob",
+      "name": "Get Active Mob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "activemob of %entity%",
+        "activemob instance %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemob",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "activemob of %entity%",
+            "single": true
+          },
+          {
+            "pattern": "activemob instance %entity%",
+            "single": true
+          }
+        ],
+        "returns": "activemob",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetTopThreat",
+      "name": "Get Top Threat",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "toptarget of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "toptarget of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GetMovLevelOfSpawner",
+      "name": "Get Mov Level Of Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "moblevel of mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "moblevel of mythicspawner %mythicspawner%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetPower",
+      "name": "Get Power",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] power [of] [skilldata] %skilldata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] power [of] [skilldata] %skilldata%",
+            "single": true
+          }
+        ],
+        "returns": "float",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMythicSpawnerByName",
+      "name": "Get Mythic Spawner By Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicspawner of name %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mythicspawner",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicspawner of name %string%",
+            "single": true
+          }
+        ],
+        "returns": "mythicspawner",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetGenerations",
+      "name": "Get Generations",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] generations [of] [dropdata] %dropdata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] generations [of] [dropdata] %dropdata%",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMythicSpawners",
+      "name": "Get Mythic Spawners",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all mythicspawners in world %text%",
+        "all mythicspawners"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "mythicspawner",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all mythicspawners in world %string%",
+            "single": false
+          },
+          {
+            "pattern": "all mythicspawners",
+            "single": false
+          }
+        ],
+        "returns": "mythicspawner",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetTargetSelector",
+      "name": "Get Target Selector",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicmobs targeter %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "skilltargeter",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mythicmobs targeter %string%",
+            "single": true
+          }
+        ],
+        "returns": "skilltargeter",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetCause_expression",
+      "name": "Get Cause",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] cause [of] [dropdata] %dropdata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] cause [of] [dropdata] %dropdata%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GetLootBagItems",
+      "name": "Get Loot Bag Items",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "physical drop[s] [of] [lootbag] %lootbag%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "physical drop[s] [of] [lootbag] %lootbag%",
+            "single": false
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetOwnerUUID",
+      "name": "Get Owner UUID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "owneruuid of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "owneruuid of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetTargetLocations",
+      "name": "Get Target Locations",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] locationtargets [of] [skilldata] %skilldata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] locationtargets [of] [skilldata] %skilldata%",
+            "single": false
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetOriginLocation",
+      "name": "Get Origin Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] origin [of] [skilldata] %skilldata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] origin [of] [skilldata] %skilldata%",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetEntityTargets",
+      "name": "Get Entity Targets",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] entitytargets [of] [skilldata] %skilldata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] entitytargets [of] [skilldata] %skilldata%",
+            "single": false
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SpawnerName",
+      "name": "Spawner Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "name of mythicspawner %mythicspawner%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "name of mythicspawner %mythicspawner%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetTrigger_expression",
+      "name": "Get Trigger",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get] trigger [of] [dropdata] %dropdata%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get] trigger [of] [dropdata] %dropdata%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GetLocationsFromSelector",
+      "name": "Get Locations From Selector",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "targetlocations of %entity% for targeter %skilltargeter%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "targetlocations of %entity% for targeter %skilltargeter%",
+            "single": false
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetAmountOfMythicItem",
+      "name": "Get Amount Of Mythic Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the ]amount of mythic[ ]item %text% (in|of) %player%['s inventory]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the ]amount of mythic[ ]item %string% (in|of) %player%['s inventory]",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "MakeMythicItemReal",
+      "name": "Make Mythic Item Real",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[get ]itemstack for %mythicitem%",
+        "[create ]itemstack for %mythicitem% with amount %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[get ]itemstack for %mythicitem%",
+            "single": true
+          },
+          {
+            "pattern": "[create ]itemstack for %mythicitem% with amount %number%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetMythicMobConfig",
+      "name": "Get Mythic Mob Config",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mlc %text% of activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "mlc %string% of activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetThreatValueOf",
+      "name": "Get Threat Value Of",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "get threatvalue of %entity% from activemob %activemob%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "get threatvalue of %entity% from activemob %activemob%",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "GetEntitiesFromSelector",
+      "name": "Get Entities From Selector",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "targetentities of %entity% for targeter %skilltargeter%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "targetentities of %entity% for targeter %skilltargeter%",
+            "single": false
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ConvertToMythicMob",
+      "name": "Convert To Mythic Mob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "convert %entity% into mythicmob %text% with level %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemob",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "convert %entity% into mythicmob %string% with level %number%",
+            "single": true
+          }
+        ],
+        "returns": "activemob",
+        "changers": {}
+      }
+    },
+    {
+      "id": "SpawnMythicMob",
+      "name": "Spawn Mythic Mob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn mythicmob %text% at location %location% in world %object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "activemob",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "spawn mythicmob %string% at location %location% in world %object%",
+            "single": true
+          }
+        ],
+        "returns": "activemob",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "colordata",
+      "name": "color data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "colordata"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "colordata",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [],
+        "to": [
+          "color"
+        ]
+      }
+    },
+    {
+      "id": "activeplayer",
+      "name": "activeplayer",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "activeplayer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "activeplayer",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "mythicitem",
+      "name": "mythicitem",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicitem"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "mythicitem",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "dropdata",
+      "name": "dropdata",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "dropdata"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "dropdata",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "lootbag",
+      "name": "lootbag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "lootbag"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "lootbag",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "skilldata",
+      "name": "skilldata",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skilldata"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "skilldata",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "mythicmob",
+      "name": "mythicmob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicmob"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "mythicmob",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "activemob",
+      "name": "activemob",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "activemob"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "activemob",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "mythicspawner",
+      "name": "mythicspawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mythicspawner"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "mythicspawner",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "mobdrop",
+      "name": "mobdrop",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mobdrop"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "mobdrop",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "mobitem",
+      "name": "mobitem",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "mobitem"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "mobitem",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "skilltargeter",
+      "name": "skilltargeter",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skilltargeter"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "skilltargeter",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [
+    "The id \"GetCaster\" is used by several elements of category expression: this one is renamed \"GetCaster_expression\".",
+    "The id \"GetCause\" is used by several elements of category expression: this one is renamed \"GetCause_expression\".",
+    "The id \"GetTrigger\" is used by several elements of category expression: this one is renamed \"GetTrigger_expression\"."
+  ],
+  "stats": {
+    "total": 148,
+    "ambiguous": 0,
+    "undocumented": 136
+  }
+}

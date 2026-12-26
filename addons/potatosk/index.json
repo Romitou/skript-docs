@@ -3,8 +3,74 @@
   "slug": "potatosk",
   "name": "PotatoSK",
   "repo": "ThatPotatoDev/PotatoSK",
-  "latest": "20261225-060439-v1.0.2",
+  "latest": "20261226-055521-v1.0.2",
   "generations": [
+    {
+      "id": "20261226-055521-v1.0.2",
+      "release": {
+        "tag": "v1.0.2",
+        "name": "v1.0.2",
+        "url": "https://github.com/ThatPotatoDev/PotatoSK/releases/tag/v1.0.2",
+        "publishedAt": "2025-01-24T14:42:54Z"
+      },
+      "assetId": 223130779,
+      "assetName": "PotatoSK-1.0.2.jar",
+      "jarUrl": "https://github.com/ThatPotatoDev/PotatoSK/releases/download/v1.0.2/PotatoSK-1.0.2.jar",
+      "jarSha256": "9c49c14d7e5ad27325343b57379674f7752ff36c573e38ac353e8b05dd66cf41",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-055521-v1.0.2.json",
+      "changes": "20261226-055521-v1.0.2.changes.json",
+      "changeSummary": {
+        "previous": "20261225-060439-v1.0.2",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 4
+      },
+      "syntaxCount": 4,
+      "plugin": {
+        "name": "PotatoSK",
+        "version": "1.0.2",
+        "apiVersion": "1.20"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7",
+      "minecraft": "1.20.4",
+      "skript": "2.8.7",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [
+        "PotatoSK did not work on Minecraft 1.21.11 with Skript 2.17.2 (TARGET_NOT_ENABLED)",
+        "PotatoSK did not work on Minecraft 26.3 with Skript 2.17.2 (TARGET_NOT_ENABLED)",
+        "PotatoSK did not work on Minecraft 1.21.11 with Skript 2.14.3 (TARGET_NOT_ENABLED)",
+        "PotatoSK did not work on Minecraft 1.21.4 with Skript 2.10.2 (TARGET_NOT_ENABLED)",
+        "Optional dependencies absent from deps.json: Multiverse-Core. The syntaxes PotatoSK only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-12-26T05:55:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261225-060439-v1.0.2",
       "release": {

@@ -3,8 +3,52 @@
   "slug": "libimporter",
   "name": "LibImporter",
   "repo": "Meekiavelique/LibImporter",
-  "latest": "20261225-060439-1.0.0",
+  "latest": "20261226-055521-1.0.0",
   "generations": [
+    {
+      "id": "20261226-055521-1.0.0",
+      "release": {
+        "tag": "1.0.0",
+        "name": "Version 1.0.0",
+        "url": "https://github.com/Meekiavelique/LibImporter/releases/tag/1.0.0",
+        "publishedAt": "2025-08-23T17:46:30Z"
+      },
+      "assetId": 285498344,
+      "assetName": "skimporter-1.0-SNAPSHOT.jar",
+      "jarUrl": "https://github.com/Meekiavelique/LibImporter/releases/download/1.0.0/skimporter-1.0-SNAPSHOT.jar",
+      "jarSha256": "05a53740954a9621957011d9dec364aeca19be341bf954a9551291a33cb17c88",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261226-055521-1.0.0.json",
+      "changes": "20261226-055521-1.0.0.changes.json",
+      "changeSummary": {
+        "previous": "20261225-060439-1.0.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 8
+      },
+      "syntaxCount": 8,
+      "plugin": {
+        "name": "LibImporter",
+        "version": "1.0.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-26T05:55:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261225-060439-1.0.0",
       "release": {

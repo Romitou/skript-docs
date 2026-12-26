@@ -1,0 +1,124 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "PlaceholderSK",
+    "version": "1.5.0",
+    "skriptVersion": "2.8.7",
+    "minecraftVersion": "1.20.4"
+  },
+  "events": [
+    {
+      "id": "placeholder_request",
+      "name": "On Placeholder Request",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(placeholder[api]|papi) request with [the] prefix %text% [and placeholders %texts%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": []
+    }
+  ],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprIdentifier",
+      "name": "Placeholder Identifier",
+      "documented": true,
+      "description": [
+        "Grabs the identifier from a placeholder request event"
+      ],
+      "patterns": [
+        "[the] [(placeholder[api]|papi)] identifier"
+      ],
+      "examples": [
+        "on placeholder request with prefix \"example\":\n\tif the identifier is \"name\": # example_name\n\t\tset the result to player's name\n\telse if the identifier is \"uuid\": # example_uuid\n\t\tset the result to the player's uuid\n\telse if the identifier is \"money\": # example_money\n\t\tset the result to \"$%{money::%player's uuid%}%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPlaceholder",
+      "name": "Value of Placeholder",
+      "documented": true,
+      "description": [
+        "Grabs the value of a PlaceholderAPI prefix"
+      ],
+      "patterns": [
+        "[the] ([value of] placeholder[s]|placeholder [value] [of]) %texts% [from %players%]"
+      ],
+      "examples": [
+        "on first join:\n\tset {_uniqueJoins} to the value of placeholder \"server_unique_joins\"\n\tbroadcast \"%{_uniqueJoins}% unique players have joined our server!\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprPrefix",
+      "name": "Placeholder Prefix",
+      "documented": true,
+      "description": [
+        "Represents the prefix in a placeholder request event"
+      ],
+      "patterns": [
+        "[the] [(placeholder[api]|papi)] (prefix|placeholder)"
+      ],
+      "examples": [
+        "on placeholder request with the prefix \"example\":\n\tbroadcast the prefix # \"example\" will be broadcasted"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprResult",
+      "name": "Placeholder Result",
+      "documented": true,
+      "description": [
+        "Grabs the result from a placeholder request event"
+      ],
+      "patterns": [
+        "[the] [(placeholder[api]|papi)] result"
+      ],
+      "examples": [
+        "on placeholder request with prefix \"example\":\n\tif the identifier is \"name\": # example_name\n\t\tset the result to player's name\n\telse if the identifier is \"uuid\": # example_uuid\n\t\tset the result to the player's uuid\n\telse if the identifier is \"money\": # example_money\n\t\tset the result to \"$%{money::%player's uuid%}%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text"
+    },
+    {
+      "id": "ExprTarget",
+      "name": "Placeholder Target",
+      "documented": true,
+      "description": [
+        "Grabs the target of a relational placeholder request event"
+      ],
+      "patterns": [
+        "[the] [(placeholder[api]|papi)] target"
+      ],
+      "examples": [
+        "on placeholder request with prefix \"example\":\n\tif the target is \"hamster\": # example_name\n\t\tset the result to player's name\n\telse if the identifier is \"uuid\": # example_uuid\n\t\tset the result to the player's uuid\n\telse if the identifier is \"money\": # example_money\n\t\tset the result to \"$%{money::%player's uuid%}%\""
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player"
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 6,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

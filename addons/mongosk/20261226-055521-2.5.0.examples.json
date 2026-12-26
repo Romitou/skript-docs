@@ -1,0 +1,254 @@
+{
+  "formatVersion": 1,
+  "addon": "mongosk",
+  "generation": "20261226-055521-2.5.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondMongoDocIsEmpty",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondMongoDocHasValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondMongoDocHasKey",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloseMongoServer",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffManageMongoDocument",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "SectMongoValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateMongoCollection",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMongoDocument",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMongoQuery",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "SectMongoDocument",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastMongoError",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoServer",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoValues",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoProjection",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoJoinedSorts",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoKeys",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoSort",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoDatabase",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoDocumentField",
+      "status": "refused",
+      "error": "Can't understand this expression: 'first mongo document from {mycollection}'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoCollection",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoCommandResult",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'results of mongo command \"{ \"serverStatus\": 1 }\" of database {database}'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoEmbeddedValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoDistinctResult",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'mongo distinct values of field \"name\" of {mycollection}'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllMongoDatabases",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllMongoCollections",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoFilter",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'all mongo documents with mongosk filter where \"example\" equals true of collection {mycollection}'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoJoinedFilters",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoFindResult",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'first mongo document of {mycollection}'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryDiskUsage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryCollection",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQuerySkip",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryFilter",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryLimit",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryProjection",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoCollectionDatabase",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'mongo database of {mycollection}'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQueryComment",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoCollectionDocCount",
+      "status": "refused",
+      "context": "on load",
+      "error": "You cannot get all values of type 'types.mongoskdocument'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoName",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoQuerySort",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMongoDocumentJson",
+      "status": "refused",
+      "context": "on load",
+      "error": "mongosk json of {_document} can't be set to '\"{ \"example\": true }\"' because the latter is not a text"
+    }
+  ]
+}

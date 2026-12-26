@@ -1,0 +1,348 @@
+{
+  "formatVersion": 1,
+  "addon": "morkazsk",
+  "generation": "20261226-055521-1.4",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsUnbreakable",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondInventoryContainItem",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsEntityHavingPotionEffect",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffBreakBlock",
+      "status": "refused",
+      "error": "subtraction can't be performed on an entity and a block"
+    },
+    {
+      "category": "effect",
+      "id": "EffBetterRemoveItemFromInventory",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffMakePlayerSendChatMessage",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffBreakBlock-2",
+      "status": "refused",
+      "error": "subtraction can't be performed on an entity and a block"
+    },
+    {
+      "category": "effect",
+      "id": "EffDropItem",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: morkazsk drop item %itemstack% at %location%"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowBlockBreakStage",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisguiseEntity",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffPushEntityFromLocation",
+      "status": "refused",
+      "context": "on load",
+      "error": "'attacker' can only be used in the on vehicle damage event, the on vehicle destroy event, the on death event or the on damage event"
+    },
+    {
+      "category": "effect",
+      "id": "EffSoftTextFromURL",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaySound",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlaySoundForPlayer",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: play sound \"ENTITY_BAT_DEATH\" specifically to player with pitch 2.0 and volume 1.0"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowParticleToPlayer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnParticle",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: spawn 20 of \"flame\":0.01 offset by 0.2, 0.2, 0.2 at location 2 meter above player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockBreakBlockDropping",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlockMovePistonBlock",
+      "status": "refused",
+      "error": "Invalid use of quotes (\"). If you want to use quotes in \"quoted text\", double them: \"\"."
+    },
+    {
+      "category": "expression",
+      "id": "ExprChunkEnterPreviousChunk",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChunkEnterNewChunk",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingHook",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: distance between location of fishing hook and player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLCallbackURL",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLCallbackIndex",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLCallbackReturnValue",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCalculatedDamage",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFertilizedBlocks",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class[])'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingCaughtEntity",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "expression",
+      "id": "ExprHangingEntity",
+      "status": "accepted",
+      "context": "on break"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFishingState",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLinesOfFile",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: all file lines of \"%%morkazskdir%%/myfile.txt\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastLoginOfPlayer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCursorItemOfPlayer",
+      "status": "refused",
+      "context": "on load",
+      "error": "There's no item stack in an on script load/unload event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAgeOfBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprItemOfItemEntity",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDateFromUnix",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: date from unix {_long.number}"
+    },
+    {
+      "category": "expression",
+      "id": "ExprUnixFromDate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastLoginOfOfflinePlayer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPotionEffectsOfPotion",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAbsorptionHeartsOfPlayer",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'player's absorption hears'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDropOfBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSortWithCustomOutput",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDurationOfPotionOnEntity",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 1 tab, but found 2 tabs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTierOfPotionOnEntity",
+      "status": "accepted",
+      "context": "on damage"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStatisticOfPlayer",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: {_mined.stones}\u0026a!"
+    },
+    {
+      "category": "event",
+      "id": "block_start_fall",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "armor_stand_interact",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "event",
+      "id": "block_stop_fall",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "chunk_enterleave",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "event",
+      "id": "block_fall",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: remove event-entity from {fallingblocks::*})"
+    },
+    {
+      "category": "event",
+      "id": "player_jump",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "entity_hanging_destroy",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "event",
+      "id": "url_response_catch_(callback)",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "event",
+      "id": "piston_push_block",
+      "status": "refused",
+      "error": "Can't understand this expression: event-locationb"
+    },
+    {
+      "category": "event",
+      "id": "entity_hanging_place",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoSuchMethodError: 'boolean ch.njol.skript.ScriptLoader.isCurrentEvent(java.lang.Class)'"
+    },
+    {
+      "category": "event",
+      "id": "piston_block_pull",
+      "status": "refused",
+      "error": "Can't understand this expression: event-locationb"
+    },
+    {
+      "category": "event",
+      "id": "sponge_absorb_event",
+      "status": "accepted"
+    }
+  ]
+}

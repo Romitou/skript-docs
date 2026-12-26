@@ -1,0 +1,263 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "MysticPlaceholders",
+    "version": "1.0.0",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprPlaceholder",
+      "name": "Placeholder",
+      "documented": true,
+      "description": [
+        "An expression to obtain the placeholder (or part of it) in a placeholder request event."
+      ],
+      "patterns": [
+        "[the] placeholder",
+        "[the] [placeholder] (prefix|identifier)"
+      ],
+      "examples": [
+        "mystic placeholder with the prefix \"mystic\":",
+        "\tbroadcast \"Placeholder: %the placeholder%\"",
+        "\tbroadcast \"Prefix: %the placeholder prefix%\"",
+        "\tbroadcast \"Identifier: %the placeholder identifier%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] placeholder"
+          },
+          {
+            "pattern": "[the] [placeholder] (1:prefix|2:identifier)"
+          }
+        ],
+        "returns": "string"
+      }
+    },
+    {
+      "id": "ExprRelationalPlaceholderPlayers",
+      "name": "Relational Placeholder Players",
+      "documented": true,
+      "description": [
+        "Gets the first or second player in a relational placeholder event."
+      ],
+      "patterns": [
+        "[the] (first|second) player"
+      ],
+      "examples": [
+        "mystic relational placeholder with the prefix \"mystic\":",
+        "\tif the identifier is \"compare_level\":",
+        "\t\tset {_level1} to level of the first player",
+        "\t\tset {_level2} to level of the second player",
+        "\t\tif {_level1} \u003e {_level2}:",
+        "\t\t\tset the result to name of the first player",
+        "\t\telse:",
+        "\t\t\tset the result to name of the second player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (1:first|2:second) player"
+          }
+        ],
+        "returns": "player"
+      }
+    },
+    {
+      "id": "ExprPlaceholderResult",
+      "name": "Placeholder Result",
+      "documented": true,
+      "description": [
+        "The value of a placeholder in a placeholder event. Can be set, reset, or deleted."
+      ],
+      "patterns": [
+        "[the] [placeholder] result"
+      ],
+      "examples": [
+        "mystic placeholder with the prefix \"mystic\":",
+        "\tif the identifier is \"mana\":",
+        "\t\tset the result to \"100\"",
+        "\tif the identifier is \"coins\":",
+        "\t\tset the result to \"%{coins::%player%}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [placeholder] result"
+          }
+        ],
+        "returns": "string"
+      }
+    },
+    {
+      "id": "ExprMysticPlaceholderValue",
+      "name": "Mystic Placeholder Value",
+      "documented": true,
+      "description": [
+        "An expression to get or modify MysticPlaceholder values directly.",
+        "This allows you to read and write mana, coins, level, etc. from Skript."
+      ],
+      "patterns": [
+        "[the] mystic placeholder %text% (of|for|from) %offline player%",
+        "%offline player%'[s] mystic placeholder %text%"
+      ],
+      "examples": [
+        "# Get mana value",
+        "set {_mana} to mystic placeholder \"mana\" of player",
+        "# Set mana value",
+        "set mystic placeholder \"mana\" of player to 100",
+        "# Add to mana",
+        "add 10 to mystic placeholder \"mana\" of player",
+        "# Remove from coins",
+        "remove 50 from mystic placeholder \"coins\" of player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] mystic placeholder %string% (of|for|from) %offlineplayer%",
+            "single": true
+          },
+          {
+            "pattern": "%offlineplayer%'[s] mystic placeholder %string%",
+            "single": true
+          }
+        ],
+        "returns": "long",
+        "changers": {
+          "add": [
+            "number"
+          ],
+          "delete": [
+            "number"
+          ],
+          "remove": [
+            "number"
+          ],
+          "reset": [
+            "number"
+          ],
+          "set": [
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprPlaceholderValue",
+      "name": "Placeholder Value",
+      "documented": true,
+      "description": [
+        "An expression to obtain the value of a placeholder from PlaceholderAPI."
+      ],
+      "patterns": [
+        "[the] [value[s] of [the]] [relational] placeholder[s] [in] %texts% [(for|from|of) %players/offline players%]",
+        "[relational] placeholder[s] %texts%'[s] value[s] [(for|from|of) %players/offline players%]"
+      ],
+      "examples": [
+        "command /ping \u003cplayer\u003e:",
+        "\ttrigger:",
+        "\t\tset {_ping} to placeholder \"player_ping\" from arg-1",
+        "\t\tsend \"Ping of %arg-1%: %{_ping}%\" to player",
+        "command /mana \u003cplayer\u003e:",
+        "\ttrigger:",
+        "\t\tset {_mana} to placeholder \"mysticplaceholders_mana\" from arg-1",
+        "\t\tsend \"Mana: %{_mana}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [value[s] of [the]] [:relational] placeholder[s] [in] %strings% [(for|from|of) %-players/offlineplayers%]",
+            "single": true
+          },
+          {
+            "pattern": "[:relational] placeholder[s] %strings%'[s] value[s] [(for|from|of) %-players/offlineplayers%]",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [
+    {
+      "id": "StructCustomPlaceholder",
+      "name": "Custom Placeholder",
+      "documented": true,
+      "description": [
+        "A structure for creating custom placeholders that work with PlaceholderAPI.",
+        "The code will be executed every time the placeholder is requested."
+      ],
+      "patterns": [
+        "(mystic|papi|placeholder[ ]api) [relational] placeholder (with|for) [the] prefix %*text%"
+      ],
+      "examples": [
+        "mystic placeholder with the prefix \"mystic\":",
+        "\tif the identifier is \"mana\":",
+        "\t\tset the result to \"%mystic placeholder \"mana\" of player%\"",
+        "\tif the identifier is \"coins\":",
+        "\t\tset the result to \"%mystic placeholder \"coins\" of player%\"",
+        "mystic relational placeholder with the prefix \"mystic\":",
+        "\tif the identifier is \"compare_level\":",
+        "\t\tset {_level1} to mystic placeholder \"level\" of first player",
+        "\t\tset {_level2} to mystic placeholder \"level\" of second player",
+        "\t\tif {_level1} \u003e {_level2}:",
+        "\t\t\tset the result to name of the first player",
+        "\t\telse:",
+        "\t\t\tset the result to name of the second player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(mystic|papi|placeholder[ ]api) [:relational] placeholder (with|for) [the] prefix %*string%"
+          }
+        ]
+      }
+    }
+  ],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 6,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}
