@@ -3,8 +3,59 @@
   "slug": "skvelo",
   "name": "SkVelo",
   "repo": "EindreistigerMcM/skript-velocity",
-  "latest": "20261130-143943-1.0.6",
+  "latest": "20261227-222021-1.0.6",
   "generations": [
+    {
+      "id": "20261227-222021-1.0.6",
+      "release": {
+        "tag": "1.0.6",
+        "name": "Skript Velocity 1.0.6",
+        "url": "https://github.com/EindreistigerMcM/skript-velocity/releases/tag/1.0.6",
+        "publishedAt": "2026-07-30T07:46:19Z"
+      },
+      "assetId": 495073142,
+      "assetName": "skript-velo-1.0.6.jar",
+      "jarUrl": "https://github.com/EindreistigerMcM/skript-velocity/releases/download/1.0.6/skript-velo-1.0.6.jar",
+      "jarSha256": "09c7a64fe0954d7bcbc7497573d8c37f30904f8fff1300bd0bc2d783a1bba634",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-222021-1.0.6.json",
+      "changes": "20261227-222021-1.0.6.changes.json",
+      "changeSummary": {
+        "previous": "20261130-143943-1.0.6",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 4
+      },
+      "examples": "20261227-222021-1.0.6.examples.json",
+      "exampleSummary": {
+        "accepted": 1,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 4,
+      "plugin": {
+        "name": "SkVelo",
+        "version": "1.0.6",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T22:20:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-143943-1.0.6",
       "release": {

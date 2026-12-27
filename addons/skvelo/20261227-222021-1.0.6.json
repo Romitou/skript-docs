@@ -1,0 +1,189 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkVelo",
+    "version": "1.0.6",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondVelocity",
+      "name": "Velocity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "movement (is|is(n't| not)) caused by %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "movement (1¦is|2¦is(n't| not)) caused by %entity%"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffVelocity",
+      "name": "Velocity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set velocity of %entity% to %velocitydirection% [at speed %number%]",
+        "set velocity of %entity% towards %entity% [at speed %number%]",
+        "set velocity of %entity% towards %location% [at speed %number%]",
+        "set velocity of %entity% away from %entity% [at speed %number%]",
+        "set velocity of %entity% away from %location% [at speed %number%]",
+        "set velocity of %entity% to vector %number%, %number%, %number% [at speed %number%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set velocity of %entity% to %velocitydirection% [at speed %number%]"
+          },
+          {
+            "pattern": "set velocity of %entity% towards %entity% [at speed %number%]"
+          },
+          {
+            "pattern": "set velocity of %entity% towards %location% [at speed %number%]"
+          },
+          {
+            "pattern": "set velocity of %entity% away from %entity% [at speed %number%]"
+          },
+          {
+            "pattern": "set velocity of %entity% away from %location% [at speed %number%]"
+          },
+          {
+            "pattern": "set velocity of %entity% to vector %number%, %number%, %number% [at speed %number%]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprVelocityDirection",
+      "name": "Velocity Direction",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "north",
+        "south",
+        "east",
+        "west",
+        "up",
+        "down",
+        "forward",
+        "backward",
+        "left",
+        "right"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Velocity Direction",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "north",
+            "single": true
+          },
+          {
+            "pattern": "south",
+            "single": true
+          },
+          {
+            "pattern": "east",
+            "single": true
+          },
+          {
+            "pattern": "west",
+            "single": true
+          },
+          {
+            "pattern": "up",
+            "single": true
+          },
+          {
+            "pattern": "down",
+            "single": true
+          },
+          {
+            "pattern": "forward",
+            "single": true
+          },
+          {
+            "pattern": "backward",
+            "single": true
+          },
+          {
+            "pattern": "left",
+            "single": true
+          },
+          {
+            "pattern": "right",
+            "single": true
+          }
+        ],
+        "returns": "velocitydirection",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "velocitydirection",
+      "name": "Velocity Direction",
+      "documented": true,
+      "description": [
+        "A direction used to set an entity's velocity."
+      ],
+      "patterns": [
+        "east velocity directions, west velocity directions, up velocity directions, down velocity directions, south velocity directions, right velocity directions, left velocity directions, north velocity directions, forward velocity directions, backward velocity directions"
+      ],
+      "examples": [
+        "set velocity of player to north at speed 1",
+        "set {_dir} to north"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "velocitydirection",
+      "parsing": {
+        "literals": true,
+        "events": [
+          "skript:craft",
+          "skript:prepare_craft",
+          "skript:inventory_click"
+        ],
+        "from": [
+          "string",
+          "uuid",
+          "textcomponent"
+        ],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 4,
+    "ambiguous": 0,
+    "undocumented": 3
+  }
+}

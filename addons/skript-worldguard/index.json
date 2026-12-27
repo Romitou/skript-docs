@@ -3,8 +3,62 @@
   "slug": "skript-worldguard",
   "name": "skript-worldguard",
   "repo": "SkriptLang/skript-worldguard",
-  "latest": "20261130-182628-v1.0.1",
+  "latest": "20261227-222021-v1.0.1",
   "generations": [
+    {
+      "id": "20261227-222021-v1.0.1",
+      "release": {
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "url": "https://github.com/SkriptLang/skript-worldguard/releases/tag/v1.0.1",
+        "publishedAt": "2026-01-02T03:58:51Z"
+      },
+      "assetId": 335393240,
+      "assetName": "skript-worldguard-1.0.1.jar",
+      "jarUrl": "https://github.com/SkriptLang/skript-worldguard/releases/download/v1.0.1/skript-worldguard-1.0.1.jar",
+      "jarSha256": "3704908b5a7d831d6d51528d4b7a20edf831bb88d84cf22be4761dc9db998b02",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-222021-v1.0.1.json",
+      "changes": "20261227-222021-v1.0.1.changes.json",
+      "changeSummary": {
+        "previous": "20261130-182628-v1.0.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 19
+      },
+      "examples": "20261227-222021-v1.0.1.examples.json",
+      "exampleSummary": {
+        "accepted": 14,
+        "refused": 5,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 19,
+      "plugin": {
+        "name": "skript-worldguard",
+        "version": "1.0.1",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "WorldGuard",
+        "FastAsyncWorldEdit"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-27T22:20:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-182628-v1.0.1",
       "release": {

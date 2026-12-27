@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-translate",
+  "generation": "20261227-222021-1.3",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffRomanize",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffTranslate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffTranslateSpecific",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLanguageFromCode",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: //Spanish"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTranslated",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "language",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: english"
+    }
+  ]
+}

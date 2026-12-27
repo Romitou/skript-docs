@@ -1,0 +1,193 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-variables",
+    "version": "1.2.4-beta",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "variable_apply",
+      "name": "On Variable Apply",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "variable[s] [editor] (push|commit|change)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "variable[s] [editor] (push|commit|change)"
+          }
+        ],
+        "values": [
+          "projectile",
+          "itementity",
+          "vehicle",
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondProfilerRecording",
+      "name": "Profiler Recording",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] skript profiler is recording",
+        "[the] skript profiler (isn't|is not) recording"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] skript profiler is recording"
+          },
+          {
+            "pattern": "[the] skript profiler (isn't|is not) recording"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffStartProfile",
+      "name": "Start Profile",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "start [a|the] skript profile [for %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "start [a|the] skript profile [for %-timespan%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffStopProfile",
+      "name": "Stop Profile",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "stop [the] skript profile [and send [the] link to %command sender%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stop [the] skript profile [and send [the] link to %-commandsender%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffOpenEditor",
+      "name": "Open Editor",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "open [the] variable editor for %command senders%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "open [the] variable editor for %commandsenders%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprProfilerExecutionCount",
+      "name": "Profiler Execution Count",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] skript profiler execution count"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] skript profiler execution count",
+            "single": true
+          }
+        ],
+        "returns": "long",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprProfilerElapsedTime",
+      "name": "Profiler Elapsed Time",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] skript profiler elapsed time"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Timespan",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] skript profiler elapsed time",
+            "single": true
+          }
+        ],
+        "returns": "timespan",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 7,
+    "ambiguous": 0,
+    "undocumented": 7
+  }
+}

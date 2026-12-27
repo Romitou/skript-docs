@@ -1,0 +1,135 @@
+{
+  "formatVersion": 1,
+  "addon": "skriptwebapi",
+  "generation": "20261227-222021-v0.1.2",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffStopHttpServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAsyncWebRequest",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "effect",
+      "id": "EffSetWebRequestBody",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetWebRequestURL",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveHeaderValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveHttpResponseHeader",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartHttpServer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetWebRequestMethod",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'new http requestset {_request}'s request method to \"PATCH\"'"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetHeaderValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSendHttpResponse",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetHttpResponseHeader",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetResponseCode",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetRequestMethod",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWebRequest",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetResponseBody",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHTTPRequestBody",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHTTPRequestMethod",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHTTPRequestContextPath",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetNewHTTPRequest",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHTTPRequestHeaderValue",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetHeaderValue",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "http_request_received",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "async_web_request_response",
+      "status": "accepted"
+    }
+  ]
+}

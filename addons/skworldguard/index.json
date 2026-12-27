@@ -3,8 +3,52 @@
   "slug": "skworldguard",
   "name": "SkWorldGuard",
   "repo": "",
-  "latest": "20261222-182142-2.3.542",
+  "latest": "20261227-222021-2.3.542",
   "generations": [
+    {
+      "id": "20261227-222021-2.3.542",
+      "release": {
+        "tag": "2.3.542",
+        "name": "SkWorldGuard 2.3.542",
+        "url": "https://modrinth.com/plugin/skworldguard/version/vCb6Vntp",
+        "publishedAt": "2024-08-27T18:08:25.04702Z"
+      },
+      "assetId": 0,
+      "assetName": "skworldguard-2.3.542.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/9c4tj1Kt/versions/vCb6Vntp/skworldguard-2.3.542.jar",
+      "jarSha256": "dbe9b730845b656855ff4ec964c2ec90963fd56a69a53dc38e4f9cb43b10eb4a",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-222021-2.3.542.json",
+      "changes": "20261227-222021-2.3.542.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-2.3.542",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 7
+      },
+      "syntaxCount": 7,
+      "plugin": {
+        "name": "skworldguard",
+        "version": "2.3.542",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T22:20:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-2.3.542",
       "release": {

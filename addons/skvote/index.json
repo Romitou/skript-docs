@@ -3,8 +3,52 @@
   "slug": "skvote",
   "name": "SkVote",
   "repo": "gh-hamza/SkVote",
-  "latest": "20261222-182542-v1.0",
+  "latest": "20261227-222021-v1.0",
   "generations": [
+    {
+      "id": "20261227-222021-v1.0",
+      "release": {
+        "tag": "v1.0",
+        "name": "SkVote v1.0",
+        "url": "https://github.com/gh-hamza/SkVote/releases/tag/v1.0",
+        "publishedAt": "2026-04-13T03:46:49Z"
+      },
+      "assetId": 395113604,
+      "assetName": "SkVote-1.0.jar",
+      "jarUrl": "https://github.com/gh-hamza/SkVote/releases/download/v1.0/SkVote-1.0.jar",
+      "jarSha256": "ccc1d79c2f6dc630ee9a1512dec2c1a233655a4aa9eeffef82a86d029ba7a182",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-222021-v1.0.json",
+      "changes": "20261227-222021-v1.0.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182542-v1.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 1
+      },
+      "syntaxCount": 1,
+      "plugin": {
+        "name": "SkVote",
+        "version": "1.0",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T22:20:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182542-v1.0",
       "release": {

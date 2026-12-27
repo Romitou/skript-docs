@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-time",
+  "generation": "20261227-222021-1.0.0-SNAPSHOT",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "expression",
+      "id": "ExprDateTime",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: pattern compiling exception, element class: me.limeglass.time.elements.datetime.ExprDateTime (provided by skript-time)"
+    }
+  ]
+}

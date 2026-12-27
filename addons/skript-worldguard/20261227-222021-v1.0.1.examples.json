@@ -1,0 +1,114 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-worldguard",
+  "generation": "20261227-222021-v1.0.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsRegionMemberOwner",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsValidRegionId",
+      "status": "refused",
+      "error": "Unexpected entry 'if the text-argument is not a valid region id'. Check whether it's spelled correctly or remove it"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRegionTemporary",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsRegionType",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsParentRegion",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondCanBuildInRegions",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateRegion",
+      "status": "accepted",
+      "context": "on join"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegion",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMoveType",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegions",
+      "status": "refused",
+      "context": "on load",
+      "error": "Invalid amount or placement of brackets. Please make sure that each opening bracket has a corresponding closing bracket."
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionPoints",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionPriority",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionParent",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: if any of all of the parent regions of {_region} are global"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionMembersOwners",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBlocksInRegion",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionFlag",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: message flag \"greeting\" of player's region"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegionsAt",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "region_enterleave",
+      "status": "accepted"
+    },
+    {
+      "category": "type",
+      "id": "worldguardregion",
+      "status": "refused",
+      "context": "on load",
+      "error": "Invalid amount or placement of brackets. Please make sure that each opening bracket has a corresponding closing bracket."
+    }
+  ]
+}

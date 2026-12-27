@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "addon": "skvelo",
+  "generation": "20261227-222021-1.0.6",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "type",
+      "id": "velocitydirection",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

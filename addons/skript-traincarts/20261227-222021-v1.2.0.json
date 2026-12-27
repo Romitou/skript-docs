@@ -1,0 +1,1049 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-traincarts",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "traincarts_sign_trigger",
+      "name": "On TrainCarts Sign Trigger",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "train[ ]carts sign trigger [%text%]",
+        "tc sign trigger [%text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "train[ ]carts sign trigger [%-string%]"
+          },
+          {
+            "pattern": "tc sign trigger [%-string%]"
+          }
+        ],
+        "values": []
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondEventTrainEmpty",
+      "name": "Event Train Empty",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-train is empty",
+        "event train is empty",
+        "event-train (has|contains) passengers",
+        "event train (has|contains) passengers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-train is empty"
+          },
+          {
+            "pattern": "event train is empty"
+          },
+          {
+            "pattern": "event-train (has|contains) passengers"
+          },
+          {
+            "pattern": "event train (has|contains) passengers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondEventSignPowered",
+      "name": "Event Sign Powered",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-sign is powered",
+        "event sign is powered"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-sign is powered"
+          },
+          {
+            "pattern": "event sign is powered"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffReverseEventTrain",
+      "name": "Reverse Event Train",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "reverse event-train",
+        "reverse event train"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "reverse event-train"
+          },
+          {
+            "pattern": "reverse event train"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDestroyEventTrain",
+      "name": "Destroy Event Train",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "destroy event-train",
+        "destroy event train"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "destroy event-train"
+          },
+          {
+            "pattern": "destroy event train"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffStopEventTrain",
+      "name": "Stop Event Train",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "stop event-train",
+        "stop event train"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "stop event-train"
+          },
+          {
+            "pattern": "stop event train"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffEjectEventPassengers",
+      "name": "Eject Event Passengers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "eject event-passengers",
+        "eject event passengers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "eject event-passengers"
+          },
+          {
+            "pattern": "eject event passengers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffLaunchEventTrain",
+      "name": "Launch Event Train",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "launch event-train at %number%",
+        "launch event-train at %number% bpt",
+        "launch event-train at %number% bps",
+        "launch event-train at %number% m/s",
+        "launch event-train at %number% mph",
+        "launch event-train at %number% kph",
+        "launch event-train at %number% km/h",
+        "launch event-train at %number% over %number% blocks",
+        "launch event-train at %number% bpt over %number% blocks",
+        "launch event-train at %number% bps over %number% blocks",
+        "launch event-train at %number% m/s over %number% blocks",
+        "launch event-train at %number% mph over %number% blocks",
+        "launch event-train at %number% kph over %number% blocks",
+        "launch event-train at %number% km/h over %number% blocks",
+        "launch event-train at %number% over %number% seconds",
+        "launch event-train at %number% bpt over %number% seconds",
+        "launch event-train at %number% bps over %number% seconds",
+        "launch event-train at %number% m/s over %number% seconds",
+        "launch event-train at %number% mph over %number% seconds",
+        "launch event-train at %number% kph over %number% seconds",
+        "launch event-train at %number% km/h over %number% seconds",
+        "launch event-train forward at %number%",
+        "launch event-train forward at %number% bpt",
+        "launch event-train forward at %number% bps",
+        "launch event-train forward at %number% m/s",
+        "launch event-train forward at %number% mph",
+        "launch event-train forward at %number% kph",
+        "launch event-train forward at %number% km/h",
+        "launch event-train forward at %number% over %number% blocks",
+        "launch event-train forward at %number% bpt over %number% blocks",
+        "launch event-train forward at %number% bps over %number% blocks",
+        "launch event-train forward at %number% m/s over %number% blocks",
+        "launch event-train forward at %number% mph over %number% blocks",
+        "launch event-train forward at %number% kph over %number% blocks",
+        "launch event-train forward at %number% km/h over %number% blocks",
+        "launch event-train forward at %number% over %number% seconds",
+        "launch event-train forward at %number% bpt over %number% seconds",
+        "launch event-train forward at %number% bps over %number% seconds",
+        "launch event-train forward at %number% m/s over %number% seconds",
+        "launch event-train forward at %number% mph over %number% seconds",
+        "launch event-train forward at %number% kph over %number% seconds",
+        "launch event-train forward at %number% km/h over %number% seconds",
+        "launch event-train backward at %number%",
+        "launch event-train backward at %number% bpt",
+        "launch event-train backward at %number% bps",
+        "launch event-train backward at %number% m/s",
+        "launch event-train backward at %number% mph",
+        "launch event-train backward at %number% kph",
+        "launch event-train backward at %number% km/h",
+        "launch event-train backward at %number% over %number% blocks",
+        "launch event-train backward at %number% bpt over %number% blocks",
+        "launch event-train backward at %number% bps over %number% blocks",
+        "launch event-train backward at %number% m/s over %number% blocks",
+        "launch event-train backward at %number% mph over %number% blocks",
+        "launch event-train backward at %number% kph over %number% blocks",
+        "launch event-train backward at %number% km/h over %number% blocks",
+        "launch event-train backward at %number% over %number% seconds",
+        "launch event-train backward at %number% bpt over %number% seconds",
+        "launch event-train backward at %number% bps over %number% seconds",
+        "launch event-train backward at %number% m/s over %number% seconds",
+        "launch event-train backward at %number% mph over %number% seconds",
+        "launch event-train backward at %number% kph over %number% seconds",
+        "launch event-train backward at %number% km/h over %number% seconds",
+        "launch event-train north at %number%",
+        "launch event-train north at %number% bpt",
+        "launch event-train north at %number% bps",
+        "launch event-train north at %number% m/s",
+        "launch event-train north at %number% mph",
+        "launch event-train north at %number% kph",
+        "launch event-train north at %number% km/h",
+        "launch event-train north at %number% over %number% blocks",
+        "launch event-train north at %number% bpt over %number% blocks",
+        "launch event-train north at %number% bps over %number% blocks",
+        "launch event-train north at %number% m/s over %number% blocks",
+        "launch event-train north at %number% mph over %number% blocks",
+        "launch event-train north at %number% kph over %number% blocks",
+        "launch event-train north at %number% km/h over %number% blocks",
+        "launch event-train north at %number% over %number% seconds",
+        "launch event-train north at %number% bpt over %number% seconds",
+        "launch event-train north at %number% bps over %number% seconds",
+        "launch event-train north at %number% m/s over %number% seconds",
+        "launch event-train north at %number% mph over %number% seconds",
+        "launch event-train north at %number% kph over %number% seconds",
+        "launch event-train north at %number% km/h over %number% seconds",
+        "launch event-train east at %number%",
+        "launch event-train east at %number% bpt",
+        "launch event-train east at %number% bps",
+        "launch event-train east at %number% m/s",
+        "launch event-train east at %number% mph",
+        "launch event-train east at %number% kph",
+        "launch event-train east at %number% km/h",
+        "launch event-train east at %number% over %number% blocks",
+        "launch event-train east at %number% bpt over %number% blocks",
+        "launch event-train east at %number% bps over %number% blocks",
+        "launch event-train east at %number% m/s over %number% blocks",
+        "launch event-train east at %number% mph over %number% blocks",
+        "launch event-train east at %number% kph over %number% blocks",
+        "launch event-train east at %number% km/h over %number% blocks",
+        "launch event-train east at %number% over %number% seconds",
+        "launch event-train east at %number% bpt over %number% seconds"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "launch event-train at %number%"
+          },
+          {
+            "pattern": "launch event-train at %number% bpt"
+          },
+          {
+            "pattern": "launch event-train at %number% bps"
+          },
+          {
+            "pattern": "launch event-train at %number% m/s"
+          },
+          {
+            "pattern": "launch event-train at %number% mph"
+          },
+          {
+            "pattern": "launch event-train at %number% kph"
+          },
+          {
+            "pattern": "launch event-train at %number% km/h"
+          },
+          {
+            "pattern": "launch event-train at %number% over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train at %number% bpt over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train at %number% bps over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train at %number% m/s over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train at %number% mph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train at %number% kph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train at %number% km/h over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train at %number% over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train at %number% bpt over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train at %number% bps over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train at %number% m/s over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train at %number% mph over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train at %number% kph over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train at %number% km/h over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train forward at %number%"
+          },
+          {
+            "pattern": "launch event-train forward at %number% bpt"
+          },
+          {
+            "pattern": "launch event-train forward at %number% bps"
+          },
+          {
+            "pattern": "launch event-train forward at %number% m/s"
+          },
+          {
+            "pattern": "launch event-train forward at %number% mph"
+          },
+          {
+            "pattern": "launch event-train forward at %number% kph"
+          },
+          {
+            "pattern": "launch event-train forward at %number% km/h"
+          },
+          {
+            "pattern": "launch event-train forward at %number% over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train forward at %number% bpt over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train forward at %number% bps over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train forward at %number% m/s over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train forward at %number% mph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train forward at %number% kph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train forward at %number% km/h over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train forward at %number% over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train forward at %number% bpt over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train forward at %number% bps over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train forward at %number% m/s over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train forward at %number% mph over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train forward at %number% kph over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train forward at %number% km/h over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train backward at %number%"
+          },
+          {
+            "pattern": "launch event-train backward at %number% bpt"
+          },
+          {
+            "pattern": "launch event-train backward at %number% bps"
+          },
+          {
+            "pattern": "launch event-train backward at %number% m/s"
+          },
+          {
+            "pattern": "launch event-train backward at %number% mph"
+          },
+          {
+            "pattern": "launch event-train backward at %number% kph"
+          },
+          {
+            "pattern": "launch event-train backward at %number% km/h"
+          },
+          {
+            "pattern": "launch event-train backward at %number% over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train backward at %number% bpt over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train backward at %number% bps over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train backward at %number% m/s over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train backward at %number% mph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train backward at %number% kph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train backward at %number% km/h over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train backward at %number% over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train backward at %number% bpt over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train backward at %number% bps over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train backward at %number% m/s over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train backward at %number% mph over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train backward at %number% kph over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train backward at %number% km/h over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train north at %number%"
+          },
+          {
+            "pattern": "launch event-train north at %number% bpt"
+          },
+          {
+            "pattern": "launch event-train north at %number% bps"
+          },
+          {
+            "pattern": "launch event-train north at %number% m/s"
+          },
+          {
+            "pattern": "launch event-train north at %number% mph"
+          },
+          {
+            "pattern": "launch event-train north at %number% kph"
+          },
+          {
+            "pattern": "launch event-train north at %number% km/h"
+          },
+          {
+            "pattern": "launch event-train north at %number% over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train north at %number% bpt over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train north at %number% bps over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train north at %number% m/s over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train north at %number% mph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train north at %number% kph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train north at %number% km/h over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train north at %number% over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train north at %number% bpt over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train north at %number% bps over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train north at %number% m/s over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train north at %number% mph over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train north at %number% kph over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train north at %number% km/h over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train east at %number%"
+          },
+          {
+            "pattern": "launch event-train east at %number% bpt"
+          },
+          {
+            "pattern": "launch event-train east at %number% bps"
+          },
+          {
+            "pattern": "launch event-train east at %number% m/s"
+          },
+          {
+            "pattern": "launch event-train east at %number% mph"
+          },
+          {
+            "pattern": "launch event-train east at %number% kph"
+          },
+          {
+            "pattern": "launch event-train east at %number% km/h"
+          },
+          {
+            "pattern": "launch event-train east at %number% over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train east at %number% bpt over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train east at %number% bps over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train east at %number% m/s over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train east at %number% mph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train east at %number% kph over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train east at %number% km/h over %number% blocks"
+          },
+          {
+            "pattern": "launch event-train east at %number% over %number% seconds"
+          },
+          {
+            "pattern": "launch event-train east at %number% bpt over %number% seconds"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprTrainSignAction",
+      "name": "Train Sign Action",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-action",
+        "event action",
+        "train[ ]carts action",
+        "tc action"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-action",
+            "single": true
+          },
+          {
+            "pattern": "event action",
+            "single": true
+          },
+          {
+            "pattern": "train[ ]carts action",
+            "single": true
+          },
+          {
+            "pattern": "tc action",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTrainSignData",
+      "name": "Train Sign Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-data",
+        "event data",
+        "train[ ]carts sign data",
+        "tc sign data"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-data",
+            "single": true
+          },
+          {
+            "pattern": "event data",
+            "single": true
+          },
+          {
+            "pattern": "train[ ]carts sign data",
+            "single": true
+          },
+          {
+            "pattern": "tc sign data",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEventTrain",
+      "name": "Event Train",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-train",
+        "train[ ]carts train",
+        "tc train"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-train",
+            "single": true
+          },
+          {
+            "pattern": "train[ ]carts train",
+            "single": true
+          },
+          {
+            "pattern": "tc train",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEventCart",
+      "name": "Event Cart",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-cart",
+        "train[ ]carts cart",
+        "tc cart"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-cart",
+            "single": true
+          },
+          {
+            "pattern": "train[ ]carts cart",
+            "single": true
+          },
+          {
+            "pattern": "tc cart",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTrainSignTrigger",
+      "name": "Train Sign Trigger",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "train[ ]carts sign trigger",
+        "tc sign trigger",
+        "event-trigger",
+        "event trigger"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "train[ ]carts sign trigger",
+            "single": true
+          },
+          {
+            "pattern": "tc sign trigger",
+            "single": true
+          },
+          {
+            "pattern": "event-trigger",
+            "single": true
+          },
+          {
+            "pattern": "event trigger",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEventSign",
+      "name": "Event Sign",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-sign",
+        "event sign"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-sign",
+            "single": true
+          },
+          {
+            "pattern": "event sign",
+            "single": true
+          }
+        ],
+        "returns": "block",
+        "changers": {
+          "add": [
+            "inventories",
+            "itemtypes"
+          ],
+          "delete": [
+            "inventories",
+            "itemtypes"
+          ],
+          "remove": [
+            "inventories",
+            "itemtypes"
+          ],
+          "remove_all": [
+            "inventories",
+            "itemtypes"
+          ],
+          "set": [
+            "blockdata",
+            "itemtype"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprTrainPassengers",
+      "name": "Train Passengers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-passengers",
+        "event passengers",
+        "train[ ]carts passengers",
+        "tc passengers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-passengers",
+            "single": false
+          },
+          {
+            "pattern": "event passengers",
+            "single": false
+          },
+          {
+            "pattern": "train[ ]carts passengers",
+            "single": false
+          },
+          {
+            "pattern": "tc passengers",
+            "single": false
+          }
+        ],
+        "returns": "player",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprTrainSignLocation",
+      "name": "Train Sign Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "train[ ]carts sign location",
+        "tc sign location"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Location",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "train[ ]carts sign location",
+            "single": true
+          },
+          {
+            "pattern": "tc sign location",
+            "single": true
+          }
+        ],
+        "returns": "location",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEventRail",
+      "name": "Event Rail",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-rail",
+        "event rail"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-rail",
+            "single": true
+          },
+          {
+            "pattern": "event rail",
+            "single": true
+          }
+        ],
+        "returns": "block",
+        "changers": {
+          "add": [
+            "inventories",
+            "itemtypes"
+          ],
+          "delete": [
+            "inventories",
+            "itemtypes"
+          ],
+          "remove": [
+            "inventories",
+            "itemtypes"
+          ],
+          "remove_all": [
+            "inventories",
+            "itemtypes"
+          ],
+          "set": [
+            "blockdata",
+            "itemtype"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprTrainSignType",
+      "name": "Train Sign Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-sign-type",
+        "event sign type",
+        "train[ ]carts sign type",
+        "tc sign type"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-sign-type",
+            "single": true
+          },
+          {
+            "pattern": "event sign type",
+            "single": true
+          },
+          {
+            "pattern": "train[ ]carts sign type",
+            "single": true
+          },
+          {
+            "pattern": "tc sign type",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprTrainSignLine",
+      "name": "Train Sign Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "line %number% of train[ ]carts sign",
+        "train[ ]carts sign line %number%",
+        "line %number% of tc sign",
+        "tc sign line %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "line %number% of train[ ]carts sign",
+            "single": true
+          },
+          {
+            "pattern": "train[ ]carts sign line %number%",
+            "single": true
+          },
+          {
+            "pattern": "line %number% of tc sign",
+            "single": true
+          },
+          {
+            "pattern": "tc sign line %number%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 19,
+    "ambiguous": 0,
+    "undocumented": 19
+  }
+}

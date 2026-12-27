@@ -1,0 +1,109 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkriptPDC-API",
+    "version": "3.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffClearPDC",
+      "name": "Clear PDC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "clear [all] pdc (of|from) %objects%",
+        "(remove|delete) pdc tag[s] %texts% (of|from) %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "clear [all] pdc (of|from) %objects%"
+          },
+          {
+            "pattern": "(remove|delete) pdc tag[s] %strings% (of|from) %objects%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAllPDCTags",
+      "name": "All PDC Tags",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] [the] pdc tag[s] of %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] [the] pdc tag[s] of %objects%",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPDC",
+      "name": "PDC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "pdc tag %text% of %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "pdc tag %string% of %objects%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {
+          "add": [
+            "object"
+          ],
+          "delete": [
+            "object"
+          ],
+          "remove": [
+            "object"
+          ],
+          "set": [
+            "object"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 3,
+    "ambiguous": 0,
+    "undocumented": 3
+  }
+}

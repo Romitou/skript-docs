@@ -3,8 +3,59 @@
   "slug": "skript-storage",
   "name": "skript-storage",
   "repo": "ItsTheSky/skript-storage",
-  "latest": "20261130-081437-1.2.2",
+  "latest": "20261227-222021-1.2.2",
   "generations": [
+    {
+      "id": "20261227-222021-1.2.2",
+      "release": {
+        "tag": "1.2.2",
+        "name": "Deleting fixing",
+        "url": "https://github.com/ItsTheSky/skript-storage/releases/tag/1.2.2",
+        "publishedAt": "2022-04-09T18:44:01Z"
+      },
+      "assetId": 62068888,
+      "assetName": "skript-storage-1.2.2.jar",
+      "jarUrl": "https://github.com/ItsTheSky/skript-storage/releases/download/1.2.2/skript-storage-1.2.2.jar",
+      "jarSha256": "82568b6728fd09b825b1fd51cb21445813c4736a1e541a8e865bfc9f13b55b79",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-222021-1.2.2.json",
+      "changes": "20261227-222021-1.2.2.changes.json",
+      "changeSummary": {
+        "previous": "20261130-081437-1.2.2",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 12
+      },
+      "examples": "20261227-222021-1.2.2.examples.json",
+      "exampleSummary": {
+        "accepted": 8,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 12,
+      "plugin": {
+        "name": "skript-storage",
+        "version": "1.2.2",
+        "apiVersion": "1.16"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T22:20:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-081437-1.2.2",
       "release": {

@@ -1,0 +1,654 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkriptDisplays",
+    "version": "1.2 (Hello)",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffFixPositions",
+      "name": "Fix Positions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "update [placed [display]] [structure] %placedstructure%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "update [placed [display]] [structure] %placedstructure%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRemoveStructure",
+      "name": "Remove Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove [placed [display]] structure %placedstructure%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove [placed [display]] structure %placedstructure%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSpawnDisplay",
+      "name": "Spawn Display",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[SD|SkriptDisplay[s]] spawn (block|item|text) display at %location% [and [store [it]] in %object%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[SD|SkriptDisplay[s]] spawn (block|1:item|2:text) display at %location% [and [store [it]] in %-object%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRotateStructure",
+      "name": "Rotate Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "rotate [display] structure %placedstructure% around (x|y) by %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "rotate [display] structure %placedstructure% around (1:x|2:y) by %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetViewDistance",
+      "name": "Set View Distance",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set view distance of %entity% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set view distance of %entity% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetDimentions",
+      "name": "Set Dimentions",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set (width|height) of %entity% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set (width|1:height) of %entity% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetBrightness",
+      "name": "Set Brightness",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set display brightness of %placedstructure% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set display brightness of %placedstructure% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetStructureBrightness",
+      "name": "Set Structure Brightness",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set display brightness of %placedstructure% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set display brightness of %placedstructure% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetStructureSize",
+      "name": "Set Structure Size",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [structure] size of %placedstructure% to %number%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set [structure] size of %placedstructure% to %number%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetBlockDisplay",
+      "name": "Set Block Display",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set block display of %entity% to %item type%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set block display of %entity% to %itemtype%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlaceStructure",
+      "name": "Place Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "place [the] structure %displaystructure% at %location% [and [store [it]] in %object%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "place [the] structure %displaystructure% at %location% [and [store [it]] in %-object%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffMoveStructure",
+      "name": "Move Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "move [placed [display]] structure %placedstructure% to %location% over %number% tick[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "move [placed [display]] structure %placedstructure% to %location% over %number% tick[s]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffCreateStructure",
+      "name": "Create Structure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [a [new]] structure from %location% to %location% [with [midpoint] %location%] [and [store [it]] in %object%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create [a [new]] structure from %location% to %location% [with [midpoint] %-location%] [and [store [it]] in %-object%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffStartInterpolation",
+      "name": "Start Interpolation",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set [structure] (interpolation|size) of %object% to %number%[,] [[ ]%number%,[ ]%number%] over %number% ticks"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set [structure] (interpolation|size) of %object% to %number%[,] [[ ]%-number%,[ ]%-number%] over %number% ticks"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "displaystructure",
+      "name": "TestStructure",
+      "documented": true,
+      "description": [
+        "Represents a structure created from two locations."
+      ],
+      "patterns": [
+        "displaystructure"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "displaystructure",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "placedstructure",
+      "name": "PlacedStructure",
+      "documented": true,
+      "description": [
+        "Represents a placed structure, will not save through reloads/restarts."
+      ],
+      "patterns": [
+        "placedstructure"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "placedstructure",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "blockdisplay",
+      "name": "BlockDisplay",
+      "documented": true,
+      "description": [
+        "Represents an entity."
+      ],
+      "patterns": [
+        "blockdisplay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "blockdisplay",
+      "parsing": {
+        "literals": false,
+        "events": [
+          "skript:#command",
+          "skript:unknown_command_execution",
+          "skript:fishing",
+          "skript:love_mode_enter",
+          "skript:pathfind",
+          "skript:loot_generate",
+          "skript:vehicle_destroy",
+          "skript:entity_jump",
+          "skript:portal",
+          "skript:elytra_boost",
+          "skript:vehicle_create",
+          "skript:combust",
+          "skript:server_startstop",
+          "skript:pig_zap",
+          "skript:swim_toggle",
+          "skript:item_mend",
+          "skript:hunger_meter_change",
+          "skript:portal_create",
+          "skript:vehicle_enter",
+          "skript:explode",
+          "skript:sheep_regrow_wool",
+          "skript:bat_toggle_sleep",
+          "skript:script_loadunload",
+          "skript:explosion_prime",
+          "skript:entity_dismount",
+          "skript:target",
+          "skript:aoe_cloud_effect",
+          "skript:vehicle_move",
+          "skript:portal_enter",
+          "skript:projectile_collide",
+          "skript:enderman_enrage",
+          "skript:entity_mount",
+          "skript:resurrect_attempt",
+          "skript:tame",
+          "skript:slime_split",
+          "skript:creeper_power",
+          "skript:bell_ring",
+          "skript:lightning_strike",
+          "skript:zombie_break_door",
+          "skript:horse_jump",
+          "skript:vehicle_exit",
+          "skript:gliding_state_change",
+          "skript:vehicle_damage",
+          "skript:villager_career_change",
+          "skript:piglin_barter",
+          "skript:player_pickup_arrow",
+          "skript:command",
+          "skript:entity_breed",
+          "skript:teleport",
+          "skript:item_despawn",
+          "skript:pick_up",
+          "skript:item_merge",
+          "skript:leash_unleash",
+          "skript:drop",
+          "skript:item_spawn",
+          "skript:entity_shoot_bow",
+          "skript:bucket_catch_entity",
+          "skript:break_mine",
+          "skript:vehicle_collision",
+          "skript:spawn",
+          "skript:endermansheepsilverfishfalling_block",
+          "skript:move_rotate",
+          "skript:firework_explode",
+          "skript:click",
+          "skript:entity_transform",
+          "skript:heal",
+          "skript:entity_potion_effect"
+        ],
+        "from": [],
+        "to": [
+          "inventory",
+          "location",
+          "player",
+          "livingentity",
+          "offlineplayer",
+          "display",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "itemdisplay",
+      "name": "ItemDisplay",
+      "documented": true,
+      "description": [
+        "Represents an entity."
+      ],
+      "patterns": [
+        "itemdisplay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "itemdisplay",
+      "parsing": {
+        "literals": false,
+        "events": [
+          "skript:#command",
+          "skript:unknown_command_execution",
+          "skript:fishing",
+          "skript:love_mode_enter",
+          "skript:pathfind",
+          "skript:loot_generate",
+          "skript:vehicle_destroy",
+          "skript:entity_jump",
+          "skript:portal",
+          "skript:elytra_boost",
+          "skript:vehicle_create",
+          "skript:combust",
+          "skript:server_startstop",
+          "skript:pig_zap",
+          "skript:swim_toggle",
+          "skript:item_mend",
+          "skript:hunger_meter_change",
+          "skript:portal_create",
+          "skript:vehicle_enter",
+          "skript:explode",
+          "skript:sheep_regrow_wool",
+          "skript:bat_toggle_sleep",
+          "skript:script_loadunload",
+          "skript:explosion_prime",
+          "skript:entity_dismount",
+          "skript:target",
+          "skript:aoe_cloud_effect",
+          "skript:vehicle_move",
+          "skript:portal_enter",
+          "skript:projectile_collide",
+          "skript:enderman_enrage",
+          "skript:entity_mount",
+          "skript:resurrect_attempt",
+          "skript:tame",
+          "skript:slime_split",
+          "skript:creeper_power",
+          "skript:bell_ring",
+          "skript:lightning_strike",
+          "skript:zombie_break_door",
+          "skript:horse_jump",
+          "skript:vehicle_exit",
+          "skript:gliding_state_change",
+          "skript:vehicle_damage",
+          "skript:villager_career_change",
+          "skript:piglin_barter",
+          "skript:player_pickup_arrow",
+          "skript:command",
+          "skript:entity_breed",
+          "skript:teleport",
+          "skript:item_despawn",
+          "skript:pick_up",
+          "skript:item_merge",
+          "skript:leash_unleash",
+          "skript:drop",
+          "skript:item_spawn",
+          "skript:entity_shoot_bow",
+          "skript:bucket_catch_entity",
+          "skript:break_mine",
+          "skript:vehicle_collision",
+          "skript:spawn",
+          "skript:endermansheepsilverfishfalling_block",
+          "skript:move_rotate",
+          "skript:firework_explode",
+          "skript:click",
+          "skript:entity_transform",
+          "skript:heal",
+          "skript:entity_potion_effect"
+        ],
+        "from": [],
+        "to": [
+          "inventory",
+          "location",
+          "player",
+          "livingentity",
+          "offlineplayer",
+          "display",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "textdisplay",
+      "name": "TextDisplay",
+      "documented": true,
+      "description": [
+        "Represents an entity."
+      ],
+      "patterns": [
+        "textdisplay"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "textdisplay",
+      "parsing": {
+        "literals": false,
+        "events": [
+          "skript:#command",
+          "skript:unknown_command_execution",
+          "skript:fishing",
+          "skript:love_mode_enter",
+          "skript:pathfind",
+          "skript:loot_generate",
+          "skript:vehicle_destroy",
+          "skript:entity_jump",
+          "skript:portal",
+          "skript:elytra_boost",
+          "skript:vehicle_create",
+          "skript:combust",
+          "skript:server_startstop",
+          "skript:pig_zap",
+          "skript:swim_toggle",
+          "skript:item_mend",
+          "skript:hunger_meter_change",
+          "skript:portal_create",
+          "skript:vehicle_enter",
+          "skript:explode",
+          "skript:sheep_regrow_wool",
+          "skript:bat_toggle_sleep",
+          "skript:script_loadunload",
+          "skript:explosion_prime",
+          "skript:entity_dismount",
+          "skript:target",
+          "skript:aoe_cloud_effect",
+          "skript:vehicle_move",
+          "skript:portal_enter",
+          "skript:projectile_collide",
+          "skript:enderman_enrage",
+          "skript:entity_mount",
+          "skript:resurrect_attempt",
+          "skript:tame",
+          "skript:slime_split",
+          "skript:creeper_power",
+          "skript:bell_ring",
+          "skript:lightning_strike",
+          "skript:zombie_break_door",
+          "skript:horse_jump",
+          "skript:vehicle_exit",
+          "skript:gliding_state_change",
+          "skript:vehicle_damage",
+          "skript:villager_career_change",
+          "skript:piglin_barter",
+          "skript:player_pickup_arrow",
+          "skript:command",
+          "skript:entity_breed",
+          "skript:teleport",
+          "skript:item_despawn",
+          "skript:pick_up",
+          "skript:item_merge",
+          "skript:leash_unleash",
+          "skript:drop",
+          "skript:item_spawn",
+          "skript:entity_shoot_bow",
+          "skript:bucket_catch_entity",
+          "skript:break_mine",
+          "skript:vehicle_collision",
+          "skript:spawn",
+          "skript:endermansheepsilverfishfalling_block",
+          "skript:move_rotate",
+          "skript:firework_explode",
+          "skript:click",
+          "skript:entity_transform",
+          "skript:heal",
+          "skript:entity_potion_effect"
+        ],
+        "from": [],
+        "to": [
+          "inventory",
+          "location",
+          "player",
+          "livingentity",
+          "offlineplayer",
+          "display",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 19,
+    "ambiguous": 0,
+    "undocumented": 14
+  }
+}

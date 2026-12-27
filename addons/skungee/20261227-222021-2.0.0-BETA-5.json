@@ -1,0 +1,760 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skungee",
+    "version": "2.0.0-BETA-5",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "signal",
+      "name": "On signal",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "signal[s] receive"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "signal[s] receive"
+          }
+        ],
+        "values": []
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsOnline",
+      "name": "Server is Online",
+      "documented": true,
+      "description": [
+        "Check if a server is online."
+      ],
+      "patterns": [
+        "%skungeeserver% (is|are) online",
+        "%skungeeserver% (isn't|is not|aren't|are not) online"
+      ],
+      "examples": [
+        "if server \"hub\" is online:",
+        "\tmessage \"The hub is correctly online\""
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%skungeeservers% (is|are) online"
+          },
+          {
+            "pattern": "%skungeeservers% (isn't|is not|aren't|are not) online"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffActionbar",
+      "name": "Proxy Actionbar",
+      "documented": true,
+      "description": [
+        "Send an actionbar to any player on the proxy."
+      ],
+      "patterns": [
+        "(send|display|show) [an] action[ ]bar [with [(text|message)]] %text% to [prox(ied|y)] [(player|uuid)[s]] %skungeeplayer%"
+      ],
+      "examples": [
+        "send actionbar \"example\" to all proxied players",
+        "send actionbar \"example\" to proxied player uuid of {somevariable}"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(send|display|show) [an] action[ ]bar [with [(text|message)]] %string% to [prox(ied|y)] [(player|uuid)[s]] %skungeeplayers%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSignal",
+      "name": "Signal",
+      "documented": true,
+      "description": [
+        "Send a signal to another server. Signals act like a messaging system to talk between servers. Use the signal event to listen to the signal for the other servers."
+      ],
+      "patterns": [
+        "[send] signal[s] [message[s]] %texts% [to %skungeeserver%]"
+      ],
+      "examples": [
+        "send signal message \"START Skywars\" to server \"Skyblock\""
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[send] signal[s] [message[s]] %strings% [to %-skungeeservers%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffConnect",
+      "name": "Connect Player To Server",
+      "documented": true,
+      "description": [
+        "Send a player to another server on the proxy."
+      ],
+      "patterns": [
+        "(connect|send) [[prox(ied|y)] players] %skungeeplayer% to [proxy] %skungeeserver%"
+      ],
+      "examples": [
+        "connect all proxied players on server \"Hub\" to server \"Skyblock\"",
+        "connect player to server \"Hub\""
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(connect|send) [[prox(ied|y)] players] %skungeeplayers% to [proxy] %skungeeserver%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBungeePlayerCommand",
+      "name": "Bungee Player Command",
+      "documented": true,
+      "description": [
+        "Force a player to chat or execute a command, add a slash / to make it a command."
+      ],
+      "patterns": [
+        "execute [[prox(ied|y)] players] %skungeeplayer% command %texts%",
+        "make [[prox(ied|y)] players] %skungeeplayer% (say|chat) %texts%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "execute [[prox(ied|y)] players] %skungeeplayers% command %strings%"
+          },
+          {
+            "pattern": "make [[prox(ied|y)] players] %skungeeplayers% (say|chat) %strings%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffServerCommand",
+      "name": "Server Command",
+      "documented": true,
+      "description": [
+        "Execute a command on another server."
+      ],
+      "patterns": [
+        "execute command %texts% on %skungeeserver%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "execute command %strings% on %skungeeservers%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffMessage",
+      "name": "Proxy Message",
+      "documented": true,
+      "description": [
+        "Send a message to any players on the proxy."
+      ],
+      "patterns": [
+        "(message|send) %texts% to [(all [[of] the]|the)] prox(ied|y) [players] [%skungeeplayer%]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(message|send) %strings% to [(all [[of] the]|the)] prox(ied|y) [players] [%-skungeeplayers%]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprProxyServers",
+      "name": "Proxy Servers",
+      "documented": true,
+      "description": [
+        "Grab all the proxy servers."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] [prox(ied|y)] servers"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skungee Server",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all [[of] the]|the)] [prox(ied|y)] servers",
+            "single": false
+          }
+        ],
+        "returns": "skungeeserver",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprSignals",
+      "name": "Signals Event Expression",
+      "documented": true,
+      "description": [
+        "An expression that contains a list of the signal messages used in the on signal receive event."
+      ],
+      "patterns": [
+        "[event-]signal[s] [messages]"
+      ],
+      "examples": [
+        "on signal receive:",
+        "\tmessage signals to all players",
+        "\tif signals contains \"START\":",
+        "\t\tstartSkywarsGame()"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[event-]signal[s] [messages]",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "remove": [
+            "string"
+          ]
+        },
+        "onlyIn": [
+          "signal"
+        ]
+      }
+    },
+    {
+      "id": "ExprNetworkVariable",
+      "name": "Network Variable",
+      "documented": true,
+      "description": [
+        "A variable that is shared between all proxy servers on the network, can be set, added, removed etc. Acts just like a normal variable."
+      ],
+      "patterns": [
+        "(network|proxy) variable %objects%"
+      ],
+      "examples": [
+        "message network variable {example::here} to player"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(network|proxy) variable %objects%"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprServer",
+      "name": "Server",
+      "documented": true,
+      "description": [
+        "Grab a server by name or none if not present."
+      ],
+      "patterns": [
+        "[proxy] server[s] %texts%"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skungee Server",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[proxy] server[s] %strings%",
+            "single": true
+          }
+        ],
+        "returns": "skungeeserver",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprProxyPlayers",
+      "name": "Proxied Players",
+      "documented": true,
+      "description": [
+        "Grab a SkungeePlayer instance of players from the network."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] prox(ied|y) players [o(f|n) %skungeeserver%]"
+      ],
+      "examples": [
+        "set {_networkPlayers::*} to all proxied players"
+      ],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skungee Player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all [[of] the]|the)] prox(ied|y) players [o(f|n) %-skungeeservers%]",
+            "single": false
+          }
+        ],
+        "returns": "skungeeplayer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprServerMotd",
+      "name": "Server MOTD",
+      "documented": true,
+      "description": [
+        "Grabs the motd of servers on the proxy."
+      ],
+      "patterns": [
+        "[the] (message of the day|motd) of %skungeeserver%",
+        "%skungeeserver%'[s] (message of the day|motd)"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (message of the day|motd) of %skungeeservers%",
+            "single": true
+          },
+          {
+            "pattern": "%skungeeservers%'[s] (message of the day|motd)",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprServerMaxPlayers",
+      "name": "Server Max Players",
+      "documented": true,
+      "description": [
+        "Grabs the max players of servers on the proxy."
+      ],
+      "patterns": [
+        "[the] (max[imum] player count|[max[imum]] player limit) of %skungeeserver%",
+        "%skungeeserver%'[s] (max[imum] player count|[max[imum]] player limit)"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (max[imum] player count|[max[imum]] player limit) of %skungeeservers%",
+            "single": true
+          },
+          {
+            "pattern": "%skungeeservers%'[s] (max[imum] player count|[max[imum]] player limit)",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPlayerServer",
+      "name": "Player Server",
+      "documented": true,
+      "description": [
+        "Grabs the name of the server the defined players are on."
+      ],
+      "patterns": [
+        "[the] [(current|connected)] server[s] of %skungeeplayer%",
+        "%skungeeplayer%'[s] [(current|connected)] server[s]"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Skungee Server",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [(current|connected)] server[s] of %skungeeplayers%",
+            "single": true
+          },
+          {
+            "pattern": "%skungeeplayers%'[s] [(current|connected)] server[s]",
+            "single": true
+          }
+        ],
+        "returns": "skungeeserver",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprServerVersion",
+      "name": "Server Version",
+      "documented": true,
+      "description": [
+        "Grabs the version of servers on the proxy."
+      ],
+      "patterns": [
+        "[the] version of %skungeeserver%",
+        "%skungeeserver%'[s] version"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] version of %skungeeservers%",
+            "single": true
+          },
+          {
+            "pattern": "%skungeeservers%'[s] version",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprServerWhitelisted",
+      "name": "Server Whitelisted",
+      "documented": true,
+      "description": [
+        "Grabs the whitelisted players of servers on the proxy."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] whitelisted players of [server[s]] %skungeeserver%",
+        "[(all [[of] the]|the)] [server[s]] %skungeeserver%'[s] whitelisted players"
+      ],
+      "examples": [],
+      "since": [
+        "2.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Offline Player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all [[of] the]|the)] whitelisted players of [server[s]] %skungeeservers%",
+            "single": false
+          },
+          {
+            "pattern": "[(all [[of] the]|the)] [server[s]] %skungeeservers%'[s] whitelisted players",
+            "single": false
+          }
+        ],
+        "returns": "offlineplayer",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "skungeeserver",
+      "name": "Skungee Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skungeeserver"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "skungeeserver",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "string",
+          "world",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "textcomponent",
+          "skungeeplayer",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "skungeeplayer",
+      "name": "Skungee Player",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "skungeeplayer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "skungeeplayer",
+      "parsing": {
+        "literals": false,
+        "events": [
+          "skript:#command",
+          "skript:sign_change",
+          "skript:love_mode_enter",
+          "skript:chat",
+          "skript:pathfind",
+          "skript:loot_generate",
+          "skript:unknown_command_execution",
+          "skript:fishing",
+          "skript:stop_using_item",
+          "skript:flight_toggle",
+          "skript:hand_item_swap",
+          "skript:bed_enter",
+          "skript:block_damage",
+          "skript:entity_mount",
+          "skript:horse_jump",
+          "skript:vehicle_move",
+          "skript:bucket_fill",
+          "skript:tame",
+          "skript:kick",
+          "skript:pressure_plate_trip",
+          "skript:creeper_power",
+          "skript:vehicle_enter",
+          "skript:experience_change",
+          "skript:elytra_boost",
+          "skript:explode",
+          "skript:sneak_toggle",
+          "skript:zombie_break_door",
+          "skript:player_pickup_arrow",
+          "skript:swim_toggle",
+          "skript:explosion_prime",
+          "skript:sprint_toggle",
+          "skript:slime_split",
+          "skript:player_trade",
+          "skript:piglin_barter",
+          "skript:item_damage",
+          "skript:enchant_prepare",
+          "skript:inventory_drag",
+          "skript:villager_career_change",
+          "skript:pig_zap",
+          "skript:respawn",
+          "skript:gliding_state_change",
+          "skript:aoe_cloud_effect",
+          "skript:can_build_check",
+          "skript:inventory_pickup",
+          "skript:join",
+          "skript:first_join",
+          "skript:combust",
+          "skript:block_fertilize",
+          "skript:vehicle_create",
+          "skript:language_change",
+          "skript:jump",
+          "skript:connect",
+          "skript:target",
+          "skript:inventory_open",
+          "skript:item_break",
+          "skript:beacon_change_effect",
+          "skript:bucket_empty",
+          "skript:portal",
+          "skript:ignition",
+          "skript:level_change",
+          "skript:resurrect_attempt",
+          "skript:book_sign",
+          "skript:book_edit",
+          "skript:tool_change",
+          "skript:sheep_regrow_wool",
+          "skript:ready_arrow",
+          "skript:portal_create",
+          "skript:entity_jump",
+          "skript:script_loadunload",
+          "skript:player_chunk_enter",
+          "skript:move_on",
+          "skript:egg_throw",
+          "skript:bat_toggle_sleep",
+          "skript:experience_cooldown_change",
+          "skript:bed_leave",
+          "skript:player_world_change",
+          "skript:item_mend",
+          "skript:player_deep_sleep",
+          "skript:arm_swing",
+          "skript:bell_ring",
+          "skript:enderman_enrage",
+          "skript:hunger_meter_change",
+          "skript:server_startstop",
+          "skript:riptide",
+          "skript:send_command_list",
+          "skript:lightning_strike",
+          "skript:inventory_slot_change",
+          "skript:enchant",
+          "skript:portal_enter",
+          "skript:quit",
+          "skript:vehicle_exit",
+          "skript:vehicle_destroy",
+          "skript:projectile_collide",
+          "skript:vehicle_damage",
+          "skript:inventory_close",
+          "skript:entity_dismount",
+          "skript:bucket_catch_entity",
+          "skript:player_input",
+          "skript:entity_breed",
+          "skript:player_pick_item",
+          "skript:item_merge",
+          "skript:furnace_item_extract",
+          "skript:teleport",
+          "skript:firework_explode",
+          "skript:craft",
+          "skript:spawn",
+          "skript:item_despawn",
+          "skript:stonecutter_recipe_select",
+          "skript:item_spawn",
+          "skript:attempt_attack",
+          "skript:command",
+          "skript:player_gamemode_change",
+          "skript:move_rotate",
+          "skript:break_mine",
+          "skript:drop",
+          "skript:inventory_click",
+          "skript:armor_change",
+          "skript:consume",
+          "skript:block_drop",
+          "skript:prepare_craft",
+          "skript:spectate",
+          "skript:endermansheepsilverfishfalling_block",
+          "skript:pick_up",
+          "skript:entity_shoot_bow",
+          "skript:place",
+          "skript:vehicle_collision",
+          "skript:leash_unleash",
+          "skript:resource_pack_request_response",
+          "skript:harvest_block",
+          "skript:click",
+          "skript:entity_transform",
+          "skript:heal",
+          "skript:entity_potion_effect"
+        ],
+        "from": [
+          "string",
+          "uuid",
+          "projectile",
+          "itementity",
+          "vehicle",
+          "player",
+          "display",
+          "textcomponent",
+          "skungeeserver",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "commandsender",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ],
+        "to": [
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 20,
+    "ambiguous": 0,
+    "undocumented": 1
+  }
+}

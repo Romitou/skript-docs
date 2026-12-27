@@ -3,8 +3,55 @@
   "slug": "skript-traincarts",
   "name": "skript-traincarts",
   "repo": "JamestheGreat1/skript-traincarts",
-  "latest": "20261222-182142-v1.2.0",
+  "latest": "20261227-222021-v1.2.0",
   "generations": [
+    {
+      "id": "20261227-222021-v1.2.0",
+      "release": {
+        "tag": "v1.2.0",
+        "name": "v1.2.0 - Minecraft 26.3 Compatibility Update",
+        "url": "https://github.com/JamestheGreat1/skript-traincarts/releases/tag/v1.2.0",
+        "publishedAt": "2026-12-08T23:57:25Z"
+      },
+      "assetId": 852867513,
+      "assetName": "skript-traincarts-1.2.0.jar",
+      "jarUrl": "https://github.com/JamestheGreat1/skript-traincarts/releases/download/v1.2.0/skript-traincarts-1.2.0.jar",
+      "jarSha256": "fdebe4c7a01011ac36dd38400058b090a5e8c2318ba689e96f33d96e9aaeaa9c",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-222021-v1.2.0.json",
+      "changes": "20261227-222021-v1.2.0.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-v1.2.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 19
+      },
+      "syntaxCount": 19,
+      "plugin": {
+        "name": "skript-traincarts",
+        "version": "1.2.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "BKCommonLib",
+        "Train_Carts"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-27T22:20:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-v1.2.0",
       "release": {

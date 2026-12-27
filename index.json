@@ -2495,15 +2495,15 @@
       "repo": "ItsTheSky/skript-storage",
       "tracked": true,
       "latest": {
-        "generation": "20261130-081437-1.2.2",
+        "generation": "20261227-222021-1.2.2",
         "release": "1.2.2",
-        "file": "addons/skript-storage/20261130-081437-1.2.2.json",
+        "file": "addons/skript-storage/20261227-222021-1.2.2.json",
         "syntaxCount": 12,
         "jarSha256": "82568b6728fd09b825b1fd51cb21445813c4736a1e541a8e865bfc9f13b55b79",
-        "generatedAt": "2026-11-30T08:14:37Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-081437-1.2.2",
+        "generation": "20261227-222021-1.2.2",
         "release": "1.2.2",
         "status": "succeeded"
       }
@@ -2514,15 +2514,15 @@
       "repo": "TheLimeGlass/skript-time",
       "tracked": true,
       "latest": {
-        "generation": "20261130-182628-1.0.0-SNAPSHOT",
+        "generation": "20261227-222021-1.0.0-SNAPSHOT",
         "release": "1.0.0-SNAPSHOT",
-        "file": "addons/skript-time/20261130-182628-1.0.0-SNAPSHOT.json",
+        "file": "addons/skript-time/20261227-222021-1.0.0-SNAPSHOT.json",
         "syntaxCount": 1,
         "jarSha256": "034380270838166e341db421b8404d21edb22253b73efa9aea99c2bfe9586e68",
-        "generatedAt": "2026-11-30T18:26:28Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-182628-1.0.0-SNAPSHOT",
+        "generation": "20261227-222021-1.0.0-SNAPSHOT",
         "release": "1.0.0-SNAPSHOT",
         "status": "succeeded"
       }
@@ -2533,15 +2533,15 @@
       "repo": "TheLimeGlass/skript-towny",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-1.0.2",
+        "generation": "20261227-222021-1.0.2",
         "release": "1.0.2",
-        "file": "addons/skript-towny/20261222-182142-1.0.2.json",
+        "file": "addons/skript-towny/20261227-222021-1.0.2.json",
         "syntaxCount": 12,
         "jarSha256": "73795a85ce4c09120aebb83a09163463a1a9459a05720d0653b43e9f7f360a1c",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261222-182142-1.0.2",
+        "generation": "20261227-222021-1.0.2",
         "release": "1.0.2",
         "status": "succeeded"
       }
@@ -2552,15 +2552,15 @@
       "repo": "JamestheGreat1/skript-traincarts",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-v1.2.0",
+        "generation": "20261227-222021-v1.2.0",
         "release": "v1.2.0",
-        "file": "addons/skript-traincarts/20261222-182142-v1.2.0.json",
+        "file": "addons/skript-traincarts/20261227-222021-v1.2.0.json",
         "syntaxCount": 19,
         "jarSha256": "fdebe4c7a01011ac36dd38400058b090a5e8c2318ba689e96f33d96e9aaeaa9c",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261222-182142-v1.2.0",
+        "generation": "20261227-222021-v1.2.0",
         "release": "v1.2.0",
         "status": "succeeded"
       }
@@ -2571,15 +2571,15 @@
       "repo": "NagasonicDev/Skript-Translate",
       "tracked": true,
       "latest": {
-        "generation": "20261130-182628-1.3",
+        "generation": "20261227-222021-1.3",
         "release": "1.3",
-        "file": "addons/skript-translate/20261130-182628-1.3.json",
+        "file": "addons/skript-translate/20261227-222021-1.3.json",
         "syntaxCount": 6,
         "jarSha256": "5ff3b98dec35c4b294a7b7ff7887ea86479b2579135a5fb0ebbc3a5c028eac1d",
-        "generatedAt": "2026-11-30T18:26:28Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-182628-1.3",
+        "generation": "20261227-222021-1.3",
         "release": "1.3",
         "status": "succeeded"
       }
@@ -2590,15 +2590,15 @@
       "repo": "CJH3139/skript-variables",
       "tracked": true,
       "latest": {
-        "generation": "20261130-182628-1.2.4-beta",
+        "generation": "20261227-222021-1.2.4-beta",
         "release": "1.2.4-beta",
-        "file": "addons/skript-variables/20261130-182628-1.2.4-beta.json",
+        "file": "addons/skript-variables/20261227-222021-1.2.4-beta.json",
         "syntaxCount": 7,
         "jarSha256": "dda4871d4bacee4cb513ef6149101645dc54f4e34c3b10583a98747d562349e8",
-        "generatedAt": "2026-11-30T18:26:28Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-182628-1.2.4-beta",
+        "generation": "20261227-222021-1.2.4-beta",
         "release": "1.2.4-beta",
         "status": "succeeded"
       }
@@ -2609,15 +2609,15 @@
       "repo": "",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-2.0.0",
+        "generation": "20261227-222021-2.0.0",
         "release": "2.0.0",
-        "file": "addons/skript-worldedit-fawe-addon/20261222-182142-2.0.0.json",
+        "file": "addons/skript-worldedit-fawe-addon/20261227-222021-2.0.0.json",
         "syntaxCount": 26,
         "jarSha256": "177817e64643e6a880e2df9e590ed4f91bf8868b6761ad5b16b146ea10911bda",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261222-182142-2.0.0",
+        "generation": "20261227-222021-2.0.0",
         "release": "2.0.0",
         "status": "succeeded"
       }
@@ -2628,15 +2628,15 @@
       "repo": "cheeezburga/SkWE",
       "tracked": true,
       "latest": {
-        "generation": "20261130-182628-1.1.6",
+        "generation": "20261227-222021-1.1.6",
         "release": "1.1.6",
-        "file": "addons/skript-worldedit/20261130-182628-1.1.6.json",
+        "file": "addons/skript-worldedit/20261227-222021-1.1.6.json",
         "syntaxCount": 46,
         "jarSha256": "77075a7a7856db568aac8afed18151ee620b84824e5b9b7ae65bd7527dbf36bd",
-        "generatedAt": "2026-11-30T18:26:28Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-182628-1.1.6",
+        "generation": "20261227-222021-1.1.6",
         "release": "1.1.6",
         "status": "succeeded"
       }
@@ -2647,15 +2647,15 @@
       "repo": "SkriptLang/skript-worldguard",
       "tracked": true,
       "latest": {
-        "generation": "20261130-182628-v1.0.1",
+        "generation": "20261227-222021-v1.0.1",
         "release": "v1.0.1",
-        "file": "addons/skript-worldguard/20261130-182628-v1.0.1.json",
+        "file": "addons/skript-worldguard/20261227-222021-v1.0.1.json",
         "syntaxCount": 19,
         "jarSha256": "3704908b5a7d831d6d51528d4b7a20edf831bb88d84cf22be4761dc9db998b02",
-        "generatedAt": "2026-11-30T18:26:28Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-182628-v1.0.1",
+        "generation": "20261227-222021-v1.0.1",
         "release": "v1.0.1",
         "status": "succeeded"
       }
@@ -2666,15 +2666,15 @@
       "repo": "Sashie/skript-yaml",
       "tracked": true,
       "latest": {
-        "generation": "20261130-081437-v1.7.2",
+        "generation": "20261227-222021-v1.7.2",
         "release": "v1.7.2",
-        "file": "addons/skript-yaml/20261130-081437-v1.7.2.json",
+        "file": "addons/skript-yaml/20261227-222021-v1.7.2.json",
         "syntaxCount": 22,
         "jarSha256": "da715f2623db79e7d49ddbbf879fb1c0c04e4836e7836f4f1db27bad981d6e6a",
-        "generatedAt": "2026-11-30T08:14:37Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-081437-v1.7.2",
+        "generation": "20261227-222021-v1.7.2",
         "release": "v1.7.2",
         "status": "succeeded"
       }
@@ -2704,15 +2704,15 @@
       "repo": "DjDisaster/SkriptDisplays",
       "tracked": true,
       "latest": {
-        "generation": "20261130-143943-Update3",
+        "generation": "20261227-222021-Update3",
         "release": "Update3",
-        "file": "addons/skriptdisplays/20261130-143943-Update3.json",
+        "file": "addons/skriptdisplays/20261227-222021-Update3.json",
         "syntaxCount": 19,
         "jarSha256": "8d14c7fae918ae92fc45393ec1827386e991d79047a19d2ddab9042c19dcdbef",
-        "generatedAt": "2026-11-30T14:39:43Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-143943-Update3",
+        "generation": "20261227-222021-Update3",
         "release": "Update3",
         "status": "succeeded"
       }
@@ -2736,15 +2736,15 @@
       "repo": "cooffeeRequired/SkriptMail",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-1.3",
+        "generation": "20261227-222021-1.3",
         "release": "1.3",
-        "file": "addons/skriptmail/20261222-182142-1.3.json",
+        "file": "addons/skriptmail/20261227-222021-1.3.json",
         "syntaxCount": 33,
         "jarSha256": "75fd3f380232ae0ac9a93f1e458d77f309bd730de28376fe7722de227c371607",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261222-182142-1.3",
+        "generation": "20261227-222021-1.3",
         "release": "1.3",
         "status": "succeeded"
       }
@@ -2768,15 +2768,15 @@
       "repo": "",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-3.0",
+        "generation": "20261227-222021-3.0",
         "release": "3.0",
-        "file": "addons/skriptpdc/20261222-182142-3.0.json",
+        "file": "addons/skriptpdc/20261227-222021-3.0.json",
         "syntaxCount": 3,
         "jarSha256": "e098f2d078e0a453388aa54cafeeddce3729597054b6a0c03574f450e81131ed",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261222-182142-3.0",
+        "generation": "20261227-222021-3.0",
         "release": "3.0",
         "status": "succeeded"
       }
@@ -2806,15 +2806,15 @@
       "repo": "faketunaPrivateCamp/SkriptWebAPI",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-v0.1.2",
+        "generation": "20261227-222021-v0.1.2",
         "release": "v0.1.2",
-        "file": "addons/skriptwebapi/20261222-182142-v0.1.2.json",
+        "file": "addons/skriptwebapi/20261227-222021-v0.1.2.json",
         "syntaxCount": 27,
         "jarSha256": "d0a3369b06763b2e46fc1a7e2b54ffb8d57a6e93c00cc3939bd16f08ff216b17",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261222-182142-v0.1.2",
+        "generation": "20261227-222021-v0.1.2",
         "release": "v0.1.2",
         "status": "succeeded"
       }
@@ -2838,15 +2838,15 @@
       "repo": "CoderCreep/SkSpeak",
       "tracked": true,
       "latest": {
-        "generation": "20261130-143943-1.3",
+        "generation": "20261227-222021-1.3",
         "release": "1.3",
-        "file": "addons/skspeak/20261130-143943-1.3.json",
+        "file": "addons/skspeak/20261227-222021-1.3.json",
         "syntaxCount": 28,
         "jarSha256": "09f99f85335bbad74dac9354b8798159fb0de2ead9e47c86af31344fdbb493d3",
-        "generatedAt": "2026-11-30T14:39:43Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-143943-1.3",
+        "generation": "20261227-222021-1.3",
         "release": "1.3",
         "status": "succeeded"
       }
@@ -2870,15 +2870,15 @@
       "repo": "Skungee/Skungee-2.0.0",
       "tracked": true,
       "latest": {
-        "generation": "20261130-143943-2.0.0-BETA-5",
+        "generation": "20261227-222021-2.0.0-BETA-5",
         "release": "2.0.0-BETA-5",
-        "file": "addons/skungee/20261130-143943-2.0.0-BETA-5.json",
+        "file": "addons/skungee/20261227-222021-2.0.0-BETA-5.json",
         "syntaxCount": 20,
         "jarSha256": "c5b4a2405a0c040336acc811c8dd3cae54c85377ebb3bc9b48101abc266829e4",
-        "generatedAt": "2026-11-30T14:39:43Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-143943-2.0.0-BETA-5",
+        "generation": "20261227-222021-2.0.0-BETA-5",
         "release": "2.0.0-BETA-5",
         "status": "succeeded"
       }
@@ -2889,15 +2889,15 @@
       "repo": "EindreistigerMcM/skript-velocity",
       "tracked": true,
       "latest": {
-        "generation": "20261130-143943-1.0.6",
+        "generation": "20261227-222021-1.0.6",
         "release": "1.0.6",
-        "file": "addons/skvelo/20261130-143943-1.0.6.json",
+        "file": "addons/skvelo/20261227-222021-1.0.6.json",
         "syntaxCount": 4,
         "jarSha256": "09c7a64fe0954d7bcbc7497573d8c37f30904f8fff1300bd0bc2d783a1bba634",
-        "generatedAt": "2026-11-30T14:39:43Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261130-143943-1.0.6",
+        "generation": "20261227-222021-1.0.6",
         "release": "1.0.6",
         "status": "succeeded"
       }
@@ -2908,15 +2908,15 @@
       "repo": "gh-hamza/SkVote",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182542-v1.0",
+        "generation": "20261227-222021-v1.0",
         "release": "v1.0",
-        "file": "addons/skvote/20261222-182542-v1.0.json",
+        "file": "addons/skvote/20261227-222021-v1.0.json",
         "syntaxCount": 1,
         "jarSha256": "ccc1d79c2f6dc630ee9a1512dec2c1a233655a4aa9eeffef82a86d029ba7a182",
-        "generatedAt": "2026-12-22T18:25:42Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261222-182542-v1.0",
+        "generation": "20261227-222021-v1.0",
         "release": "v1.0",
         "status": "succeeded"
       }
@@ -2927,15 +2927,15 @@
       "repo": "Mael-RD/skwhy",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-1.5.0",
+        "generation": "20261227-222021-1.5.0",
         "release": "1.5.0",
-        "file": "addons/skwhy/20261222-182142-1.5.0.json",
+        "file": "addons/skwhy/20261227-222021-1.5.0.json",
         "syntaxCount": 102,
         "jarSha256": "286122b39f379ded31151585dcf0ebcefb0e509ad8b513a3cc722d1cc32d8ab3",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261222-182142-1.5.0",
+        "generation": "20261227-222021-1.5.0",
         "release": "1.5.0",
         "status": "succeeded"
       }
@@ -2946,15 +2946,15 @@
       "repo": "",
       "tracked": true,
       "latest": {
-        "generation": "20261222-182142-2.3.542",
+        "generation": "20261227-222021-2.3.542",
         "release": "2.3.542",
-        "file": "addons/skworldguard/20261222-182142-2.3.542.json",
+        "file": "addons/skworldguard/20261227-222021-2.3.542.json",
         "syntaxCount": 7,
         "jarSha256": "dbe9b730845b656855ff4ec964c2ec90963fd56a69a53dc38e4f9cb43b10eb4a",
-        "generatedAt": "2026-12-22T18:21:42Z"
+        "generatedAt": "2026-12-27T22:20:21Z"
       },
       "last": {
-        "generation": "20261222-182142-2.3.542",
+        "generation": "20261227-222021-2.3.542",
         "release": "2.3.542",
         "status": "succeeded"
       }

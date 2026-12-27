@@ -3,8 +3,59 @@
   "slug": "skript-yaml",
   "name": "skript-yaml",
   "repo": "Sashie/skript-yaml",
-  "latest": "20261130-081437-v1.7.2",
+  "latest": "20261227-222021-v1.7.2",
   "generations": [
+    {
+      "id": "20261227-222021-v1.7.2",
+      "release": {
+        "tag": "v1.7.2",
+        "name": "v1.7.2",
+        "url": "https://github.com/Sashie/skript-yaml/releases/tag/v1.7.2",
+        "publishedAt": "2025-07-23T16:50:08Z"
+      },
+      "assetId": 275654871,
+      "assetName": "skript-yaml-1.7.2.jar",
+      "jarUrl": "https://github.com/Sashie/skript-yaml/releases/download/v1.7.2/skript-yaml-1.7.2.jar",
+      "jarSha256": "da715f2623db79e7d49ddbbf879fb1c0c04e4836e7836f4f1db27bad981d6e6a",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-222021-v1.7.2.json",
+      "changes": "20261227-222021-v1.7.2.changes.json",
+      "changeSummary": {
+        "previous": "20261130-081437-v1.7.2",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 22
+      },
+      "examples": "20261227-222021-v1.7.2.examples.json",
+      "exampleSummary": {
+        "accepted": 15,
+        "refused": 7,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 22,
+      "plugin": {
+        "name": "skript-yaml",
+        "version": "1.7.2",
+        "apiVersion": "1.16"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T22:20:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-081437-v1.7.2",
       "release": {

@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "addon": "skungee",
+  "generation": "20261227-222021-2.0.0-BETA-5",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsOnline",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffActionbar",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSignal",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffConnect",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSignals",
+      "status": "refused",
+      "error": "The function startSkywarsGame() does not exist."
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkVariable",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProxyPlayers",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

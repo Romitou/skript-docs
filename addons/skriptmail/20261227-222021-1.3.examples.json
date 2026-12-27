@@ -1,0 +1,186 @@
+{
+  "formatVersion": 1,
+  "addon": "skriptmail",
+  "generation": "20261227-222021-1.3",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EvtEmailReceivedEffDelete",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 28 spaces, but found 19 spaces"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterService",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 13 spaces"
+    },
+    {
+      "category": "effect",
+      "id": "EvtEmailReceivedEffMark",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 28 spaces, but found 19 spaces"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterService",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 13 spaces"
+    },
+    {
+      "category": "effect",
+      "id": "EvtEmailReceivedEffMove",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 28 spaces, but found 19 spaces"
+    },
+    {
+      "category": "effect",
+      "id": "EvtEmailReceivedEffAnswer",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 28 spaces, but found 19 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInbox",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'last 2 emails of service \"test\"'"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailSender",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 13 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedEmail",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 12 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedID",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 12 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedRecipient",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 12 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedDate",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 13 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedSubject",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 12 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "EvtExprEmailReceivedMessage",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 12 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEmail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTemplates",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountPort",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprProperties",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountHost",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountStartTLS",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailSubject",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountType",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountAddress",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailRecipient",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropsEmailAccountAuth",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "emailservice",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: ch.njol.skript.SkriptAPIException: The class 'string' does not provide a default expression. Either allow null (with %-string%) or make it mandatory [pattern: [new] email using predefined service %emailservice% [(:with) [[custom] [email]] address %string%]]"
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkSpeak",
+    "version": "1.3",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "channel_moved",
+      "name": "On Channel Moved",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "channel moved"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "channel moved"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "client_leave",
+      "name": "On Client Leave",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "client leave|disconnect"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "client leave|disconnect"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "channel_password_changed",
+      "name": "On Channel Password Changed",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "channel password changed"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "channel password changed"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "privilege_key_used",
+      "name": "On Privilege Key Used",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "privilege key used"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "privilege key used"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "client_moved",
+      "name": "On Client Moved",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "client moved"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "client moved"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "channel_description_edited",
+      "name": "On Channel Description Edited",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "channel description edited"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "channel description edited"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "text_message",
+      "name": "On Text Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "text message"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "text message"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "channel_create",
+      "name": "On Channel Create",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "channel create"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "channel create"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "server_edited",
+      "name": "On Server Edited",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "server edited"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "server edited"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "client_join",
+      "name": "On Client Join",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "client join|connect"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "client join|connect"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "channel_deleted",
+      "name": "On Channel Deleted",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "channel deleted"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "channel deleted"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "channel_edited",
+      "name": "On Channel Edited",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "channel edited"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "channel edited"
+          }
+        ],
+        "values": []
+      }
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "DisconnectEffect",
+      "name": "Disconnect Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] disconnect [from] query bot"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] disconnect [from] query bot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "BroadcastEffect",
+      "name": "Broadcast Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] broadcast message %text% [with [query] bot]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] broadcast message %string% [with [query] bot]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EditNickNameEffect",
+      "name": "Edit Nick Name Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] (set|edit) nickname to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] (set|edit) nickname to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddClientToServerGroupEffect",
+      "name": "Add Client To Server Group Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] add client [with id] %integer% to (servergroup|server group) %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] add client [with id] %integer% to (servergroup|server group) %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EditPasswordEffect",
+      "name": "Edit Password Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] (set|edit) password (from|of) channel [with id] %integer% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] (set|edit) password (from|of) channel [with id] %integer% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EditDescriptionEffect",
+      "name": "Edit Description Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] (set|edit) description (from|of) channel [with id] %integer% to %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] (set|edit) description (from|of) channel [with id] %integer% to %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendPrivateMessageEffect",
+      "name": "Send Private Message Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] send private message %text% to user [with id] %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] send private message %string% to user [with id] %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SendChannelMessageEffect",
+      "name": "Send Channel Message Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] send [message] %text% to channel [with id] %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] send [message] %string% to channel [with id] %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PokeClientEffect",
+      "name": "Poke Client Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] poke client [with id] %integer% (with reason|due to) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] poke client [with id] %integer% (with reason|due to) %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MoveClientEffect",
+      "name": "Move Client Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] move client [from id] %integer% to channel [with id] %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] move client [from id] %integer% to channel [with id] %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EditClientChannelGroup",
+      "name": "Edit Client Channel Group",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] (set|edit) channel group [with client db id] to %integer%, group id %integer% and [with channel id] %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] (set|edit) channel group [with client db id] to %integer%, group id %integer% and [with channel id] %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ConnectEffect",
+      "name": "Connect Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] connect (to|with) %text% with user %text% and name %text%, %text% (on|with) query port %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] connect (to|with) %string% with user %string% and name %string%, %string% (on|with) query port %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AddChannelClientPermissionEffect",
+      "name": "Add Channel Client Permission Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] addChannelClientPermission %integer% %integer% %text% %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] addChannelClientPermission %integer% %integer% %string% %integer%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ConnectedExpression",
+      "name": "Connected Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] connected"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] connected",
+            "single": true
+          }
+        ],
+        "returns": "boolean",
+        "changers": {}
+      }
+    },
+    {
+      "id": "IdExpression",
+      "name": "Id Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] client id of [user with ip] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] client id of [user with ip] %string%",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ClientIsOnlineExpression",
+      "name": "Client Is Online Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[skspeak] client [with id] %integer% is connected"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[skspeak] client [with id] %integer% is connected",
+            "single": true
+          }
+        ],
+        "returns": "boolean",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 28,
+    "ambiguous": 0,
+    "undocumented": 28
+  }
+}

@@ -3,8 +3,55 @@
   "slug": "skript-variables",
   "name": "skript-variables",
   "repo": "CJH3139/skript-variables",
-  "latest": "20261130-182628-1.2.4-beta",
+  "latest": "20261227-222021-1.2.4-beta",
   "generations": [
+    {
+      "id": "20261227-222021-1.2.4-beta",
+      "release": {
+        "tag": "1.2.4-beta",
+        "name": "skript-variables 1.2.4-beta",
+        "url": "https://modrinth.com/plugin/skript-variables/version/FyzHi2w3",
+        "prerelease": true,
+        "publishedAt": "2026-10-27T06:37:23.680384Z"
+      },
+      "assetId": 0,
+      "assetName": "skript-variables-1.2.4-beta.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/B9YXojvn/versions/FyzHi2w3/skript-variables-1.2.4-beta.jar",
+      "jarSha256": "dda4871d4bacee4cb513ef6149101645dc54f4e34c3b10583a98747d562349e8",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-222021-1.2.4-beta.json",
+      "changes": "20261227-222021-1.2.4-beta.changes.json",
+      "changeSummary": {
+        "previous": "20261130-182628-1.2.4-beta",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 7
+      },
+      "syntaxCount": 7,
+      "plugin": {
+        "name": "skript-variables",
+        "version": "1.2.4-beta",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [
+        "Optional dependencies absent from deps.json: oopsk. The syntaxes skript-variables only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-12-27T22:20:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-182628-1.2.4-beta",
       "release": {

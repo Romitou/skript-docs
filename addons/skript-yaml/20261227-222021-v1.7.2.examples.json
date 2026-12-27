@@ -1,0 +1,148 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-yaml",
+  "generation": "20261227-222021-v1.7.2",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondYamlIsLoaded",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlIsModified",
+      "status": "refused",
+      "context": "on load",
+      "error": "function saveIfModified (simple event) doesn't return any value. Please use 'stop' or 'exit' if you want to stop the trigger."
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlIsEmpty",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlFileExists",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlPathExists",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondYamlNodeIsType",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondNodeHasValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondNodeHasList",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnloadYaml",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteYaml",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadYamlDirectory",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this loop: 'yaml nodes \"\" from loop-value-1'"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteYamlFromDirectory",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.ClassCastException: class me.sashie.skriptyaml.skript.EffDeleteYamlFromDirectory cannot be cast to class ch.njol.skript.lang.Statement (me.sashie.skriptyaml.skript.EffDeleteYamlFromDirectory is in unnamed module of loader 'addon.jar' @369fce61; ch.njol.skript.lang.Statement is in unnamed module of loader 'Skript.jar' @3db5b8df)"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadYaml",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 1 tab, but found 2 tabs"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeYamlId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSaveYaml",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllYamlNodes",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllLoadedYaml",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 1 tab, but found 2 tabs"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLoopYaml",
+      "status": "refused",
+      "context": "on load",
+      "error": "'loop-id' can only be a single text, not more."
+    },
+    {
+      "category": "expression",
+      "id": "ExprYaml",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprYamlComments",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListValue",
+      "status": "refused",
+      "context": "on load",
+      "error": "\"config\" is not a date"
+    },
+    {
+      "category": "function",
+      "id": "loadYaml",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

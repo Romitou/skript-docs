@@ -3,8 +3,61 @@
   "slug": "skript-worldedit",
   "name": "skript-worldedit",
   "repo": "cheeezburga/SkWE",
-  "latest": "20261130-182628-1.1.6",
+  "latest": "20261227-222021-1.1.6",
   "generations": [
+    {
+      "id": "20261227-222021-1.1.6",
+      "release": {
+        "tag": "1.1.6",
+        "name": "Skript 2.16+ Support and Bug Fixes",
+        "url": "https://modrinth.com/plugin/skript-worldedit/version/o1I5dyqb",
+        "publishedAt": "2026-10-26T13:47:49.883092Z"
+      },
+      "assetId": 0,
+      "assetName": "skript-worldedit-1.1.6.jar",
+      "jarUrl": "https://cdn.modrinth.com/data/ziNxY6ep/versions/o1I5dyqb/skript-worldedit-1.1.6.jar",
+      "jarSha256": "77075a7a7856db568aac8afed18151ee620b84824e5b9b7ae65bd7527dbf36bd",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-222021-1.1.6.json",
+      "changes": "20261227-222021-1.1.6.changes.json",
+      "changeSummary": {
+        "previous": "20261130-182628-1.1.6",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 46
+      },
+      "examples": "20261227-222021-1.1.6.examples.json",
+      "exampleSummary": {
+        "accepted": 39,
+        "refused": 2,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 46,
+      "plugin": {
+        "name": "skript-worldedit",
+        "version": "1.1.6",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "FastAsyncWorldEdit"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-27T22:20:21Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-182628-1.1.6",
       "release": {
