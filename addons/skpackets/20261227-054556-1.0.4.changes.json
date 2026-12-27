@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "addon": "skpackets",
+  "generation": "20261227-054556-1.0.4",
+  "previous": "20261129-203342-1.0.4",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "category": "expression",
+      "id": "ExprEntityId",
+      "name": "Entity Id",
+      "fields": [
+        "patterns",
+        "returnType"
+      ]
+    },
+    {
+      "category": "expression",
+      "id": "ExprEntityId_expression",
+      "name": "Entity Id",
+      "fields": [
+        "patterns",
+        "returnType"
+      ]
+    }
+  ],
+  "unchanged": 141
+}

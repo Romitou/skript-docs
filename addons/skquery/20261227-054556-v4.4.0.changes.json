@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "addon": "skquery",
+  "generation": "20261227-054556-v4.4.0",
+  "previous": "20261222-182142-v4.4.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "inventory_click-2",
+      "name": "On Inventory Click"
+    }
+  ],
+  "removed": [
+    {
+      "category": "event",
+      "id": "inventory_click",
+      "name": "On Inventory Click"
+    }
+  ],
+  "changed": [],
+  "unchanged": 110
+}

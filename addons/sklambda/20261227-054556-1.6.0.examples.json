@@ -1,0 +1,326 @@
+{
+  "formatVersion": 1,
+  "addon": "sklambda",
+  "generation": "20261227-054556-1.6.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondFutureState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondListenerState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondPredicatePasses",
+      "status": "refused",
+      "context": "on load",
+      "error": "listen requires a section body, on trigger: / on completion: / on timeout:."
+    },
+    {
+      "category": "effect",
+      "id": "EffSkipTrigger",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelListener",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPauseListener",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffHideCommandsWhere",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffRegisterListener",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnregisterListener",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetCommandVisibility",
+      "status": "accepted",
+      "context": "on damage"
+    },
+    {
+      "category": "effect",
+      "id": "EffManageListeners",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffPlayerCommands",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffRunLambda",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffFailFuture",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCompleteFuture",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowOnlyCommands",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewFuture",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprWatchValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCallLambda",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerOrigin",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNegatedLambda",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSettledFuture",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFutureError",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListeners",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerCountdown",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerTriggers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFunctionLambda",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEndReason",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFutureResult",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerCooldown",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprListenerOwner",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFutureMapped",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprFutureOfLambda",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPageCount",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPiped",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundLambda",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapped",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSorted",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinMaxBy",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTakenWhile",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScanned",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprZipped",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaged",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprReduced",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLambda",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: run lambda (p: player): send \"hi\" with player"
+    },
+    {
+      "category": "section",
+      "id": "SecAwaitFuture",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecWatch",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecAwait",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecLambdaDefine",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecListen",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecWatchCondition",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "function",
+      "id": "never",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "function",
+      "id": "always",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

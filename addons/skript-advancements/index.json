@@ -3,8 +3,59 @@
   "slug": "skript-advancements",
   "name": "skript-advancements",
   "repo": "hotpoc/skript-advancements",
-  "latest": "20261129-194541-2.0.5.1",
+  "latest": "20261227-054556-2.0.5.1",
   "generations": [
+    {
+      "id": "20261227-054556-2.0.5.1",
+      "release": {
+        "tag": "2.0.5.1",
+        "name": "2.0.5-probably-doesn't-work-idk",
+        "url": "https://github.com/hotpoc/skript-advancements/releases/tag/2.0.5.1",
+        "publishedAt": "2026-11-04T23:30:33Z"
+      },
+      "assetId": 711316862,
+      "assetName": "skript-advancements-2.0.5.jar",
+      "jarUrl": "https://github.com/hotpoc/skript-advancements/releases/download/2.0.5.1/skript-advancements-2.0.5.jar",
+      "jarSha256": "ce616f7bf244360147e6c6e4894afff6fcdfc0817c7b02d0ba301a8f52b5e9e6",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-054556-2.0.5.1.json",
+      "changes": "20261227-054556-2.0.5.1.changes.json",
+      "changeSummary": {
+        "previous": "20261129-194541-2.0.5.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 58
+      },
+      "examples": "20261227-054556-2.0.5.1.examples.json",
+      "exampleSummary": {
+        "accepted": 24,
+        "refused": 21,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 58,
+      "plugin": {
+        "name": "skript-advancements",
+        "version": "2",
+        "apiVersion": "1.16"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T05:45:56Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-194541-2.0.5.1",
       "release": {

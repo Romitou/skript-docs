@@ -1,0 +1,199 @@
+{
+  "formatVersion": 1,
+  "addon": "sknetwork",
+  "generation": "20261227-054556-v1.3.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondNetworkSynced",
+      "status": "accepted"
+    },
+    {
+      "category": "condition",
+      "id": "CondAtomicChange",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondNetworkPlayerOnline",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondServerOnline",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkActionBar",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffServerCommand",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffConnectPlayer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkMessage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAtomic",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkTabList",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkSound",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffNetworkTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChangedVariable",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerName",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkServers",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPing",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAtomicError",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventNetworkServer",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAtomicResult",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerMaxPlayers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerServer",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerWhitelist",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPlayerProperty",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPlayerDetail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPlayer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprServerDetail",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNetworkPlayers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "network_disconnect",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "network_server_switch",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "network_player_join",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "network_player_quit",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "network_sync",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "network_variable_change",
+      "status": "accepted"
+    },
+    {
+      "category": "type",
+      "id": "networkplayer",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

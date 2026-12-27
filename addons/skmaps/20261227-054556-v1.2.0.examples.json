@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "addon": "skmaps",
+  "generation": "20261227-054556-v1.2.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "type",
+      "id": "colorrgba",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: pattern compiling exception, element class: me.wyvern.skript.effects.EffRenderMap (provided by SkMaps)"
+    },
+    {
+      "category": "type",
+      "id": "pixelloc",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.RuntimeException: pattern compiling exception, element class: me.wyvern.skript.effects.EffRenderMap (provided by SkMaps)"
+    }
+  ]
+}

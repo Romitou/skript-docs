@@ -1,0 +1,349 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkMaps",
+    "version": "1.2.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffLoadMap",
+      "name": "Load Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "load [the] map [named|with name] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "load [the] map [named|with name] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSaveMap",
+      "name": "Save Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "save [the] map [named|with name] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "save [the] map [named|with name] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffCreateMap",
+      "name": "Create Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [a] [new] map (named|with name) %text% with [map] [[with] background [color|colour] %colorrgba%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create [a] [new] map (named|with name) %string% with [map] [[with] background [color|colour] %-colorrgba%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDrawImage",
+      "name": "Draw Image",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw image %text% on [the] map [named|with name] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw image %string% on [the] map [named|with name] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDrawPixel",
+      "name": "Draw Pixel",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw pixel [at] %pixelloc% with [color|colour] %colorrgba% on [map] [named|with name] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw pixel [at] %pixelloc% with [color|colour] %colorrgba% on [map] [named|with name] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRenderMap",
+      "name": "Render Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "render map [named] %text% at %location% facing %blockface%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "render map [named] %string% at %location% facing %blockface%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDrawLine",
+      "name": "Draw Line",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw line (from|between) %pixelloc% [to] %pixelloc% with [color|colour] %colorrgba% on [map] [named|with name] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw line (from|between) %pixelloc% [to] %pixelloc% with [color|colour] %colorrgba% on [map] [named|with name] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDrawCircle",
+      "name": "Draw Circle",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw circle at %pixelloc% with radius %number% with [color|colour] %colorrgba% on [map] [named|with name] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw circle at %pixelloc% with radius %number% with [color|colour] %colorrgba% on [map] [named|with name] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDrawPixels",
+      "name": "Draw Pixels",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw pixels (from|between) %pixelloc% [to] %pixelloc% with [color|colour] %colorrgba% on [map] [named|with name] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw pixels (from|between) %pixelloc% [to] %pixelloc% with [color|colour] %colorrgba% on [map] [named|with name] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffDrawText",
+      "name": "Draw Text",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw text %text% at %pixelloc% [with font %text%] [with size %number%] [with color|colour] %colorrgba% on [map] [named|with name] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw text %string% at %pixelloc% [with font %-string%] [with size %-number%] [with color|colour] %colorrgba% on [map] [named|with name] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBezierCurve",
+      "name": "Bezier Curve",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "draw bezier curve (from|between) %pixelloc% [to] %pixelloc% [with] control points %pixelloc% [and] %pixelloc% (on|of) [map] %text% with color %colorrgba%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "draw bezier curve (from|between) %pixelloc% [to] %pixelloc% [with] control points %pixelloc% [and] %pixelloc% (on|of) [map] %string% with color %colorrgba%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRemoveMap",
+      "name": "Remove Map",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "remove [map] %text% %boolean (yes/no)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "remove [map] %string% %-boolean%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBackgroundColor",
+      "name": "Background Color",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set (background|full) [colour|color] of [map] %text% to [%colorrgba%|%boolean (yes/no)%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set (background|full) [colour|color] of [map] %string% to [%-colorrgba%|%-boolean%]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprMapByName",
+      "name": "Map By Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] map with name %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] map with name %string%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "colorrgba",
+      "name": "Color",
+      "documented": true,
+      "description": [
+        "A color."
+      ],
+      "patterns": [
+        "color"
+      ],
+      "examples": [
+        "set {_color} to color 0,0,0,255"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "colorrgba",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "pixelloc",
+      "name": "PixelLoc",
+      "documented": true,
+      "description": [
+        "A pixel location."
+      ],
+      "patterns": [
+        "pixelloc"
+      ],
+      "examples": [
+        "set {_pixelloc} to pixelloc 0,0",
+        "set {_pixelloc} to pixelloc 0x0"
+      ],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "pixelloc",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 16,
+    "ambiguous": 0,
+    "undocumented": 14
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-advancements",
+  "generation": "20261227-054556-2.0.5.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondCustomAnnouncesToChat",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: if the custom advancement \"tabName/advancementName\" announces to the chat"
+    },
+    {
+      "category": "condition",
+      "id": "CondAnnouncesToChat",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: if the advancement \"tabName/advancementName\" announces to the chat"
+    },
+    {
+      "category": "condition",
+      "id": "CondCustomAnnouncesToChat-2",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: if the custom advancement \"tabName/advancementName\" announces to the chat"
+    },
+    {
+      "category": "condition",
+      "id": "CondShowsToast",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: if the advancement \"tabName/advancementName\" shows toast"
+    },
+    {
+      "category": "condition",
+      "id": "CondIsHidden",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: if the advancement \"tabName/advancementName\" is hidden"
+    },
+    {
+      "category": "condition",
+      "id": "CondCustomIsHidden",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: if the custom advancement \"tabName/advancementName\" is hidden for player"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisableVanillaAdvancements",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffBuildTab",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: build advancement tab"
+    },
+    {
+      "category": "effect",
+      "id": "EffBuildAdvancement",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: build advancement"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisposeTab",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffAdvancementToast",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCustomAdvancementToast",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCustomToast",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllCustomAdvancements",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementRow",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set row of advancement to 5"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementAnnouncement",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set the announcement of the advancement to true"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementBackground",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set the background of advancement to diamond block"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementFrame",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set frame of advancement to task"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementToast",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set toast of advancement to true"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementTitle",
+      "status": "refused",
+      "context": "on load",
+      "error": "The expression 'types.advancement' returns the following types that do not have the title property: type"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementColumn",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set column of advancement to 5"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementBackgroundString",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set the background texture of advancement to \"textures/particle/bubble.png\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementVisibility",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set visibility of advancement to visible"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllVanillaAdvancements",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementRoot",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set root of advancement to true"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementDescription",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set description of advancement to \"My new advancement!\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementMaxProgression",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set the max progression of advancement to 3"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementMessage",
+      "status": "accepted",
+      "context": "on inventory click"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancementParent",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set parent of advancement to \"tabName/advancementName\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayedTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomDisplayedFrame",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayedIcon",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomDisplayedDescription",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayersVanillaAdvancements",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomDisplayedTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomDisplayedIcon",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAdvancement",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomAdvancement",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDisplayedFrame",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayersCustomAdvancements",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDateAwarded",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCustomAdvancementProgression",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "advancement_progression_update",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "advancement_complete",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "custom_advancement_complete",
+      "status": "accepted"
+    }
+  ]
+}

@@ -3,8 +3,61 @@
   "slug": "skore",
   "name": "Skore",
   "repo": "TheLimeGlass/Skore",
-  "latest": "20261129-194541-2.0.6",
+  "latest": "20261227-054556-2.0.6",
   "generations": [
+    {
+      "id": "20261227-054556-2.0.6",
+      "release": {
+        "tag": "2.0.6",
+        "name": "2.0.6",
+        "url": "https://github.com/TheLimeGlass/Skore/releases/tag/2.0.6",
+        "publishedAt": "2023-04-17T09:22:56Z"
+      },
+      "assetId": 104038795,
+      "assetName": "Skore-2.0.6.jar",
+      "jarUrl": "https://github.com/TheLimeGlass/Skore/releases/download/2.0.6/Skore-2.0.6.jar",
+      "jarSha256": "d60e35185d4fd2bef939614474eae8ea60f5c2f006dd8f8646b039f2ac583859",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-054556-2.0.6.json",
+      "changes": "20261227-054556-2.0.6.changes.json",
+      "changeSummary": {
+        "previous": "20261129-194541-2.0.6",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 5
+      },
+      "examples": "20261227-054556-2.0.6.examples.json",
+      "exampleSummary": {
+        "accepted": 1,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 5,
+      "plugin": {
+        "name": "Skore",
+        "version": "2.0.6",
+        "apiVersion": "1.17"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "ProtocolLib"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-27T05:45:56Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261129-194541-2.0.6",
       "release": {

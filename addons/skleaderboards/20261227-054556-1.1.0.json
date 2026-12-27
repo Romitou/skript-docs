@@ -1,0 +1,69 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkLeaderboards",
+    "version": "1.1.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "26.3"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffRefreshLeaderboard",
+      "name": "Refresh Leaderboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "refresh [the] leaderboard %text%",
+        "refresh all leaderboards"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "refresh [the] leaderboard %string%"
+          },
+          {
+            "pattern": "refresh all leaderboards"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [],
+  "sections": [],
+  "structures": [
+    {
+      "id": "StructLeaderboard",
+      "name": "Leaderboard",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [a] [new] leaderboard with id %*text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "register [a] [new] leaderboard with id %*string%"
+          }
+        ]
+      }
+    }
+  ],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 2,
+    "ambiguous": 0,
+    "undocumented": 2
+  }
+}

@@ -3,8 +3,52 @@
   "slug": "skommand",
   "name": "Skommand",
   "repo": "Uni0305/Skommand",
-  "latest": "20261222-182142-v1.0.4",
+  "latest": "20261227-054556-v1.0.4",
   "generations": [
+    {
+      "id": "20261227-054556-v1.0.4",
+      "release": {
+        "tag": "v1.0.4",
+        "name": "v1.0.4",
+        "url": "https://github.com/Uni0305/Skommand/releases/tag/v1.0.4",
+        "publishedAt": "2026-12-12T21:03:08Z"
+      },
+      "assetId": 871780844,
+      "assetName": "Skommand-1.0.4.jar",
+      "jarUrl": "https://github.com/Uni0305/Skommand/releases/download/v1.0.4/Skommand-1.0.4.jar",
+      "jarSha256": "d7e89c138e590a56f15a6721b5d905f976214dc8059b1dc7a8c3e8795453b022",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-054556-v1.0.4.json",
+      "changes": "20261227-054556-v1.0.4.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-v1.0.4",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 1
+      },
+      "syntaxCount": 1,
+      "plugin": {
+        "name": "Skommand",
+        "version": "1.0.4",
+        "apiVersion": "26.3"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+      "minecraft": "26.3",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T05:45:56Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-v1.0.4",
       "release": {

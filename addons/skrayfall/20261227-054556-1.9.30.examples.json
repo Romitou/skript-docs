@@ -1,0 +1,107 @@
+{
+  "formatVersion": 1,
+  "addon": "skrayfall",
+  "generation": "20261227-054556-1.9.30",
+  "skript": "2.17.2",
+  "minecraft": "26.3",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffMakePlayerGlow",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteCitizen",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffUnglowPlayer",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteEffect",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenSwing",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffFakeFakeLightning",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenHold",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenAttack",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetCitizenName",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenSetSkin",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibBleed",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenMove",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenSpeak",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffEffectLibText",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: apply the text effect with text \"Text Effect\" as Redstone to player with id \"texteffecttest\""
+    },
+    {
+      "category": "effect",
+      "id": "EffRespawnCitizen",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateCitizen",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastCitizen",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRayfallOffhand",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShinyItem",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

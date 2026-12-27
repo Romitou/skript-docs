@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "addon": "skrayfall",
+  "generation": "20261227-054556-1.9.30",
+  "previous": "20261222-182142-1.9.30",
+  "added": [
+    {
+      "category": "event",
+      "id": "npccitizen_death",
+      "name": "On NPC/Citizen Death"
+    },
+    {
+      "category": "event",
+      "id": "npccitizen_left_click",
+      "name": "On NPC/Citizen Left Click"
+    },
+    {
+      "category": "event",
+      "id": "npccitizen_right_click",
+      "name": "On NPC/Citizen Right Click"
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "category": "expression",
+      "id": "GroupScoreValue",
+      "name": "Group Score Value",
+      "fields": [
+        "patterns",
+        "returnType"
+      ]
+    },
+    {
+      "category": "expression",
+      "id": "GroupScoreValue_expression",
+      "name": "Group Score Value",
+      "fields": [
+        "patterns",
+        "returnType"
+      ]
+    }
+  ],
+  "unchanged": 103
+}

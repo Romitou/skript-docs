@@ -3,8 +3,59 @@
   "slug": "skmaze",
   "name": "SkMaze",
   "repo": "ShaneBeee/maze-runner",
-  "latest": "20261222-182142-1.1.0",
+  "latest": "20261227-054556-1.1.0",
   "generations": [
+    {
+      "id": "20261227-054556-1.1.0",
+      "release": {
+        "tag": "1.1.0",
+        "name": "SkMaze Update [1.1.0]",
+        "url": "https://github.com/ShaneBeee/maze-runner/releases/tag/1.1.0",
+        "publishedAt": "2023-08-21T21:25:06Z"
+      },
+      "assetId": 122622610,
+      "assetName": "SkMaze-1.1.0.jar",
+      "jarUrl": "https://github.com/ShaneBeee/maze-runner/releases/download/1.1.0/SkMaze-1.1.0.jar",
+      "jarSha256": "4c4dcb621767ab3880182633fcdfbdeb5a7eedf9598913c9cd43173c6cb77f49",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-054556-1.1.0.json",
+      "changes": "20261227-054556-1.1.0.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-1.1.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 10
+      },
+      "examples": "20261227-054556-1.1.0.examples.json",
+      "exampleSummary": {
+        "accepted": 7,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 10,
+      "plugin": {
+        "name": "SkMaze",
+        "version": "1.1.0",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T05:45:56Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-1.1.0",
       "release": {

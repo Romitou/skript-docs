@@ -1,0 +1,212 @@
+{
+  "formatVersion": 1,
+  "addon": "sklunar",
+  "generation": "20261227-054556-0.4.0",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsRunningLunar",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetAllNametags",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetCooldowns",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffStaffMods",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopStopwatch",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetStopwatch",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetBeams",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartStopwatch",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetNick",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffFlipEntity",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffOverrideNick",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveBeam",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetFlipState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveCooldown",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRemoveLiveChatMessage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffTransferLunarPlayer",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: transfer player to \"example.com\""
+    },
+    {
+      "category": "effect",
+      "id": "EffOverrideRainbowState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetRainbowState",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisplayLiveChatMessage",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 1 tab, but found 2 tabs"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetArmorPiece",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffHideBodyPart",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffOverrideNametag",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: player's money"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetBodyPart",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffOverrideColoredFire",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffHideArmorPiece",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisplayBeam",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDisplayCooldown",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllLunarPlayers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllArmorPiece",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllBodyPart",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "apollo_register_player",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "lunar_transfer_player_reject",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "lunar_transfer_player_accept",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "apollo_unregister_player",
+      "status": "accepted"
+    }
+  ]
+}

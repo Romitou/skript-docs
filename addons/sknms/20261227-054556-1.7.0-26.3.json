@@ -1,0 +1,891 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "SkNMS",
+    "version": "1.7.0-26.3",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "packet_receivedsent",
+      "name": "On Packet Received/Sent",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "packet received",
+        "packet sent"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "packet received"
+          },
+          {
+            "pattern": "packet sent"
+          }
+        ],
+        "values": [
+          "string",
+          "world",
+          "block",
+          "location",
+          "player",
+          "display",
+          "textcomponent",
+          "textcomp",
+          "merchantinventory",
+          "nmspacket",
+          "nmspackettype",
+          "inventory",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "nameable"
+        ]
+      }
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffApplyBiomeCarver",
+      "name": "Apply Biome Carver",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply [biome] carver[s] %texts%",
+        "apply default [biome] carvers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "apply [biome] carver[s] %strings%"
+          },
+          {
+            "pattern": "apply default [biome] carvers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffApplyBiomeFeature",
+      "name": "Apply Biome Feature",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply [biome] feature[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "apply [biome] feature[s] %strings%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRegistrySerialization",
+      "name": "Registry Serialization",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(dump|serialize) %biomes/enchantments% to [json|data[ ]pack] file"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(dump|serialize) %biomes/enchantments% to [json|data[ ]pack] file"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffApplyTag",
+      "name": "Apply Tag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply %objects% to tag"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "apply %objects% to tag"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffApplyBiomeTag",
+      "name": "Apply Biome Tag",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply to [biome] tag[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "apply to [biome] tag[s] %strings%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffApplyEnvironmentalAttribute",
+      "name": "Apply Environmental Attribute",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "set environment[al] attribute %text/environmentattribute% to %boolean (yes/no)/number/color%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "set environment[al] attribute %string/environmentattribute% to %boolean/number/color%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffApplyBiomeSpawner",
+      "name": "Apply Biome Spawner",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "apply spawner (of|for) %minecraftentitytypes% with weight [of] %integer% [[and] with min count %integer% [[and] max count %integer%]]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "apply spawner (of|for) %minecraftentitytypes% with weight [of] %integer% [[and] with min count %-integer% [[and] max count %-integer%]]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBiomeFill",
+      "name": "Biome Fill",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fill biome within %location% and %location% with %namespacedkey/biome% [to replace %namespacedkey/biome%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "fill biome within %location% and %location% with %namespacedkey/biome% [to replace %-namespacedkey/biome%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffBlockFill",
+      "name": "Block Fill",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "fill blocks within %location% and %location% with %block data% [to replace %block data%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "fill blocks within %location% and %location% with %blockdata% [to replace %-blockdata%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlaceFeature",
+      "name": "Place Feature",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "place (configured|placed) feature %text/namespacedkey% %direction% %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "place (configured|:placed) feature %string/namespacedkey% %direction% %location%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprAvailableKeys",
+      "name": "Available Keys",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[all] available configured feature keys",
+        "[all] available placed feature keys",
+        "[all] available structure keys",
+        "[all] available structure template keys"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "namespacedkey",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all] available configured feature keys",
+            "single": false
+          },
+          {
+            "pattern": "[all] available placed feature keys",
+            "single": false
+          },
+          {
+            "pattern": "[all] available structure keys",
+            "single": false
+          },
+          {
+            "pattern": "[all] available structure template keys",
+            "single": false
+          }
+        ],
+        "returns": "namespacedkey",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLocalDifficulty",
+      "name": "Local Difficulty",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (local|regional) difficulty of %locations%",
+        "%locations%'[s] (local|regional) difficulty"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (local|regional) difficulty of %locations%",
+            "single": true
+          },
+          {
+            "pattern": "%locations%'[s] (local|regional) difficulty",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBlockDataForPlacement",
+      "name": "Block Data For Placement",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "block[ ]data for placement (of|from) %players% [using %item type%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Block Data",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "block[ ]data for placement (of|from) %players% [using %-itemtype%]",
+            "single": true
+          }
+        ],
+        "returns": "blockdata",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprParticleOption",
+      "name": "Particle Option",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "particle option of %particle/minecraftparticle% [(with data|using) %object%] [and] with probability %float%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "particle option",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "particle option of %particle/minecraftparticle% [(with data|using) %-object%] [and] with probability %float%",
+            "single": true
+          }
+        ],
+        "returns": "particleoption",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecBiomeFeatures",
+      "name": "Biome Features",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "raw_generation",
+        "lakes",
+        "local_modifications",
+        "underground_structures",
+        "surface_structures",
+        "strongholds",
+        "underground_ores",
+        "underground_decoration",
+        "fluid_springs",
+        "vegetal_decoration",
+        "top_layer_modification"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "raw_generation"
+          },
+          {
+            "pattern": "lakes"
+          },
+          {
+            "pattern": "local_modifications"
+          },
+          {
+            "pattern": "underground_structures"
+          },
+          {
+            "pattern": "surface_structures"
+          },
+          {
+            "pattern": "strongholds"
+          },
+          {
+            "pattern": "underground_ores"
+          },
+          {
+            "pattern": "underground_decoration"
+          },
+          {
+            "pattern": "fluid_springs"
+          },
+          {
+            "pattern": "vegetal_decoration"
+          },
+          {
+            "pattern": "top_layer_modification"
+          }
+        ],
+        "body": "required"
+      }
+    },
+    {
+      "id": "SecBiomeSpecialEffects",
+      "name": "Biome Special Effects",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "effects"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "effects"
+          }
+        ],
+        "body": "required"
+      }
+    },
+    {
+      "id": "SecBiomeSpawners",
+      "name": "Biome Spawners",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "monster",
+        "creature",
+        "ambient",
+        "axolotls",
+        "underground_water_creature",
+        "water_creature",
+        "water_ambient",
+        "misc"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "monster"
+          },
+          {
+            "pattern": "creature"
+          },
+          {
+            "pattern": "ambient"
+          },
+          {
+            "pattern": "axolotls"
+          },
+          {
+            "pattern": "underground_water_creature"
+          },
+          {
+            "pattern": "water_creature"
+          },
+          {
+            "pattern": "water_ambient"
+          },
+          {
+            "pattern": "misc"
+          }
+        ],
+        "body": "required"
+      }
+    },
+    {
+      "id": "SecEnchantmentRegister",
+      "name": "Enchantment Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [new] [custom] enchantment"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "register [new] [custom] enchantment"
+          }
+        ],
+        "body": "required"
+      }
+    },
+    {
+      "id": "SecBiomeRegister",
+      "name": "Biome Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register [new] [custom] biome"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "register [new] [custom] biome"
+          }
+        ],
+        "body": "required"
+      }
+    },
+    {
+      "id": "SecTagRegister",
+      "name": "Tag Register",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "register tag %text/tagkey/namespacedkey% to %registrykey%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "register tag %string/tagkey/namespacedkey% to %registrykey%"
+          }
+        ],
+        "body": "required"
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "StructRegistryRegistration",
+      "name": "Registry Registration",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "registry registration"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "registry registration"
+          }
+        ]
+      }
+    }
+  ],
+  "types": [],
+  "functions": [],
+  "hiddenTypes": [
+    {
+      "codeName": "nmspacket",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "nmspackettype",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "clientbound/minecraft:add_entity",
+          "clientbound/minecraft:add_transient_block",
+          "clientbound/minecraft:animate",
+          "clientbound/minecraft:award_stats",
+          "clientbound/minecraft:block_changed_ack",
+          "clientbound/minecraft:block_destruction",
+          "clientbound/minecraft:block_entity_data",
+          "clientbound/minecraft:block_event",
+          "clientbound/minecraft:block_update",
+          "clientbound/minecraft:boss_event",
+          "clientbound/minecraft:bundle",
+          "clientbound/minecraft:bundle_delimiter",
+          "clientbound/minecraft:change_difficulty",
+          "clientbound/minecraft:chunk_batch_finished",
+          "clientbound/minecraft:chunk_batch_start",
+          "clientbound/minecraft:chunks_biomes",
+          "clientbound/minecraft:clear_dialog",
+          "clientbound/minecraft:clear_titles",
+          "clientbound/minecraft:command_suggestions",
+          "clientbound/minecraft:commands",
+          "clientbound/minecraft:container_close",
+          "clientbound/minecraft:container_set_content",
+          "clientbound/minecraft:container_set_data",
+          "clientbound/minecraft:container_set_slot",
+          "clientbound/minecraft:cooldown",
+          "clientbound/minecraft:custom_chat_completions",
+          "clientbound/minecraft:custom_payload",
+          "clientbound/minecraft:custom_report_details",
+          "clientbound/minecraft:damage_event",
+          "clientbound/minecraft:debug/block_value",
+          "clientbound/minecraft:debug/chunk_value",
+          "clientbound/minecraft:debug/entity_value",
+          "clientbound/minecraft:debug/event",
+          "clientbound/minecraft:debug_sample",
+          "clientbound/minecraft:delete_chat",
+          "clientbound/minecraft:disconnect",
+          "clientbound/minecraft:disguised_chat",
+          "clientbound/minecraft:entity_event",
+          "clientbound/minecraft:entity_position_sync",
+          "clientbound/minecraft:explode",
+          "clientbound/minecraft:forget_level_chunk",
+          "clientbound/minecraft:game_event",
+          "clientbound/minecraft:game_rule_values",
+          "clientbound/minecraft:game_test_highlight_pos",
+          "clientbound/minecraft:hurt_animation",
+          "clientbound/minecraft:initialize_border",
+          "clientbound/minecraft:keep_alive",
+          "clientbound/minecraft:level_chunk_with_light",
+          "clientbound/minecraft:level_event",
+          "clientbound/minecraft:level_particles",
+          "clientbound/minecraft:light_update",
+          "clientbound/minecraft:login",
+          "clientbound/minecraft:low_disk_space_warning",
+          "clientbound/minecraft:map_item_data",
+          "clientbound/minecraft:merchant_offers",
+          "clientbound/minecraft:mount_screen_open",
+          "clientbound/minecraft:move_entity_pos",
+          "clientbound/minecraft:move_entity_pos_rot",
+          "clientbound/minecraft:move_entity_rot",
+          "clientbound/minecraft:move_minecart_along_track",
+          "clientbound/minecraft:move_vehicle",
+          "clientbound/minecraft:open_book",
+          "clientbound/minecraft:open_screen",
+          "clientbound/minecraft:open_sign_editor",
+          "clientbound/minecraft:ping",
+          "clientbound/minecraft:place_ghost_recipe",
+          "clientbound/minecraft:player_abilities",
+          "clientbound/minecraft:player_chat",
+          "clientbound/minecraft:player_combat_end",
+          "clientbound/minecraft:player_combat_enter",
+          "clientbound/minecraft:player_combat_kill",
+          "clientbound/minecraft:player_info_remove",
+          "clientbound/minecraft:player_info_update",
+          "clientbound/minecraft:player_look_at",
+          "clientbound/minecraft:player_position",
+          "clientbound/minecraft:player_rotation",
+          "clientbound/minecraft:post_effects",
+          "clientbound/minecraft:projectile_power",
+          "clientbound/minecraft:recipe_book_add",
+          "clientbound/minecraft:recipe_book_remove",
+          "clientbound/minecraft:recipe_book_settings",
+          "clientbound/minecraft:remove_entities",
+          "clientbound/minecraft:remove_mob_effect",
+          "clientbound/minecraft:reset_score",
+          "clientbound/minecraft:resource_pack_pop",
+          "clientbound/minecraft:resource_pack_push",
+          "clientbound/minecraft:respawn",
+          "clientbound/minecraft:rotate_head",
+          "clientbound/minecraft:section_blocks_update",
+          "clientbound/minecraft:select_advancements_tab",
+          "clientbound/minecraft:server_data",
+          "clientbound/minecraft:server_links",
+          "clientbound/minecraft:set_action_bar_text",
+          "clientbound/minecraft:set_border_center",
+          "clientbound/minecraft:set_border_lerp_size",
+          "clientbound/minecraft:set_border_size",
+          "clientbound/minecraft:set_border_warning_delay",
+          "clientbound/minecraft:set_border_warning_distance",
+          "clientbound/minecraft:set_camera",
+          "clientbound/minecraft:set_chunk_cache_center",
+          "clientbound/minecraft:set_chunk_cache_radius",
+          "clientbound/minecraft:set_cursor_item",
+          "clientbound/minecraft:set_default_spawn_position",
+          "clientbound/minecraft:set_display_objective",
+          "clientbound/minecraft:set_entity_data",
+          "clientbound/minecraft:set_entity_link",
+          "clientbound/minecraft:set_entity_motion",
+          "clientbound/minecraft:set_equipment",
+          "clientbound/minecraft:set_experience",
+          "clientbound/minecraft:set_health",
+          "clientbound/minecraft:set_held_slot",
+          "clientbound/minecraft:set_objective",
+          "clientbound/minecraft:set_passengers",
+          "clientbound/minecraft:set_player_inventory",
+          "clientbound/minecraft:set_player_team",
+          "clientbound/minecraft:set_score",
+          "clientbound/minecraft:set_simulation_distance",
+          "clientbound/minecraft:set_subtitle_text",
+          "clientbound/minecraft:set_time",
+          "clientbound/minecraft:set_title_text",
+          "clientbound/minecraft:set_titles_animation",
+          "clientbound/minecraft:show_dialog",
+          "clientbound/minecraft:sound",
+          "clientbound/minecraft:sound_entity",
+          "clientbound/minecraft:start_configuration",
+          "clientbound/minecraft:stop_sound",
+          "clientbound/minecraft:store_cookie",
+          "clientbound/minecraft:swing_animation",
+          "clientbound/minecraft:system_chat",
+          "clientbound/minecraft:tab_list",
+          "clientbound/minecraft:tag_query",
+          "clientbound/minecraft:take_item_entity",
+          "clientbound/minecraft:teleport_entity",
+          "clientbound/minecraft:test_instance_block_status",
+          "clientbound/minecraft:ticking_state",
+          "clientbound/minecraft:ticking_step",
+          "clientbound/minecraft:transfer",
+          "clientbound/minecraft:update_advancements",
+          "clientbound/minecraft:update_attributes",
+          "clientbound/minecraft:update_mob_effect",
+          "clientbound/minecraft:update_recipes",
+          "clientbound/minecraft:update_tags",
+          "clientbound/minecraft:waypoint",
+          "serverbound/minecraft:accept_teleportation",
+          "serverbound/minecraft:attack",
+          "serverbound/minecraft:block_entity_tag_query",
+          "serverbound/minecraft:bundle_item_selected",
+          "serverbound/minecraft:change_difficulty",
+          "serverbound/minecraft:change_game_mode",
+          "serverbound/minecraft:chat",
+          "serverbound/minecraft:chat_ack",
+          "serverbound/minecraft:chat_command",
+          "serverbound/minecraft:chat_command_signed",
+          "serverbound/minecraft:chat_session_update",
+          "serverbound/minecraft:chunk_batch_received",
+          "serverbound/minecraft:client_command",
+          "serverbound/minecraft:client_information",
+          "serverbound/minecraft:client_tick_end",
+          "serverbound/minecraft:command_suggestion",
+          "serverbound/minecraft:configuration_acknowledged",
+          "serverbound/minecraft:container_button_click",
+          "serverbound/minecraft:container_click",
+          "serverbound/minecraft:container_close",
+          "serverbound/minecraft:container_slot_state_changed",
+          "serverbound/minecraft:custom_click_action",
+          "serverbound/minecraft:custom_payload",
+          "serverbound/minecraft:debug_subscription_request",
+          "serverbound/minecraft:edit_book",
+          "serverbound/minecraft:entity_tag_query",
+          "serverbound/minecraft:interact",
+          "serverbound/minecraft:jigsaw_generate",
+          "serverbound/minecraft:keep_alive",
+          "serverbound/minecraft:lock_difficulty",
+          "serverbound/minecraft:move_player_pos",
+          "serverbound/minecraft:move_player_pos_rot",
+          "serverbound/minecraft:move_player_rot",
+          "serverbound/minecraft:move_player_status_only",
+          "serverbound/minecraft:move_vehicle",
+          "serverbound/minecraft:paddle_boat",
+          "serverbound/minecraft:pick_item_from_block",
+          "serverbound/minecraft:pick_item_from_entity",
+          "serverbound/minecraft:place_recipe",
+          "serverbound/minecraft:player_abilities",
+          "serverbound/minecraft:player_action",
+          "serverbound/minecraft:player_command",
+          "serverbound/minecraft:player_input",
+          "serverbound/minecraft:player_loaded",
+          "serverbound/minecraft:pong",
+          "serverbound/minecraft:punch",
+          "serverbound/minecraft:recipe_book_change_settings",
+          "serverbound/minecraft:recipe_book_seen_recipe",
+          "serverbound/minecraft:rename_item",
+          "serverbound/minecraft:resource_pack",
+          "serverbound/minecraft:seen_advancements",
+          "serverbound/minecraft:select_trade",
+          "serverbound/minecraft:set_beacon",
+          "serverbound/minecraft:set_carried_item",
+          "serverbound/minecraft:set_command_block",
+          "serverbound/minecraft:set_command_minecart",
+          "serverbound/minecraft:set_creative_mode_slot",
+          "serverbound/minecraft:set_game_rule",
+          "serverbound/minecraft:set_jigsaw_block",
+          "serverbound/minecraft:set_structure_block",
+          "serverbound/minecraft:set_test_block",
+          "serverbound/minecraft:sign_update",
+          "serverbound/minecraft:spectator_action",
+          "serverbound/minecraft:teleport_to_entity",
+          "serverbound/minecraft:test_instance_block_action",
+          "serverbound/minecraft:use_item",
+          "serverbound/minecraft:use_item_on"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "particleoption",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "environmentattribute",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "minecraft:audio/ambient_sounds",
+          "minecraft:audio/background_music",
+          "minecraft:audio/firefly_bush_sounds",
+          "minecraft:audio/music_volume",
+          "minecraft:gameplay/baby_villager_activity",
+          "minecraft:gameplay/bed_rule",
+          "minecraft:gameplay/bees_stay_in_hive",
+          "minecraft:gameplay/can_pillager_patrol_spawn",
+          "minecraft:gameplay/can_start_raid",
+          "minecraft:gameplay/cat_waking_up_gift_chance",
+          "minecraft:gameplay/creaking_active",
+          "minecraft:gameplay/creature_world_gen_spawn_probability",
+          "minecraft:gameplay/eyeblossom_open",
+          "minecraft:gameplay/fast_lava",
+          "minecraft:gameplay/increased_fire_burnout",
+          "minecraft:gameplay/monsters_burn",
+          "minecraft:gameplay/natural_mob_spawns",
+          "minecraft:gameplay/nether_portal_spawns_piglin",
+          "minecraft:gameplay/piglins_zombify",
+          "minecraft:gameplay/respawn_anchor_works",
+          "minecraft:gameplay/sky_light_level",
+          "minecraft:gameplay/snow_golem_melts",
+          "minecraft:gameplay/straw_bed_rule",
+          "minecraft:gameplay/surface_slime_spawn_chance",
+          "minecraft:gameplay/turtle_egg_hatch_chance",
+          "minecraft:gameplay/villager_activity",
+          "minecraft:gameplay/water_evaporates",
+          "minecraft:visual/ambient_light_color",
+          "minecraft:visual/ambient_particles",
+          "minecraft:visual/block_light_tint",
+          "minecraft:visual/cloud_color",
+          "minecraft:visual/cloud_fog_end_distance",
+          "minecraft:visual/cloud_height",
+          "minecraft:visual/default_dripstone_particle",
+          "minecraft:visual/fog_color",
+          "minecraft:visual/fog_end_distance",
+          "minecraft:visual/fog_start_distance",
+          "minecraft:visual/moon_angle",
+          "minecraft:visual/moon_phase",
+          "minecraft:visual/night_vision_color",
+          "minecraft:visual/sky_color",
+          "minecraft:visual/sky_fog_end_distance",
+          "minecraft:visual/sky_light_color",
+          "minecraft:visual/sky_light_factor",
+          "minecraft:visual/star_angle",
+          "minecraft:visual/star_brightness",
+          "minecraft:visual/sun_angle",
+          "minecraft:visual/sunrise_sunset_color",
+          "minecraft:visual/water_fog_color",
+          "minecraft:visual/water_fog_end_distance",
+          "minecraft:visual/water_fog_start_distance"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 22,
+    "ambiguous": 0,
+    "undocumented": 22
+  }
+}

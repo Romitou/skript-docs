@@ -1,0 +1,574 @@
+{
+  "formatVersion": 1,
+  "addon": "skonic",
+  "generation": "20261227-054556-1.2.8",
+  "skript": "2.17.2",
+  "minecraft": "26.3",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondCitizenIsVulnerable",
+      "status": "refused",
+      "error": "Can't compare an npc with 'vulnerable'"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsPaused",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't compare an npc with 'paused'"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsTargetable",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'last created npc can be targeted'"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsAggressive",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't compare an npc with a panda gene"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsGlowing",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsNavigating",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't compare an npc with 'navigating'"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenMinecraftAI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenFlyable",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffLockAge",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenPause",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't compare an npc with 'paused'"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenVulnerable",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: make event-npc protected"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteCitizen",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenTargetable",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: make npc with id 2 targetable"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenLoadChunks",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenCollidable",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenAggressive",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDownloadPlayerSkin",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenGlow",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenPathfind",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeCitizenSkinName",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeCitizenSkinURL",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeSkin",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenAttack",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffChangeCitizenSkin",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenForcefield",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: make all npcs have a forcefield with 10 width and 5 height and with 6 strength and 6 vert strength"
+    },
+    {
+      "category": "effect",
+      "id": "EffCitizenBlockBreak",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDespawnCitizen",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSpawnCitizen",
+      "status": "accepted",
+      "context": "on join"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllCitizens",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastCreatedCitizen",
+      "status": "accepted",
+      "context": "on join"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenWith",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLInValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromUUID",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinFromURL",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromURL",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromSkin",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinFromUUID",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromName",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinFromFile",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeadFromPlayer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEnchBookWith",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinWith",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitbox",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefield",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefieldHeight",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set npc with id 2's npc forcefield height to 3"
+    },
+    {
+      "category": "expression",
+      "id": "ExprURLOfHead",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenTarget",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenEntityType",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set citizen entity type of last spawned entity to villager"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenPose",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSmelted",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefieldVertStrength",
+      "status": "refused",
+      "context": "on load",
+      "error": "You cannot get all values of type 'npc'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenHitbox",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'hitbox of npc with id 3'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenID",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNameOfCitizen",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenNameTagVisibility",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprOwnerOfHead",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenGamemode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitboxHeight",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprValueOfHead",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLookClose",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenAge",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenSkin",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefieldWidth",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: broadcast npc forcefield width of npc with id 3"
+    },
+    {
+      "category": "expression",
+      "id": "ExprActivationRange",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprForcefieldStrength",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinValue",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitboxScale",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenGlowColor",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHitboxWidth",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCitizenGravity",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSkinSignature",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerSkin",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_click",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_damage_by_entity",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_damage",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_despawn",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_death",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_spawn",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_remove",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_left_click",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_damage_by_block",
+      "status": "refused",
+      "error": "Invalid amount or placement of brackets. Please make sure that each opening bracket has a corresponding closing bracket."
+    },
+    {
+      "category": "event",
+      "id": "citizen_create",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_right_click",
+      "status": "accepted"
+    },
+    {
+      "category": "type",
+      "id": "npc",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: last spawned npc"
+    },
+    {
+      "category": "type",
+      "id": "npcspawnreason",
+      "status": "accepted",
+      "context": "on citizen spawn"
+    },
+    {
+      "category": "type",
+      "id": "npcdespawnreason",
+      "status": "accepted",
+      "context": "on citizen despawn"
+    },
+    {
+      "category": "type",
+      "id": "npcentitypose",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition: 'entity pose of {_npc} is crouch'"
+    },
+    {
+      "category": "type",
+      "id": "npcmetadata",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: activation_range"
+    },
+    {
+      "category": "type",
+      "id": "npcforcefield",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'forcefield with 5 width with 3 height'"
+    },
+    {
+      "category": "type",
+      "id": "npchitbox",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'hitbox with scale 4 with height 2 with width 1'"
+    },
+    {
+      "category": "type",
+      "id": "skin",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: player's skin"
+    },
+    {
+      "category": "type",
+      "id": "chatcolor",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: dark gray"
+    }
+  ]
+}

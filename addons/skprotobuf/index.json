@@ -3,8 +3,53 @@
   "slug": "skprotobuf",
   "name": "SkProtobuf",
   "repo": "OfficialDonut/SkProtobuf",
-  "latest": "20261222-182142-0.0.3",
+  "latest": "20261227-054556-0.0.3",
   "generations": [
+    {
+      "id": "20261227-054556-0.0.3",
+      "release": {
+        "tag": "0.0.3",
+        "name": "Version 0.0.3",
+        "url": "https://github.com/OfficialDonut/SkProtobuf/releases/tag/0.0.3",
+        "prerelease": true,
+        "publishedAt": "2025-04-13T17:30:42Z"
+      },
+      "assetId": 246042235,
+      "assetName": "SkProtobuf-0.0.3-all.jar",
+      "jarUrl": "https://github.com/OfficialDonut/SkProtobuf/releases/download/0.0.3/SkProtobuf-0.0.3-all.jar",
+      "jarSha256": "458b580554badcfcc03bfcdac48c7e9d644611355cd120fb20a34733899ca124",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-054556-0.0.3.json",
+      "changes": "20261227-054556-0.0.3.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-0.0.3",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 13
+      },
+      "syntaxCount": 13,
+      "plugin": {
+        "name": "SkProtobuf",
+        "version": "0.0.3",
+        "apiVersion": "1.21.4"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T05:45:56Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-0.0.3",
       "release": {

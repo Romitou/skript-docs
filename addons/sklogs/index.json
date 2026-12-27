@@ -3,8 +3,59 @@
   "slug": "sklogs",
   "name": "SkLogs",
   "repo": "EquipableMC/SkLogs",
-  "latest": "20261222-182142-1.4.1",
+  "latest": "20261227-054556-1.4.1",
   "generations": [
+    {
+      "id": "20261227-054556-1.4.1",
+      "release": {
+        "tag": "1.4.1",
+        "name": "Final Update [1.4.1]",
+        "url": "https://github.com/EquipableMC/SkLogs/releases/tag/1.4.1",
+        "publishedAt": "2025-12-12T16:05:07Z"
+      },
+      "assetId": 327900819,
+      "assetName": "SkLogs-1.4.1.jar",
+      "jarUrl": "https://github.com/EquipableMC/SkLogs/releases/download/1.4.1/SkLogs-1.4.1.jar",
+      "jarSha256": "aa2c2231f12e6f5536b5c41b22fff77a847e03cea96778d257d86cf06793c59e",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-054556-1.4.1.json",
+      "changes": "20261227-054556-1.4.1.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-1.4.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 6
+      },
+      "examples": "20261227-054556-1.4.1.examples.json",
+      "exampleSummary": {
+        "accepted": 4,
+        "refused": 1,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 6,
+      "plugin": {
+        "name": "SkLogs",
+        "version": "1.4.1",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T05:45:56Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-1.4.1",
       "release": {

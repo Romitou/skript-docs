@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "addon": "sklogs",
+  "generation": "20261227-054556-1.4.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffLogMessage",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: log \"test\" with a severity of warning to the console"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastLogMessage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLogMessage",
+      "status": "accepted",
+      "context": "on log"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLogLevel",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "log",
+      "status": "accepted"
+    }
+  ]
+}

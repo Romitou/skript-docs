@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "addon": "sknms",
+  "generation": "20261227-054556-1.7.0-26.3",
+  "previous": "20261130-152429-1.7.0-26.3",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "category": "effect",
+      "id": "EffRegistrySerialization",
+      "name": "Registry Serialization",
+      "fields": [
+        "patterns"
+      ]
+    }
+  ],
+  "unchanged": 21
+}

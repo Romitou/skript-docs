@@ -1,0 +1,173 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skore",
+    "version": "2.0.6",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondPlayerSkoreboard",
+      "name": "Skoreboard - Player has Skoreboard",
+      "documented": true,
+      "description": [
+        "Check if the player has a skoreboard initialized."
+      ],
+      "patterns": [
+        "%player% (has|does not have) [a] skoreboard"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%player% (1¦has|2¦does not have) [a] skoreboard"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffSetupSkoreboard",
+      "name": "Skoreboard - Setup",
+      "documented": true,
+      "description": [
+        "Setup the Skoreboard for the player, tells the system their skoreboard."
+      ],
+      "patterns": [
+        "((create|set[up])|(remove|reset|delete|destroy)) [a] [([skore] sc|sk)oreboard] (for|to|of) %players%"
+      ],
+      "examples": [
+        "setup skoreboard of player"
+      ],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(1¦(create|set[up])|2¦(remove|reset|delete|destroy)) [a] [([skore] sc|sk)oreboard] (for|to|of) %players%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRepeat",
+      "name": "Skoreboard - Update Line Section Repeat",
+      "documented": true,
+      "description": [
+        "Set the condition to repeat the section and update the skoreboard line again."
+      ],
+      "patterns": [
+        "repeat [update] [again] [(when|with [new] condition) \u003c.+\u003e]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "repeat [update] [again] [(when|with [new] condition) \u003c.+\u003e]"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprTitle",
+      "name": "Skoreboard - Title",
+      "documented": true,
+      "description": [
+        "Returns or changes the title of the Skoreboard(s)."
+      ],
+      "patterns": [
+        "[Skore] [(all [[of] the]|the)] title[s] (of|from|in) skoreboard[s] %players%",
+        "[Skore] %players%'[s] skoreboard[s] title[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[Skore] [(all [[of] the]|the)] title[s] (of|from|in) skoreboard[s] %players%",
+            "single": true
+          },
+          {
+            "pattern": "[Skore] %players%'[s] skoreboard[s] title[s]",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "delete": [
+            "string"
+          ],
+          "reset": [
+            "string"
+          ],
+          "set": [
+            "string"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprValue",
+      "name": "Skoreboard - Value",
+      "documented": true,
+      "description": [
+        "Returns or changes the value of the Skoreboard(s)."
+      ],
+      "patterns": [
+        "[Skore] [(all [[of] the]|the)] (slot|value|line)[s] %numbers% (of|from|in) skoreboard[s] %players%",
+        "[Skore] %players%'[s] skoreboard[s] (slot|value|line)[s] %numbers%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[Skore] [(all [[of] the]|the)] (slot|value|line)[s] %numbers% (of|from|in) skoreboard[s] %players%",
+            "single": true
+          },
+          {
+            "pattern": "[Skore] %players%'[s] skoreboard[s] (slot|value|line)[s] %numbers%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "delete": [
+            "string"
+          ],
+          "reset": [
+            "string"
+          ],
+          "set": [
+            "string"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 5,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}
