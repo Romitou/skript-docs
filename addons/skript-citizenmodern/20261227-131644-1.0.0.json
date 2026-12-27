@@ -1,0 +1,623 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-CitizenModern",
+    "version": "1.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "26.3"
+  },
+  "events": [
+    {
+      "id": "citizen_create",
+      "name": "On Citizen Create",
+      "documented": true,
+      "description": [
+        "Called when an NPC has been created"
+      ],
+      "patterns": [
+        "(citizen|npc) create"
+      ],
+      "examples": [
+        "on npc create: \tteleport event-npc to spawn of world \"world\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(citizen|npc) create"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "citizen_select",
+      "name": "On Citizen Select",
+      "documented": true,
+      "description": [
+        "Called when an NPC is selected by a player."
+      ],
+      "patterns": [
+        "(citizen|npc) select"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(citizen|npc) select"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "citizen_click",
+      "name": "On Citizen Click",
+      "documented": true,
+      "description": [
+        "Called when an NPC is clicked by a player."
+      ],
+      "patterns": [
+        "(citizen|npc) click"
+      ],
+      "examples": [
+        "on npc click:\n\tbroadcast \"an NPC has been clicked!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(citizen|npc) click"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "citizen_left_click",
+      "name": "On Citizen Left Click",
+      "documented": true,
+      "description": [
+        "Called when an NPC is left-clicked by a player."
+      ],
+      "patterns": [
+        "(citizen|npc) left click"
+      ],
+      "examples": [
+        "on npc left click:\n\tkill player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(citizen|npc) left click"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "citizen_despawn",
+      "name": "On Citizen Despawn",
+      "documented": true,
+      "description": [
+        "Called when an NPC despawns."
+      ],
+      "patterns": [
+        "(citizen|npc) despawn"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(citizen|npc) despawn"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "citizen_spawn",
+      "name": "On Citizen Spawn",
+      "documented": true,
+      "description": [
+        "Called when an NPC spawns."
+      ],
+      "patterns": [
+        "(citizen|npc) spawn"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(citizen|npc) spawn"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "citizen_right_click",
+      "name": "On Citizen Right Click",
+      "documented": true,
+      "description": [
+        "Called when an NPC is right-clicked by a player."
+      ],
+      "patterns": [
+        "(citizen|npc) right click"
+      ],
+      "examples": [
+        "on npc right click:\n\tteleport player to spawn of world \"world\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(citizen|npc) right click"
+          }
+        ],
+        "values": []
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsNavigating",
+      "name": "Citizen Is Navigating",
+      "documented": true,
+      "description": [
+        "Checks if a citizen NPC is currently navigating to a target."
+      ],
+      "patterns": [
+        "citizen [with id] %integer% is [currently] navigating",
+        "citizen [with id] %integer% (isn't|is not) [currently] navigating"
+      ],
+      "examples": [
+        "if citizen with id 3 is navigating:",
+        "  send \"NPC is on the move!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "citizen [with id] %integer% is [currently] navigating"
+          },
+          {
+            "pattern": "citizen [with id] %integer% (isn't|is not) [currently] navigating"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondCitizenIsSpawned",
+      "name": "Citizen Is Spawned",
+      "documented": true,
+      "description": [
+        "Checks if a citizen NPC is currently spawned in the world."
+      ],
+      "patterns": [
+        "citizen [with id] %integer% is spawned",
+        "citizen [with id] %integer% (isn't|is not) spawned"
+      ],
+      "examples": [
+        "if citizen with id 5 is spawned:",
+        "  send \"Citizen 5 is active in the world!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "citizen [with id] %integer% is spawned"
+          },
+          {
+            "pattern": "citizen [with id] %integer% (isn't|is not) spawned"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondEntityIsCitizen",
+      "name": "Entity Is Citizen",
+      "documented": true,
+      "description": [
+        "Checks if an entity is a Citizens NPC."
+      ],
+      "patterns": [
+        "%entity% is [a] citizen",
+        "%entity% (isn't|is not) [a] citizen"
+      ],
+      "examples": [
+        "if target entity is a citizen:",
+        "  send \"You're looking at an NPC!\" to player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%entity% is [a] citizen"
+          },
+          {
+            "pattern": "%entity% (isn't|is not) [a] citizen"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffDespawn",
+      "name": "Despawn",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "despawn citizen with id %integer%",
+        "respawn citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "despawn citizen with id %integer%"
+          },
+          {
+            "pattern": "respawn citizen with id %integer%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSetPathfindLocation",
+      "name": "Set Pathfind Location",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "make citizen with id %integer% (pathfind|walk|move) to %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make citizen with id %integer% (pathfind|walk|move) to %location%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffSpawnCitizen",
+      "name": "Spawn Citizen",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "spawn citizen with id %integer% at %location%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "spawn citizen with id %integer% at %location%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastSpawnedNPC",
+      "name": "Last Spawned NPC",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "last spawned npc"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "last spawned npc",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprAllCitizens",
+      "name": "All Citizens",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "all citizens"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "all citizens",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprCitizenName",
+      "name": "Citizen Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "name of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "name of citizen with id %integer%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "set": [
+            "string"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprCitizenType",
+      "name": "Citizen Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "type of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "type of citizen with id %integer%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {
+          "set": [
+            "object"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprCitizenID",
+      "name": "Citizen ID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "id of citizen from entity %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "id of citizen from entity %entity%",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprHeldItem",
+      "name": "Held Item",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "held item of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Item",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "held item of citizen with id %integer%",
+            "single": true
+          }
+        ],
+        "returns": "itemstack",
+        "changers": {
+          "set": [
+            "itemstack"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprCitizenFromEntity",
+      "name": "Citizen From Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "citizen from entity %entity%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "citizen from entity %entity%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNPCName",
+      "name": "NPC Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "npc name of id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "npc name of id %integer%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprCitizenProtection",
+      "name": "Citizen Protection",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "protection of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "protection of citizen with id %integer%",
+            "single": true
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "set": [
+            "boolean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprCitizenEntity",
+      "name": "Citizen Entity",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "entity of citizen with id %integer%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Entity",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "entity of citizen with id %integer%",
+            "single": true
+          }
+        ],
+        "returns": "entity",
+        "changers": {
+          "add": [
+            "experiences",
+            "inventory",
+            "itemtypes"
+          ],
+          "delete": [],
+          "remove": [
+            "inventory",
+            "itemtypes",
+            "potioneffecttypes"
+          ],
+          "remove_all": [
+            "itemtypes",
+            "potioneffecttypes"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 23,
+    "ambiguous": 0,
+    "undocumented": 13
+  }
+}

@@ -3,8 +3,63 @@
   "slug": "skript-placeholders",
   "name": "skript-placeholders",
   "repo": "APickledWalrus/skript-placeholders",
-  "latest": "20261130-081437-1.7.1",
+  "latest": "20261227-131644-1.7.1",
   "generations": [
+    {
+      "id": "20261227-131644-1.7.1",
+      "release": {
+        "tag": "1.7.1",
+        "name": "1.7.1",
+        "url": "https://github.com/APickledWalrus/skript-placeholders/releases/tag/1.7.1",
+        "publishedAt": "2026-03-31T17:01:16Z"
+      },
+      "assetId": 385671487,
+      "assetName": "skript-placeholders-1.7.1.jar",
+      "jarUrl": "https://github.com/APickledWalrus/skript-placeholders/releases/download/1.7.1/skript-placeholders-1.7.1.jar",
+      "jarSha256": "39435e44c4f9cdb39515d48d73e02ccab4b32030a33dc186b9442999e56b13fe",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-131644-1.7.1.json",
+      "changes": "20261227-131644-1.7.1.changes.json",
+      "changeSummary": {
+        "previous": "20261130-081437-1.7.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 5
+      },
+      "examples": "20261227-131644-1.7.1.examples.json",
+      "exampleSummary": {
+        "accepted": 1,
+        "refused": 4,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 5,
+      "plugin": {
+        "name": "skript-placeholders",
+        "version": "1.7.1",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "PlaceholderAPI"
+      ],
+      "warnings": [
+        "Optional dependencies absent from deps.json: MVdWPlaceholderAPI. The syntaxes skript-placeholders only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-12-27T13:16:44Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-081437-1.7.1",
       "release": {

@@ -1,0 +1,255 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-luckperms",
+  "generation": "20261227-131644-1.0.3-BETA",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondHasPermission",
+      "status": "refused",
+      "error": "A return statement after a delay is useless, as the calling trigger will resume when the delay starts (and won't get any returned value)"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasGroup",
+      "status": "refused",
+      "error": "A return statement after a delay is useless, as the calling trigger will resume when the delay starts (and won't get any returned value)"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateGroup",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteTrack",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: delete luckperms track named {_name}"
+    },
+    {
+      "category": "effect",
+      "id": "EffDeleteGroup",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: delete luckperms group named {_name}"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateTrack",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffDemoteUser",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffRevokeGroup",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffPermissionMembers",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: get the users with perm \"example\" and store it in {_lp::*}"
+    },
+    {
+      "category": "effect",
+      "id": "EffQuickLoadPlayer",
+      "status": "refused",
+      "error": "Can't understand this expression: size of groups of {_lp}"
+    },
+    {
+      "category": "effect",
+      "id": "EffRevokePermission",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffGroupMembers",
+      "status": "refused",
+      "error": "\"example\" is not a luckperms group"
+    },
+    {
+      "category": "effect",
+      "id": "EffPromoteUser",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffLoadPlayer",
+      "status": "refused",
+      "error": "Can't understand this expression: size of groups of {_lp}"
+    },
+    {
+      "category": "effect",
+      "id": "EffGrantGroup",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffGrantPermission",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllGroups",
+      "status": "refused",
+      "error": "indentation error: expected 8 spaces, but found 9 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "SecChatMetaBuilder",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: add {_m} to suffixes of {_lp}"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllTracks",
+      "status": "refused",
+      "error": "indentation error: expected 8 spaces, but found 9 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPrefix",
+      "status": "refused",
+      "error": "indentation error: expected 8 spaces, but found 9 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "ExprTrackGroups",
+      "status": "refused",
+      "error": "indentation error: expected 8 spaces, but found 9 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPermissionsOf",
+      "status": "refused",
+      "error": "Invalid use of quotes (\"). If you want to use quotes in \"quoted text\", double them: \"\"."
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerFromUser",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupsOf",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSuffix",
+      "status": "refused",
+      "error": "indentation error: expected 8 spaces, but found 9 spaces"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprSource",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprPriority",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "PropExprWeight",
+      "status": "refused",
+      "context": "on load",
+      "error": "You can only change weight of a group in an edit group section."
+    },
+    {
+      "category": "section",
+      "id": "SecEditGroup",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: add 5 to group weight"
+    },
+    {
+      "category": "section",
+      "id": "SecEditUser",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 16 spaces, but found 12 spaces"
+    },
+    {
+      "category": "event",
+      "id": "group_meta_set",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "user_meta_set",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "user_demote",
+      "status": "refused",
+      "error": "Can't understand this expression: previous event-group"
+    },
+    {
+      "category": "event",
+      "id": "track_add_group",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "user_receive_group",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "user_meta_remove",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "track_remove_group",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "user_receive_permission",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "group_lose_permission",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: broadcast \"Wow! %event-group% just lost permission %event-permission%!\" to player"
+    },
+    {
+      "category": "event",
+      "id": "user_promote",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "user_lose_permission",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "group_receive_permission",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: broadcast \"Wow! %event-group% just got permission %event-permission%!\" to player"
+    },
+    {
+      "category": "event",
+      "id": "user_lose_group",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "group_meta_remove",
+      "status": "accepted"
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-gui",
+    "version": "1.4.0",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [
+    {
+      "id": "CondIsLocked",
+      "name": "Is GUI Locked",
+      "documented": true,
+      "description": [
+        "Whether a GUI is locked or unlocked, which controls whether its items without actions can be removed or changed."
+      ],
+      "patterns": [
+        "[gui[s]] %guis% (is|are) (locked|unlocked)",
+        "[gui[s]] %guis% (isn't|is not|aren't|are not) (locked|unlocked)",
+        "%guis% allow[s] items to be (removed|changed)",
+        "%guis% (disallow|prevent)[s] items [from] being (removed|changed)"
+      ],
+      "examples": [
+        "if the player's gui is locked:\n\tsend \"You cannot remove items from this GUI!\" to the player"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[gui[s]] %guis% (is|are) (:locked|unlocked)"
+          },
+          {
+            "pattern": "[gui[s]] %guis% (isn't|is not|aren't|are not) (:locked|unlocked)"
+          },
+          {
+            "pattern": "%guis% allow[s] items to be (removed|changed)"
+          },
+          {
+            "pattern": "%guis% (disallow|prevent)[s] items [from] being (removed|changed)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondHasGUI",
+      "name": "Has GUI",
+      "documented": true,
+      "description": [
+        "Checks whether a player has a GUI open."
+      ],
+      "patterns": [
+        "%players% (has|have) a gui [open]",
+        "%players% (doesn't|does not|do not|don't) have a gui [open]"
+      ],
+      "examples": [
+        "command /guiviewers:\n\tusage: A command for printing a list of all players with a GUI open.\n\ttrigger:\n\t\tset {_viewers::*} to all players where [input has a gui]\n\t\tsend \"GUI Viewers: %{_viewers::*}%\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%players% (has|have) a gui [open]"
+          },
+          {
+            "pattern": "%players% (doesn't|does not|do not|don't) have a gui [open]"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffCancelClose",
+      "name": "Cancel GUI Close",
+      "documented": true,
+      "description": [
+        "Cancels or uncancels the closing of a GUI.\nThis effect can be used within a GUI close section."
+      ],
+      "patterns": [
+        "(cancel|uncancel) [the] gui clos(e|ing)"
+      ],
+      "examples": [
+        "create a gui with virtual chest inventory with 3 rows named \"My GUI\":\n\trun on gui close:\n\t\tcancel the gui closing"
+      ],
+      "since": [
+        "1.2.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(:cancel|uncancel) [the] gui clos(e|ing)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffLock",
+      "name": "Lock/Unlock GUI",
+      "documented": true,
+      "description": [
+        "Locks or unlocks a GUI, which controls whether its items without actions can be removed or changed."
+      ],
+      "patterns": [
+        "(lock|unlock) [gui[s]] %guis%",
+        "allow items to be (removed|changed) from %guis%",
+        "(disallow|prevent) items [from] being (removed|changed) from %guis%"
+      ],
+      "examples": [
+        "unlock the player's gui"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(lock|:unlock) [gui[s]] %guis%"
+          },
+          {
+            "pattern": "allow items to be (removed|changed) from %guis%"
+          },
+          {
+            "pattern": "(disallow|prevent) items [from] being (removed|changed) from %guis%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffShowGUI",
+      "name": "Show GUI",
+      "documented": true,
+      "description": [
+        "Shows a GUI to a player.\nThis effect must be used for the experimental menu GUIs created using the 'Menu Inventory' expression."
+      ],
+      "patterns": [
+        "(open|show|display) [gui] %gui% (to|for) %players%"
+      ],
+      "examples": [
+        "show the last gui to the player"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(open|show|display) [gui] %gui% (to|for) %players%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprLastGUI",
+      "name": "Last Created GUI",
+      "documented": true,
+      "description": [
+        "Obtains the last created/edited GUI in a trigger."
+      ],
+      "patterns": [
+        "[the] (last[ly] [created|edited]|created|edited) gui"
+      ],
+      "examples": [
+        "open the last created gui for player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "GUI",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (last[ly] [created|edited]|created|edited) gui",
+            "single": true
+          }
+        ],
+        "returns": "gui",
+        "changers": {
+          "delete": []
+        }
+      }
+    },
+    {
+      "id": "ExprGlobalGUIs",
+      "name": "All Global GUIs",
+      "documented": true,
+      "description": [
+        "Obtains all of the global/tracked GUIs."
+      ],
+      "patterns": [
+        "[all [[of] the]|the] global guis"
+      ],
+      "examples": [
+        "open a random gui out of all guis to all players"
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "GUI",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[all [[of] the]|the] global guis",
+            "single": false
+          }
+        ],
+        "returns": "gui",
+        "changers": {
+          "delete": []
+        }
+      }
+    },
+    {
+      "id": "ExprGUIValues",
+      "name": "GUI Values",
+      "documented": true,
+      "description": [
+        "Obtains various utility values related to a GUI.\nMany of these values are available in vanilla Skript, but have been kept for compatibility and/or ease of use.\nSome values may not be available in certain sections (e.g., 'gui close')."
+      ],
+      "patterns": [
+        "[the] gui slot",
+        "[the] gui raw slot",
+        "[the] gui hotbar slot",
+        "[the] gui inventory",
+        "[the] gui inventory action",
+        "[the] gui click (type|action)",
+        "[the] gui cursor [item]",
+        "[the] gui [clicked|current] item",
+        "[the] gui slot type",
+        "[the] gui player",
+        "[the] gui (viewer|player)s",
+        "[the] gui slot id[entifier]",
+        "[the] gui"
+      ],
+      "examples": [
+        "create a gui with virtual chest inventory:\n\tmake gui 10 with water bucket:\n\t\tset the gui item to lava bucket"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] gui slot"
+          },
+          {
+            "pattern": "[the] gui raw slot"
+          },
+          {
+            "pattern": "[the] gui hotbar slot"
+          },
+          {
+            "pattern": "[the] gui inventory"
+          },
+          {
+            "pattern": "[the] gui inventory action"
+          },
+          {
+            "pattern": "[the] gui click (type|action)"
+          },
+          {
+            "pattern": "[the] gui cursor [item]"
+          },
+          {
+            "pattern": "[the] gui [clicked|current] item"
+          },
+          {
+            "pattern": "[the] gui slot type"
+          },
+          {
+            "pattern": "[the] gui player"
+          },
+          {
+            "pattern": "[the] gui (viewer|player)s"
+          },
+          {
+            "pattern": "[the] gui slot id[entifier]"
+          },
+          {
+            "pattern": "[the] gui"
+          }
+        ],
+        "returns": "object",
+        "onlyIn": [
+          "skript:#section"
+        ]
+      }
+    },
+    {
+      "id": "ExprNextSlot",
+      "name": "Next GUI Slot",
+      "documented": true,
+      "description": [
+        "Obtains the next open slot of a GUI.\nThis is a single character representing the next available character of the layout."
+      ],
+      "patterns": [
+        "[the] next gui slot[s] of %guis%",
+        "%guis%'[s] next gui slot[s]",
+        "[the] next gui slot"
+      ],
+      "examples": [
+        "make the next gui slot with dirt named \"Slot: %the next gui slot%\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] next gui slot[s] of %guis%",
+            "single": true
+          },
+          {
+            "pattern": "%guis%'[s] next gui slot[s]",
+            "single": true
+          },
+          {
+            "pattern": "[the] next gui slot"
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGUIWithId",
+      "name": "GUI with ID",
+      "documented": true,
+      "description": [
+        "Obtains a global GUI based on its ID."
+      ],
+      "patterns": [
+        "[the] gui[s] [with [the] id[entifier][s]] %texts%"
+      ],
+      "examples": [
+        "open the gui with the id \"globalGUI\" for player"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "GUI",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] gui[s] [with [the] id[entifier][s]] %strings%",
+            "single": true
+          }
+        ],
+        "returns": "gui",
+        "changers": {
+          "delete": []
+        }
+      }
+    },
+    {
+      "id": "ExprVirtualInventory",
+      "name": "Virtual Inventory",
+      "documented": true,
+      "description": [
+        "Obtains a new inventory that can be used for creating a GUI."
+      ],
+      "patterns": [
+        "virtual (crafting [table]|workbench|chest|anvil|hopper|dropper|dispenser|%inventory type%) [with size %number%] [(named|with (name|title)) %text component%]",
+        "virtual (crafting [table]|workbench|chest|anvil|hopper|dropper|dispenser|%inventory type%) [with %number% row[s]] [(named|with (name|title)) %text component%]",
+        "virtual (crafting [table]|workbench|chest|anvil|hopper|dropper|dispenser|%inventory type%) [(named|with (name|title)) %text component%] with size %number%",
+        "virtual (crafting [table]|workbench|chest|anvil|hopper|dropper|dispenser|%inventory type%) [(named|with (name|title)) %text component%] with %number% row[s]"
+      ],
+      "examples": [
+        "create a gui with virtual chest inventory with 3 rows named \"My GUI\""
+      ],
+      "since": [
+        "1.0.0, 1.4.0 (text component support)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Inventory",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "virtual (1:crafting [table]|1:workbench|2:chest|3:anvil|4:hopper|5:dropper|6:dispenser|%-inventorytype%) [with size %-number%] [(named|with (name|title)) %-textcomponent%]",
+            "single": true
+          },
+          {
+            "pattern": "virtual (1:crafting [table]|1:workbench|2:chest|3:anvil|4:hopper|5:dropper|6:dispenser|%-inventorytype%) [with %-number% row[s]] [(named|with (name|title)) %-textcomponent%]",
+            "single": true
+          },
+          {
+            "pattern": "virtual (1:crafting [table]|1:workbench|2:chest|3:anvil|4:hopper|5:dropper|6:dispenser|%-inventorytype%) [(named|with (name|title)) %-textcomponent%] with size %-number%",
+            "single": true
+          },
+          {
+            "pattern": "virtual (1:crafting [table]|1:workbench|2:chest|3:anvil|4:hopper|5:dropper|6:dispenser|%-inventorytype%) [(named|with (name|title)) %-textcomponent%] with %-number% row[s]",
+            "single": true
+          }
+        ],
+        "returns": "inventory",
+        "changers": {
+          "add": [
+            "inventories",
+            "itemtypes"
+          ],
+          "delete": [
+            "inventories",
+            "itemtypes"
+          ],
+          "remove": [
+            "inventories",
+            "itemtypes"
+          ],
+          "remove_all": [
+            "itemtypes"
+          ],
+          "set": [
+            "inventory",
+            "itemtypes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprPaginatedList",
+      "name": "Paginated List",
+      "documented": true,
+      "description": [
+        "This expression is used to interpret a list of values as pages.\nFor example, for a list with 20 values, the second page (assuming 10 items per page) would contain elements 11 through 20."
+      ],
+      "patterns": [
+        "page[s] %numbers% of %objects% with %number% (lines|values)"
+      ],
+      "examples": [
+        "# The second set of 36 items in the {_items::*} list.\n# This represents the elements from indices 37 to 72.\nset {_pages::2::*} to page 2 of {_items::*} with 36 values"
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "page[s] %numbers% of %objects% with %number% (lines|values)"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprMenuInventory",
+      "name": "Menu Inventory",
+      "documented": true,
+      "description": [
+        "Obtains a menu bound to a player that can be used for creating a GUI.\nThis expression is not intended to be used outside of GUI creation.\nBe sure to show the GUI using the 'Show GUI' effect."
+      ],
+      "patterns": [
+        "%inventory type% menu  [with %number% row[s]] [(named|with (name|title)) %text component%] bound to %player%",
+        "%inventory type% menu  [(named|with (name|title)) %text component%] with %number% row[s] bound to %player%"
+      ],
+      "examples": [
+        "using menu guis\ncommand /getinput:\n\ttrigger:\n\t\tcreate a gui with anvil menu named \"Enter Input\" bound to player:\n\t\t\tmake gui slot 0 with barrier named \"Enter Input\" # Far Left Slot\n\t\t\tmake gui 2 with air: # Output Slot, formatted with air to just run a click action\n\t\t\t\tset {_input} to anvil text input of gui\n\t\t\t\tclose the player's inventory\n\t\t\t\tsend title \"You Entered\" with subtitle {_input} to player\n\t\tshow the last gui to the player"
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Inventory",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%inventorytype% menu  [with %-number% row[s]] [(named|with (name|title)) %-textcomponent%] bound to %player%"
+          },
+          {
+            "pattern": "%inventorytype% menu  [(named|with (name|title)) %-textcomponent%] with %-number% row[s] bound to %player%"
+          }
+        ],
+        "returns": "inventory"
+      }
+    },
+    {
+      "id": "ExprGUI",
+      "name": "GUI of Player",
+      "documented": true,
+      "description": [
+        "Obtains the GUI a player currently has open."
+      ],
+      "patterns": [
+        "[the] gui of %players%",
+        "%players%'[s] gui"
+      ],
+      "examples": [
+        "edit the player's gui:\n\tmake gui slot 1 with dirt named \"Edited Slot\""
+      ],
+      "since": [
+        "1.1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "GUI",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] gui of %players%",
+            "single": true
+          },
+          {
+            "pattern": "%players%'[s] gui",
+            "single": true
+          }
+        ],
+        "returns": "gui",
+        "changers": {
+          "delete": []
+        }
+      }
+    },
+    {
+      "id": "ExprLayout",
+      "name": "GUI Layout",
+      "documented": true,
+      "description": [
+        "The layout of a GUI, which controls how its items are displayed."
+      ],
+      "patterns": [
+        "[the] [gui] (layout|shape)[s] of %guis%",
+        "%guis%'[s] [gui] (layout|shape)[s]"
+      ],
+      "examples": [
+        "set the layout of the player's gui to \"xxxxxxxxx\", \"x-------x\", and \"xxxxxxxxx\""
+      ],
+      "since": [
+        "1.0.0, 1.3.0 (support outside of edit sections)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [gui] (layout|shape)[s] of %guis%",
+            "single": true
+          },
+          {
+            "pattern": "%guis%'[s] [gui] (layout|shape)[s]",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "delete": [
+            "strings"
+          ],
+          "reset": [
+            "strings"
+          ],
+          "set": [
+            "strings"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprId",
+      "name": "ID of GUI",
+      "documented": true,
+      "description": [
+        "Obtains the ID of a global GUI.\nThis expression may also be used to change the ID of a global GUI.\nIt also allows applying an ID to a non-global GUI, thereby making it global."
+      ],
+      "patterns": [
+        "[the] [gui] id[entifier][s] of %guis%",
+        "%guis%'[s] [gui] id[entifier][s]"
+      ],
+      "examples": [
+        "send \"Your GUI ID: %id of gui of player%\" to player",
+        "set the id of the player's gui to \"My New ID\""
+      ],
+      "since": [
+        "1.3.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [gui] id[entifier][s] of %guis%",
+            "single": true
+          },
+          {
+            "pattern": "%guis%'[s] [gui] id[entifier][s]",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "set": [
+            "string"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprLockStatus",
+      "name": "GUI Lock Status",
+      "documented": true,
+      "description": [
+        "The lock status of a GUI, which controls whether its items without actions can be removed."
+      ],
+      "patterns": [
+        "[the] [gui] lock status[es] of %guis%",
+        "%guis%'[s] [gui] lock status[es]"
+      ],
+      "examples": [
+        "set the lock status of the player's gui to true"
+      ],
+      "since": [
+        "1.0.0, 1.3.0 (support outside of edit sections)"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Boolean",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [gui] lock status[es] of %guis%",
+            "single": true
+          },
+          {
+            "pattern": "%guis%'[s] [gui] lock status[es]",
+            "single": true
+          }
+        ],
+        "returns": "boolean",
+        "changers": {
+          "add": [
+            "boolean"
+          ],
+          "reset": [
+            "boolean"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecOpenClose",
+      "name": "GUI Open/Close",
+      "documented": true,
+      "description": [
+        "Enables running code when a player opens or closes their GUI."
+      ],
+      "patterns": [
+        "run (when|while) (open[ing]|clos(e|ing)) [[the] gui]",
+        "run (when|while) [the] gui (opens|closes)",
+        "run on [gui] (open[ing]|clos(e|ing))"
+      ],
+      "examples": [
+        "create a gui with virtual chest inventory with 3 rows named \"My GUI\":\n\trun when the gui opens:\n\t\tsend \"You just opened this GUI!\" to player\n\trun on close:\n\t\tsend \"You just closed this GUI!\" to player"
+      ],
+      "since": [
+        "1.0.0, 1.3.0 (open section)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "run (when|while) (open[ing]|close:clos(e|ing)) [[the] gui]"
+          },
+          {
+            "pattern": "run (when|while) [the] gui (opens|close:closes)"
+          },
+          {
+            "pattern": "run on [gui] (open[ing]|close:clos(e|ing))"
+          }
+        ],
+        "body": "required"
+      }
+    },
+    {
+      "id": "SecSlotChange",
+      "name": "GUI Slot Change",
+      "documented": true,
+      "description": [
+        "A section for executing code when a slot changes.\nNote that for GUIs with a layout, where multiple slots are represented by a single character, the section will execute when any of those slots change."
+      ],
+      "patterns": [
+        "run when [gui] slot[s] %integers/texts% change[s]",
+        "run when [gui] slot[s] %integers/texts% (is|are) changed",
+        "run on change of [gui] slot[s] %integers/texts%"
+      ],
+      "examples": [
+        "create a gui with a virtual chest inventory with layout \"xxxxxxxxx\", \"x-------x\", and \"xxxxxxxxx\"\n\trun when slot 1 changes:\n\t\tsend \"You changed slot 1\"\n\trun when slot \"-\" changes:\n\t\tsend \"You changed an interior slot\""
+      ],
+      "since": [
+        "1.4.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "run when [gui] slot[s] %integers/strings% change[s]"
+          },
+          {
+            "pattern": "run when [gui] slot[s] %integers/strings% (is|are) changed"
+          },
+          {
+            "pattern": "run on change of [gui] slot[s] %integers/strings%"
+          }
+        ],
+        "body": "required"
+      }
+    },
+    {
+      "id": "SecMakeSlot",
+      "name": "Make GUI Slot",
+      "documented": true,
+      "description": [
+        "A section for making GUI slots that run code, or clearing them entirely."
+      ],
+      "patterns": [
+        "(make|format) [the] next gui [slot] (with|to) [([re]mov[e]able|stealable)] %item type%",
+        "(make|format) gui [slot[s]] %integers/texts% (with|to) [([re]mov[e]able|stealable)] %item type%",
+        "(un(make|format)|remove) [the] (next|last) gui slot",
+        "(un(make|format)|remove) gui [slot[s]] %integers/texts%",
+        "(un(make|format)|remove) [all [[of] the]|the] gui [slots]"
+      ],
+      "examples": [
+        "create a gui with virtual chest inventory with 3 rows named \"My GUI\":\n\t# Formats the next available GUI slot with dirt.\n\t# Doesn't do anything when clicked on.\n\tmake next gui with dirt\n\n\tmake gui 10 with water bucket:\n\t\t# Code here is run when the GUI slot is clicked\n\t\tsend \"Splash!\" to the player",
+        "edit the player's gui:\n\tunformat gui slot 10 # Removes the item in slot 10\n\tunformat the last gui slot # Removes the item in the last filled slot"
+      ],
+      "since": [
+        "1.0.0, 1.2.0 (making specific slots stealable)"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(make|format) [the] next gui [slot] (with|to) [removable:([re]mov[e]able|stealable)] %itemtype%"
+          },
+          {
+            "pattern": "(make|format) gui [slot[s]] %integers/strings% (with|to) [removable:([re]mov[e]able|stealable)] %itemtype%"
+          },
+          {
+            "pattern": "(un(make|format)|remove) [the] (next|last) gui slot"
+          },
+          {
+            "pattern": "(un(make|format)|remove) gui [slot[s]] %integers/strings%"
+          },
+          {
+            "pattern": "(un(make|format)|remove) [all [[of] the]|the] gui [slots]"
+          }
+        ],
+        "body": "optional"
+      }
+    },
+    {
+      "id": "SecCreateGUI",
+      "name": "Create/Edit GUI",
+      "documented": true,
+      "description": [
+        "Creates a new GUI or edits an existing one."
+      ],
+      "patterns": [
+        "create [a] [new] gui [[with id[entifier]] %text%] with [a] %inventory% [(and|with) ([re]mov[e]able|stealable) items] [(and|with) (layout|shape) %texts%]",
+        "(change|edit) [gui] %gui%"
+      ],
+      "examples": [
+        "create a gui with virtual chest inventory with 3 rows named \"My GUI\"",
+        "create a gui with a virtual chest inventory with layout \"xxxxxxxxx\", \"x-------x\", and \"xxxxxxxxx\"",
+        "edit the player's gui:\n\tmake the next gui slot with a slime block named \"Don't Touch!\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create [a] [new] gui [[with id[entifier]] %-string%] with [a] %inventory% [removable:(and|with) ([re]mov[e]able|stealable) items] [(and|with) (layout|shape) %-strings%]"
+          },
+          {
+            "pattern": "(change|edit) [gui] %gui%"
+          }
+        ],
+        "body": "optional"
+      }
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "gui",
+      "name": "GUI",
+      "documented": true,
+      "description": [
+        "Represents a skript-gui GUI"
+      ],
+      "patterns": [
+        "gui"
+      ],
+      "examples": [
+        "See the GUI creation section."
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "codeName": "gui",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": [
+          "inventory"
+        ]
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 22,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

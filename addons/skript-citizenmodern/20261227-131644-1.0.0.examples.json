@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-citizenmodern",
+  "generation": "20261227-131644-1.0.0",
+  "skript": "2.17.2",
+  "minecraft": "26.3",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsNavigating",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondCitizenIsSpawned",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondEntityIsCitizen",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "event",
+      "id": "citizen_create",
+      "status": "refused",
+      "error": "Nothing in it is a structure (event, command...)."
+    },
+    {
+      "category": "event",
+      "id": "citizen_click",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "citizen_left_click",
+      "status": "refused",
+      "error": "There's no player in an on citizen left click event."
+    },
+    {
+      "category": "event",
+      "id": "citizen_right_click",
+      "status": "refused",
+      "error": "There's no player in an on citizen right click event."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-maps",
+  "generation": "20261227-131644-v1.0.0-alpha2",
+  "skript": "2.14.3",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffDrawMapContent",
+      "status": "refused",
+      "context": "on load",
+      "error": "Invalid amount or placement of brackets. Please make sure that each opening bracket has a corresponding closing bracket."
+    },
+    {
+      "category": "effect",
+      "id": "EffDrawMapPixels",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRenderRect",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: colour the pixels within pixel 0, 0 and pixel 127, 127 on the map red"
+    },
+    {
+      "category": "effect",
+      "id": "EffRenderLine",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRenderOval",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapPixel",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: colour the pixel at {_pixel} on the map blue"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapImage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewMapView",
+      "status": "refused",
+      "context": "on join",
+      "error": "Can't understand this condition/effect: color pixels within pixel 0, 0 and pixel 127, 127 on the map blue"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapLayers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapViewScale",
+      "status": "accepted",
+      "context": "on join"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMapView",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'a new map'"
+    },
+    {
+      "category": "section",
+      "id": "SecMapLayer",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: color pixels within pixel 0, 0 and pixel 127, 127 on the map as gold"
+    },
+    {
+      "category": "function",
+      "id": "mapColor",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: draw \"%mapColor(blue)%text\" at pixel 0, 0 on the map"
+    },
+    {
+      "category": "function",
+      "id": "mapColorRGB",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: draw \"%mapColorRGB(1, 30, 230)%text\" at pixel 0, 0 on the map"
+    }
+  ]
+}

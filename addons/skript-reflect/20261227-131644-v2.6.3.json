@@ -1,0 +1,1274 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-reflect",
+    "version": "2.6.3",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "custom_event",
+      "name": "On custom event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "this is here because at least one pattern is required"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "this is here because at least one pattern is required"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "reflection",
+      "name": "reflection",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%javatypes%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%-javatypes%"
+          }
+        ],
+        "values": []
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsInstanceOf",
+      "name": "Is Instance Of",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%objects% (is|are) [a[n]] instance[s] of %javatypes%",
+        "%objects% (is not|isn't|are not|aren't) [a[n]] instance[s] of %javatypes%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%objects% (is|are) [a[n]] instance[s] of %javatypes%"
+          },
+          {
+            "pattern": "%objects% (is not|isn't|are not|aren't) [a[n]] instance[s] of %javatypes%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CustomCondition",
+      "name": "Custom Condition",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "this is here because at least one pattern is required"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "this is here because at least one pattern is required"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondEventCancelled",
+      "name": "Event Cancelled",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%events% (is|are) cancelled",
+        "%events% (isn't|is not|aren't|are not) cancelled"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%events% (is|are) cancelled"
+          },
+          {
+            "pattern": "%events% (isn't|is not|aren't|are not) cancelled"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondExpressionStatement",
+      "name": "Expression Statement",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[await] \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[1:await] \u003c.+\u003e"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffDelayEffect",
+      "name": "Delay Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "delay [the] [current] effect"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "delay [the] [current] effect"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffContinue",
+      "name": "Continue",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "continue"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "continue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffNegateCondition",
+      "name": "Negate Condition",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "negate [the] [current] condition"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "negate [the] [current] condition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffReturn",
+      "name": "Return",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "return [%objects%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "return [%-objects%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffCallEvent",
+      "name": "Call Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "call [event] %events%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "call [event] %events%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffRunSection",
+      "name": "Run Section",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "run section %section% [(sync|async)] [with [arguments] %objects%] [and store [the] result in %objects%] [and wait]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "run section %section% [(1¦sync|2¦async)] [with [arguments] %-objects%] [and store [the] result in %-objects%] [(4¦and wait)]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffExpressionStatement",
+      "name": "Expression Statement",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[await] \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[1:await] \u003c.+\u003e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CustomEffect",
+      "name": "Custom Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "this is here because at least one pattern is required"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "this is here because at least one pattern is required"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffImport",
+      "name": "Import",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "import \u003c(([_a-zA-Z$][\\w$]*\\.)*([_a-zA-Z$][\\w$]*))(\\s+as ([_a-zA-Z$][\\w$]*))?\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "import \u003c((?:[_a-zA-Z$][\\w$]*\\.)*(?:[_a-zA-Z$][\\w$]*))(?:\\s+as ([_a-zA-Z$][\\w$]*))?\u003e"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprParseRegex",
+      "name": "Parse Regex",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [parse[r]] (regex|regular expression)(-| )\u003c\\d+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [parse[r]] (regex|regular expression)(-| )\u003c\\d+\u003e"
+          }
+        ],
+        "returns": "string"
+      }
+    },
+    {
+      "id": "ExprParseTags",
+      "name": "Parse Tags",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] parse[r] tags"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] parse[r] tags"
+          }
+        ],
+        "returns": "string"
+      }
+    },
+    {
+      "id": "ExprExpression",
+      "name": "Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] expr[ession][s](-| )\u003c\\d+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] expr[ession][plural:s](-| )\u003c\\d+\u003e"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprParseMark",
+      "name": "Parse Mark",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [parse[r]] mark"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [parse[r]] mark"
+          }
+        ],
+        "returns": "number"
+      }
+    },
+    {
+      "id": "LitNullObject",
+      "name": "Lit Null Object",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "null"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "null",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "null",
+            "single": true
+          }
+        ],
+        "returns": "null",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEvent",
+      "name": "Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] event"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "event",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] event",
+            "single": true
+          }
+        ],
+        "returns": "event",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEventClasses",
+      "name": "Event Classes",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "event-classes"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "java class",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "event-classes"
+          }
+        ],
+        "returns": "javatype"
+      }
+    },
+    {
+      "id": "ExprChangeValue",
+      "name": "Change Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] change value[s]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] change value[plural:s]"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprJavaError",
+      "name": "Java Error",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [last] [java] (throwable|exception|error)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [last] [java] (throwable|exception|error)",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprClassReference",
+      "name": "Class Reference",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(\u003c(boolean|byte|double|char|short|float|int|long)\u003e|%javatype%).class"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "java object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(\u003c(boolean|byte|double|char|short|float|int|long)\u003e|%-javatype%).class",
+            "single": true
+          }
+        ],
+        "returns": "javaobject",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprJavaType",
+      "name": "Java Type",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [java] class %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "java class",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [java] class %string%",
+            "single": true
+          }
+        ],
+        "returns": "javatype",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprEventData",
+      "name": "Event Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[extra] [event(-| )]data %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[extra] [event(-| )]data %string%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {},
+        "onlyIn": [
+          "custom_event"
+        ]
+      }
+    },
+    {
+      "id": "ExprSpread",
+      "name": "Spread",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "...%object%",
+        "…%object%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "...%object%",
+            "single": false
+          },
+          {
+            "pattern": "…%object%",
+            "single": false
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprProxy",
+      "name": "Proxy",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] proxy [instance] of %javatypes% (using|from) %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] [new] proxy [instance] of %javatypes% (using|from) %objects%"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprCollect",
+      "name": "Collect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "\\[%objects%[ as %javatype%[ ]]\\]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "java object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "\\[%objects%[ as %-javatype%[ ]]\\]",
+            "single": true
+          }
+        ],
+        "returns": "javaobject",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewArray",
+      "name": "New Array",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "new (\u003c(boolean|byte|double|char|short|float|int|long)\u003e|%javatype%)\\[%number%\\]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "java object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "new (\u003c(boolean|byte|double|char|short|float|int|long)\u003e|%-javatype%)\\[%number%\\]",
+            "single": true
+          }
+        ],
+        "returns": "javaobject",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprArrayAccess",
+      "name": "Array Access",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "%javaobject%\\[%number%\\]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%javaobject%\\[%number%\\]",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {
+          "delete": [
+            "object"
+          ],
+          "set": [
+            "object"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprMatchedPattern",
+      "name": "Matched Pattern",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [matched] pattern"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [matched] pattern"
+          }
+        ],
+        "returns": "number"
+      }
+    },
+    {
+      "id": "CustomExpression",
+      "name": "Custom Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "this is here because at least one pattern is required"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "this is here because at least one pattern is required"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprMemberNames",
+      "name": "Member Names",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (field|method) names of %objects%",
+        "%objects%'[s] (field|method) names"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (0¦field|1¦method) names of %objects%",
+            "single": false
+          },
+          {
+            "pattern": "%objects%'[s] (0¦field|1¦method) names",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprMembers",
+      "name": "Members",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (fields|methods|constructors) of %objects%",
+        "%objects%'[s] (fields|methods|constructors)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (0¦fields|1¦methods|2¦constructors) of %objects%",
+            "single": false
+          },
+          {
+            "pattern": "%objects%'[s] (0¦fields|1¦methods|2¦constructors)",
+            "single": false
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPlugin",
+      "name": "Plugin",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(an|the)] instance of [the] plugin %javatype/text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "java object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(an|the)] instance of [the] plugin %javatype/string%",
+            "single": true
+          }
+        ],
+        "returns": "javaobject",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprJavaTypeOf",
+      "name": "Java Type Of",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [java] class[es] of %objects%",
+        "%objects%'[s] [java] class[es]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "java class",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [java] class[es] of %objects%",
+            "single": true
+          },
+          {
+            "pattern": "%objects%'[s] [java] class[es]",
+            "single": true
+          }
+        ],
+        "returns": "javatype",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprFunction",
+      "name": "Function",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] function(s| [reference[s]]) %texts% [called with [[the] [arg[ument][s]]] %objects%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] function(s| [reference[s]]) %strings% [called with [[the] [arg[ument][s]]] %-objects%]",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprBits",
+      "name": "Bits",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (bit %number%|bit(s| range) [from] %number%( to |[ ]-[ ])%number%) of %numbers%",
+        "%numbers%'[s] (bit %number%|bit(s| range) [from] %number%( to |[ ]-[ ])%number%)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (0¦bit %-number%|1¦bit(s| range) [from] %-number%( to |[ ]-[ ])%-number%) of %numbers%",
+            "single": true
+          },
+          {
+            "pattern": "%numbers%'[s] (0¦bit %-number%|1¦bit(s| range) [from] %-number%( to |[ ]-[ ])%-number%)",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {
+          "delete": [
+            "boolean",
+            "number"
+          ],
+          "set": [
+            "boolean",
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "CustomExpression_expression",
+      "name": "Custom Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "this is here because at least one pattern is required"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "this is here because at least one pattern is required"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprRawExpression",
+      "name": "Raw Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (raw|underlying) expression[s] of %objects%",
+        "%objects%'[s] (raw|underlying) expression[s]",
+        "[the] raw [expression] %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (raw|underlying) expression[s] of %objects%",
+            "single": true
+          },
+          {
+            "pattern": "%objects%'[s] (raw|underlying) expression[s]",
+            "single": true
+          },
+          {
+            "pattern": "[the] raw [expression] %objects%",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprCustomEvent",
+      "name": "Custom Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] [new] custom event %text% [(with|using)] data %objects%",
+        "[a] [new] custom event %text% [(with|using) [[event-]values] %objects%] [[and] [(with|using)] data %objects%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "event",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] [new] custom event %string% [(with|using)] data %-objects%"
+          },
+          {
+            "pattern": "[a] [new] custom event %string% [(with|using) [[event-]values] %-objects%] [[and] [(with|using)] data %-objects%]",
+            "single": true
+          }
+        ],
+        "returns": "event",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprCustomEventValue",
+      "name": "Custom Event Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [event-]\u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [event-]\u003c.+\u003e"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprJavaCall",
+      "name": "Java Call",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[try] %object%..%text%[\\(([%objects%])\\)]",
+        "[try] %object%.\u003c(\\[[\\w.$]*])?([^0-9. \\[\\]][^. \\[\\]]*\\b)(\\[[\\w.$, ]*])?\u003e[\\(([%objects%])\\)]",
+        "[try] [a] new %javatype%\\([%objects%]\\)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[2:try] %object%..%string%[\\((1:[%-objects%])\\)]",
+            "single": true
+          },
+          {
+            "pattern": "[2:try] %object%.\u003c(\\[[\\w.$]*])?([^0-9. \\[\\]][^. \\[\\]]*\\b)(\\[[\\w.$, ]*])?\u003e[\\((1:[%-objects%])\\)]"
+          },
+          {
+            "pattern": "[2:try] [a] new %javatype%\\([%-objects%]\\)",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {
+          "delete": [
+            "object"
+          ],
+          "set": [
+            "object"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecSection",
+      "name": "Section",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "create [new] section [with [arguments variables] %objects%] (and store it|stored) in %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "create [new] section [with [arguments variables] %-objects%] (and store it|stored) in %objects%"
+          }
+        ],
+        "body": "required"
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "StructImport",
+      "name": "Import",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "import"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "import"
+          }
+        ]
+      }
+    },
+    {
+      "id": "StructCustomEvent",
+      "name": "Custom Event",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[local] [custom] event %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[:local] [custom] event %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "StructCustomEffect",
+      "name": "Custom Effect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[local] effect \u003c.+\u003e",
+        "[local] effect"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[:local] effect \u003c.+\u003e"
+          },
+          {
+            "pattern": "[:local] effect"
+          }
+        ]
+      }
+    },
+    {
+      "id": "StructCustomConstant",
+      "name": "Custom Constant",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "option \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "option \u003c.+\u003e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "StructCustomExpression",
+      "name": "Custom Expression",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[local] [(plural|non[-| ]single)] expression \u003c.+\u003e",
+        "[local] [(plural|non[-| ]single)] expression",
+        "[local] [(plural|non[-| ]single)] %*types% property \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[:local] [plural:(plural|non[-| ]single)] expression \u003c.+\u003e"
+          },
+          {
+            "pattern": "[:local] [plural:(plural|non[-| ]single)] expression"
+          },
+          {
+            "pattern": "[:local] [plural:(plural|non[-| ]single)] %*classinfos% property \u003c.+\u003e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "StructCustomCondition",
+      "name": "Custom Condition",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[local] condition \u003c.+\u003e",
+        "[local] condition",
+        "[local] %*types% property condition \u003c.+\u003e"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[:local] condition \u003c.+\u003e"
+          },
+          {
+            "pattern": "[:local] condition"
+          },
+          {
+            "pattern": "[:local] %*classinfos% property condition \u003c.+\u003e"
+          }
+        ]
+      }
+    }
+  ],
+  "types": [],
+  "functions": [],
+  "hiddenTypes": [
+    {
+      "codeName": "event",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "javatype",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [
+          "classinfo"
+        ],
+        "to": []
+      }
+    },
+    {
+      "codeName": "null",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "javaobject",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "codeName": "section",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "warnings": [
+    "The id \"CustomExpression\" is used by several elements of category expression: this one is renamed \"CustomExpression_expression\"."
+  ],
+  "stats": {
+    "total": 52,
+    "ambiguous": 0,
+    "undocumented": 52
+  }
+}

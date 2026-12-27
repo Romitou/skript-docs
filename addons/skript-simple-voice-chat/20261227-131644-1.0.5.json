@@ -1,0 +1,1383 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-simple-voice-chat",
+    "version": "1.0.3",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "voice_chat_unregister_volume_category",
+      "name": "On voice chat unregister volume category",
+      "documented": true,
+      "description": [
+        "This event is called when the server unregisters a volume category."
+      ],
+      "patterns": [
+        "voice[ ]chat unregister[ing [a]] volume category"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "voice[ ]chat unregister[ing [a]] volume category"
+          }
+        ],
+        "values": [
+          "voicechatvolumecategory",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "disable_voice_chat",
+      "name": "On disable voice chat",
+      "documented": true,
+      "description": [
+        "called when a player disables their voice chat"
+      ],
+      "patterns": [
+        "(player disabl(ing|e) voice chat|voice chat disabl(ing|ed))"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(player disabl(ing|e) voice chat|voice chat disabl(ing|ed))"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "voice_chat_send_host",
+      "name": "On voice chat send host",
+      "documented": true,
+      "description": [
+        "This event is called when the server sends the voice host to the server."
+      ],
+      "patterns": [
+        "voice[ ]chat send host"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "voice[ ]chat send host"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "join_group",
+      "name": "On join group",
+      "documented": true,
+      "description": [
+        "This event is called when a player joins a voice chat group."
+      ],
+      "patterns": [
+        "[[simple] voice[ ]chat] (group join|join group)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[[simple] voice[ ]chat] (group join|join group)"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "voicechatgroup",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "voice_chat_register_volume_category",
+      "name": "On voice chat register volume category",
+      "documented": true,
+      "description": [
+        "This event is called when the server registers a volume category."
+      ],
+      "patterns": [
+        "voice[ ]chat register[ing [a]] volume category"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "voice[ ]chat register[ing [a]] volume category"
+          }
+        ],
+        "values": [
+          "voicechatvolumecategory",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "static_packet_event",
+      "name": "On static packet event",
+      "documented": true,
+      "description": [
+        "This event is emitted when a static sound packet is about to get sent to a client."
+      ],
+      "patterns": [
+        "static sound packet event"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.2"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "static sound packet event"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "voice_chat_server_stopping",
+      "name": "On voice chat server stopping",
+      "documented": true,
+      "description": [
+        "This event is called as the voice chat server stops."
+      ],
+      "patterns": [
+        "voice[ ]chat server stop[ping]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "voice[ ]chat server stop[ping]"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "voice_chat_player_disconnect",
+      "name": "On voice chat player disconnect",
+      "documented": true,
+      "description": [
+        "This event is called when a player disconnects from the voice chat. You can only use 'event-string' to get the UUID of the player for this event."
+      ],
+      "patterns": [
+        "[simple] voice[ ]chat [player] disconnect[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[simple] voice[ ]chat [player] disconnect[ed]"
+          }
+        ],
+        "values": [
+          "string",
+          "world",
+          "textcomponent",
+          "metadataholder",
+          "audience",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "voice_chat_player_changed_state",
+      "name": "On voice chat player changed state",
+      "documented": true,
+      "description": [
+        "This event is called when a player's state changes in a voice chat."
+      ],
+      "patterns": [
+        "voice[ ]chat [player] state changed"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "voice[ ]chat [player] state changed"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "microphone_packet",
+      "name": "On microphone packet",
+      "documented": true,
+      "description": [
+        "This event is emitted when a microphone packet arrives at the server.",
+        "WARNING: This event only runs async, so don't place sync syntaxes inside this event!"
+      ],
+      "patterns": [
+        "microphone (use|talk|packet)"
+      ],
+      "examples": [
+        "on microphone use:\n\tevent-voice chat connection is set\n\tplayer has permission \"voicechat_broadcast.broadcast\"\n\tcancel the event",
+        "on microphone use:\n\tplayer cannot see connection receiver\n\tcancel the event"
+      ],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "microphone (use|talk|packet)"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "voice_distance",
+      "name": "On voice distance",
+      "documented": true,
+      "description": [
+        "This event is emitted after a microphone packet arrives at the server and the distance is processed.",
+        "This can be used to modify the distance at which other players can hear this packet."
+      ],
+      "patterns": [
+        "voice distance"
+      ],
+      "examples": [
+        "on voice distance:\n\tevent-voice chat connection is set\n\tplayer has permission \"voicechat_broadcast.broadcast\"\n\tcancel the event"
+      ],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "voice distance"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "remove_group",
+      "name": "On remove group",
+      "documented": true,
+      "description": [
+        "This event is called when a player or server removes a voice chat group."
+      ],
+      "patterns": [
+        "[[simple] voice[ ]chat] (group remove|remove group)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[[simple] voice[ ]chat] (group remove|remove group)"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "voicechatgroup",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "create_group",
+      "name": "On create group",
+      "documented": true,
+      "description": [
+        "This event is called when a player creates a voice chat group."
+      ],
+      "patterns": [
+        "[[simple] voice[ ]chat] (group create|create group)"
+      ],
+      "examples": [
+        "on group create:\n\tevent-group is named \"bad word\"\n\tcancel event"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[[simple] voice[ ]chat] (group create|create group)"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "voicechatgroup",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "leave_group",
+      "name": "On leave group",
+      "documented": true,
+      "description": [
+        "This event is called when a player leaves a voice chat group."
+      ],
+      "patterns": [
+        "[[simple] voice[ ]chat] (group leave|leave group)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[[simple] voice[ ]chat] (group leave|leave group)"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "voicechatgroup",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "voice_chat_server_starting",
+      "name": "On voice chat server starting",
+      "documented": true,
+      "description": [
+        "This event is called before the voice chat server is started."
+      ],
+      "patterns": [
+        "voice[ ]chat server starting"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "voice[ ]chat server starting"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "voice_chat_server_started",
+      "name": "On voice chat server started",
+      "documented": true,
+      "description": [
+        "This event is called when the voice chat server has started."
+      ],
+      "patterns": [
+        "voice[ ]chat server started"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "voice[ ]chat server started"
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "voice_chat_player_connected",
+      "name": "On voice chat player connected",
+      "documented": true,
+      "description": [
+        "This event is called when a player connects to the voice chat."
+      ],
+      "patterns": [
+        "[simple] voice[ ]chat [player] connect[ed]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[simple] voice[ ]chat [player] connect[ed]"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "voicechatconnection",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondPlayerStateChangeIsDisabled",
+      "name": "Player State Change Is Disabled",
+      "documented": true,
+      "description": [
+        "Returns true if the player disabled their voice chat in an 'player change state event'"
+      ],
+      "patterns": [
+        "[[the] player] disabled their voice chat"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[[the] player] disabled their voice chat"
+          }
+        ],
+        "onlyIn": [
+          "disable_voice_chat",
+          "voice_chat_player_changed_state"
+        ]
+      }
+    },
+    {
+      "id": "CondMicrophonePacketEventIsWhispering",
+      "name": "Microphone Use Is Whispering",
+      "documented": true,
+      "description": [
+        "Returns true if the incoming microphone use event is whispering."
+      ],
+      "patterns": [
+        "[the (microphone|event|player)] is whispering"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the (microphone|event|player)] is whispering"
+          }
+        ],
+        "onlyIn": [
+          "microphone_packet"
+        ]
+      }
+    },
+    {
+      "id": "ConGroupHasPassword",
+      "name": "Voice Connection Group Has A Password",
+      "documented": true,
+      "description": [
+        "Returns true if a \u003ca href='./classes.html#voicechatconnectiongroup'\u003evoice chat connection group\u003c/a\u003e has a password required. Must create a new group to change value."
+      ],
+      "patterns": [
+        "%voice chat groups% (has|have) [a] [group] password",
+        "%voice chat groups% (doesn't|does not|do not|don't) have [a] [group] password"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%voicechatgroups% (has|have) [a] [group] password"
+          },
+          {
+            "pattern": "%voicechatgroups% (doesn't|does not|do not|don't) have [a] [group] password"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ConGroupIsPersistent",
+      "name": "Voice Connection Group Can Persist",
+      "documented": true,
+      "description": [
+        "Returns true if a \u003ca href='./classes.html#voicechatconnectiongroup'\u003evoice chat connection group\u003c/a\u003e will persist over server restart. Must create a new group to change value."
+      ],
+      "patterns": [
+        "%voice chat groups% can (be persistent|persist)",
+        "%voice chat groups% (can't|cannot|can not) (be persistent|persist)"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%voicechatgroups% can (be persistent|persist)"
+          },
+          {
+            "pattern": "%voicechatgroups% (can't|cannot|can not) (be persistent|persist)"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [],
+  "expressions": [
+    {
+      "id": "ExprBroadcastRadius",
+      "name": "Voice Chat Broadcast Radius",
+      "documented": true,
+      "description": [
+        "Returns the radius the audio packets are broadcasted at."
+      ],
+      "patterns": [
+        "[the] [voice] [chat] broadcast radius"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [voice] [chat] broadcast radius",
+            "single": true
+          }
+        ],
+        "returns": "double",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprVolumeCategories",
+      "name": "Voice Chat Volume Categories",
+      "documented": true,
+      "description": [
+        "Returns the voice chat volume categories."
+      ],
+      "patterns": [
+        "[(all|the|all [of] the)] [voice] [chat] volume categories"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Voice Chat Volume Category",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all|the|all [of] the)] [voice] [chat] volume categories",
+            "single": false
+          }
+        ],
+        "returns": "voicechatvolumecategory",
+        "changers": {
+          "delete": [],
+          "remove": [
+            "voicechatvolumecategories"
+          ],
+          "remove_all": [
+            "voicechatvolumecategories"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprReceiverConnection",
+      "name": "Receiving Voice Chat Connection",
+      "documented": true,
+      "description": [
+        "The receiving connection of any voice chat packet. AKA who it's being sent to"
+      ],
+      "patterns": [
+        "[the] ([voice chat] connection receiver|receiving [voice chat] connection)"
+      ],
+      "examples": [
+        "on microphone use:",
+        "\tname of the receiving voice connection is \"LimeGlass\"",
+        "\tcancel the event"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Voicechat Connection",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] ([voice chat] connection receiver|receiving [voice chat] connection)",
+            "single": true
+          }
+        ],
+        "returns": "voicechatconnection",
+        "changers": {},
+        "onlyIn": [
+          "disable_voice_chat",
+          "voice_chat_player_changed_state",
+          "join_group",
+          "static_packet_event",
+          "microphone_packet",
+          "voice_distance",
+          "remove_group",
+          "create_group",
+          "leave_group",
+          "voice_chat_player_connected"
+        ]
+      }
+    },
+    {
+      "id": "ExprDistance",
+      "name": "Voice Distance",
+      "documented": true,
+      "description": [
+        "This returns either the default distance that's set on the server or the modified distance if another subscriber changed it already."
+      ],
+      "patterns": [
+        "[the] voice [chat] distance"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.5"
+      ],
+      "requiredPlugins": [],
+      "returnType": "number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] voice [chat] distance",
+            "single": true
+          }
+        ],
+        "returns": "float",
+        "changers": {
+          "add": [
+            "float"
+          ],
+          "remove": [
+            "float"
+          ],
+          "set": [
+            "float"
+          ]
+        },
+        "onlyIn": [
+          "voice_distance"
+        ]
+      }
+    },
+    {
+      "id": "ExprVoiceHost",
+      "name": "Voice Chat Host",
+      "documented": true,
+      "description": [
+        "Returns the voice host of the voice chat. Can also be set in a 'voice chat send host' event."
+      ],
+      "patterns": [
+        "[the] voice [chat] [server] host"
+      ],
+      "examples": [
+        "on voice chat send host:",
+        "\tvoice chat host is not \"localhost\"",
+        "\tset the voice chat host to \"127.0.0.1\""
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] voice [chat] [server] host",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "set": [
+            "string"
+          ]
+        },
+        "onlyIn": [
+          "voice_chat_send_host"
+        ]
+      }
+    },
+    {
+      "id": "ExprVoicechatServerPort",
+      "name": "Voice Chat Server Port",
+      "documented": true,
+      "description": [
+        "Returns the voice chat server port of the voice chat."
+      ],
+      "patterns": [
+        "[the] voice [chat] server [local] port"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] voice [chat] server [local] port",
+            "single": true
+          }
+        ],
+        "returns": "integer",
+        "changers": {},
+        "onlyIn": [
+          "voice_chat_send_host"
+        ]
+      }
+    },
+    {
+      "id": "ExprGroups",
+      "name": "Voice Chat Groups",
+      "documented": true,
+      "description": [
+        "Returns the registered voice chat groups."
+      ],
+      "patterns": [
+        "[(all|the|all [of] the)] [voice] [chat] groups"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Voice Chat Connection Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all|the|all [of] the)] [voice] [chat] groups",
+            "single": false
+          }
+        ],
+        "returns": "voicechatgroup",
+        "changers": {
+          "delete": [],
+          "remove": [
+            "voicechatgroups"
+          ],
+          "remove_all": [
+            "voicechatgroups"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ExprNewGroup",
+      "name": "Voice Chat New Group",
+      "documented": true,
+      "description": [
+        "Creates a new group."
+      ],
+      "patterns": [
+        "[a] [new] [%voice chat group type%] [voice chat] group named %text% [with password %text%] [and persists (persists|to persist)]"
+      ],
+      "examples": [
+        "set {_group} to a new normal voice chat group named \"Example\" with password \"123\" and to persist"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Voice Chat Connection Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] [new] [%-voicechatgrouptype%] [voice chat] group named %string% [with password %-string%] [persists:and persists (persists|to persist)]",
+            "single": true
+          }
+        ],
+        "returns": "voicechatgroup",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNewVolumeCategory",
+      "name": "Voice Chat New Volume Category",
+      "documented": true,
+      "description": [
+        "Creates a new volume category. This allows players to turn the volume up or down in the adjust volumes menu."
+      ],
+      "patterns": [
+        "[a] [new] [voice chat] volume category with id %text% named %text% [with description %text%]"
+      ],
+      "examples": [],
+      "since": [
+        "1.0.1"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Voice Chat Volume Category",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] [new] [voice chat] volume category with id %string% named %string% [with description %-string%]",
+            "single": true
+          }
+        ],
+        "returns": "voicechatvolumecategory",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprGroupNameOrID",
+      "name": "Voice Connection Group Name/ID",
+      "documented": true,
+      "description": [
+        "The name or UUID of a \u003ca href='./classes.html#voicechatconnectiongroup'\u003evoice chat connection group\u003c/a\u003e from \u003ca href='./classes.html#voicechatconnection'\u003evoice chat connections\u003c/a\u003e. Must create a new group to change value."
+      ],
+      "patterns": [
+        "[the] [the] [group] (name|[uu]id) [of %voice chat groups%]",
+        "%voice chat groups%'[s] [the] [group] (name|[uu]id)"
+      ],
+      "examples": [
+        "on microphone use:",
+        "\tname of the group of the event-voice chat connection is not \"global\"",
+        "\tcancel the event"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [the] [group] (:name|[uu]id) [of %voicechatgroups%]",
+            "single": true
+          },
+          {
+            "pattern": "%voicechatgroups%'[s] [the] [group] (:name|[uu]id)",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprVoiceConnectionGroup",
+      "name": "Voice Chat Connection Group",
+      "documented": true,
+      "description": [
+        "Returns the group that a voice chat connection is within."
+      ],
+      "patterns": [
+        "[the] [the] [voice [chat]] group [of %voice chat connections%]",
+        "%voice chat connections%'[s] [the] [voice [chat]] group"
+      ],
+      "examples": [
+        "on microphone packet:",
+        "\tname of group of event-voice chat connection is not \"global\"",
+        "\tcancel event"
+      ],
+      "since": [
+        "1.0.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Voice Chat Connection Group",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [the] [voice [chat]] group [of %voicechatconnections%]",
+            "single": true
+          },
+          {
+            "pattern": "%voicechatconnections%'[s] [the] [voice [chat]] group",
+            "single": true
+          }
+        ],
+        "returns": "voicechatgroup",
+        "changers": {
+          "delete": [
+            "voicechatgroup"
+          ],
+          "set": [
+            "voicechatgroup"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "voicechatconnection",
+      "name": "Voicechat Connection",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "voicechatconnection"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "voicechatconnection",
+      "parsing": {
+        "literals": false,
+        "events": [
+          "skript:#command",
+          "skript:fishing",
+          "skript:chat",
+          "skript:sign_change",
+          "skript:love_mode_enter",
+          "skript:pathfind",
+          "skript:loot_generate",
+          "skript:unknown_command_execution",
+          "skript:player_chunk_enter",
+          "skript:move_on",
+          "skript:vehicle_move",
+          "skript:arm_swing",
+          "skript:tool_change",
+          "skript:experience_change",
+          "skript:enderman_enrage",
+          "skript:sheep_regrow_wool",
+          "skript:inventory_close",
+          "skript:swim_toggle",
+          "skript:enchant",
+          "skript:lightning_strike",
+          "skript:bucket_empty",
+          "skript:sprint_toggle",
+          "skript:vehicle_exit",
+          "skript:ignition",
+          "skript:player_world_change",
+          "skript:connect",
+          "skript:flight_toggle",
+          "skript:villager_career_change",
+          "skript:hand_item_swap",
+          "skript:horse_jump",
+          "skript:player_deep_sleep",
+          "skript:entity_jump",
+          "skript:combust",
+          "skript:player_pickup_arrow",
+          "skript:portal_create",
+          "skript:vehicle_damage",
+          "skript:inventory_slot_change",
+          "skript:portal",
+          "skript:explode",
+          "skript:server_startstop",
+          "skript:inventory_drag",
+          "skript:send_command_list",
+          "skript:target",
+          "skript:enchant_prepare",
+          "skript:sneak_toggle",
+          "skript:riptide",
+          "skript:entity_dismount",
+          "skript:projectile_collide",
+          "skript:vehicle_destroy",
+          "skript:can_build_check",
+          "skript:join",
+          "skript:first_join",
+          "skript:creeper_power",
+          "skript:bell_ring",
+          "skript:language_change",
+          "skript:elytra_boost",
+          "skript:resurrect_attempt",
+          "skript:slime_split",
+          "skript:portal_enter",
+          "skript:pig_zap",
+          "skript:bed_leave",
+          "skript:beacon_change_effect",
+          "skript:level_change",
+          "skript:experience_cooldown_change",
+          "skript:block_fertilize",
+          "skript:egg_throw",
+          "skript:bucket_fill",
+          "skript:explosion_prime",
+          "skript:script_loadunload",
+          "skript:item_damage",
+          "skript:item_break",
+          "skript:ready_arrow",
+          "skript:vehicle_enter",
+          "skript:entity_mount",
+          "skript:book_edit",
+          "skript:book_sign",
+          "skript:item_mend",
+          "skript:inventory_pickup",
+          "skript:jump",
+          "skript:stop_using_item",
+          "skript:bat_toggle_sleep",
+          "skript:player_trade",
+          "skript:respawn",
+          "skript:quit",
+          "skript:bed_enter",
+          "skript:kick",
+          "skript:inventory_open",
+          "skript:piglin_barter",
+          "skript:vehicle_create",
+          "skript:aoe_cloud_effect",
+          "skript:pressure_plate_trip",
+          "skript:tame",
+          "skript:hunger_meter_change",
+          "skript:block_damage",
+          "skript:zombie_break_door",
+          "skript:gliding_state_change",
+          "skript:furnace_item_extract",
+          "skript:bucket_catch_entity",
+          "skript:entity_breed",
+          "skript:player_input",
+          "skript:spawn",
+          "skript:item_merge",
+          "skript:harvest_block",
+          "skript:item_spawn",
+          "skript:player_pick_item",
+          "skript:inventory_click",
+          "skript:armor_change",
+          "skript:player_gamemode_change",
+          "skript:entity_shoot_bow",
+          "skript:leash_unleash",
+          "skript:pick_up",
+          "skript:endermansheepsilverfishfalling_block",
+          "skript:consume",
+          "skript:attempt_attack",
+          "skript:stonecutter_recipe_select",
+          "skript:block_drop",
+          "skript:teleport",
+          "skript:spectate",
+          "skript:drop",
+          "skript:craft",
+          "skript:move_rotate",
+          "skript:place",
+          "skript:prepare_craft",
+          "skript:command",
+          "skript:resource_pack_request_response",
+          "skript:break_mine",
+          "skript:item_despawn",
+          "skript:vehicle_collision",
+          "skript:firework_explode",
+          "skript:heal",
+          "skript:entity_transform",
+          "skript:click",
+          "skript:entity_potion_effect"
+        ],
+        "from": [
+          "projectile",
+          "itementity",
+          "vehicle",
+          "player",
+          "display",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ],
+        "to": [
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience"
+        ]
+      }
+    },
+    {
+      "id": "voicechatgroup",
+      "name": "Voice Chat Connection Group",
+      "documented": true,
+      "description": [
+        "Voice chat connections can be involved in a group. This type collects the name, id, password and if it persists. The parse must be the UUID of the group."
+      ],
+      "patterns": [
+        "voicechatgroup"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "voicechatgroup",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "voicechatvolumecategory",
+      "name": "Voice Chat Volume Category",
+      "documented": true,
+      "description": [
+        "Voice chat volume category."
+      ],
+      "patterns": [
+        "voicechatvolumecategory"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "voicechatvolumecategory",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "voicechatgrouptype",
+      "name": "Voice Chat Group Type",
+      "documented": true,
+      "description": [
+        "The types that a voice chat group can be."
+      ],
+      "patterns": [
+        "open voicechatgrouptype, isolated voicechatgrouptype, normal voicechatgrouptype"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "voicechatgrouptype",
+      "parsing": {
+        "literals": true,
+        "constants": [
+          "isolated",
+          "normal",
+          "open"
+        ],
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 36,
+    "ambiguous": 0,
+    "undocumented": 0
+  }
+}

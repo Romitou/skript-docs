@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-scoreboards",
+  "generation": "20261227-131644-v1.0.2",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondScoreboardVisibility",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffScoreboardVisibility",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewScoreboard",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoClassDefFoundError: ch/njol/skript/expressions/ExprSignText"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreboardLine",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerScoreboard",
+      "status": "refused",
+      "error": "Skript or the add-on failed on it: java.lang.NoClassDefFoundError: ch/njol/skript/expressions/ExprSignText"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreboardTitle",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprScoreboardViewers",
+      "status": "accepted"
+    },
+    {
+      "category": "type",
+      "id": "scoreboard",
+      "status": "refused",
+      "context": "on load",
+      "error": "Skript or the add-on failed on it: java.lang.NoClassDefFoundError: ch/njol/skript/expressions/ExprSignText"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-pk",
+  "generation": "20261227-131644-v1.5",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsTempBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondPresetExists",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffStopAbility",
+      "status": "refused",
+      "context": "on load",
+      "error": "There's no ability in an on script load/unload event."
+    },
+    {
+      "category": "effect",
+      "id": "EffToggleBending",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffClearAbility",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetAbilityLocation",
+      "status": "refused",
+      "context": "on load",
+      "error": "There's no ability in an on script load/unload event."
+    },
+    {
+      "category": "effect",
+      "id": "EffDeletePreset",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this loop: 'all of player's presets'"
+    },
+    {
+      "category": "effect",
+      "id": "EffStartAbility",
+      "status": "refused",
+      "context": "on load",
+      "error": "'victim' can only be used in the on vehicle damage event, the on vehicle destroy event, the on projectile hit event, the on attempt attack event, the on death event or the on damage event"
+    },
+    {
+      "category": "effect",
+      "id": "EffResetCooldown",
+      "status": "refused",
+      "context": "on load",
+      "error": "'victim' can only be used in the on vehicle damage event, the on vehicle destroy event, the on projectile hit event, the on attempt attack event, the on death event or the on damage event"
+    },
+    {
+      "category": "effect",
+      "id": "EffBindPreset",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRevertTempBlock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetCooldown",
+      "status": "refused",
+      "context": "on load",
+      "error": "'victim' can only be used in the on vehicle damage event, the on vehicle destroy event, the on projectile hit event, the on attempt attack event, the on death event or the on damage event"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreatePreset",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffBindAbility",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCreateTempBlock",
+      "status": "refused",
+      "context": "on load",
+      "error": "'victim' can only be used in the on vehicle damage event, the on vehicle destroy event, the on projectile hit event, the on attempt attack event, the on death event or the on damage event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprToggledBending",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllPresets",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundAbilities",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprElementOfAbility",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBoundAbility",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPresetAbilities",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerCooldownNames",
+      "status": "refused",
+      "context": "on load",
+      "error": "'victim' can only be used in the on vehicle damage event, the on vehicle destroy event, the on projectile hit event, the on attempt attack event, the on death event or the on damage event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerCooldownTimespan",
+      "status": "refused",
+      "context": "on load",
+      "error": "'victim' can only be used in the on vehicle damage event, the on vehicle destroy event, the on projectile hit event, the on attempt attack event, the on death event or the on damage event"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBendableBlocks",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "structure",
+      "id": "StructAbility",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 4 spaces, but found 8 spaces"
+    }
+  ]
+}

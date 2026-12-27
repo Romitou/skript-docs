@@ -1,0 +1,145 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-gui",
+  "generation": "20261227-131644-1.4.0",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondIsLocked",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondHasGUI",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffCancelClose",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffLock",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffShowGUI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastGUI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGlobalGUIs",
+      "status": "refused",
+      "context": "on load",
+      "error": "You cannot get all values of type 'gui'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUIValues",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNextSlot",
+      "status": "refused",
+      "context": "on load",
+      "error": "The 'next gui slot' expression must have a GUI specified unless it is used in a GUI section."
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUIWithId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVirtualInventory",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPaginatedList",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuInventory",
+      "status": "refused",
+      "error": "Can't understand this section: create a gui with anvil menu named \"Enter Input\" bound to player"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGUI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLayout",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLockStatus",
+      "status": "refused",
+      "context": "on load",
+      "error": "lock status of gui of the player can't be set to anything"
+    },
+    {
+      "category": "section",
+      "id": "SecOpenClose",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecSlotChange",
+      "status": "refused",
+      "context": "on load",
+      "error": "indentation error: expected 1 tab, but found 2 tabs"
+    },
+    {
+      "category": "section",
+      "id": "SecMakeSlot",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecCreateGUI",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "type",
+      "id": "gui",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: See the GUI creation section."
+    }
+  ]
+}

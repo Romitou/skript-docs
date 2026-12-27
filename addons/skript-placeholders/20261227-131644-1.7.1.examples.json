@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-placeholders",
+  "generation": "20261227-131644-1.7.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "expression",
+      "id": "ExprRelationalPlaceholderPlayers",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaceholder",
+      "status": "refused",
+      "error": "MVdWPlaceholderAPI placeholders can not be created because the plugin is not installed."
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaceholderResult",
+      "status": "refused",
+      "error": "MVdWPlaceholderAPI placeholders can not be created because the plugin is not installed."
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlaceholderValue",
+      "status": "refused",
+      "error": "Unexpected entry 'set {_status} to the relational placeholder \"rel_friendship_status\" from arg-1 and arg-2'. Check whether it's spelled correctly or remove it"
+    },
+    {
+      "category": "structure",
+      "id": "StructCustomPlaceholder",
+      "status": "refused",
+      "error": "MVdWPlaceholderAPI placeholders can not be created because the plugin is not installed."
+    }
+  ]
+}

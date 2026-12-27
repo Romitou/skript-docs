@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-gpt",
+  "generation": "20261227-131644-1.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffCompletionRequest",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffChatCompletionRequest",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: --------------------------"
+    }
+  ]
+}

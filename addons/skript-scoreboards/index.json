@@ -3,8 +3,59 @@
   "slug": "skript-scoreboards",
   "name": "skript-scoreboards",
   "repo": "UnderscoreTud/skript-scoreboards",
-  "latest": "20261130-081437-v1.0.2",
+  "latest": "20261227-131644-v1.0.2",
   "generations": [
+    {
+      "id": "20261227-131644-v1.0.2",
+      "release": {
+        "tag": "v1.0.2",
+        "name": "skript-scoreboards 1.0.2",
+        "url": "https://github.com/UnderscoreTud/skript-scoreboards/releases/tag/v1.0.2",
+        "publishedAt": "2024-09-26T16:51:38Z"
+      },
+      "assetId": 195119416,
+      "assetName": "skript-scoreboards-1.0.2.jar",
+      "jarUrl": "https://github.com/UnderscoreTud/skript-scoreboards/releases/download/v1.0.2/skript-scoreboards-1.0.2.jar",
+      "jarSha256": "ca4a324bc96aa9a6eb57b4081f7ad36c8bd30ceb9ad5abb3cc5ec6df487f9477",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-131644-v1.0.2.json",
+      "changes": "20261227-131644-v1.0.2.changes.json",
+      "changeSummary": {
+        "previous": "20261130-081437-v1.0.2",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 8
+      },
+      "examples": "20261227-131644-v1.0.2.examples.json",
+      "exampleSummary": {
+        "accepted": 5,
+        "refused": 3,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 8,
+      "plugin": {
+        "name": "skript-scoreboards",
+        "version": "1.0.2",
+        "apiVersion": "1.13"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T13:16:44Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-081437-v1.0.2",
       "release": {

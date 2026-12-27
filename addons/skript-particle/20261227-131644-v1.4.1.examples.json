@@ -1,0 +1,289 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-particle",
+  "generation": "20261227-131644-v1.4.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "effect",
+      "id": "EffToggleAxes",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetOrdering",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRotateShape",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLastCreatedParticle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDrawnShapes",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this section: draw the shapes {_shapes::*} at player's head with radius 1"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeCopy",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'a copy of {_shape}'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegularPolyhedron",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSphere",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprLine",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRotation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCircle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSphericalCap",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIrregularPolygon",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRegularPolygon",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprRectangle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEllipsoid",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCuboid",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHeart",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHelix",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprArc",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprBezierCurve",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEllipse",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStar",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEllipticalArc",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set {_shape} to a elliptical sector of radius 3 and 5 and cutoff angle of 45 degrees"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeLocations",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: draw 1 red dust at (particle locations of (circle of radius 10) centered at player)"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeParticleDensity",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapePoints",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: 'random element of points of (solid ellipsoid of radius 10, 5, 2)'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeRelativeAxis",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this expression: '{_shape}'s relative y axis ++ {_shape}'s relative z axis'"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeScale",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStarRadii",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprStarPoints",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeOrientation",
+      "status": "refused",
+      "context": "on load",
+      "error": "The function axisAngle(integer, integer, integer, integer) does not exist."
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeParticle",
+      "status": "refused",
+      "context": "on load",
+      "error": "custom particle of {_shape} can't be set to 'flame' because the latter is not a custom particle"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeSideLength",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeLWH",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeCutoffAngle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeRadius",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprHelixWindingRate",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeStyle",
+      "status": "refused",
+      "context": "on load",
+      "error": "style of {_shape} can't be set to 'wireframe' because the latter is not a boss bar style"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeSides",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeOffset",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprShapeNormal",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecParticle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "EffSecDrawShape",
+      "status": "refused",
+      "context": "on load",
+      "error": "A all players in radius 10 of player is not a valid type."
+    },
+    {
+      "category": "function",
+      "id": "axisAngleDegrees",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

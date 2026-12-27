@@ -1,0 +1,127 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "skript-db",
+    "version": "0.2.1",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffExecuteStatement",
+      "name": "Execute Statement",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[synchronously] execute %text% (in|on) %datasource% [and store [[the] (output|result)[s]] (to|in) [the] [var[iable]] %objects%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(1¦synchronously)] execute %string% (in|on) %datasource% [and store [[the] (output|result)[s]] (to|in) [the] [var[iable]] %-objects%]"
+          }
+        ],
+        "body": "optional"
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprDBError",
+      "name": "DB Error",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [last] (sql|db|data(base|[ ]source)) error"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [last] (sql|db|data(base|[ ]source)) error",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprUnsafe",
+      "name": "Unsafe",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "unsafe %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "unsafe %string%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprDataSource",
+      "name": "Data Source",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] data(base|[ ]source) [(of|at)] %text% [with [a] [max[imum]] [connection] life[ ]time of %time span%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "datasource",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] data(base|[ ]source) [(of|at)] %string% [with [a] [max[imum]] [connection] life[ ]time of %-timespan%]",
+            "single": true
+          }
+        ],
+        "returns": "datasource",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "hiddenTypes": [
+    {
+      "codeName": "datasource",
+      "parsing": {
+        "literals": true,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 4,
+    "ambiguous": 0,
+    "undocumented": 4
+  }
+}

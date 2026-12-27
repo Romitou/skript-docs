@@ -3,8 +3,59 @@
   "slug": "skript-gpt",
   "name": "Skript-GPT",
   "repo": "DereWah/Skript-GPT",
-  "latest": "20261130-081437-1.1",
+  "latest": "20261227-131644-1.1",
   "generations": [
+    {
+      "id": "20261227-131644-1.1",
+      "release": {
+        "tag": "1.1",
+        "name": "Skript-GPT 1.1: Conversation Persistence!",
+        "url": "https://github.com/DereWah/Skript-GPT/releases/tag/1.1",
+        "publishedAt": "2023-03-28T18:32:17Z"
+      },
+      "assetId": 101740839,
+      "assetName": "Skript-GPT-1.1.jar",
+      "jarUrl": "https://github.com/DereWah/Skript-GPT/releases/download/1.1/Skript-GPT-1.1.jar",
+      "jarSha256": "9c7cf553ffa10a7b19d2d98b0d30a1df88dc69dfae58b9b5dd7ff9e5bb2a44a4",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-131644-1.1.json",
+      "changes": "20261227-131644-1.1.changes.json",
+      "changeSummary": {
+        "previous": "20261130-081437-1.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 7
+      },
+      "examples": "20261227-131644-1.1.examples.json",
+      "exampleSummary": {
+        "accepted": 1,
+        "refused": 1,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 7,
+      "plugin": {
+        "name": "Skript-GPT",
+        "version": "1.1",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-27T13:16:44Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-081437-1.1",
       "release": {

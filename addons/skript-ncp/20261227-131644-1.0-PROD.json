@@ -1,0 +1,243 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "Skript-NCP",
+    "version": "1.0-PROD",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "any_check_failure",
+      "name": "On any check failure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[any] check failure"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[any] check failure"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "ncpchecktype",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "for_check_failure",
+      "name": "On for check failure",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "check failure (for|of) %(check types|checktypes)%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "cancellable": true,
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "check failure (for|of) %-ncpchecktype%"
+          }
+        ],
+        "values": [
+          "block",
+          "inventory",
+          "location",
+          "player",
+          "display",
+          "ncpchecktype",
+          "livingentity",
+          "offlineplayer",
+          "entity",
+          "entitydata",
+          "commandsender",
+          "inventoryholder",
+          "metadataholder",
+          "nameable",
+          "audience",
+          "object"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsExempt",
+      "name": "Player Is Exempt",
+      "documented": true,
+      "description": [
+        "Checks whether the given player is exempt from the given check."
+      ],
+      "patterns": [
+        "%players% (is|are) exempt (from|of) %(check types|checktypes)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%players% (is|are) exempt (from|of) %ncpchecktype%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondCannotFreeze",
+      "name": "Player Cannot Freeze",
+      "documented": true,
+      "description": [
+        "Checks whether the given player has any type of material that prevents them from freezing."
+      ],
+      "patterns": [
+        "%players% (is|are) immune to freezing",
+        "%players% (isn't|is not|aren't|are not) immune to freezing"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "%players% (is|are) immune to freezing"
+          },
+          {
+            "pattern": "%players% (isn't|is not|aren't|are not) immune to freezing"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffExemptCheck",
+      "name": "Exempt Player",
+      "documented": true,
+      "description": [
+        "Exempt or unexempt a player from a NoCheatPlus check type."
+      ],
+      "patterns": [
+        "make %player% [un]exempt from %(check types|checktypes)%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make %player% [:un]exempt from %ncpchecktype%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprViolationHistory",
+      "name": "Player Violation History",
+      "documented": true,
+      "description": [
+        "Return the violations of a player for the session."
+      ],
+      "patterns": [
+        "[(all [[of] the]|the)] violation[s] [level(s)] (of|for) %players%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "ncpviolationlevel",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all [[of] the]|the)] violation[s] [level(s)] (of|for) %players%",
+            "single": false
+          }
+        ],
+        "returns": "ncpviolationlevel",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprVLAmt",
+      "name": "Violation Level Amount",
+      "documented": true,
+      "description": [
+        "Return the sum or maximum amount of a given violation level."
+      ],
+      "patterns": [
+        "(sum|max[imum]) [amount] for check %(check types|checktypes)% of %players%"
+      ],
+      "examples": [],
+      "since": [
+        "1.0"
+      ],
+      "requiredPlugins": [],
+      "returnType": "integer",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(:sum|max[imum]) [amount] for check %ncpchecktype% of %players%",
+            "single": true
+          }
+        ],
+        "returns": "long",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [],
+  "functions": [],
+  "hiddenTypes": [
+    {
+      "codeName": "ncpviolationlevel",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "total": 7,
+    "ambiguous": 0,
+    "undocumented": 2
+  }
+}

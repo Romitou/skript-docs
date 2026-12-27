@@ -3,8 +3,54 @@
   "slug": "skript-reflect",
   "name": "skript-reflect",
   "repo": "SkriptLang/skript-reflect",
-  "latest": "20261130-081437-v2.6.3",
+  "latest": "20261227-131644-v2.6.3",
   "generations": [
+    {
+      "id": "20261227-131644-v2.6.3",
+      "release": {
+        "tag": "v2.6.3",
+        "name": "skript-reflect 2.6.3",
+        "url": "https://github.com/SkriptLang/skript-reflect/releases/tag/v2.6.3",
+        "publishedAt": "2026-02-01T22:37:46Z"
+      },
+      "assetId": 349243699,
+      "assetName": "skript-reflect-2.6.3.jar",
+      "jarUrl": "https://github.com/SkriptLang/skript-reflect/releases/download/v2.6.3/skript-reflect-2.6.3.jar",
+      "jarSha256": "0b422b828e17aac9e8417b6876924c1dcc221f6a065fb0a21b00da07fc298877",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261227-131644-v2.6.3.json",
+      "changes": "20261227-131644-v2.6.3.changes.json",
+      "changeSummary": {
+        "previous": "20261130-081437-v2.6.3",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 52
+      },
+      "syntaxCount": 52,
+      "plugin": {
+        "name": "skript-reflect",
+        "version": "2.6.3",
+        "apiVersion": "1.19"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [
+        "The id \"CustomExpression\" is used by several elements of category expression: this one is renamed \"CustomExpression_expression\"."
+      ],
+      "generatedAt": "2026-12-27T13:16:44Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-081437-v2.6.3",
       "release": {

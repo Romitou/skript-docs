@@ -1,0 +1,46 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-citizenmodern",
+  "generation": "20261227-131644-1.0.0",
+  "previous": "20261222-182142-1.0.0",
+  "added": [
+    {
+      "category": "event",
+      "id": "citizen_create",
+      "name": "On Citizen Create"
+    },
+    {
+      "category": "event",
+      "id": "citizen_select",
+      "name": "On Citizen Select"
+    },
+    {
+      "category": "event",
+      "id": "citizen_click",
+      "name": "On Citizen Click"
+    },
+    {
+      "category": "event",
+      "id": "citizen_left_click",
+      "name": "On Citizen Left Click"
+    },
+    {
+      "category": "event",
+      "id": "citizen_despawn",
+      "name": "On Citizen Despawn"
+    },
+    {
+      "category": "event",
+      "id": "citizen_spawn",
+      "name": "On Citizen Spawn"
+    },
+    {
+      "category": "event",
+      "id": "citizen_right_click",
+      "name": "On Citizen Right Click"
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "unchanged": 16
+}

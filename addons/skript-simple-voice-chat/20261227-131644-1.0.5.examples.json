@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "addon": "skript-simple-voice-chat",
+  "generation": "20261227-131644-1.0.5",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "expression",
+      "id": "ExprReceiverConnection",
+      "status": "refused",
+      "error": "Can't compare 'name of the receiving voice connection' with a text"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVoiceHost",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprNewGroup",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set {_group} to a new normal voice chat group named \"Example\" with password \"123\" and to persist"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGroupNameOrID",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprVoiceConnectionGroup",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "microphone_packet",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: player cannot see connection receiver"
+    },
+    {
+      "category": "event",
+      "id": "voice_distance",
+      "status": "accepted"
+    },
+    {
+      "category": "event",
+      "id": "create_group",
+      "status": "refused",
+      "error": "Can't compare a voice chat group with 'named \"bad word\"'"
+    }
+  ]
+}
