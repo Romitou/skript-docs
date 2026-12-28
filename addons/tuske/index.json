@@ -3,8 +3,76 @@
   "slug": "tuske",
   "name": "TuSKe",
   "repo": "Tuke-Nuke/TuSKe",
-  "latest": "20261222-182142-1.8.2",
+  "latest": "20261228-062104-1.8.2",
   "generations": [
+    {
+      "id": "20261228-062104-1.8.2",
+      "release": {
+        "tag": "1.8.2",
+        "name": "Internal changes",
+        "url": "https://github.com/Tuke-Nuke/TuSKe/releases/tag/1.8.2",
+        "publishedAt": "2017-11-05T19:58:37Z"
+      },
+      "assetId": 5254167,
+      "assetName": "TuSKe.jar",
+      "jarUrl": "https://github.com/Tuke-Nuke/TuSKe/releases/download/1.8.2/TuSKe.jar",
+      "jarSha256": "bcbabdef1abca4775677140150e00d778bcb514eb7fa34ed7dcf77e9eeed44a3",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261228-062104-1.8.2.json",
+      "changes": "20261228-062104-1.8.2.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-1.8.2",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 102
+      },
+      "syntaxCount": 102,
+      "plugin": {
+        "name": "TuSKe",
+        "version": "1.8.2",
+        "apiVersion": ""
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7",
+      "minecraft": "1.20.4",
+      "skript": "2.8.7",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.14.3",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.4-skript2.10.2",
+          "errorCode": "TARGET_NOT_ENABLED"
+        },
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.20.4-skript2.8.7"
+        }
+      ],
+      "dependencies": [
+        "ViaVersion"
+      ],
+      "warnings": [
+        "TuSKe did not work on Minecraft 1.21.11 with Skript 2.17.2 (TARGET_NOT_ENABLED)",
+        "TuSKe did not work on Minecraft 26.3 with Skript 2.17.2 (TARGET_NOT_ENABLED)",
+        "TuSKe did not work on Minecraft 1.21.11 with Skript 2.14.3 (TARGET_NOT_ENABLED)",
+        "TuSKe did not work on Minecraft 1.21.4 with Skript 2.10.2 (TARGET_NOT_ENABLED)",
+        "Optional dependencies absent from deps.json: Landlord, Legendchat, Marriage, ProtocolSupport, SimpleClans, SimpleClansLegacy, SkQuery, Umbaska. The syntaxes TuSKe only registers when they are installed are missing."
+      ],
+      "generatedAt": "2026-12-28T06:21:04Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-1.8.2",
       "release": {

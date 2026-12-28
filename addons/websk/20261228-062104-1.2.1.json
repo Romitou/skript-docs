@@ -1,0 +1,387 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "WebSK",
+    "version": "1.2.1",
+    "skriptVersion": "2.17.2",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "define_website",
+      "name": "On define website",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "define web(server|site)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "define web(server|site)"
+          }
+        ],
+        "values": []
+      }
+    }
+  ],
+  "conditions": [],
+  "effects": [
+    {
+      "id": "EffReturn",
+      "name": "Return",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "return %text% [with [the] code %number%] [with [the] [header] %webheader%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "return %string% [with [the] code %-number%] [with [the] [header] %-webheaders%]"
+          }
+        ],
+        "onlyIn": [
+          "define_website"
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "EventPath",
+      "name": "Path",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [event( |-)](ur(l|i)|path)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [event( |-)](ur(l|i)|path)",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {},
+        "onlyIn": [
+          "define_website"
+        ]
+      }
+    },
+    {
+      "id": "LoopValue",
+      "name": "Loop Value",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] loop( |-)entity"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] loop( |-)entity",
+            "single": true
+          }
+        ],
+        "returns": "object",
+        "changers": {},
+        "onlyIn": [
+          "define_website"
+        ]
+      }
+    },
+    {
+      "id": "EventRequest",
+      "name": "Request",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [event( |-)]request"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Request",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [event( |-)]request",
+            "single": true
+          }
+        ],
+        "returns": "request",
+        "changers": {},
+        "onlyIn": [
+          "define_website"
+        ]
+      }
+    },
+    {
+      "id": "NewHeader",
+      "name": "New Header",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[a] new header with [the] (key|name) %text% [and] with [the] (value|data) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Header",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[a] new header with [the] (key|name) %string% [and] with [the] (value|data) %string%",
+            "single": true
+          }
+        ],
+        "returns": "webheader",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLoadJson",
+      "name": "Load Json",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] object %objects% as json"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] object %objects% as json",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprLoadFile",
+      "name": "Load File",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] file %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] file %string%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprRequestParam",
+      "name": "Request Param",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] parameter %text% of %request%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] parameter %string% of %request%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprRequestMethod",
+      "name": "Request Method",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] method of %request%",
+        "%request%'[s] method"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] method of %request%",
+            "single": true
+          },
+          {
+            "pattern": "%request%'[s] method",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprRequestIp",
+      "name": "Request Ip",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] ip of %request%",
+        "%request%'[s] ip"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] ip of %request%",
+            "single": true
+          },
+          {
+            "pattern": "%request%'[s] ip",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprRequestSessionProperty",
+      "name": "Session Property",
+      "documented": true,
+      "description": [
+        "This property represent a data stored through a session, that you can set , clear or get.",
+        "You can only set it as text, and it therefore return string (you have to parse it to the desired type yourself)"
+      ],
+      "patterns": [
+        "[the] session property %text% of %request%",
+        "%request%'[s] session property %text%"
+      ],
+      "examples": [
+        "set session property \"is_logged\" of {_req} to \"true\"",
+        "if session property \"is_logged\" of {_req} parsed as boolean is true",
+        "set {_name} to session property \"username\" of {_req}"
+      ],
+      "since": [
+        "1.1.2"
+      ],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] session property %string% of %request%",
+            "single": true
+          },
+          {
+            "pattern": "%request%'[s] session property %string%",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {
+          "add": [],
+          "delete": [
+            "string"
+          ],
+          "remove": [],
+          "remove_all": [],
+          "reset": [],
+          "set": [
+            "string"
+          ]
+        }
+      }
+    }
+  ],
+  "sections": [],
+  "structures": [],
+  "types": [
+    {
+      "id": "request",
+      "name": "Request",
+      "documented": true,
+      "description": [
+        "Represents a web request."
+      ],
+      "patterns": [
+        "request"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "request",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    },
+    {
+      "id": "webheader",
+      "name": "Header",
+      "documented": true,
+      "description": [
+        "Represents a request header with a key and a value."
+      ],
+      "patterns": [
+        "webheader"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "webheader",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 14,
+    "ambiguous": 0,
+    "undocumented": 11
+  }
+}

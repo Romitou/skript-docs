@@ -3,8 +3,62 @@
   "slug": "xiaojie-gui",
   "name": "xiaojie-gui",
   "repo": "heyhey123-git/xiaojie-gui",
-  "latest": "20261130-143943-v2.0.1",
+  "latest": "20261228-062104-v2.0.1",
   "generations": [
+    {
+      "id": "20261228-062104-v2.0.1",
+      "release": {
+        "tag": "v2.0.1",
+        "name": "v2.0.1",
+        "url": "https://github.com/heyhey123-git/xiaojie-gui/releases/tag/v2.0.1",
+        "publishedAt": "2026-10-14T08:14:46Z"
+      },
+      "assetId": 639712043,
+      "assetName": "xiaojiegui-2.0.1.jar",
+      "jarUrl": "https://github.com/heyhey123-git/xiaojie-gui/releases/download/v2.0.1/xiaojiegui-2.0.1.jar",
+      "jarSha256": "90235f1794db55947fc9986fc179dcbd76d22ce8ba0ff9726a23f95d9efde78b",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261228-062104-v2.0.1.json",
+      "changes": "20261228-062104-v2.0.1.changes.json",
+      "changeSummary": {
+        "previous": "20261130-143943-v2.0.1",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 64
+      },
+      "examples": "20261228-062104-v2.0.1.examples.json",
+      "exampleSummary": {
+        "accepted": 58,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 64,
+      "plugin": {
+        "name": "xiaojie-gui",
+        "version": "2.0.1",
+        "apiVersion": "26.2"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+      "minecraft": "26.3",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "packetevents",
+        "SkBee"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-28T06:21:04Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-143943-v2.0.1",
       "release": {

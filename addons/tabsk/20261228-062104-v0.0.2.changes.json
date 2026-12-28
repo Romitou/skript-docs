@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "addon": "tabsk",
+  "generation": "20261228-062104-v0.0.2",
+  "previous": "20261130-143943-v0.0.2",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "category": "expression",
+      "id": "TabTagPrefixProperty",
+      "name": "TAB - Tag Prefix",
+      "fields": [
+        "patterns"
+      ]
+    },
+    {
+      "category": "expression",
+      "id": "TabTagPrefixProperty-2",
+      "name": "TAB - Tag Prefix",
+      "fields": [
+        "patterns"
+      ]
+    }
+  ],
+  "unchanged": 3
+}

@@ -1,0 +1,96 @@
+{
+  "formatVersion": 1,
+  "addon": "sky",
+  "generation": "20261228-062104-1.1.0",
+  "skript": "2.17.2",
+  "minecraft": "26.3",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondWithinIsland",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondIslandPurge",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCreateIsland",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: a new island for player with blueprint \"skyblock\""
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandAt",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandCreationDate",
+      "status": "refused",
+      "context": "on load",
+      "error": "Can't understand this condition/effect: set {_difference} to the difference between now and creation date of {_island}"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChallenges",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandSpawnPoint",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandMembers",
+      "status": "accepted",
+      "context": "command /example \u003ctext\u003e"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandLocation",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprChallengeCompletions",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandOnlineMembers",
+      "status": "refused",
+      "error": "Can't understand this condition/effect: message \"\u0026e[\u0026aIslandChat\u0026e] \u0026r%message%\" to all online memebers of player's island"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPlayerHome",
+      "status": "refused",
+      "context": "on load",
+      "error": "'island home of player' can only be a single location, not more."
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandBiome",
+      "status": "refused",
+      "context": "on load",
+      "error": "island biome of islands of the player can't be set to anything"
+    },
+    {
+      "category": "expression",
+      "id": "ExprIslandOfPlayer",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

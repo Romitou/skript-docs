@@ -3,8 +3,61 @@
   "slug": "tabsk",
   "name": "TABsk",
   "repo": "Strokkur424/TABsk",
-  "latest": "20261130-143943-v0.0.2",
+  "latest": "20261228-062104-v0.0.2",
   "generations": [
+    {
+      "id": "20261228-062104-v0.0.2",
+      "release": {
+        "tag": "v0.0.2",
+        "name": "🦆 TABsk 0.0.2",
+        "url": "https://github.com/Strokkur424/TABsk/releases/tag/v0.0.2",
+        "publishedAt": "2026-01-26T21:58:52Z"
+      },
+      "assetId": 346286671,
+      "assetName": "TABsk-0.0.2.jar",
+      "jarUrl": "https://github.com/Strokkur424/TABsk/releases/download/v0.0.2/TABsk-0.0.2.jar",
+      "jarSha256": "e8d68367c7441d2687fb8bc963a4a04879aa42d6acef8445cbc37a1a64f06800",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261228-062104-v0.0.2.json",
+      "changes": "20261228-062104-v0.0.2.changes.json",
+      "changeSummary": {
+        "previous": "20261130-143943-v0.0.2",
+        "added": 0,
+        "removed": 0,
+        "changed": 2,
+        "unchanged": 3
+      },
+      "examples": "20261228-062104-v0.0.2.examples.json",
+      "exampleSummary": {
+        "accepted": 5,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 5,
+      "plugin": {
+        "name": "TABsk",
+        "version": "0.0.2",
+        "apiVersion": "1.21.5"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2",
+      "minecraft": "26.3",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:26.3-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "TAB"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-28T06:21:04Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261130-143943-v0.0.2",
       "release": {

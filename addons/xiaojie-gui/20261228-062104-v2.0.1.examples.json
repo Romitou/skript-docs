@@ -1,0 +1,344 @@
+{
+  "formatVersion": 1,
+  "addon": "xiaojie-gui",
+  "generation": "20261228-062104-v2.0.1",
+  "skript": "2.17.2",
+  "minecraft": "26.3",
+  "results": [
+    {
+      "category": "condition",
+      "id": "CondPlayerInvHidden",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondIconsLocked",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "condition",
+      "id": "CondMenuDestroyed",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloseMenu",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffDestroyMenu",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffCloseSession",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffClearSession",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffLockIcons",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffHidePlayerInv",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffSetMenuList",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffUpdateSessionTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffRefreshSession",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffUpdatePageTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffOpenMenu",
+      "status": "accepted"
+    },
+    {
+      "category": "effect",
+      "id": "EffTurnPage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "effect",
+      "id": "EffInsertPage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventTitle",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuClickType",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventSlot",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventCursorItem",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllMenuIds",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventIcon",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventPage",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuListIndex",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventDraggedSlots",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllButtons",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprAllMenus",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprEventNumberKey",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprCurrentPage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionOccupiedSlots",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionContents",
+      "status": "accepted"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuById",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionIcon",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPageTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSlot2Key",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprKey2Slot",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprInventoryType",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprPageNumber",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprGetPlayerSession",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionPage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionViewer",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionMenu",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultPage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultLayout",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuViewers",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuMode",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMenuId",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprMinClickDelay",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprSessionTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "ExprDefaultTitle",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecDefineButton",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecBuildMenu",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "EffSecEditMenu",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "SecInsertPage",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "EffSecSlotCallback",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "EffSecOverrideSlot",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "EffSecMapKey2Icon",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "section",
+      "id": "EffSecCreateMenu",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}

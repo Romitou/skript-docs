@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "addon": "websk",
+  "generation": "20261228-062104-1.2.1",
+  "skript": "2.17.2",
+  "minecraft": "1.21.11",
+  "results": [
+    {
+      "category": "expression",
+      "id": "ExprRequestSessionProperty",
+      "status": "refused",
+      "context": "on load",
+      "error": "{_req} parsed as a boolean (yes/no) is not a living entity"
+    }
+  ]
+}

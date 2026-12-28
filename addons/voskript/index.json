@@ -3,8 +3,62 @@
   "slug": "voskript",
   "name": "VoSkript",
   "repo": "Mael-RD/voskript",
-  "latest": "20261222-182142-v1.0.0",
+  "latest": "20261228-062104-v1.0.0",
   "generations": [
+    {
+      "id": "20261228-062104-v1.0.0",
+      "release": {
+        "tag": "v1.0.0",
+        "name": "VoSkript 1.0.0",
+        "url": "https://github.com/Mael-RD/voskript/releases/tag/v1.0.0",
+        "publishedAt": "2026-07-18T09:39:52Z"
+      },
+      "assetId": 481651354,
+      "assetName": "voskript-1.0.0.jar",
+      "jarUrl": "https://github.com/Mael-RD/voskript/releases/download/v1.0.0/voskript-1.0.0.jar",
+      "jarSha256": "28e082b5553b06613bde02c45e1cdf6311e1319196ccfdc465a4e357b5318929",
+      "reason": "new extractor images",
+      "status": "succeeded",
+      "file": "20261228-062104-v1.0.0.json",
+      "changes": "20261228-062104-v1.0.0.changes.json",
+      "changeSummary": {
+        "previous": "20261222-182142-v1.0.0",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 3
+      },
+      "examples": "20261228-062104-v1.0.0.examples.json",
+      "exampleSummary": {
+        "accepted": 3,
+        "refused": 0,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 3,
+      "plugin": {
+        "name": "VoSkript",
+        "version": "1.0.0",
+        "apiVersion": "1.21"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [
+        "packetevents",
+        "voicechat"
+      ],
+      "warnings": [],
+      "generatedAt": "2026-12-28T06:21:04Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261222-182142-v1.0.0",
       "release": {

@@ -1,0 +1,1018 @@
+{
+  "format": "skmc-syntax-export",
+  "formatVersion": 1,
+  "language": "en",
+  "source": {
+    "plugin": "ZulfBungee",
+    "version": "0.9.8",
+    "skriptVersion": "2.14.3",
+    "minecraftVersion": "1.21.11"
+  },
+  "events": [
+    {
+      "id": "proxy_player_disconnect",
+      "name": "On Proxy Player Disconnect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|bungeecord|bungee|velocity) player disconnect"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(proxy|bungeecord|bungee|velocity) player disconnect"
+          }
+        ],
+        "values": [
+          "string",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "proxyplayer",
+          "proxyserver",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata",
+          "object"
+        ]
+      }
+    },
+    {
+      "id": "proxy_player_connect",
+      "name": "On Proxy Player Connect",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|bungeecord|bungee|velocity) player connect"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(proxy|bungeecord|bungee|velocity) player connect"
+          }
+        ],
+        "values": [
+          "string",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "proxyplayer",
+          "proxyserver",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "proxy_player_switch_server",
+      "name": "On Proxy Player Switch Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity)] player switch server"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(proxy|bungeecord|bungee|velocity)] player switch server"
+          }
+        ],
+        "values": [
+          "string",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "proxyplayer",
+          "proxyserver",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "proxy_player_kick",
+      "name": "On Proxy Player Kick",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|bungeecord|bungee|velocity) player kick"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(proxy|bungeecord|bungee|velocity) player kick"
+          }
+        ],
+        "values": [
+          "string",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "proxyplayer",
+          "proxyserver",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "server_message",
+      "name": "On Server Message",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(bungeecord|bungee|proxy|velocity)] server message [(titled|called)] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(bungeecord|bungee|proxy|velocity)] server message [(titled|called)] %-string%"
+          }
+        ],
+        "values": [
+          "string",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "proxyplayer",
+          "proxyserver",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "CondIsServerOnline",
+      "name": "Proxy Server Online",
+      "documented": true,
+      "description": [
+        "Checks if a proxy server is online on the network."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity)] [server] %proxyserver% (is|is(n't| not)) online"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(proxy|bungeecord|bungee|velocity)] [server] %-proxyserver% (1¦is|2¦is(n't| not)) online"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondIsProxyPlayerOnline",
+      "name": "Proxy Player Online",
+      "documented": true,
+      "description": [
+        "Checks if a proxy player is online on the network."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity)] [player] %proxyplayer% (is|is(n't| not)) online"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(proxy|bungeecord|bungee|velocity)] [player] %-proxyplayers% (1¦is|2¦is(n't| not)) online"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CondHasProxyPlayerPermission",
+      "name": "Proxy Player Has Permission",
+      "documented": true,
+      "description": [
+        "Checks if a proxy player has a permission. Keep in mind, this asks the proxy if the player has the permission, so make sure there is a permission manager on the proxy!"
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity) [player]] %proxyplayer% (has|have) [the] permission[s] %texts%",
+        "[(proxy|bungeecord|bungee|velocity) [player]] %proxyplayer% (doesn't|does not|do not|don't) have [the] permission[s] %texts%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(proxy|bungeecord|bungee|velocity) [player]] %-proxyplayers% (has|have) [the] permission[s] %strings%"
+          },
+          {
+            "pattern": "[(proxy|bungeecord|bungee|velocity) [player]] %-proxyplayers% (doesn't|does not|do not|don't) have [the] permission[s] %strings%"
+          }
+        ]
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "EffProxyPlayerExecute",
+      "name": "Proxy Player Execute Command",
+      "documented": true,
+      "description": [
+        "Makes a proxy player execute a command (on the Spigot server)"
+      ],
+      "patterns": [
+        "make [(proxy|bungeecord|bungee|velocity) player[s]] %proxyplayer% (execute|run) [[the] command] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make [(proxy|bungeecord|bungee|velocity) player[s]] %-proxyplayers% (execute|run) [[the] command] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlayerSendMessage",
+      "name": "Send Proxy Player message",
+      "documented": true,
+      "description": [
+        "Sends proxy player(s) a message."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity) [player]] (message|send|tell) [(proxy|bungeecord|bungee|velocity) [players]] %proxyplayer% [the message] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(proxy|bungeecord|bungee|velocity) [player]] (message|send|tell) [(proxy|bungeecord|bungee|velocity) [players]] %-proxyplayers% [the message] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffPlayerChangeServer",
+      "name": "Send Proxy Player to Proxy Server",
+      "documented": true,
+      "description": [
+        "Sends a proxy player to another given proxy server."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity)] (send|transfer) [(proxy|bungeecord|bungee|velocity) [player[s]]] %proxyplayer% to [(proxy|bungeecord|bungee|velocity) [server[s]]] %proxyserver%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(proxy|bungeecord|bungee|velocity)] (send|transfer) [(proxy|bungeecord|bungee|velocity) [player[s]]] %-proxyplayers% to [(proxy|bungeecord|bungee|velocity) [server[s]]] %-proxyserver%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffProxyServerExecute",
+      "name": "Proxy Server Execute Command",
+      "documented": true,
+      "description": [
+        "Makes a proxy server execute a command. Keep in mind, it's been executed from the console and has full permissions!"
+      ],
+      "patterns": [
+        "make [[(proxy|bungeecord|bungee|velocity)] server[s]] %proxyserver% (execute|run) [[the] command] %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "make [[(proxy|bungeecord|bungee|velocity)] server[s]] %-proxyservers% (execute|run) [[the] command] %string%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffProxyPlayerKick",
+      "name": "Kick Proxy Player",
+      "documented": true,
+      "description": [
+        "Kicks a proxy player from the network."
+      ],
+      "patterns": [
+        "[(proxy|bungeecord|bungee|velocity) [player]] kick [(proxy|bungeecord|bungee|velocity) [player]] %proxyplayer% [(by reason of|because [of]|on account of|due to|with [reason]) %text%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(proxy|bungeecord|bungee|velocity) [player]] kick [(proxy|bungeecord|bungee|velocity) [player]] %-proxyplayers% [(by reason of|because [of]|on account of|due to|with [reason]) %-string%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffProxyBroadcast",
+      "name": "Broadcast",
+      "documented": true,
+      "description": [
+        "Broadcasts a message."
+      ],
+      "patterns": [
+        "(proxy|bungeecord|bungee|velocity) broadcast [the [message]] %text% [(on|to) %proxyserver%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(proxy|bungeecord|bungee|velocity) broadcast [the [message]] %string% [(on|to) %-proxyservers%]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EffServerSendMessage",
+      "name": "Proxy Server receive message",
+      "documented": true,
+      "description": [
+        "When a proxy server receives a message."
+      ],
+      "patterns": [
+        "[send] [a] [[(proxy|bungeecord|bungee|velocity)] [server]] message [(proxy|bungeecord|bungee|velocity) [server[s]]] [to] %proxyserver% [(the message|[with] [the] data)] %objects% (named|called|[with] title[d]) %text%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[send] [a] [[(proxy|bungeecord|bungee|velocity)] [server]] message [(proxy|bungeecord|bungee|velocity) [server[s]]] [to] %-proxyservers% [(the message|[with] [the] data)] %objects% (named|called|[with] title[d]) %string%"
+          }
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ExprServerMessageData",
+      "name": "Server Message Data",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(event-data|[the] [message] data)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(event-data|[the] [message] data)",
+            "single": false
+          }
+        ],
+        "returns": "object",
+        "changers": {},
+        "onlyIn": [
+          "server_message"
+        ]
+      }
+    },
+    {
+      "id": "ExprProxyServers",
+      "name": "Proxy Servers",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(all [[of] the]|the)] [online] [(proxy|bungeecord|bungee|velocity)] servers"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Server",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all [[of] the]|the)] [online] [(proxy|bungeecord|bungee|velocity)] servers",
+            "single": false
+          }
+        ],
+        "returns": "proxyserver",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPreviousServer",
+      "name": "Previous Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(event-previousserver|[the] previous server)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Server",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(event-previousserver|[the] previous server)",
+            "single": true
+          }
+        ],
+        "returns": "proxyserver",
+        "changers": {},
+        "onlyIn": [
+          "proxy_player_disconnect",
+          "proxy_player_switch_server"
+        ]
+      }
+    },
+    {
+      "id": "ExprSecNetworkVariable",
+      "name": "Sec Network Variable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the [(retrieved|loaded)]] [(proxy|network|bungeecord|bungee|velocity)] variable"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the [(retrieved|loaded)]] [(proxy|network|bungeecord|bungee|velocity)] variable"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprCurrentProxyServer",
+      "name": "Current Proxy Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "this [script's] (server|client|proxy server)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Server",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "this [script's] (server|client|proxy server)",
+            "single": true
+          }
+        ],
+        "returns": "proxyserver",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprNetworkVariable",
+      "name": "Network Variable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(proxy|network|bungeecord|bungee|velocity) variable %objects%"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Object",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(proxy|network|bungeecord|bungee|velocity) variable %objects%"
+          }
+        ],
+        "returns": "object"
+      }
+    },
+    {
+      "id": "ExprProxyServerPlayers",
+      "name": "Proxy Server Players",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[(all [[of] the]|the)] (bungeecord|bungee|proxy|velocity) players [on [server] %proxyserver%]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Player",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[(all [[of] the]|the)] (bungeecord|bungee|proxy|velocity) players [on [server] %-proxyservers%]",
+            "single": false
+          }
+        ],
+        "returns": "proxyplayer",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprProxyServerMaxPlayers",
+      "name": "Proxy Server Max Players",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] (player limit|max[imum] player count) of %proxyserver%",
+        "%proxyserver%'[s] (player limit|max[imum] player count)"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Number",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] (player limit|max[imum] player count) of %proxyservers%",
+            "single": true
+          },
+          {
+            "pattern": "%proxyservers%'[s] (player limit|max[imum] player count)",
+            "single": true
+          }
+        ],
+        "returns": "number",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprProxyPlayerVirtualHost",
+      "name": "Proxy Player Virtual Host",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] virtual host of %proxyplayer%",
+        "%proxyplayer%'[s] virtual host"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] virtual host of %proxyplayers%",
+            "single": true
+          },
+          {
+            "pattern": "%proxyplayers%'[s] virtual host",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprProxyPlayerIP",
+      "name": "Proxy Player IP",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] IP of %proxyplayer%",
+        "%proxyplayer%'[s] IP"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] IP of %proxyplayers%",
+            "single": true
+          },
+          {
+            "pattern": "%proxyplayers%'[s] IP",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprProxyServerName",
+      "name": "Proxy Server Name",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] name of %proxyserver%",
+        "%proxyserver%'[s] name"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] name of %proxyservers%",
+            "single": true
+          },
+          {
+            "pattern": "%proxyservers%'[s] name",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprProxyPlayerUUID",
+      "name": "Proxy Player UUID",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] UUID of %proxyplayer%",
+        "%proxyplayer%'[s] UUID"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Text",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] UUID of %proxyplayers%",
+            "single": true
+          },
+          {
+            "pattern": "%proxyplayers%'[s] UUID",
+            "single": true
+          }
+        ],
+        "returns": "string",
+        "changers": {}
+      }
+    },
+    {
+      "id": "ExprPlayerServer",
+      "name": "Player Server",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "[the] [(current|connected)] server of %proxyplayer%",
+        "%proxyplayer%'[s] [(current|connected)] server"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "returnType": "Proxy Server",
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "[the] [(current|connected)] server of %proxyplayers%",
+            "single": true
+          },
+          {
+            "pattern": "%proxyplayers%'[s] [(current|connected)] server",
+            "single": true
+          }
+        ],
+        "returns": "proxyserver",
+        "changers": {}
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SecNetworkVariable",
+      "name": "Network Variable",
+      "documented": false,
+      "description": [],
+      "patterns": [
+        "(using|load|get|with) (proxy|network|bungeecord|bungee|velocity) variable %objects% [[and] do]"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "parsing": {
+        "patterns": [
+          {
+            "pattern": "(using|load|get|with) (proxy|network|bungeecord|bungee|velocity) variable %objects% [[and] do]"
+          }
+        ],
+        "body": "required"
+      }
+    }
+  ],
+  "structures": [],
+  "types": [
+    {
+      "id": "proxyplayer",
+      "name": "Proxy Player",
+      "documented": true,
+      "description": [
+        "Represents a player on the Bungeecord network."
+      ],
+      "patterns": [
+        "proxyplayer"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "proxyplayer",
+      "parsing": {
+        "literals": false,
+        "events": [
+          "skript:bell_ring",
+          "skript:elytra_boost",
+          "skript:enchant",
+          "skript:portal_create",
+          "skript:projectile_collide",
+          "skript:sign_change",
+          "skript:block_fertilize",
+          "skript:loot_generate",
+          "skript:egg_throw",
+          "skript:ignition",
+          "skript:tame",
+          "skript:fishing",
+          "skript:enderman_enrage",
+          "skript:inventory_drag",
+          "skript:vehicle_damage",
+          "skript:server_startstop",
+          "skript:enchant_prepare",
+          "skript:love_mode_enter",
+          "skript:vehicle_destroy",
+          "skript:item_mend",
+          "skript:inventory_close",
+          "skript:can_build_check",
+          "skript:vehicle_enter",
+          "skript:horse_jump",
+          "skript:vehicle_exit",
+          "skript:script_loadunload",
+          "skript:lightning_strike",
+          "skript:player_pickup_arrow",
+          "skript:inventory_pickup",
+          "skript:inventory_open",
+          "skript:player_trade",
+          "skript:block_damage",
+          "skript:break_mine",
+          "skript:drop",
+          "skript:prepare_craft",
+          "skript:bucket_catch_entity",
+          "skript:block_drop",
+          "skript:vehicle_collision",
+          "skript:place",
+          "skript:craft",
+          "skript:furnace_item_extract",
+          "skript:leash_unleash",
+          "skript:item_despawn",
+          "skript:beacon_effect",
+          "skript:entity_shoot_bow",
+          "skript:firework_explode",
+          "skript:inventory_click",
+          "skript:command",
+          "skript:spawn",
+          "skript:death",
+          "skript:item_merge",
+          "skript:pick_up",
+          "skript:click",
+          "skript:damage"
+        ],
+        "from": [
+          "string",
+          "uuid",
+          "projectile",
+          "player",
+          "offlineplayer",
+          "itementity",
+          "vehicle",
+          "display",
+          "proxyserver",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "metadataholder"
+        ],
+        "to": [
+          "string",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "proxyserver",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "proxyserver",
+      "name": "Proxy Server",
+      "documented": true,
+      "description": [
+        "Represents a network variable."
+      ],
+      "patterns": [
+        "proxyserver"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "proxyserver",
+      "parsing": {
+        "literals": false,
+        "events": [
+          "skript:bell_ring",
+          "skript:elytra_boost",
+          "skript:enchant",
+          "skript:portal_create",
+          "skript:projectile_collide",
+          "skript:sign_change",
+          "skript:block_fertilize",
+          "skript:loot_generate",
+          "skript:egg_throw",
+          "skript:ignition",
+          "skript:tame",
+          "skript:fishing",
+          "skript:enderman_enrage",
+          "skript:inventory_drag",
+          "skript:vehicle_damage",
+          "skript:server_startstop",
+          "skript:enchant_prepare",
+          "skript:love_mode_enter",
+          "skript:vehicle_destroy",
+          "skript:item_mend",
+          "skript:inventory_close",
+          "skript:can_build_check",
+          "skript:vehicle_enter",
+          "skript:horse_jump",
+          "skript:vehicle_exit",
+          "skript:script_loadunload",
+          "skript:lightning_strike",
+          "skript:player_pickup_arrow",
+          "skript:inventory_pickup",
+          "skript:inventory_open",
+          "skript:player_trade",
+          "skript:block_damage",
+          "skript:break_mine",
+          "skript:drop",
+          "skript:prepare_craft",
+          "skript:bucket_catch_entity",
+          "skript:block_drop",
+          "skript:vehicle_collision",
+          "skript:place",
+          "skript:craft",
+          "skript:furnace_item_extract",
+          "skript:leash_unleash",
+          "skript:item_despawn",
+          "skript:beacon_effect",
+          "skript:entity_shoot_bow",
+          "skript:firework_explode",
+          "skript:inventory_click",
+          "skript:command",
+          "skript:spawn",
+          "skript:death",
+          "skript:item_merge",
+          "skript:pick_up",
+          "skript:click",
+          "skript:damage"
+        ],
+        "from": [
+          "string",
+          "uuid",
+          "projectile",
+          "player",
+          "offlineplayer",
+          "itementity",
+          "vehicle",
+          "display",
+          "proxyplayer",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "metadataholder"
+        ],
+        "to": [
+          "string",
+          "location",
+          "world",
+          "inventory",
+          "player",
+          "offlineplayer",
+          "display",
+          "proxyplayer",
+          "livingentity",
+          "entity",
+          "commandsender",
+          "nameable",
+          "inventoryholder",
+          "metadataholder",
+          "entitydata"
+        ]
+      }
+    },
+    {
+      "id": "networkvariable",
+      "name": "Network Variable",
+      "documented": true,
+      "description": [
+        "Represents a network variable."
+      ],
+      "patterns": [
+        "networkvariable"
+      ],
+      "examples": [],
+      "since": [],
+      "requiredPlugins": [],
+      "codeName": "networkvariable",
+      "parsing": {
+        "literals": false,
+        "events": [],
+        "from": [],
+        "to": []
+      }
+    }
+  ],
+  "functions": [],
+  "warnings": [],
+  "stats": {
+    "total": 32,
+    "ambiguous": 0,
+    "undocumented": 19
+  }
+}

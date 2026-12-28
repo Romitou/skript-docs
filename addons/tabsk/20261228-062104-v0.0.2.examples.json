@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "addon": "tabsk",
+  "generation": "20261228-062104-v0.0.2",
+  "skript": "2.17.2",
+  "minecraft": "26.3",
+  "results": [
+    {
+      "category": "expression",
+      "id": "TabTagPrefixProperty",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "TabNameProperty",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "TabPrefixProperty",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "TabTagPrefixProperty-2",
+      "status": "accepted",
+      "context": "on load"
+    },
+    {
+      "category": "expression",
+      "id": "TabSuffixProperty",
+      "status": "accepted",
+      "context": "on load"
+    }
+  ]
+}
