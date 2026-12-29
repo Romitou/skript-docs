@@ -64,16 +64,16 @@
       "repo": "novystar/ClassySK",
       "tracked": true,
       "latest": {
-        "generation": "20261225-225927-1.4.3",
-        "release": "1.4.3",
-        "file": "addons/classysk/20261225-225927-1.4.3.json",
+        "generation": "20261229-233304-1.4.4",
+        "release": "1.4.4",
+        "file": "addons/classysk/20261229-233304-1.4.4.json",
         "syntaxCount": 12,
-        "jarSha256": "f9f1cb6c4739773f48aa8a81aef0ed6447196d4fdc18c9be54188df8dcf083aa",
-        "generatedAt": "2026-12-25T22:59:27Z"
+        "jarSha256": "b9665365f51f8de23ad8589521e331dbc5e3888a1138a32fc1b71a56aa719256",
+        "generatedAt": "2026-12-29T23:33:04Z"
       },
       "last": {
-        "generation": "20261225-225927-1.4.3",
-        "release": "1.4.3",
+        "generation": "20261229-233304-1.4.4",
+        "release": "1.4.4",
         "status": "succeeded"
       }
     },

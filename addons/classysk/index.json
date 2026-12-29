@@ -3,8 +3,59 @@
   "slug": "classysk",
   "name": "ClassySK",
   "repo": "novystar/ClassySK",
-  "latest": "20261225-225927-1.4.3",
+  "latest": "20261229-233304-1.4.4",
   "generations": [
+    {
+      "id": "20261229-233304-1.4.4",
+      "release": {
+        "tag": "1.4.4",
+        "name": "1.4.4",
+        "url": "https://github.com/novystar/ClassySK/releases/tag/1.4.4",
+        "publishedAt": "2026-12-29T18:50:49Z"
+      },
+      "assetId": 966836106,
+      "assetName": "ClassySK-1.4.4.jar",
+      "jarUrl": "https://github.com/novystar/ClassySK/releases/download/1.4.4/ClassySK-1.4.4.jar",
+      "jarSha256": "b9665365f51f8de23ad8589521e331dbc5e3888a1138a32fc1b71a56aa719256",
+      "reason": "new release",
+      "status": "succeeded",
+      "file": "20261229-233304-1.4.4.json",
+      "changes": "20261229-233304-1.4.4.changes.json",
+      "changeSummary": {
+        "previous": "20261225-225927-1.4.3",
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "unchanged": 12
+      },
+      "examples": "20261229-233304-1.4.4.examples.json",
+      "exampleSummary": {
+        "accepted": 2,
+        "refused": 6,
+        "unconfirmed": 0,
+        "untested": 0
+      },
+      "syntaxCount": 12,
+      "plugin": {
+        "name": "ClassySK",
+        "version": "1.4.4",
+        "apiVersion": "1.21.11"
+      },
+      "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2",
+      "minecraft": "1.21.11",
+      "skript": "2.17.2",
+      "attempts": [
+        {
+          "image": "ghcr.io/romitou/skript-docs-extractor:1.21.11-skript2.17.2"
+        }
+      ],
+      "dependencies": [],
+      "warnings": [],
+      "generatedAt": "2026-12-29T23:33:04Z",
+      "toolchain": "d1d80e240ee9d5ca",
+      "fallbacks": "34c73ae1633bf31f",
+      "depsHash": "5dc778612d3df71b"
+    },
     {
       "id": "20261225-225927-1.4.3",
       "release": {
